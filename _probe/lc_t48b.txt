@@ -1,0 +1,70 @@
+ 
+39 
+Table 3.2: Example of Computation Headcount Poverty Rates Assuming Poverty Line of XCD 1,250 
+Symbol Item 
+Adult Equivalent Per Capita Consumption 
+Expenditure for each individual Headcount 
+poverty 
+rate (H) Individual 
+1 
+Individual 
+2 
+Individual 
+3 
+Individual 
+4 
+z Poverty Line $ 1,250  
+yi,RegionA Expenditure 
+in Country A 
+$ 1,000 $ 1,700 $ 1,200 $ 1,600 50% 
+yi,RegionB Expenditure 
+in Country B 
+$ 800 $ 1,600 $ 900 $ 1300 50% 
+3.2.4.2 Poverty Gap Index 
+The Poverty Gap is the sum of the differences between a household’s expenditure and the 
+poverty line for all poor households. It measures the extent to which individuals fall below the 
+poverty line – or the average relative distance that the poor are below the line. The larger this 
+number is (i.e. the wider the gap) the worse is the situation of the poor and the greater the 
+amount required to be taken from the non -poor to bring the poor up to the poverty line. Said 
+alternatively, the poverty gap index sums the extent to which individuals on average fall below 
+the poverty line, and expresses it as a percentage of the poverty line. More specifically, the 
+poverty gap PG may be defined as the poverty line z less actual consumption expenditure yi 
+for poor individuals, the gap is considered to be zero for everyone else. That is to say, if the 
+person is poor (yi < z), the proportionate poverty gap of individual I is defined as: 
+𝑃𝐺𝑖 = [𝑧 − 𝑦𝑖̇
+𝑧 ] 
+However, if the person is not poor, then the gap is set to zero. The PG is then the mean 
+proportionate poverty gap, so defined.: 
+𝑃𝐺 =  1
+𝑁 ∑ [𝑧 − 𝑦𝑖̇
+𝑧 ]
+𝑞
+𝑖=1
+ 
+For clarity, the computation of the poverty gap index is illustrated with the aid of an example 
+in Table 3.3 below.  
+Table 3.3: Example of Calculating the Poverty Gap index, Assuming a Poverty Line of XCD 1,250 
+Symbol Item 
+Adult Equivalent Per Capita Consumption Expenditure for 
+each individual 
+Poverty 
+Gap Index 
+(PG) Individual 1 Individual 2 Individual 3 Individual 4 
+Z Poverty Line $ 1,250  
+yi  Expenditure in 
+Saint Lucia 
+$ 1,000 $ 1,700 $ 1,200 $ 1,600 
+z- yi Poverty Gap 250 0 50 0 
+(z- yi)/z Poverty Gap 
+Index of 
+Individual i 
+0.20 0 0.04 0 0.06 
+(=0.24/4) 
+ 
+3.2.4.2.1 Poverty Severity Index 
+With the same depth of poverty, there can be contrasting scenarios among those considered 
+to be poor. For example, many of the poor just under the poverty line and many people 
+extremely poor as against another where many are significantly below the line bu t no one is 
+extremely poor. With a view to account for this inequality among the poor, researchers 
+developed the Squared Poverty Gap (or Poverty Severity) Index. This Index is the weighted 
+sum of poverty gaps, taken as a proportion of the poverty line, whe re the weights are the 

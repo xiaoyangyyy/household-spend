@@ -1,0 +1,308 @@
+
+
+===== PAGE 1 =====
+Basic RepoRt 
+on Well-Being 
+in Kenya
+Based on the 2015/16 
+Kenya integrated Household 
+Budget survey
+ (KiHBs)
+
+===== PAGE 2 =====
+© COPYRIGHT RESERVED
+Extracts may be published if source is duly acknowledged.
+ISBN: 978-9966-102-02-7
+March: 2018
+
+===== PAGE 3 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 1
+The RePUBLIC OF KeN YA
+Basic RepoRt 
+on Well-Being 
+in Kenya
+Based on the 2015/16 
+Kenya Integrated Household 
+Budget Survey
+ (KIHBS)
+
+
+===== PAGE 4 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya2
+TABLE OF CONTENTS
+FOREWORD ............................................................................................................. 6
+ACKNOWLEDGEMENTS ............................................................................................ 7
+ACRONYMS AND ABBREVIATIONS .......................................................................... 8
+EXECUTIVE SUMMARY ............................................................................................. 9
+CHAPTER ONE ....................................................................................................... 13
+INTRODUCTION AND SURVEY METHODOLOGY ....................................................................... 14
+1.1 Introduction .................................................................................................................. 14
+1.2 Objectives Of The 2015/16 KIhbs ................................................................................ 14
+1.3 sample Design And selection ........................................................................................ 15
+1.4 Data Weighting ............................................................................................................. 15
+1.5 Amendments In Place Of Residence For Poverty Analysis.............................................. 18
+1.6 survey Instruments ........................................................................................................ 19
+1.7 Management Of The survey .......................................................................................... 19
+1.8 Recruitment And Training ............................................................................................. 20
+1.9 Field Logistics And Implementation ............................................................................... 20
+1.10 survey Response Rates .................................................................................................. 20
+1.11 Data Processing ............................................................................................................. 21
+1.12 Comparison Of 2005/06 KIhbs And 2015/16 KIhbs .................................................... 21
+1.13 Outline Of The Report ................................................................................................... 21
+CHAPTER TWO ...................................................................................................... 22
+Poverty ConCePts and MeasureMent aPProaCh ............................................................................ 23
+2.1 Definition And Construction Of The Welfare Measure................................................... 23
+2.2      Adjusting For Differences In Needs ............................................................................... 25
+2.3 Computing Poverty Lines ............................................................................................... 25
+2.4 Adjusting For spatial And seasonal Price Variation........................................................ 31
+2.5      Poverty Measures .......................................................................................................... 34
+CHAPTER THREE .................................................................................................... 36
+overview of ConsuMPtion exPenditure Patterns .......................................................................... 37
+3.1 Consumption Aggregates Used In The Analysis ............................................................. 37
+3.2 Food Expenditure by source .......................................................................................... 37
+
+
+===== PAGE 5 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 3
+CHAPTER FOur ..................................................................................................... 43
+Poverty indiCators .................................................................................................................... 44  
+4.1 Poverty Lines - 2015/16 ................................................................................................. 44
+4.2 summary Of Poverty Measures-National Level - 2015/16 .............................................. 44
+4.3 Main Findings Of The 2015/16 Poverty Estimates -County Level ................................... 45
+4.4 Depth Of Overall Poverty (Poverty Gap) National And County Level ............................ 54
+4.5 Trends In Poverty Incidence between 2005/06 And 2015/16 ......................................... 57
+4.6 International Poverty Comparisons ................................................................................ 58
+4.7 basic Results On Inequality In Kenya 2015/16 ............................................................... 59
+CHAPTER FIVE ........................................................................................................ 61
+BasiC soCio-eConoMiC Poverty Profiles ...................................................................................... 62
+5.1 Poverty And sex Of household head ............................................................................ 62
+5.2 Poverty And Marital status Of household head ............................................................ 62
+5.3 Poverty And household size ......................................................................................... 62
+5.4 Poverty And Education Level Of household head......................................................... 63
+5.5 Poverty And Age Of household head ........................................................................... 63
+5.6 Child Poverty ................................................................................................................ 65
+5.7 Poverty Among The Youth And The Elderly ................................................................... 69
+CHAPTER Six .......................................................................................................... 70
+MaCro and soCio-eConoMiC environMent, 2007-2016 ............................................................... 71
+6.1 Performance Of Economic sectors................................................................................. 72
+6.2 Performance Of The social sectors ................................................................................ 76
+6.3 Devolution .................................................................................................................... 76
+CHAPTER SEVEN .................................................................................................... 77
+suMMary, ConClusions and reCoMMendations ............................................................................ 78
+suMMary ................................................................................................................................... 78
+7.1 Conclusion .................................................................................................................... 78
+7.2     Recommendations ......................................................................................................... 79
+rEFErENCES ........................................................................................................... 80
+
+
+===== PAGE 6 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya4
+ANNEX TABLES ...................................................................................................... 81
+LIST OF TABLES
+Table 1.1: sampling Allocation For 2015/16 KIhbs ................................................................. 16 
+Table 1.2: Response Rates ....................................................................................................... 20
+Table 1.3: Comparison Of 2005/06 KIhbs And 2015/16 KIhbs .............................................. 21
+Table 2.1: summary Details Of 2015/16 KIhbs Questionnaire 1C On Consumption            .......   
+ Expenditure Information .......................................................................................... 24
+Table 2.2: Recommended Daily Calorie Intakes by Age, sex And Workload ........................... 26
+Table 2.3: Rural basic Food basket And Food Poverty Line ...................................................... 27
+Table 2.4: Urban basic Food basket And Food Poverty Line .................................................... 28
+Table 3.1: Percentage Distribution Of household Food Consumption                                                 
+ by source And Residence ....................................................................................... 39
+Table 3.2: Mean Monthly Food And Non-Food Expenditure Per Adult Equivalent ................... 40
+Table 3.3: Percentage Distribution Of households by Point Of Purchased Food Items ............ 41
+Table 3.4: Distribution Of households by Deciles, Point Of Purchase Of                                        
+ Food Items And Residence ...................................................................................... 42
+Table 4.1: summary Of 2015/16 headcount Poverty Measures ............................................... 44
+Table 4.2: Food Poverty Estimates (Individual) by Residence And County, 2015/16................. 46
+Table 4.3: Overall Poverty Estimates (Individual) by Residence And County, 2015/16 ............. 50
+Table 4.4: hardcore Poverty Estimates (Individual) by Residence And County, 2015/16 .......... 55
+Table 4.5: Trends In Poverty Incidence between 2005/06 And 2015/16 .................................. 57
+Table 4.6: Comparisons Of Recent Trends In National Poverty Rates In selected Countries ..... 58  
+Table 4.8: The Mean And Median Per Capita Consumption Expenditure (In Kshs)                            
+ And Quintile Distribution by Place Of Residence And County ................................ 60
+Table 5.1: Poverty Measures And socio-Economic Indicators At household Level .................. 64
+Table 5.2: Proportion Of Poor Children by Age Group And County......................................... 66
+Table 5.3: Poverty Estimates (Food Poor) For Children Living In Poor households                                              
+ by Age Groups by County ...................................................................................... 68
+Table 5.4: Poverty Estimates For Youth And Elderly Living In Poor households by Age  .......... 69
+Table 6.1: summary Of Macro And socio-Economic statistics ................................................. 74
+Annex Table A1:  Overall Poverty Estimates (Individuals)                                                                     
+ by Place Of Residence And County, 2015/16 .............................................. 82
+Annex Table A2: Overall Poverty Estimates (Adulteq)                                                                                         
+ by Place Of Residence And County, 2015/16 .............................................. 83
+Annex Table A3: Overall Poverty Estimates (households)                                                                                   
+  by Place Of Residence And County, 2015/16 ............................................. 84
+
+
+===== PAGE 7 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 5
+Annex Table b1: Food Poverty Estimates (Individuals) by Residence And County, 2015/16 ..... 85
+Annex Table b2: Food Poverty Estimates (Adulteq)                                                                          
+                           by Place Of Residence And County, 2015/16 ............................................... 86
+Annex Table b3: Food Poverty Estimates (households)                                                                                       
+                           by Place Of Residence And County, 2015/16 ............................................... 87
+Annex Table C1: Extreme Poverty Estimates (Individual)                                                                                      
+                           by Place Of Residence And County, 2015/16 ............................................... 88
+Annex Table C2: hardcore Poverty Estimates (Adulteq)                                                                   
+                           by Place Of Residence And County .............................................................. 89
+Annex Table C3: hardcore Poverty Estimates (households)                                                                        
+                           by Place Of Residence And County .............................................................. 90
+Annex Table D1: Estimated Population And households Numbers, 2016 ................................ 91
+Annex Table E1:  Overall Poverty by household Characteristics.............................................. 92
+Annex Table E2:  Overall Child Poverty by Age Groups And Area Of Residence ..................... 94
+Annex Table E3:  Child Food Poverty by Age Group And Area Of Residence .......................... 95
+Annex Table E4:  Overall Poverty by All Age Groups And Area Of Residence ......................... 96
+LIST OF FIGURES, CHARTS AND MAPS
+Map 1.1: Map Of Kenya by County ......................................................................................... 17
+Figure 2.1A: Food Poverty basket Comparison (2005/06 Versus 2015/16):                                      
+           Top 10 Rural And Urban shares .......................................................................... 29
+Figure 2.1b: Food Poverty basket Comparison (2005/06 Versus 2015/16):                                          
+           Top 10 Rural And Urban Rank ............................................................................ 30
+Figure 2.2: seasonal Variation In The Median Price Deflator ................................................... 32
+Map 1: Price Deflator by County ............................................................................................. 33
+Chart 4.1: Mountain Of Individual Food Poverty Incidence Across Counties ........................... 47
+Map 4.1: Food Poverty headcount (Individuals) At The County Level ..................................... 48
+Chart 4.2: Mountain Of Individual Overall Poverty Incidence Across Counties ....................... 51
+Map 4.2: Overall Poverty headcount (Individuals) At The County Level .................................. 52
+Map 4.3: Number Of Overall Poor At County Level ................................................................ 53
+Map 4.4: Overall Poverty Gap (Individuals) At The County Level ............................................ 56
+Figure 5.1 headcount Poverty For households headed by Old Persons With Children           
+                 Compared With households headed by Working Age Group,                                   
+                 Living With Children .............................................................................................. 67 
+Figure 6.1: Real GDP Growth Rate, 2006 - 2016 ..................................................................... 71
+Figure 6.2: Real GDP Per Capita (2009 Prices) In Ksh, 2006 - 2016 ......................................... 72
+Figure 6.3: Inflation Rate, 2006 - 2016 .................................................................................... 73
+Figure 6.4: Price Changes For Key Commodities ...................................................................... 73
+Figure 5.1   Headcount poverty For HouseHolds Headed by old persons witH 
+cHildren compared witH HouseHolds Headed by working age group, living witH cHildren ................................................................................................ 67
+
+===== PAGE 8 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya6
+FOrEWOrD
+The Government of Kenya’s long-term economic blueprint, Vision 2030, aims at transforming 
+Kenya into “a newly-industrialising, middle-income country providing a high quality of life to all 
+its citizens in a clean and secure environment”. The social Pillar of Vision 2030, “Enhanced Equity 
+and Wealth Creation Opportunities for the Poor”, underscores the Government’s commitment 
+to eliminate poverty. This Vision is given more impetus by the sustainable Development Goals 
+(sDGs) and decentralized system of government.
+The planning, monitoring and evaluation of programmes at the national and county levels, 
+the sDGs and other international targets require quality statistics. This report is, therefore, a 
+significant milestone as it is the first report on poverty under the devolved governance framework 
+and coincides with the formulation of the third Medium Term Plan (MTP III) and the second 
+generation of County Integrated Development Plans (CIDPs). The report also integrates, for the 
+first time, child poverty measures based on expenditure analysis. 
+One of the major findings in this report is that over the last ten years, the welfare of Kenyans 
+has shown significant improvements. Further, the findings suggest that while headcount poverty 
+declined across the country since 2005/06, there remain few geographic areas with high pockets 
+of the population of 16.4 million individuals living below the overall poverty line of Ksh 5,995 
+per adult per month.
+The notable poverty decline could be attributed to the fact that more resources have been 
+devolved to the counties. There have also been many pro-poor programmes such as; social 
+protection programmes for the poor and vulnerable groups, initiatives for communities in arid 
+and semi-arid areas where both the incidence and depth of poverty are high, and affirmative 
+action in public procurement and access to credit in favour of the youth and women.   
+The information presented in this report will greatly strengthen the equity agenda as well as 
+inform policy options geared towards poverty reduction, and sharpen the targeting of needy 
+socio-economic groups not only by the Government but also by the private sector, development 
+partners, civil society and Kenyans at large.
+The Government extends sincere appreciation to the World bank for its all-round financial and 
+technical support provided through the Kenya statistics Program-for-Results (KsPforR) and the 
+United Nations Children’s Fund, Kenya Country Office (UNICEF-KCO) for its support during the 
+analysis and report preparation.
+I would like to congratulate the core technical team for their excellent work and extend my 
+special gratitude to Mr. Zachary Mwangi, Director General KNbs, for his leadership and role in 
+the Kenya Integrated household budget survey.
+Dr. Julius M. Muia, PhD, EBS
+PRINCIPAL sECRETARY
+sTATE DEPARTMENT FOR PLANNING
+
+
+===== PAGE 9 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 7
+ACKNOWLEDGEMENTS
+This basic report on well-being in Kenya was prepared with substantive contributions from many 
+institutional and individual stakeholders. I would like to express my appreciation to all those who 
+contributed in various ways including planning, data collection, analyses and the final drafting and 
+finalisation of this report. specifically, I wish to express my gratitude to over 30,000 individuals 
+from across the 47 counties including: over 250 national and international stakeholders who 
+participated in the consultations convened to guide the design of the survey instruments. I also 
+recognise the 323 field personnel, 75 KNbs staff who supervised and coordinated data collection 
+activities; and over 10 thousand community leaders and focus group discussion participants 
+for their involvement in publicity and data collection. The over 21 thousand households who 
+contributed to this report as respondents to the 2015/16 KIhbs, on which this report is based, 
+also deserve my sincere appreciation for their invaluable time and information. The collective 
+efforts of all stakeholders resulted in new statistics to measure the progress made in well-being 
+over the past decade and to benchmark and inform policies.
+I commend the KNbs Directors – Mr. James Gatungu, Mr. Collins Omondi, Mr. Cleophas Kiio, 
+Dr. Margaret Nyakang’o and Mr. Macdonald Obudho - for their guidance and encouragement 
+throughout the entire process. I recognise the KNbs poverty analysis core team comprising of Mr. 
+samuel Kipruto, Mr. Paul samoei and Ms. Mary Wanyonyi who worked tirelessly and with great 
+dedication to ensure successful finalisation of this report. Excellent support to the core team was 
+provided by Mr. John bore, Mr. Canabel Oganga, Ms. sarah Omache, Mr. benjamin Muchiri 
+and Ms. Rosemary Chepkoech. Mr. George Kamula was instrumental in producing, with high 
+precision, all the maps in this report. 
+I am also very grateful to the World bank for its financial and technical support in the implementation 
+of the 2015/16 KIhbs. The bank provided technical assistance to the poverty analysis core team 
+through a team led by Mr. Johan Mistiaen and comprising of Mr. Nduati Kariuki, Mr. Utz Pape 
+and Ms. Rose Mungai. 
+The bureau acknowledges the technical contribution by Mr. Godfrey Ndeng’e of UNICEF who 
+worked alongside the KNbs team in the data analysis and report preparation. The KNbs remains 
+indebted to the distinguished panel of external peer reviewers - Professor Germano Mwabu of 
+the University of Nairobi; and Dr. Nancy Nafula of KIPPRA, for their invaluable comments and 
+suggestions that led to the overall improvement of this report.
+Asante sana! 
+Zachary Mwangi
+DIRECTOR GENERAL 
+KENYA NATIONAL bUREAU OF sTATIsTICs 
+
+
+===== PAGE 10 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya8
+ACrONYMS AND ABBrEViATiONS
+CaPi Computer Assisted Personal Interviews
+CBn Cost-Of-basic Needs
+CBr Central bank Rate 
+CidPs County Integrated Development Plans
+ChsP Continuous household survey Programme
+CoiCoP Classification Of Individual Consumption by Purpose
+CoK Constitution Of Kenya
+CoMesa Common Market For Eastern And southern Africa
+CPi Consumer Price Index
+Cso County statistics Officer
+CsPro Census And survey Processing system
+Ct- ovC Cash Transfer For Orphans And Vulnerable Children 
+eaC East African Community
+eas Enumeration Areas 
+fGds Focus Group Discussions 
+fGt Foster, Greer And Thorbecke
+GdP Gross Domestic Product 
+GoK Government Of Kenya
+hBs household budget survey
+hh household
+hsnP hunger safety Net Programme
+hQ head Quarter
+iCt Information Communication Technology 
+KChBs Kenya Continuous household budget survey 
+KihBs Kenya Integrated household budget survey 
+KnBs Kenya National bureau Of statistics 
+KnPhls Kenyan National Public health Laboratory services
+KPhC Kenya Population And housing Census
+Ksh Kenya shilling
+KsPforr Kenya statistics Programme-for-Results
+MtP Medium Term Plan 
+nasseP v The Fifth National sample survey And Evaluation Programme 
+nsnP National safety Net Programme
+ols Ordinary Least squares 
+oPCt Older Persons Cash Transfer 
+PaPi Paper Assisted Personal Interviews
+Pwsd-Ct Persons With severe Disabilities Cash Transfer
+rhBs Rural household budget survey 
+sdGs sustainable Development Goals 
+sna system Of National Accounts 
+sysrs systematic Random sampling
+uhBs Urban household budget surveys
+uniCef United Nations Children’s Fund
+vfP Visual Foxpro
+who World health Organization
+wMs Welfare Monitoring survey

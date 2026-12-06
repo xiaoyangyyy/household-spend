@@ -1,0 +1,148 @@
+
+===== 22 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        23 
+ 
+To calculate national annual total amounts, multiply by 12 (months) and the number of 
+households in each stratum. The 2010 Census reported the number of private households in 
+Timor-Leste as 184,652, of which 47,723 were classified urban and 136,929 rural. 
+ 
+Table 5.1.3 shows that today about 40% of the population has to survive on $ 30 per month 
+or less. Nationwide median per capita income is around $ 40. This number comes to $ 64 in 
+urban areas, $ 32 in rural Timor-Leste, and $ 24 in Oecusse. 
+ 
+Table 5.1.3  Per capita monthly income, median and percentiles 
+ 
+Median  $40.00 
+Percentiles 10 $9.63 
+ 20 $16.67 
+ 30 $23.33 
+ 40 $30.77 
+ 50 $40.00 
+ 60 $51.67 
+ 70 $65.00 
+ 80 $84.67 
+ 90 $131.67 
+ 
+As a very rough approximation, poverty is sometimes defined as an expenditure level of 
+less than 1 US$ per person per day. Even while for the HIES sample the information at 
+District level is not statistically significant, it is tempting to look at the distribution of this 
+indicator over the 13 Districts of Timor-Leste. The result, which must be considered under 
+the caution mentioned above, is shown in Table 5.1.4. It should also be noted that with 
+inflation high in recent years, 1 US$ in Timor-Leste is likely to be less than the poverty line. 
+ 
+Table 5.1.4 Per capita daily expenditure level 
+ 
+ Per capita daily expenditure level 
+Less than $ 1 $ 1 or more Median value
+District Ainaro 34% 66% $ 1.2
+Aileu 59% 41% $ 1.0
+Baucau 52% 48% $ 1.0
+Bobonaro 35% 65% $ 1.2
+Covalima 43% 57% $ 1.1
+Dili 11% 89% $ 2.5
+Ermera 30% 70% $ 1.3
+Liquica 49% 51% $ 1.0
+Lautem 38% 62% $ 1.2
+Manufahi 48% 52% $ 1.0
+Manatuto 47% 53% $ 1.1
+Oecusse 61% 39% $ 0.8
+Viqueque 44% 56% $ 1.1
+Total 37% 63% $ 1.1
+ 
+ 
+Comparing these results with [Dn08b] one notes that according to that study in 2007 about 
+half of the Timorese population was deemed to live below the basic needs poverty line of $ 
+0.88 per day. The HIES finds that in 2011 about 37% of the Timorese population spends 
+less than 1 $ per person per day. This is inclusive of the value of self-produced or freely 
+obtained items. One would hope that, even if taking into account the substantial inflation in 
+===== 44 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        45 
+ 
+Table 5.3.1 Expenditure on consumption of cereals, per household per week  
+ 
+Environment 
+Urban Rural Total 
+EFA010B Local rice consumed $.94 $1.74 $1.54 
+EFA020B Other rice consumed $8.90 $8.07 $8.28 
+EFA030B Wet maize with skins 
+consumed $.06 $.11 $.10 
+EFA040B Maize with skins 
+consumed $.10 $.07 $.07 
+EFA050B Dry-shelled maize 
+consumed $.43 $.95 $.82 
+EFA060B Rice flour consumed $.26 $.07 $.12 
+EFA070B Maize flour consumed $.01 $.00 $.00 
+EFA080B Wheat flour consumed $.00 $.00 $.00 
+EFA090B Palm flour consumed $.01 $.01 $.01 
+EFA100B Other cereals consumed $.00 $.01 $.00 
+Cereals consumed $10.71 $11.01 $10.93 
+ 
+Weekly consumption costs of cereals are around $10.93 per household. As might have been 
+expected, rural households buy a relatively smaller part of their consumption. But still, 
+imported rice dominates the market. The TL-SLS 2007 reported mean weekly household 
+expenditure of $7.13 on cereals. Tubers and roots are increasingly important, probably as a 
+consequence of mounting cereal prices. See Graph 5.3.2 and Table 5.3.2. 
+ 
+ 
+ 
+
+===== 60 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        61 
+ 
+5.4 More detailed information about expenditure – non-food 
+ 
+The estimated rent for dwellings owned by the occupants constitutes by far the largest 
+component of housing and household expenditures, particularly in urban areas. Note that 
+this does not constitute any money changing hands. Payable renting is strictly an urban 
+phenomenon; it does hardly occur in rural settings.  
+ 
+Table 5.4.1 Mean expenditure on housing and household, per household per month  
+ 
+Environment 
+Urban Rural Total 
+ENFA010 Rentfree, estimated rent $111.23 $16.60 $40.36 
+ENFA020 Monthly rent $7.45 $.02 $1.88 
+ENFA030 Maintenance costs of 
+home $7.35 $2.04 $3.37 
+ENFA040 Electricity $8.67 $.85 $2.81 
+ENFA050 Telephone $2.08 $1.73 $1.82 
+ENFA060 Water $.18 $.03 $.07 
+ENFA070 LPG (liquid propane gas) $.12 $.02 $.04 
+ENFA080 Kerosene $4.37 $2.37 $2.88 
+ENFA090 Generator fuel and 
+maintenance $.63 $.32 $.40 
+ENFA100 Lubricant $.44 $.16 $.23 
+ENFA110 Charcoal $1.96 $.45 $.83 
+ENFA120 Firewood and other fuel $5.28 $.92 $2.01 
+ENFA130 Other household costs $.11 $.04 $.05 
+
+===== 64 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        65 
+ 
+  
+ 
+ 
+ 
+Car, motorbike and furniture are the principal cost components for durable goods.  
+ 
+ 
+Table 5.4.4 Mean expenditure on durable goods, per household per year 
+ Environment 
+Urban Rural Total 
+ENFD010 Furniture $19.02 $3.11 $7.10 
+ENFD020 Household machinery $2.39 $.16 $.72 
+ENFD030 Household textiles $7.92 $.46 $2.34 
+ENFD040 Small household 
+equipment $3.27 $.24 $1.00 
+ENFD050 Kitchen and meal tools $5.56 $2.19 $3.03 
+ENFD060 Decorations $.06 $.03 $.04 
+ENFD070 Repairs of goods above $.09 $.00 $.02 
+ENFD080 Watches, glasses and 
+repairs $.00 $.00 $.00 
+ENFD090 Umbrella, luggage and 
+repairs $.00 $.00 $.00 
+ENFD100 Jewelry and repairs $.02 $.00 $.01 
+ENFD110 Children's toys and repairs $.02 $.02 $.02 
+ENFD120 TV, video, radio and 
+repairs $1.55 $.11 $.47 
+ENFD130 Computer equipment $.58 $.02 $.16 

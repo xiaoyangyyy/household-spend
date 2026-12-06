@@ -1,0 +1,792 @@
+
+
+===== PAGE 1 =====
+ 
+ 
+THE FEDERAL DEMOCRATIC REPUBLIC OF 
+ETHIOPIA 
+ 
+ 
+ 
+CENTRAL STATISTICAL AGENCY 
+ 
+ 
+THE 2010/11 ETHIOPIAN HOUSEHOLDS 
+CONSUMPTION – EXPENDITURE (HCE) 
+SURVEY  
+ 
+ 
+ 
+RESULTS FOR: COUNTRY LEVEL 
+ 
+ 
+ 
+STATISTICAL REPORT 
+ 
+ 
+ 
+ 
+December 2012 
+Addis Ababa 
+ 
+ 
+         
+STATISTICAL BULLETIN 
+        
+
+===== PAGE 2 =====
+ 
+ 
+Contents 
+LIST OF TABLES. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    III   
+ACRONYMS. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   XIV  
+INFORMATIVE REMARKS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  XV 
+CHAPTER 1 : INTRODUCTION AND OBJECTIVES  ................................. 1 
+  
+ 
+1.1 Overview. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     1  
+1.2 Objectives of the HCE Survey. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    4   
+1.3 Rational of Income Component Exclusion . . . . . . . . . . . . . . . . . . . . . . .    4  
+1.4 Pilot Survey, User-Producer Workshop and Training. . . . . . . . . . . . . . .    5  
+1.5 Survey Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    7    
+1.6 Organization of the Report . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      8  
+CHAPTER 2: CONCEPTS AND DEFINITION .............................................. 11 
+2.1 Household Survey. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    11  
+2.2 Area of Residence. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11    
+2.3 Household Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    12 
+2.4 Employment and Enterprise. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    13 
+2.5 Household Expenditure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     14 
+2.6 Editing and Coding . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    16 
+2.6 Calorie/Food Energy. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    16 
+          
+CHAPTER 3: STATISTICAL METHOLDOLOY ................................ 19         
+3.1 Coverage .........................................................................................................   19 
+3.2 Sampling Frame ..............................................................................................   19 
+3.3 Sample Design ................................................................................................   19 
+3.4 Sample Size and Selection Scheme ................................................................   20 
+ 
+CHAPTER 4:  FIELD OPERATION ......................................................  23 
+4.1 Field Organization ...........................................................................................  23 
+4.2 Data Collection ................................................................................................  23 
+4.3 Field Supervision .............................................................................................  26 
+ 
+CHAPTER 5: DATA PROCESSING  .....................................................  27  
+5.1 Introduction .....................................................................................................    27 
+5.2 Data Editing & Coding, Capturing and Cleaning ...........................................    27 
+
+===== PAGE 3 =====
+ 
+ 
+ 
+ 
+STATISTICAL TABLES....................................................................................  29 
+Part A: Socio Economic Indicators……………………………...........................   31 
+Part B: Household Consumption and Expenditure Estimates………………… .   133 
+ 
+ANNEXES .................................................................................................  219 
+ANNEX   I: Distribution of Sampling Units and  .............................................................    219 
+ANNEX  II: Estimation Procedures of Total Ratio  
+                    Sampling Errors .............................................................................................    227 
+ANNEX III: Standard Errors and Coefficient of Variation of  
+                    Selected Variables .........................................................................................    233 
+ANNEX IV: Survey Questionnaires .................................................................................    239 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 4 =====
+LIST OF STATISTICAL TABLES 
+ 
+ 
+Part A: Socio Economic Indicators 
+ 
+ 
+Page 
+Table A1.1: Population Estimates by Age Group, Sex and 
+Household Size – COUNTRY - TOTAL 
+ 
+33 
+Table A1.2: Population Estimates by Age Group, Sex and 
+Household Size – COUNTRY - URBAN 
+ 
+35 
+Table A1.3: Population Estimates by Age Group, Sex and 
+Household Size – COUNTRY - RURAL 
+ 
+37 
+Table A2.1(a): Household Estimates by Household Size, Sex of 
+Household Head and Household Expenditure Qui ntile  
+– COUNTRY - TOTAL  
+ 
+39 
+Table A2.2(a): Household Estimates by Household Size, Sex of 
+Household Head and Household Expenditure Qui ntile  
+– COUNTRY - URBAN 
+ 
+40 
+Table A2.3(a): Household Estimates by Household Size, Sex of 
+Household Head and Household Exp enditure Quintile  
+– COUNTRY -  RURAL 
+ 
+41 
+Table A2.1(b):  Household Estimates by Household size, sex of 
+Household Head and Household  Expenditure 
+Quintile – COUNTRY- TOTAL 
+ 
+42 
+Table A2.2(b): Household Estimates by Household size, Sex of 
+Household Head and Household Expenditure 
+Quintile – COUNTRY- URBAN 
+ 
+43 
+ 
+Table A2.3(b): Household Estimates by Household Size, Sex of 
+Household Head and Household Expenditure 
+Quintile – COUNTRY -  RURAL 
+ 
+44 
+Table A3.1(a):  Population Estimates by Household size, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL 
+ 
+45 
+Table A3.2(a): Population Estimates by Household size, Sex and 
+Household Expenditure Qui ntile – COUNTRY - 
+URBAN 
+ 
+46 
+Table A3.3(a): Population Estimates by Household size, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+RURAL 
+ 
+47 
+Table A3.1(b): Population Estimates by Household size, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL  
+ 
+48 
+Table A3.2(b): Population Estimates by Household size, Sex and 
+Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+49 
+Table A3.3(b): Population Estimates by Household size, Sex and 
+Household Expenditure Quintile  – COUNTRY – 
+RURAL 
+ 
+ 
+ 
+50 
+
+===== PAGE 5 =====
+ 
+Part A: Socio Economic Indicators 
+ 
+ 
+Page 
+Table A4.1: Population Estimates by Age Group, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL  
+ 
+51 
+Table A4.2: Population Estimates by Age Group, Sex and   
+Household Expenditure Quintile  – COUNTRY - 
+URBAN 
+ 
+53 
+Table A4.3: Population Estimates by Age Group, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+RURAL 
+ 
+55 
+Table A5.1(a): Population Estimates by Relationship to the head of 
+Household, Sex and Household Expenditure Quintile  
+– COUNTRY - TOTAL  
+ 
+57 
+Table A5.2(a): Population Estimates by Relationship to the head of 
+Household, Sex and Household Expenditure Quintile  
+– COUNTRY - URBAN 
+ 
+58 
+Table A5.3(a): Population Estimates by Relationship to the head of 
+Household, Sex and Household Expenditure Quintile  
+– COUNTRY -  RURAL,  
+ 
+59 
+Table A5.1(b): Population Estimates by Relationship to the head of 
+Household, Sex and Household Expenditure Quintile  
+– COUNTRY - TOTAL  
+ 
+60 
+Table A5.2(b): Population Estimates by Relationship to the head of 
+Household, Sex and Household Expenditure Quintile  
+– COUNTRY - URBAN 
+ 
+61 
+Table A5.3(b): Population Estimates by Relationship to the head of 
+Household, Sex and Household Expenditure Quintile  
+– COUNTRY - RURAL  
+ 
+62 
+Table A6.1(a): Income Contributed Household Members by  
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - TOTAL 
+ 
+63 
+Table A6.2(a):  Income Contributed Household Members by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - URBAN 
+ 
+64 
+Table A6.3(a):  Income Contributed Household Members by  
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - RURAL 
+ 
+65 
+Table A6.1(b): Income Contributed Household Members by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - TOTAL 
+ 
+66 
+Table A6.2(b): Income Contributed Household Members by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - URBAN 
+ 
+67 
+Table A6.3.(b): Income Contributed Household Members by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY – RURAL 
+ 
+ 
+68 
+
+===== PAGE 6 =====
+ 
+Part A: Socio Economic Indicators 
+ 
+ 
+Page 
+Table A7.1(a): Literacy Status of Household Head by Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL 
+ 
+69 
+Table A7.2(a): Literacy Status of Household Head by Sex and 
+Household Expenditure Quintile – COUNTRY- URBAN 
+   
+70 
+Table A7.3(a): Literacy Status of Household Head by Sex and 
+Household Expenditure Quintile – COUNTRY -  RURAL 
+ 
+71 
+Table A7.1(b): Literacy Status of Household Head by Sex and 
+Household Expenditure Quintile – COUNTRY- TOTAL 
+ 
+72 
+Table A7.2(b): Literacy Status of Household  Head by Sex and 
+Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+73 
+Table A7.3(b): Literacy Status of Household Head by Sex and 
+Household Expenditure Quintile – COUNTRY-  
+RURAL 
+ 
+74 
+ 
+Table A8.1(a): Distribution of Household Members Aged 10 Years &  
+Above by Literacy Status, Sex and Household 
+Expenditure Quintile – COUNTRY- TOTAL 
+ 
+75 
+Table A8.2(a): Distribution of Household Members Aged 10 Years & 
+Above by Literacy Status, Sex and Household 
+Expenditure Quintile – COUNTRY - URBAN 
+ 
+76 
+Table A8.3.(a): Distribution of Household Members Aged 10 Years & 
+Above by Literacy Status, Sex and Household 
+Expenditure Quintile – COUNTRY - RURAL 
+ 
+77 
+Table A8.1(b): Distribution of Household Members Aged 10 Years &  
+Above by Literacy Status, Sex and Household 
+Expenditure Quintile – COUNTRY - TOTAL 
+ 
+78 
+Table A8.2(b): Distribution of Household Members Aged 10 Years & 
+Above by Literacy Status, Sex and Household 
+Expenditure Quintile – COUNTRY , URBAN 
+ 
+79 
+Table A8.3(b): Distribution of Household Members Aged 10 Years & 
+Above by Literacy Status, Sex and Household 
+Expenditure Quintile – COUNTRY - RURAL 
+ 
+80 
+Table A9.1(a): Head of Household s by Sex, Educational Level and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL 
+ 
+81 
+Table A9.2(a): Head of Household s by Sex, Educational Level and 
+Household Expenditure Quintile  – COUNTRY - 
+URBAN 
+ 
+82 
+Table A9.3(a): Head of Household s by Sex, Educational Level and 
+Household Expenditure Quintile  – COUNTRY - 
+RURAL 
+ 
+83 
+Table A9.1(b): Head of Household s by Sex, Educational Level and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL 
+ 
+84 
+
+===== PAGE 7 =====
+ 
+Part A: Socio Economic Indicators 
+ 
+ 
+Page 
+Table A9.2(b): Head of Household s by Sex, Educational Level and 
+Household Expenditure Quintile  – COUNTRY - 
+URBAN 
+ 
+85 
+Table A9.3(b): Head of Household s by S ex, Educational Level and 
+Household Expenditure Quintile  – COUNTRY - 
+RURAL 
+ 
+86 
+Table A10.1: Distribution of Members of Households Age 10 Years 
+and Above by Sex, Educational Level and Household 
+Expenditure Quintile – COUNTRY - TOTAL 
+ 
+87 
+Table A10.2: Distribution of Members of Households Age 10 Years 
+and Above by Sex, Educational Level and Household 
+Expenditure Quintile – COUNTRY - URBAN 
+ 
+88 
+Table A10.3: Distribution of Members of Households Age 10 Years 
+and Above by Sex, Educational Level and Househ old 
+Expenditure Quintile – COUNTRY - RURAL 
+ 
+89 
+Table A11.1: Head of Households Age 10 Years and Above Engaged 
+in Economic Activity During the Last 12 Months by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - TOTAL 
+ 
+90 
+Table A11.2: Head of Households Age 10 Years and Above Engaged 
+in Economic Activity During the Last 12 Months by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - URBAN 
+ 
+91 
+Table A11.3: Head of Households Age 10 Years and Above Engaged 
+in Economic Activit y During the Last 12 Months by 
+Household Size, Sex and Household Expenditure 
+Quintile – COUNTRY - RURAL 
+ 
+92 
+Table A12.1: Distribution of Members of Households Age 10 Years 
+and Above Engaged in Economic Activity During the 
+Last 12 Months by Household Size, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+TOTAL 
+ 
+93 
+Table A12.2: Distribution of Members of Households Age 10 Years 
+and Above Engaged in Economic Activity During the 
+Last 12 Months by Household Size, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+URBAN 
+ 
+ 
+94 
+Table A12.3: Distribution of Members of Households Age 10 Years 
+and Above Engaged in Economic Activity  During the 
+Last 12 Months by Household Size, Sex and 
+Household Expenditure Quintile  – COUNTRY - 
+RURAL 
+ 
+ 
+95 
+Table A13.1: Distribution of Head of Households Engaged in 
+Economic Activity by Employment Status, Sex and 
+Household Expenditure Quintile – COUNTRY - 
+TOTAL 
+ 
+96 
+
+===== PAGE 8 =====
+ 
+Part A: Socio Economic Indicators 
+ 
+ 
+Page 
+Table A13.2: Distribution of Head of Households Engaged in 
+Economic Activity by Employment Status, Sex and 
+Household Expenditure Quintile – COUNTRY - 
+URBAN 
+ 
+98 
+Table A13.3: Distribution of Head of Households Engaged in 
+Economic Activi ty by Employment Status, Sex and 
+Household Expenditure Quintile – COUNTRY - 
+RURAL 
+ 
+100 
+Table A14.1: Distribution of Household Members Engaged in 
+Economic Activity by Employment Status, Sex and 
+Household Expenditure Quintile – COUNTRY - 
+TOTAL 
+ 
+102 
+Table A14.2: Distribution of Household Members Engaged in 
+Economic Activity by Employment Status, Sex and 
+Household Expenditure Quintile – COUNTRY - 
+URBAN 
+ 
+104 
+Table A14.3: Distribution of Household Members Engaged in 
+Economic Activity by Employment Status, Sex  and 
+Household Expenditure Quintile – COUNTRY - 
+RURAL 
+ 
+106 
+Table A15.1: Distribution of Head of Households by Type of 
+Economic Activity, Sex and Household Expenditure 
+Quintile  – COUNTRY - TOTAL 
+ 
+108 
+Table A15.2: Distribution of Head of Households by Type of 
+Economic Activity, Sex and Household Expenditure 
+Quintile  – COUNTRY - URBAN 
+ 
+110 
+Table A15.3: Distribution of Head of Households by Type of 
+Economic Activity, Sex and Household Expenditure 
+Quintile  – COUNTRY - RURAL 
+ 
+112 
+Table A16.1: Distribution of Members of Households Aged 10 
+Years and Above by Sex, Type of Economic Activity 
+and Household Expenditure Quintile  – COUNTRY - 
+TOTAL  
+ 
+114 
+Table A16.2: Distribution of Members of Households Aged 10 
+Years and Above by Sex, Type of Economic Activity 
+and Household Expenditure Quintile  – COUNTRY - 
+URBAN  
+ 
+116 
+Table A16.3: Distribution of Members of Households Aged 10 
+Years and Above by Sex, Type of Economic Activity 
+and Household Expenditure Quintile  –COUNTRY - 
+RURAL  
+ 
+118 
+Table A17.1: Distribution of Head of households by occupational 
+status, Sex and Household Expenditure Quintile  - 
+COUNTRY – TOTAL 
+ 
+ 
+ 
+120 
+
+===== PAGE 9 =====
+ 
+Part A: Socio Economic Indicators 
+ 
+ 
+Page 
+Table A17.2: Distribution of Head of households by occupational 
+status, Sex and Household Expenditure Quintile  –
+COUNTRY – URBAN 
+ 
+ 
+ 
+122 
+Table A17.3: Distribution of Head of households by occupational 
+status, Sex and Household Expenditure Quintile   – 
+COUNTRY - RURAL 
+ 
+124 
+Table A18.1: Distribution of Household Members by occupational 
+status, Sex  and Household Expenditure Quintile – 
+COUNTRY - TOTAL 
+ 
+126 
+Table A18.2: Distribution of Household Members by occupational 
+status, Sex  and Household Expenditure Quintile  – 
+COUNTRY - URBAN 
+ 
+128 
+Table A18.3: Distribution of Household Members by occupational 
+status, Sex  and Household Expenditure Quintile   –  
+COUNTRY - RURAL 
+ 
+130 
+ 
+
+===== PAGE 10 =====
+ 
+Table  No 
+ 
+Part B: Household Consumption and Expenditure 
+Estimates 
+ 
+ 
+Page 
+ 
+ 
+Table B1.1: 
+Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Household Size 
+and Household Expenditure Quintile – COUNTRY- 
+TOTAL 
+ 
+135 
+Table B1.2: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Household Size 
+and Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+136 
+Table B1.3: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Household Size 
+and Household Expenditure Quintile – COUNTRY- 
+RURAL 
+ 
+137 
+Table B2.1(a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Literacy Status  of 
+Household Head and Household Expenditure Quintile 
+– COUNTRY- TOTAL 
+ 
+138 
+Table B2.2(a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Literacy Status of  
+Household  Head  and Household Expenditure 
+Quintile – COUNTRY- URBAN 
+ 
+139 
+Table B2.3(a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Literacy Status of 
+Household Head  and Household Expenditure Quintile 
+– COUNTRY- RURAL 
+ 
+140 
+Table B2.1(b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Educational 
+Attainment of Household Head  and Household 
+Expenditure Quintile – COUNTRY- TOTAL 
+ 
+141 
+Table B2.2(b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Educational 
+Attainment of Household Head  and Household 
+Expenditure Quintile – COUNTRY- URBAN 
+ 
+143 
+Table B2.3(b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Educational 
+attainment of Household Head  and Household 
+Expenditure Quintile – COUNTRY- RURAL 
+ 
+143 
+Table B3.1: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Economic Activity 
+Status of Household Head During the Last 12 Months  
+and Household Expenditure Quintile – COUNTRY- 
+TOTAL 
+ 
+ 
+ 
+ 
+ 
+144 
+
+===== PAGE 11 =====
+ 
+Table  No 
+ 
+Part B: Household Consumption and Expenditure 
+Estimates 
+ 
+ 
+Page 
+ 
+Table B3.2: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Economic Activity 
+Status of Household Head During the Last 12 Months  
+and Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+145 
+Table B3.3: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Economic Activity 
+Status of Household Head During the Last 12 months  
+and Household Expenditure Quintile – COUNTRY- 
+RURAL 
+ 
+146 
+Table B4.1: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Status  of Household Head and Household 
+Expenditure Quintile – COUNTRY- TOTAL 
+ 
+147 
+Table B4.2: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Status  of Household Head and Household 
+Expenditure Quintile – COUNTRY- URBAN 
+ 
+149 
+Table B4.3: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Status  of Household Head and Household 
+Expenditure Quintile – COUNTRY- RURAL 
+ 
+151 
+Table B5.1: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Occupational 
+Status  of Household Head and Household 
+Expenditure Quintile – COUNTRY- TOTAL 
+ 
+153 
+Table B5.2: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Occupational 
+Status  of Household Head and Household 
+Expenditure Quintile – COUNTRY- URBAN 
+ 
+154 
+Table B5.3: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Occupational 
+Status  of Household Head and Household 
+Expenditure Quintile – COUNTRY- RURAL 
+ 
+155 
+Table B6.1: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Sector  (Industry)  of Household Head and Household 
+Expenditure Quintile – COUNTRY- TOTAL 
+ 
+156 
+Table B6.2: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Sector (Industry)  of Household Head and Household 
+Expenditure Quintile – COUNTRY- URBAN 
+ 
+ 
+ 
+ 
+158 
+
+===== PAGE 12 =====
+ 
+Table  No 
+ 
+Part B: Household Consumption and Expenditure 
+Estimates 
+ 
+ 
+Page 
+ 
+Table B6.3: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Sector (Industry) of Household Head and Household 
+Expenditure Quintile – COUNTRY- RURAL 
+ 
+160 
+Table B7.1 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+TOTAL 
+ 
+162 
+Table B7.2 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+163 
+Table B7.3 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+RURAL 
+ 
+164 
+Table B7.1 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+TOTAL 
+ 
+165 
+Table B7.2 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+166 
+Table B7.3 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by  Household 
+Expenditure Type and  Household Expenditure 
+Quintile – COUNTRY- RURAL 
+ 
+167 
+Table B8.1 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household  Expenditure by Source of 
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- TOTAL 
+ 
+168 
+Table B8.2 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household  Expenditure by Source of 
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- URBAN 
+ 
+171 
+Table B8.3 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Source of  
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- RURAL 
+ 
+174 
+Table B8.1 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure in Cash by Source of  
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- TOTAL 
+ 
+ 
+177 

@@ -1,0 +1,351 @@
+
+
+===== PAGE 25 =====
+  777.6 64.3:CHAPITRE 2 | 164.2:: | 174.1:CONSOMMATION DES MENAGES
+  723.3 64.3:2.1 | 93.2:Niveau et évolution des dépenses annuelles de | 429.1:consommation des
+  707.2 93.2:ménages
+  682.0 64.3:Cette sous | 122.9:section présente le | 230.7:dépenses | 283.8:totales | 321.5:annuelles de consommation effectuées par les
+  669.3 64.3:ménages au niveau national | 203.6:et la répartition de ces dépenses | 363.7:selon la région administrative et le milieu
+  656.6 64.3:de résidence. | 134.9:Ces dépenses sont | 234.1:également ventilées | 336.4:selon | 366.1:des | 387.7:caractéristiques | 468.4:socioéconomiques
+  644.1 64.3:du chef de ménage. Par ailleurs, la dynamique de l’ensemble des indicateurs présentés dans cette
+  631.4 64.3:sous | 87.9:- | 91.5:section | 129.2:est mise en exer | 210.1:gu | 222.3:e sur la période 2018 | 325.6:- | 329.2:2021.
+  591.8 92.7:2.1.1 | 128.7:Dépenses | 188.9:totales | 231.0:annuelles de conso | 342.4:mmation des ménages
+  573.0 64.3:Au Burkina Faso, le | 171.7:dépenses | 223.1:totales | 259.1:annuelles de consommation des ménages | 471.6:sont | 495.8:estimé | 528.2:es | 543.6:à | 553.2:8
+  560.6 64.3:142 | 85.9:milliards FCFA en 2021. | 207.2:En 2018, ces dépenses sont estimées à 6621,80 milliards FCFA, soit un
+  547.9 64.3:accroissement global de | 189.2:2 | 195.2:3% sur la période 2018 | 316.0:2021 | 344.5:en termes nominal | 444.2:Notons toutefois que le
+  535.1 64.3:pays a connu une inflation record de 14,1% en 2022, toute chose qui a contribué à la hauss
+  522.4 64.3:dépenses des ménages lors de la deuxième vague de l’EHCVM | 375.7:2021 | 400.2:.
+  497.9 64.3:Les régions du Centre et des Hauts | 237.2:- | 240.8:bassins qui abritent les capitales politique et économique du pays
+  485.2 64.3:détiennent 40% des dépenses | 215.1:totales | 250.2:annuelles des ménages. Le poids de ces deux régi | 497.0:ons est resté
+  472.5 64.3:le même entre 2018 et 2021. A l’exception de | 286.9:la | 298.4:région du Centre | 379.8:- | 383.2:Est | 402.1:(8, | 414.9:4 | 421.1:%) | 434.6:, toutes les autres régions
+  459.7 64.3:ont chacune une part contributive qui se situe entre 3% et 7% | 367.3:( | 370.9:cf. Tableau 1 | 434.6:).
+  435.2 64.3:En 2021, les ménages | 178.6:du | 194.2:milieu rural | 252.1:consomment plus que | 364.0:ceux résidant en milieu urbain. En effet,
+  422.5 64.3:la part contributive | 171.2:des ménages vivant en milieu rural | 371.9:au | 384.1:x | 397.1:dépenses | 452.6:totales | 492.7:annuelles de
+  410.0 64.3:consommation | 139.0:des ménages | 208.2:est de 5 | 247.5:7 | 253.5:,1 | 262.9:%. Cette perception doit être | 405.3:relativisée car au Burkina Faso | 556.3:,
+  397.3 64.3:70% des ménages résident | 199.3:en milieu rural. En 2018, un équilibre apparent est observé soit 50,5% pour
+  384.6 64.3:les ménage | 121.5:s | 129.9:en | 145.0:milieu urbain et 49,5% pour | 282.4:ceux du | 323.6:milieu rural.
+  359.9 64.3:Tableau 2. | 119.6:1 | 128.7:volume des dépenses totales annuelles de consommation des ménages en 2021
+  344.3 274.4:Dépense totale annuelle des | 435.8:Contribution à la
+  338.0 70.1:Région
+  331.8 274.4:ménage (FCFA) | 435.8:dépense totale (%)
+  315.0 70.1:Région de résidence
+  300.6 70.1:Boucle du Mouhoun | 487.1:6,0
+  300.1 292.9:484 940 986 645
+  285.7 70.1:Cascades | 487.1:3,3
+  284.5 292.9:272 323 413 665
+  270.1 70.1:Centre | 484.0:29,6
+  268.9 283.8:2 406 876 591 572
+  254.5 70.1:Centres | 111.4:- | 114.8:Est | 487.1:8,4
+  253.3 292.9:682 908 600 317
+  238.9 70.1:Centre | 105.2:- | 108.8:Ouest | 487.1:8,0
+  237.7 292.9:655 411 140 954
+  223.3 70.1:Centre | 105.2:- | 108.8:Nord | 487.1:6,8
+  222.1 292.9:553 389 854 643
+  207.7 70.1:Centre | 105.2:- | 108.8:Sud | 487.1:3,3
+  206.5 292.9:265 841 760 719
+  192.1 70.1:Est | 487.1:6,9
+  190.9 292.9:563 139 030 184
+  176.4 70.1:Hauts | 100.8:- | 104.5:Bassins | 484.0:11,3
+  175.2 292.9:919 632 490 533
+  160.8 70.1:Nord | 487.1:5,8
+  159.7 292.9:471 535 236 680
+  145.2 70.1:Plateau | 109.5:- | 113.1:Central | 487.1:3,6
+  144.1 292.9:296 030 943 258
+  129.7 70.1:Sahel | 487.1:3,1
+  128.4 292.9:252 805 374 344
+  114.3 70.1:Sud | 91.0:- | 94.6:Ouest | 487.1:3,9
+  113.3 292.9:317 169 975 505
+   99.6 70.1:Milieu de résidence
+   84.7 70.1:Urbain | 484.0:42,9
+   83.5 283.8:3 496 232 221 383
+   69.1 70.1:Rural | 484.0:57,1
+   67.9 283.8:4 645 773 177 635
+   45.6 367.3:Agrégat | 409.1:de consommation | 498.9:| | 504.9:21
+    0.0 0.0:- | 0.0:- | 0.0:. | 0.0:e des | 0.0:s | 0.0:s
+
+
+===== PAGE 26 =====
+  779.5 246.1:Dépense totale annuelle des | 407.2:Contribution à la
+  773.0 41.8:Région
+  766.8 246.1:ménage (FCFA) | 407.2:dépense totale (%)
+  749.7 41.8:National | 452.3:100,0
+  748.5 255.5:8 142 005 399 019
+  701.0 64.3:2.1.2 | 100.4:Dépenses | 161.3:totales | 204.1:annuelles de consommation des ménages selon | 487.1:le sexe,
+  686.8 100.4:le niveau d’instruction et la catégorie socioprofessionnelle du chef de
+  673.1 100.4:ménage
+  648.2 36.0:Les dépenses totales annuelles de consommation des | 312.1:ménages | 357.5:, | 364.7:dont le chef est une femme | 510.4:sont
+  635.7 36.0:estimées | 83.3:à | 92.7:7 | 98.9:80 | 114.5:milliards FCFA | 195.4:au cours de l’année 2021 | 319.8:. | 326.3:Cette valeur ne représente que 10% de la
+  623.0 36.0:consommation totale | 145.0:annuelle | 191.8:des ménages du pays. | 314.3:Toutefois, | 367.8:i | 370.2:l faut relever que ces ménages
+  610.2 36.0:représentent seulement 14% des ménages | 249.0:du pays | 287.4:.
+  585.8 36.0:Parallèlement, malgré que les ménages dirigés p | 275.9:ar un chef ayant un niveau d’instruction universitaire
+  573.0 36.0:ne représentent que 3% des ménages, | 234.3:leur | 256.7:part contributive à la consommation totale | 468.9:est | 487.4:de | 503.7:679 | 522.2:, | 525.1:3
+  560.3 36.0:milliards soit | 101.8:8 | 107.8:, | 110.9:3 | 117.2:% | 130.8:des dépenses totales | 240.8:annuelles | 292.0:de consommation | 379.8:. Les ménages majoritaires du
+  547.6 36.0:pays à s | 77.5:avoir ceux dont le chef n’est pas instruit (70,5%) détiennent 60% des dépenses annuelles de
+  534.9 36.0:consommation.
+  510.4 36.0:Au titre des ménages dont le chef travaille à son propre compte, la part contributive | 453.1:représente | 509.2:63%
+  497.7 36.0:des dépenses totales.
+  473.2 36.0:Tableau 2. | 90.5:2 | 99.2:dépenses annuelles de consommation des ménages selon le sexe, le niveau d’instruction
+  460.5 36.0:et la catégorie socioprofessionnelle du chef de ménages en 2021
+  447.3 41.8:Désagrégation selon des | 388.9:Contribution | 465.8:% dans la
+  441.0 218.7:Dépense totale annuelle des
+  434.5 41.8:variables liées au chef de | 388.9:à la dépense | 465.8:population
+  428.3 218.7:ménage (FCFA)
+  422.0 41.8:ménage | 388.9:totale (%)
+  407.6 41.8:Sexe
+  391.8 41.8:Masculin | 252.6:7 361 595 345 611 | 411.3:90,4 | 484.8:85,6
+  375.7 41.8:Féminin | 257.1:780 410 053 408 | 414.4:9,6 | 484.8:14,2
+  359.9 41.8:Niveau d'instruction
+  344.0 41.8:Aucun | 252.6:4 917 981 657 000 | 411.3:60,4 | 484.8:70,5
+  327.9 41.8:Primaire | 252.6:1 229 188 472 941 | 411.3:15,1 | 484.8:14,4
+  313.3 41.8:Post | 65.8:- | 69.4:primaire/Enseignement
+  307.1 257.1:780 313 271 707 | 414.4:9,6 | 487.9:7,3
+  300.8 41.8:général
+  287.6 41.8:Post | 65.8:- | 69.4:primaire /Enseignement
+  281.4 263.1:9 624 372 884 | 414.4:0,1 | 487.9:0,1
+  274.9 41.8:technique
+  260.2 41.8:Secondaire général | 257.1:415 306 986 952 | 414.4:5,1 | 487.9:3,5
+  244.2 41.8:Secondaire technique | 260.0:58 687 431 334 | 414.4:0,7 | 487.9:0,4
+  228.1 41.8:Post | 65.8:- | 69.4:secondaire | 260.0:51 625 440 391 | 414.4:0,6 | 487.9:0,4
+  212.0 41.8:Supérieur | 257.1:679 277 765 809 | 414.4:8,3 | 487.9:3,4
+  196.2 41.8:Catégorie socioprofessionnelle
+  180.3 41.8:Cadre supérieur | 257.1:219 104 929 883 | 414.4:2,7 | 487.9:1,0
+  164.2 41.8:Cadre moyen/Agent de maitrise | 257.1:568 121 016 431 | 414.4:7,0 | 487.9:3,6
+  148.1 41.8:Ouvrier/employé qualifié | 257.1:463 945 073 515 | 414.4:5,7 | 487.9:4,0
+  132.1 41.8:Ouvrier/employé non qualifié | 257.1:455 009 | 300.1:996 080 | 414.4:5,6 | 487.9:6,8
+  116.0 41.8:Manœuvre, aide | 125.8:- | 129.4:ménagère | 260.0:95 525 170 847 | 414.4:1,2 | 487.9:1,2
+   99.9 41.8:Stagiaire ou Apprenti rémunéré | 260.0:60 402 151 471 | 414.4:0,7 | 487.9:0,7
+   85.2 41.8:Stagiaire ou Apprenti non
+   79.0 260.0:12 770 206 583 | 414.4:0,2 | 487.9:0,4
+   72.5 41.8:rémunéré
+   45.6 36.0:22 | 52.8:| Agrégats de revenu et de consommation
+    0.0 0.0:,
+
+
+===== PAGE 27 =====
+  795.1 70.1:Désagrégation selon des | 417.3:Contribution | 494.4:% dans la
+  788.9 247.1:Dépense totale annuelle des
+  782.6 70.1:variables liées au chef de | 417.3:à la dépense | 494.4:population
+  776.1 247.1:ménage (FCFA)
+  769.9 70.1:ménage | 417.3:totale (%)
+  755.3 70.1:Travailleur Familial | 291.5:2 454 732 210 | 442.7:0,0 | 516.4:0,1
+  739.2 70.1:Travailleur pour propre | 194.2:compte | 280.9:5 125 204 797 481 | 439.6:62,9 | 513.3:80,8
+  723.1 70.1:Patron | 285.5:222 588 616 662 | 442.7:2,7 | 516.4:1,4
+  707.0 70.1:Sans emploi | 285.5:916 878 707 856 | 439.6:11,3 | 516.4:1,0
+  690.9 70.1:Total | 280.9:8 142 005 399 019 | 436.5:100,0 | 510.2:100,0
+  633.5 64.3:2.2 | 90.7:Niveau et évolution des dépenses moyennes de consommation des
+  617.5 90.7:ménages
+  592.2 64.3:Cette sous | 118.1:- | 121.7:section présente les dépenses moyennes de consommation par ménage et par tête au
+  579.8 64.3:niveau | 97.0:x | 107.6:national, | 154.4:régional | 198.6:et | 212.7:par | 233.9:milieu de résidence. | 340.9:Elle donne également la ventilation de | 542.4:ces
+  567.0 64.3:dépenses | 117.4:selon certaines caractéristiques | 280.9:socioéconomiques | 376.9:du chef de ménage. Par ailleurs, la
+  554.3 64.3:dynamique de l’ensemble des indicateurs présentés dans cette | 390.4:sous | 413.7:- | 417.3:section | 457.1:est | 476.8:présentée | 530.8:sur la
+  541.6 64.3:période 2018 | 128.9:- | 132.3:2021.
+  516.1 92.7:2.2.1 | 128.7:Dépenses moyennes de consommation des ménages selon le milieu | 534.2:et la
+  502.2 128.7:région de résidence.
+  483.5 64.3:Au Burkina Faso, | 151.7:un ménage | 209.8:a | 219.0:dépens | 255.0:é | 264.1:en moyenne 2 518 394 FCFA | 411.3:au cours de l’année 2021 pour
+  470.8 64.3:satisfaire les besoins de ses membres en termes de biens ou de service | 444.9:. En 2018, | 503.9:la dépense
+  458.3 64.3:moyenne de consommation était de | 244.7:2 055 833 FCFA | 423.8:un accroissement glo | 528.9:bal de
+  445.6 64.3:22 | 76.8:% | 90.3:en termes nominal. | 188.9:Pour satisfaire les besoins de ses membres, un ménage résident en milieu
+  432.8 64.3:urbain dépense en moyenne 1, | 216.1:8 | 225.5:fois qu’un ménage vivant en milieu rural.
+  408.1 64.3:Globalement, u | 140.0:ne personne a dépensé en moyenne | 328.2:383 648 | 372.9:FCFA | 406.2:au cours de | 469.6:l’année 2021 pour
+  395.6 64.3:acquérir des biens et des services en vue de satisfaire ses besoins. | 414.6:En milieu urbain, la dépense
+  382.9 64.3:moyenne par tête est deux fois plus élevée qu’en milieu rural, | 359.7:soit | 379.1:678 962 FCFA | 452.6:contre | 485.5:283 659 FCFA | 556.3:.
+  358.2 64.3:Par ailleurs, c’est dans la région du | 244.9:Centre qu | 294.1:e le | 316.4:ménage dépense plus, soit | 454.5:4 227 012 | 509.2:FCFA | 538.5:. Un
+  345.7 64.3:ménage qui y réside dépense par exemple deux fois plus qu’un | 381.5:autre | 410.3:résidant | 453.1:soit | 473.5:dans la région du
+  333.0 64.3:Centre | 97.7:- | 101.1:Sud | 120.8:, | 129.4:soit dans la région du Centre | 285.5:Ouest. | 323.2:L | 329.4:a | 340.9:plus faible dépense moyenne annuelle | 543.6:par
+  320.3 64.3:ménage | 104.2:, | 110.5:soit | 130.4:1 553 981 | 182.2:FCFA | 211.5:, | 217.5:est | 235.1:observée dans | 310.0:la région du sahel. | 402.9:Concernant | 462.6:la | 473.9:dépense par tête,
+  307.5 64.3:les | 84.5:valeurs les plus élevées sont observées dans | 328.7:les régions du Centre et du Centre | 517.6:Est | 533.5:, | 542.4:soit
+  294.8 64.3:respectivement | 142.1:725 444 FCFA | 217.3:et | 229.5:402 334 FCFA.
+  270.3 64.3:Tableau 2. | 119.6:3 | 128.7:dépenses moyenne annuelle par ménage et par tête au Burkina Faso en 2021
+  257.1 269.6:Dépense moyenne
+  250.9 413.7:Dépense moyenne
+  244.6 70.1:Région | 269.6:annuelle par ménage
+  238.2 413.7:annuelle par tête (FCFA)
+  231.9 269.6:(FCFA)
+  217.5 70.1:Région de résidence
+  202.2 70.1:Boucle du Mouhoun
+  200.9 312.6:1 855 046 | 471.8:253 033
+  186.6 70.1:Cascades
+  185.3 312.6:2 140 513 | 471.8:262 902
+  170.9 70.1:Centre
+  170.0 312.6:4 227 012 | 471.8:725 444
+  155.6 70.1:Centre | 105.2:- | 108.8:Est
+  154.4 312.6:2 302 422 | 471.8:402 334
+  140.0 70.1:Centre | 105.2:- | 108.8:Nord
+  138.8 312.6:2 375 967 | 471.8:292 859
+  124.6 70.1:Centre | 105.2:- | 108.8:Ouest
+  123.4 312.6:1 969 941 | 471.8:293 495
+  109.0 70.1:Centre | 105.2:- | 108.8:Sud
+  107.8 312.6:1 938 584 | 471.8:300 816
+   93.6 70.1:Est
+   92.4 312.6:2 124 764 | 471.8:271 869
+   78.0 70.1:Hauts | 100.8:- | 104.5:Bassins
+   76.8 312.6:2 601 671 | 471.8:362 313
+   62.4 70.1:Nord
+   61.2 312.6:2 146 684 | 471.8:242 401
+   45.6 332.5:Agrégats de revenu et de consommation | 534.0:| | 539.7:23
+    0.0 0.0:, ce qui représente | 0.0:- | 0.0:- | 0.0:s | 0.0:x
+
+
+===== PAGE 28 =====
+  781.9 241.3:Dépense moyenne
+  775.7 385.3:Dépense moyenne
+  769.2 41.8:Région | 241.3:annuelle par ménage
+  762.9 385.3:annuelle par tête (FCFA)
+  756.7 241.3:(FCFA)
+  742.3 41.8:Plateau | 81.1:- | 84.7:Central
+  741.1 284.3:2 077 544 | 443.4:270 269
+  726.7 41.8:Sahel
+  725.5 284.3:1 553 981 | 443.4:195 561
+  711.3 41.8:Sud | 62.7:- | 66.3:Ouest
+  710.1 284.3:2 247 471 | 443.4:300 408
+  695.7 41.8:Milieu de résidence
+  680.4 41.8:Urbain
+  679.1 284.3:3 604 161 | 443.4:678 962
+  664.8 41.8:Rural
+  663.5 284.3:2 052 962 | 443.4:283 659
+  649.1 41.8:National
+  648.2 284.3:2 518 394 | 443.4:383 648
+  600.4 64.3:2.2.2 | 100.4:Dépenses moyennes de consommation des ménages selon le sexe, le
+  586.5 100.4:niveau le milieu et la région de | 278.0:résidence.
+  561.8 36.0:A l’image de la dépense | 156.1:totale | 185.8:annuelle de consommation, les dépenses moyennes de consommation
+  549.0 36.0:varient selon | 101.8:le | 113.3:sexe, | 142.6:le | 154.1:niveau d’instruction et | 263.9:la catégorie socioprofessionnelle du chef de ménage.
+  524.3 36.0:La dépense moyenne annuelle d’un ménage dirigé | 291.5:par un homme est 1,6 fois plus élevée que celle
+  511.6 36.0:d’un | 60.0:ménage dont le chef est une femme.
+  487.1 36.0:Plus le | 76.1:niveau d’instruction du chef de ménage est élevé, plus la dépense | 422.1:moyenne annuelle | 518.8:du
+  474.4 36.0:ménage est élevée. Par exemple, | 205.3:la dépense moyenne | 311.6:annuelle du ménage | 415.6:est de | 449.4:3 681 798 | 502.8:FCFA
+  461.9 36.0:lorsque | 76.6:le chef a atteint le niveau secondaire | 317.2:6 105 102 | 372.9:FCFA lorsque | 446.3:le chef a fait des
+  449.2 36.0:études supérieures. | 135.9:La même tendance est observée au niveau de la dépense moyenne annuelle par
+  436.4 36.0:tête.
+  411.7 36.0:Les ménages dont le chef | 171.9:est soi | 205.3:t un cadre supérieur soit un patron c’est | 411.8:à | 418.0:- | 421.6:dire propriétaire d’une
+  399.2 36.0:entreprise | 85.2:, | 90.5:ont les dépenses moyennes | 227.6:annuelles | 277.1:les plus élevées soit respectivement | 452.8:8 773 759 | 502.8:FCFA
+  386.5 36.0:et | 48.5:6 149 171 | 100.6:FCFA | 129.4:. La même tendance est observée au niveau de la dépense moyenne annuell | 506.1:e par
+  373.8 36.0:tête.
+  349.3 36.0:Tableau 2. | 91.7:4 | 101.3:dépenses moyennes annuelles de consommation par ménage et par tête selon le sexe,
+  336.6 36.0:le niveau d’instruction et la catégorie socioprofessionnelle du chef de ménages en 2021
+  319.8 262.9:Dépense moyenne | 410.6:Dépense moyenne
+  313.5 41.8:Désagrégation selon des variables liées
+  307.3 262.9:annuelle pa | 410.6:annuelle par tête
+  300.8 41.8:au chef de ménage
+  294.6 262.9:CFA) | 410.6:(FCFA)
+  276.8 41.8:Sexe
+  261.2 44.9:Masculin | 306.8:2 654 842 | 448.0:385 450
+  245.6 44.9:Féminin | 306.8:1 696 095 | 448.0:365 457
+  230.2 44.9:Niveau d'instruction
+  214.6 44.9:Aucun | 306.8:2 157 956 | 448.0:302 617
+  199.3 44.9:Primaire | 306.8:2 649 562 | 448.0:450 329
+  183.7 44.9:Post | 68.9:- | 72.5:primaire/Enseignement général | 306.8:3 295 819 | 448.0:670 825
+  168.3 44.9:Post | 68.9:- | 72.5:primaire /Enseignement technique | 306.8:4 305 197 | 443.4:1 000 366
+  152.7 44.9:Secondaire général | 306.8:3 681 798 | 448.0:886 811
+  137.1 44.9:Secondaire technique | 306.8:4 492 754 | 443.4:1 409 014
+  121.7 44.9:Post | 68.9:- | 72.5:secondaire | 306.8:3 694 589 | 443.4:1 011 405
+  106.1 44.9:Supérieur | 306.8:6 105 102 | 443.4:1 532 801
+   90.8 44.9:Catégorie socioprofessionnelle
+   75.1 44.9:Cadre supérieur | 306.8:8 773 759 | 443.4:2 001 704
+   45.6 36.0:24 | 52.8:| Agrégats de revenu et de consommation
+    0.0 0.0:- | 0.0:. Elle vaut | 0.0:r ménage (F
+
+
+===== PAGE 29 =====
+  791.7 291.2:Dépense moyenne | 439.1:Dépense moyenne
+  785.3 70.1:Désagrégation selon des variables liées
+  779.0 291.2:annuelle pa | 439.1:annuelle par tête
+  772.5 70.1:au chef de ménage
+  766.3 291.2:CFA) | 439.1:(FCFA)
+  748.5 73.2:Cadre moyen/Agent de maitrise | 335.2:4 899 428 | 472.0:1 229 199
+  732.9 73.2:Ouvrier/employé qualifié | 335.2:3 768 979 | 476.6:696 429
+  717.6 73.2:Ouvrier/employé non qualifié | 335.2:2 195 564 | 476.6:386 058
+  702.0 73.2:Manœuvre | 132.1:aide | 154.1:- | 157.8:ménagère | 335.2:2 003 610 | 476.6:378 872
+  686.4 73.2:Stagiaire ou Apprenti rémunéré | 335.2:2 150 804 | 476.6:549 728
+  671.0 73.2:Stagiaire ou Apprenti non rémunéré | 335.2:2 180 518 | 476.6:286 838
+  655.4 73.2:Travailleur Familial | 335.2:1 354 639 | 476.6:205 921
+  640.0 73.2:Travailleur pour propre compte | 335.2:2 266 419 | 476.6:330 739
+  624.4 73.2:Patron | 335.2:6 149 171 | 476.6:742 027
+  608.8 73.2:Sans emploi | 335.2:2 408 045 | 476.6:329 596
+  593.5 73.2:Total | 335.2:2 518 394 | 476.6:383 648
+  551.5 64.3:Au cours des | 135.2:trois | 159.9:dernières | 210.1:année | 240.8:s, | 253.5:la dépense moyenne annuelle de consommation par ménage
+  539.0 64.3:s’ | 72.3:est | 90.5:accrue | 123.4:. Elle | 151.5:est | 169.5:pass | 192.8:ée | 208.4:de | 224.0:2 055 833 | 276.8:FCFA à 2 | 327.7:518 394 | 371.2:FCFA | 403.1:entre 2018 et 2021, soit un taux
+  526.2 64.3:d’accroissement annuel moyen de 7% | 302.3:ailleurs | 337.1:, la dépense moyenne par tête a | 527.7:baissé
+  513.5 64.3:annuellement en moyenne de 3,4% | 237.7:.
+  488.8 64.3:L | 70.6:a dépense moyenne par ménage | 240.1:permet d’appréhender le | 371.7:dépenses faites par | 473.9:le | 486.4:ménage. Mais,
+  476.3 64.3:l’effet taille qu’elle | 156.6:renferme n’offre pas une meilleure perception | 385.3:des dépenses | 458.3:au niveau individuel.
+  463.6 64.3:La dépense moyenne par tête | 212.5:en | 227.6:est | 244.9:une approche. | 317.9:Lorsque la | 371.9:structure des ménages est stable dans
+  450.9 64.3:le temps, la dépense moyenne par tête devrait évoluer de la même manière que la dépense moyenne
+  438.4 64.3:par ménage. L | 134.7:es tendances de ces deux indicateurs | 319.1:ne confirme | 376.2:nt pas | 408.6:totalement cette hypothèse. | 545.3:Ce
+  425.6 64.3:qui traduit un changement de structure des ménages au fil du temps.
+  400.0 92.7:2.2.3 | 128.7:Dépense | 182.2:de consommation | 288.1:des ménages selon | 402.4:les | 422.3:déciles | 466.2:et inégalité
+  381.2 64.3:L’in | 81.6:dice de Gini au niveau national est de l’ordre de 0,4 | 337.3:et se trouve dans | 425.4:le même ordre de grandeur
+  368.5 64.3:qu | 76.6:e celui de | 130.8:2018 | 159.9:(0,38), ce qui témoigne de la persistance des inégalités dans le pays | 516.0:L’objectif
+  355.8 64.3:affiché dans la Politique nationale de développement | 343.1:2021 | 367.8:- | 371.4:2025 | 401.4:de | 419.4:réduire l’indice de Gini des
+  343.3 64.3:inégalités des ménages de 0,38 en | 237.2:2018 à 0,30 | 298.0:d’ici | 319.6:2025 s’est davantage dégradé en 2021. | 515.7:De façon
+  330.6 64.3:globale, l | 108.5:’inégalité en termes de consommation est plus prononcée en milieu urbain qu’en milieu rural.
+  304.2 64.3:Tableau 2. | 119.6:5 | 128.7:Indice de Gini au niveau national et selon le milieu de résidence
+  281.6 70.1:Désagrégation | 455.2:Gini
+  258.1 70.1:Urbain | 455.2:0,39
+  242.5 70.1:Rural | 455.2:0,30
+  227.1 70.1:National | 455.2:0,40
+  199.0 64.3:En termes d’inégalité par exemple, la consommation d’une personne du décile 10 vaut le | 510.4:double | 547.2:de
+  186.3 64.3:celle d’une personne du décile 8. Mieux, elle équivaut à plus de | 376.5:6 | 385.6:fois celle du décile | 475.4:.
+   45.6 332.5:Agrégats de revenu et de consommation | 534.0:| | 539.7:25
+    0.0 0.0:. | 0.0:. Par | 0.0:r ménage (F | 0.0:s
+
+
+===== PAGE 30 =====
+  782.4 36.0:Tableau 2. | 91.2:6 | 100.4:dépense annuelle de consommation des ménages selon les déciles en 2021
+  762.9 273.5:Dépense moyenne | 404.8:Dépense moyenne
+  756.7 134.4:Dépense annuelle des
+  750.5 41.8:Décile | 273.5:annuelle par ménage | 404.8:annuelle par tête
+  744.0 134.4:ménages (en FCFA)
+  737.7 273.5:(FCFA) | 404.8:(FCFA)
+  716.9 41.8:Décile 1 | 180.1:209 401 531 | 244.4:283 | 354.4:647 361 | 485.7:159 541
+  700.8 41.8:Décile 2 | 180.1:325 128 081 072 | 345.3:1 005 304 | 485.7:197 949
+  684.7 41.8:Décile 3 | 180.1:404 256 832 314 | 345.3:1 251 101 | 485.7:221 642
+  668.6 41.8:Décile 4 | 180.1:480 933 218 947 | 345.3:1 486 986 | 485.7:248 474
+  652.5 41.8:Décile 5 | 180.1:567 291 877 862 | 345.3:1 753 118 | 485.7:255 346
+  636.2 41.8:Décile 6 | 180.1:667 631 578 515 | 345.3:2 066 529 | 485.7:312 160
+  620.1 41.8:Décile 7 | 180.1:795 | 201.7:498 576 337 | 345.3:2 454 567 | 485.7:335 182
+  604.0 41.8:Décile 8 | 180.1:960 129 516 049 | 345.3:2 978 255 | 485.7:395 508
+  587.9 41.8:Décile 9 | 170.9:1 273 912 665 887 | 345.3:3 936 456 | 485.7:450 644
+  571.9 41.8:Décile 10 | 170.9:2 457 821 520 751 | 345.3:7 613 198 | 485.7:805 122
+  555.8 41.8:Total | 170.9:8 142 005 399 019 | 345.3:2 518 394 | 485.7:383 648
+  534.2 64.3:2.2.4 | 100.4:La structure des dépenses
+  514.2 36.0:Au Burkina Faso, les biens alimentaires | 249.5:ont | 269.4:constitu | 310.7:é | 320.5:les besoins prioritaires des ménages au
+  500.5 36.0:niveau de leur panier de consommation. En effet, les ménages y ont investi 4 | 478.3:% de | 511.1:leur
+  486.6 36.0:dépense annuelle. Par contre, ils dépensent faiblement pour leur santé (4 | 460.7:6 | 473.7:%) et leur
+  472.9 36.0:éducation ( | 95.6:1 | 102.3:, | 105.7:5 | 115.7:%).
+  459.0 36.0:Par ailleurs, pour la constitution du patrimoine, les ménages ont investi | 451.4:6,1 | 468.2:% de leur
+  445.3 36.0:dépenses pour acquérir des biens durables.
+  418.7 36.0:Graphique 2. | 102.8:1 | 112.1:structure | 158.0:(%) | 177.9:des dépenses de consommation
+  403.6 93.5:43,5
+  315.6 202.5:18,2
+  291.7 311.5:11,3
+  273.5 241.2:6,1
+  273.1 168.5:6,0
+  260.7 59.5:2,4
+  259.9 531.8:2,2
+  259.3 350.2:2,0
+  257.7 132.2:1,5
+   45.6 36.0:26 | 52.8:| Agrégats de revenu et de consommation
+    0.0 0.0:, | 0.0:0,1 | 0.0:0,1 | 0.0:0,6 | 0.0:1,5 | 0.0:3,5 | 0.0:4,6 | 0.0:s
+
+
+===== PAGE 35 =====
+  777.6 64.3:ANNEXES
+  751.9 64.3:Annexe xxx | 124.6:: valeurs non | 190.9:comparables des dépenses moyennes annuelles par ménage et par tête de
+  739.4 64.3:1994 à 2021.
+  714.2 162.3:Dépense moyenne annuelle par | 353.2:Dépense de consommation moyenne
+  707.7 70.1:Année
+  701.5 162.3:ménage (FCFA) | 353.2:annuelle par tête (FCFA)
+  685.9 302.3:532 045 | 520.3:68 628
+  684.9 70.1:1994
+  670.8 302.3:751 361 | 520.3:99 182
+  670.0 70.1:1998
+  655.9 302.3:866 381 | 514.0:135 | 535.7:244
+  655.1 70.1:2003
+  641.0 293.2:1 275 293 | 514.0:189 404
+  640.3 70.1:2009
+  626.1 293.2:2 055 833 | 514.0:425 460
+  625.4 70.1:2018
+  611.2 293.2:2 518 394 | 514.0:383 648
+  610.2 70.1:2021
+  595.4 70.1:Source : EP1994, EP1998, EBCVM2003, EICVM2009, EHCVM2018, EHCVM2021
+   45.6 367.3:Agrégat | 409.1:de consommation | 498.9:| | 504.9:31

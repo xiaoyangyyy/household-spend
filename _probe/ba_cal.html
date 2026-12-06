@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+
+    <link href="https://fonts.googleapis.com/css?family=Rubik:400,700" rel='stylesheet' type='text/css'>
+    
+    <script src="https://www.google.com/recaptcha/api.js?hl=en"></script>
+    <link rel="stylesheet" href="/Content/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/Content/css/tooltipster.css">
+    <link rel="stylesheet" href="/Content/css/slick.css">
+    <link rel="stylesheet" href="/Content/css/slick-theme.css">
+    <link rel="stylesheet" href="/Content/css/style.css">
+    <link rel="stylesheet" href="/Content/css/style-custom.css">
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="/Content/js/custom.js"></script>
+    <script src="/Content/js/jquery.tooltipster.min.js"></script>
+    <script src="/Content/js/slick.min.js"></script>
+    <script src="/Content/js/bootstrap.min.js"></script>
+    <script src="/Content/js/prefixfree.min.js"></script>
+    <script src="/Content/js/core.js"></script>
+    <script src="/Content/js/touch.js"></script>
+    <script src="/Content/js/checkbox.js"></script>
+    <script src="/Content/js/moment.min.js"></script>
+    <script src="/Content/js/owl.carousel.min.js"></script>
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script>  (function (i, s, o, g, r, a, m) { i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () { (i[r].q = i[r].q || []).push(arguments) }, i[r].l = 1 * new Date(); a = s.createElement(o), m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m) })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga'); ga('create', 'UA-46914903-1', 'kruchten.com'); ga('send', 'pageview');</script>
+    <!-- external libs from cdnjs -->
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96827699-2"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-96827699-2');
+</script>
+
+
+
+</head>
+
+<body>
+    <!-- Mobile top bar -->
+    <div class="mobile-bar">
+        <div class="header__search">
+            <form class="form">
+                <input id="searchTBMobile" class="form-control" name=" " value="" placeholder="Search" type="text">
+                <a href="#" id="searchBtnMobile" class="btn btn-primary btn-search"><i class="icon-arrow"></i></a>
+                <a href="#" class="btn btn-closesearch"><i class="icon-x"></i></a>
+            </form>
+        </div>
+
+        <div class="logobox">
+                <img class="logo" src="/Content/img/logo-en.png" alt="Agencija za statistiku Bosne i Hercegovine">
+        </div>
+        <a href="#" class="btn-showsearch"><i class="icon-search"></i></a>
+        <div class="mobile-menu">
+            <button type="button" class="navbar-toggle btn-mobilemenu">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="title">MENI</span>
+                <span class="bars">
+                    <span class="icon-bar icon-bar1"></span>
+                    <span class="icon-bar icon-bar2"></span>
+                    <span class="icon-bar icon-bar3"></span>
+                </span>
+            </button>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <!-- Header -->
+
+<header class="header">
+    <div class="header__search">
+        <form class="form">
+            <input id="searchTB" class="form-control" name=" " value="" placeholder="Search" type="text">
+            <a href="#" id="searchBtn" class="btn btn-primary btn-search"><i class="icon-arrow"></i></a>
+            <a href="#" class="btn btn-closesearch"><i class="icon-x"></i></a>
+        </form>
+    </div>
+    <div class="header__topbar" > <div class="container" > <ul class="list-inline list-soc-header" ><li><a href="https://www.facebook.com/BHAS.BIH/"><span class="icon-facebook" style="color: #034A8A !important" ></span></a></li><li><a href="https://twitter.com/bhas_statistics"><span class="icon-twitter"  style="color: #034A8A !important" ></span></a></li></ul><ul class="list-inline list-lang" > <li><a href="?lang=bs">Ba</a></li><li><a href="?lang=hr">Hr</a></li><li><a href="?lang=sr">Sr</a></li><li><a class="active" href="?lang=en">En</a></li></ul ><div class="dropdown dropdown--statbih" > <a href="/Links/" class="btn dropdown-toggle"  id ="dropdownMenu2" style="color:black !important;" aria-haspopup="true" aria-expanded="false" >Links    </a><ul class="dropdown-menu" > </ul></div ><div class="header__logo" > <p>Bosnia and Herzegovina</p><img src = "/Content/img/grb-bih.png" alt ="Grb Bosne i Hercegovine" > </div></div></div>
+
+    <div class="header__navbar">
+        <nav class="navbar navbar-default">
+            <div class="container">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#mobile-side" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a href="#" class="btn-closemenu"><i class="icon-x"></i></a>
+                    <a class="navbar-brand" href="/Home/">
+                            <img class="logo" src="/Content/img/logo-en.png" alt="Agencija za statistiku Bosne i Hercegovine">
+                       
+                    </a>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse" id="mobile-side">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="third">
+                            <ul class="list-inline list-lang">
+                                    <li><a  href="?lang=bs">Ba</a></li>
+                                                                    <li><a href="?lang=hr">Hr</a></li>
+                                                                    <li><a href="?lang=sr">Sr</a></li>
+                                                                    <li><a class="active" href="?lang=en">En</a></li>
+                                
+                            </ul>
+                        </li>
+                        <li class="dropdown mega-dropdown"><a href="#" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Statistics <span class="caret"></span></a><div class="dropdown-menu mega-dropdown-menu"><div class="container" ><ul class="list-dropdown-menu" ><li><ul><li><a class="statGroup1" href="/Calendar/Category/10">Prices</a></li><li><a class="statGroup1" href="/Calendar/Category/11">International trade </a></li><li><a class="statGroup1" href="/Calendar/Category/12">National accounts</a></li></ul></li><li><ul><li><a class="statGroup2" href="/Calendar/Category/13">Labor market</a></li><li><a class="statGroup2" href="/Calendar/Category/14">Population</a></li><li><a class="statGroup2" href="/Calendar/Category/15">Education</a></li><li><a class="statGroup2" href="/Calendar/Category/16">Criminality</a></li><li><a class="statGroup2" href="/Calendar/Category/36">Culture and art</a></li><li><a class="statGroup2" href="/Calendar/Category/37">Social protection</a></li><li><a class="statGroup2" href="/Calendar/Category/38">Living conditions, income and consumption</a></li><li><a class="statGroup2" href="/Calendar/Category/40">National health accounts</a></li></ul></li><li><ul><li><a class="statGroup3" href="/Calendar/Category/17">Construction</a></li><li><a class="statGroup3" href="/Calendar/Category/18">Industry</a></li><li><a class="statGroup3" href="/Calendar/Category/19">Tourism</a></li><li><a class="statGroup3" href="/Calendar/Category/20">Short-term service statistics</a></li><li><a class="statGroup3" href="/Calendar/Category/21">Structural business statistics</a></li><li><a class="statGroup3" href="/Calendar/Category/22">Investments</a></li><li><a class="statGroup3" href="/Calendar/Category/39">Statistical business register</a></li></ul></li><li><ul><li><a class="statGroup4" href="/Calendar/Category/23">Agriculture</a></li><li><a class="statGroup4" href="/Calendar/Category/24">Forestry</a></li></ul></li><li><ul><li><a class="statGroup5" href="/Calendar/Category/25">Transport</a></li></ul></li><li><ul><li><a class="statGroup6" href="/Calendar/Category/26">Energy</a></li><li><a class="statGroup6" href="/Calendar/Category/27">Environment</a></li></ul></li><li><ul><li><a class="statGroup7" href="/Calendar/Category/28">Research and development</a></li><li><a class="statGroup7" href="/Calendar/Category/29">Communications</a></li></ul></li><li><ul><li><a class="statGroup8" href="/Calendar/Category/30">BiH in figures</a></li><li><a class="statGroup8" href="/Calendar/Category/31">Elections</a></li><li><a class="statGroup8" href="/Calendar/Category/32">Women and men</a></li><li><a class="statGroup8" href="/Calendar/Category/33">Sustainable Development Goals</a></li><li><a class="statGroup8" href="/Calendar/Category/44">Other</a></li></ul></li><li><ul></ul></li></ul></div></div><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Statistics in BiH <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/87?title=StatističkisistemBiH">Statistical system of BiH</a></li><li><a href="/Content/Read/88?title=VijećezastatistikuBiH">Statistical Council of BiH</a></li><li><a href="/Content/Read/89?title=Legislativa">Legislation</a></li><li><a href="/Content/Read/90?title=Planiprogramrada">Work plan and program </a></li><li><a href="/Content/Read/91?title=Izvještajioradu">Work reports </a></li><li><a href="/Content/Read/92?title=Kvalitet">Quality</a></li></ul></li><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">European statistics <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/94?title=Evropskistatističkisistem(ESS)">European Statistical System (ESS)</a></li><li><a href="/Content/Read/96?title=Pomoćkorisnicima(ESDS)">ESDS - users help</a></li><li><a href="/Content/Read/97?title=Kodeksprakseevropskestatistike">European Statistics Code of Practice</a></li><li><a href="/Content/Read/98?title=Kompendijumstatističkihzahtjeva">Statistical requirements compendium</a></li><li><a href="/Content/Read/99?title=Principizvaničnestatistike">Principles of official statistics</a></li></ul></li><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">About agency <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/101?title=Onama">About us</a></li><li><a href="/Content/Read/103?title=Međunarodnasaradnja">International Cooperation</a></li><li><a href="/Content/Read/104?title=Finansije">Finance</a></li><li><a href="/Content/Read/106?title=Javnenabavke">Public procurement</a></li><li><a href="/Content/Read/105?title=Dokumenti">Documents</a></li><li><a href="/Content/Read/133?title=Javnekonsultacije">Public consultations</a></li></ul></li><li ><a href="/News/" >News</a><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Services <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/111?title=Korisničkiupitiipristupstatističkimpodacima">User queries and access to statistical data</a></li><li><a href="/Content/Read/112?title=Pristupinformacijama(ZOSPI)">Access to information (FOIA)</a></li><li><a href="/Content/Read/130?title=FAQ">FAQ</a></li></ul></li><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Contact <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/110?title=Kontaktiilokacija">Contacts and location</a></li></ul></li>
+                        <li class="sec"><a href="#" class="btn-showsearch"><i class="icon-search"></i></a></li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+    </div>
+
+</header> <!-- End Header -->
+<script type="text/javascript">
+    function newSearch(searchTerm) {
+        window.location = '/search/results?searchTerm=' + searchTerm;
+    }
+    $(document).ready(function () {
+        $('#searchBtn').click(function () {
+            newSearch($('#searchTB').val());
+        });
+        $('#searchTB').keypress(function (e) {
+            if (e.keyCode == 13) {
+                newSearch($('#searchTB').val());
+                return false;
+            }
+        });
+    });
+</script>
+
+    
+
+<!-- Main Content -->
+<main class="content">
+    <!-- Subheader -->
+    <section class="block">
+
+        <div class="container">
+
+            <div class="main main--noside">
+                <div class="main__content">
+
+                    <div class="box box--withpanes">
+
+                        <div class="box__panes box__panes--stats box__panes--menu">
+                            <div class="box__paneside">
+
+                                <a href="#" class="btn-panesidebtn"><i class="icon-chart"></i></a>
+
+                                <div class="box__panehead">
+                                    <h3>Statistical groups</h3>
+                                </div>
+
+                                <ul class="list-unstyled list-groups list-groups--light list-groups--withsub">
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-1"></i>
+                                                    Economy statistics
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="10">Prices</a></li>
+                                                        <li><a href="#" class="" id="11">International trade </a></li>
+                                                        <li><a href="#" class="" id="12">National accounts</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="active">
+                                                    <i class="icon-group-2"></i>
+                                                    Demography and social statistics
+
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: block;">
+                                                        <li><a href="#" class="" id="13">Labor market</a></li>
+                                                        <li><a href="#" class="" id="14">Population</a></li>
+                                                        <li><a href="#" class="" id="15">Education</a></li>
+                                                        <li><a href="#" class="" id="16">Criminality</a></li>
+                                                        <li><a href="#" class="" id="36">Culture and art</a></li>
+                                                        <li><a href="#" class="" id="37">Social protection</a></li>
+                                                        <li><a href="#" class="active" id="38">Living conditions, income and consumption</a></li>
+                                                        <li><a href="#" class="" id="40">National health accounts</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-3"></i>
+                                                    Business statistics
+
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="17">Construction</a></li>
+                                                        <li><a href="#" class="" id="18">Industry</a></li>
+                                                        <li><a href="#" class="" id="19">Tourism</a></li>
+                                                        <li><a href="#" class="" id="20">Short-term service statistics</a></li>
+                                                        <li><a href="#" class="" id="21">Structural business statistics</a></li>
+                                                        <li><a href="#" class="" id="22">Investments</a></li>
+                                                        <li><a href="#" class="" id="39">Statistical business register</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-4"></i>
+                                                    Agriculture and forestry
+
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="23">Agriculture</a></li>
+                                                        <li><a href="#" class="" id="24">Forestry</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-5"></i>
+                                                    Transport
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="25">Transport</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-6"></i>
+                                                    Environment and energy
+
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="26">Energy</a></li>
+                                                        <li><a href="#" class="" id="27">Environment</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-7"></i>
+                                                    Science, technology and digital society
+
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="28">Research and development</a></li>
+                                                        <li><a href="#" class="" id="29">Communications</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li>
+                                                <a href="#" class="">
+                                                    <i class="icon-group-8"></i>
+                                                    Special editions
+
+                                                </a>
+                                                <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                        <li><a href="#" class="" id="30">BiH in figures</a></li>
+                                                        <li><a href="#" class="" id="31">Elections</a></li>
+                                                        <li><a href="#" class="" id="32">Women and men</a></li>
+                                                        <li><a href="#" class="" id="33">Sustainable Development Goals</a></li>
+                                                        <li><a href="#" class="" id="44">Other</a></li>
+                                                </ul>
+
+                                            </li>
+                                            <li onclick="location.href = '/Calendar/Category/35';">
+                                                <a class="list-groups--noicon" href="#">
+                                                    <strong>Statistics of the Brčko District BiH</strong>
+                                                </a>
+                                            </li>
+                                </ul>
+
+
+                                <div class="side-cta">
+                                    <a href="/Calendar/" class="btn btn-light btn-block btn-withicon">Preview by calendar<i class="icon-arrow-alt"></i></a>
+                                </div>
+
+                            </div>
+
+                            <div class="box__panemain">
+
+
+                                <ul class="list-inline list-stats list-stats--bycategory list-stats--smaller" id="indicators">
+                                        <li>
+                                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Percentage of poor individuals by HBS (Household budget survey)"><i class="icon-info"></i></a>
+                                            <p class="list-stats__val">17,9%</p>
+                                            <p class="list-stats__desc">Poverty rate (individuals)</p>
+                                            <p class="list-stats__year">2015</p>
+                                        </li>
+                                </ul>
+
+
+                                <!-- Nav tabs -->
+                                <ul class="nav nav-tabs nav-tabs--light nav-tabs--withtopline" role="tablist" id="tabPanes">
+                                    <li role="presentation" class="active"><a href="#tab-docs" aria-controls="Svi dokumenti" role="tab" data-toggle="tab" aria-expanded="true">All</a></li>
+                                        <li role="presentation" class=""><a href="#tab-releases" aria-controls="Saopštenja" role="tab" data-toggle="tab" aria-expanded="false">First release</a></li>
+                                                                                <li role="presentation" class=""><a href="#tab-pubs" aria-controls="Publikacije" role="tab" data-toggle="tab" aria-expanded="false">Publications</a></li>
+                                                                                  <li role="presentation" class=""><a href="#tab-serije" aria-controls="Vremenske serije" role="tab" data-toggle="tab" aria-expanded="False">Time series</a></li>
+                                                                                    <li role="presentation" class=""><a href="#tab-metodoloski" aria-controls="Metodološki dokumenti" role="tab" data-toggle="tab" aria-expanded="false">Methodological documents</a></li>
+                                     
+                                    <li role="presentation" style="background-color:#fcf8e3;" class=""><a id="dbLink" href="#" aria-controls="Bazepodataka">Data base</a></li>
+
+                                </ul>
+
+
+                                <!-- Tab panes -->
+                                <div class="tab-content" id="tabs">
+                                    <!-- Tab 1: Documents -->
+                                    <div role="tabpanel" class="tab-pane active" id="tab-docs">
+                                        <div class="box__body">
+                                            
+                                            <div class="delimiter delimiter--supershort"></div>
+                                            <!-- List of documents -->
+                                            <ul class="list-unstyled list-groups list-groups--docs list-groups--docsfull">
+
+                                                    <li>
+                                                        <a href="/data/Publikacije/Bilteni/2024/CIS_01_2022_Y1_1_BS.pdf">
+
+                                                            <i class="icon-doc"></i>
+                                                            Household budget survey, 2022 &nbsp; <span class="badge badge-period">12/31/2024</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/VremenskeSerije/CIS_01.xls">
+
+                                                            <i class="icon-doc"></i>
+                                                            HBS - Basic indicators of relative poverty &nbsp; <span class="badge badge-period">6/30/2023</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/VremenskeSerije/CIS_02.xls">
+
+                                                            <i class="icon-doc"></i>
+                                                            HBS - Average monthly consumption by categories &nbsp; <span class="badge badge-period">6/30/2023</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/VremenskeSerije/CIS_03.xls">
+
+                                                            <i class="icon-doc"></i>
+                                                            HBS - Housing conditions and infrastructure of the housing unit &nbsp; <span class="badge badge-period">6/30/2023</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/Saopstenja/2024/CIS_01_2022_Y1_2_BS.pdf">
+
+                                                            <i class="icon-doc"></i>
+                                                            Household budget survey, 2022 &nbsp; <span class="badge badge-period">6/30/2023</span>
+<i class="btn-helper btn-tooltip tooltipstered icon-info" title="Data correction 04/04/2024"></i>                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/ESMS/CIS01_godisnje_istrazivanje_o_potrosnji_domacinstava.htm">
+
+                                                            <i class="icon-doc"></i>
+                                                            ESMS - Household Budget Survey (annually) &nbsp; <span class="badge badge-period">8/12/2021</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/Bilteni/2018/CIS_01_2015_Y1_1_EN.pdf">
+
+                                                            <i class="icon-doc"></i>
+                                                            Household Budget Survey, 2015 &nbsp; <span class="badge badge-period">8/30/2018</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="/data/Publikacije/Bilteni/2014/CIS_01_2011_TB_1_BS.pdf">
+
+                                                            <i class="icon-doc"></i>
+                                                            Household Budget Survey, 2011 &nbsp; <span class="badge badge-period">1/15/2014</span>
+                                                        </a>
+                                                    </li>
+                                            </ul>
+                                            <nav aria-label="Page navigation" class="page-pagination"><ul class="pagination" ><li class="prev disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li><li class="active"><a>1</a></li><li class="next disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li></ul></nav>
+                                            
+                                        </div>
+
+                                    </div>
+
+                                        <!-- Tab 2: Releases -->
+                                        <div role="tabpanel" class="tab-pane " id="tab-releases">
+                                            <div class="box__body">
+                                                
+                                                <div class="delimiter delimiter--supershort"></div>
+                                                <!-- List of documents -->
+                                                <ul class="list-unstyled list-groups list-groups--docs list-groups--docsfull">
+                                                        <li>
+                                                            <a href="/data/Publikacije/Saopstenja/2024/CIS_01_2022_Y1_2_BS.pdf">
+
+                                                                <i class="icon-doc"></i>
+                                                                Household budget survey, 2022 &nbsp; <span class="badge badge-period">6/30/2023</span>
+<i class="btn-helper btn-tooltip tooltipstered icon-info" title="Data correction 04/04/2024"></i>                                                            </a>
+                                                        </li>
+                                                </ul>
+                                                <nav aria-label="Page navigation" class="page-pagination"><ul class="pagination" ><li class="prev disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li><li class="active"><a>1</a></li><li class="next disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li></ul></nav>
+                                            </div>
+                                        </div>
+
+
+                                         <!-- Tab 3: Publications -->
+                                        <div role="tabpanel" class="tab-pane " id="tab-pubs">
+                                            <div class="box__body">
+                                                
+                                                <div class="delimiter delimiter--supershort"></div>
+                                                <!-- List of documents -->
+                                                <ul class="list-unstyled list-groups list-groups--docs list-groups--docsfull">
+                                                        <li>
+                                                            <a href="/data/Publikacije/Bilteni/2024/CIS_01_2022_Y1_1_BS.pdf">
+
+                                                                <i class="icon-doc"></i>
+                                                                Household budget survey, 2022 &nbsp; <span class="badge badge-period">12/31/2024</span>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="/data/Publikacije/Bilteni/2018/CIS_01_2015_Y1_1_EN.pdf">
+
+                                                                <i class="icon-doc"></i>
+                                                                Household Budget Survey, 2015 &nbsp; <span class="badge badge-period">8/30/2018</span>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="/data/Publikacije/Bilteni/2014/CIS_01_2011_TB_1_BS.pdf">
+
+                                                                <i class="icon-doc"></i>
+                                                                Household Budget Survey, 2011 &nbsp; <span class="badge badge-period">1/15/2014</span>
+                                                            </a>
+                                                        </li>
+                                                </ul>
+                                                <nav aria-label="Page navigation" class="page-pagination"><ul class="pagination" ><li class="prev disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li><li class="active"><a>1</a></li><li class="next disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li></ul></nav>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Tab 4: Serije -->
+                                        <div role="tabpanel" class="tab-pane " id="tab-serije">
+                                            <div class="box__body">
+                                                
+                                                <div class="delimiter delimiter--supershort"></div>
+                                                <!-- List of documents -->
+                                                <ul class="list-unstyled list-groups list-groups--docs list-groups--docsfull">
+                                                        <li>
+                                                            <a href="/data/Publikacije/VremenskeSerije/CIS_01.xls">
+                                                                <i class="icon-doc"></i>
+                                                                HBS - Basic indicators of relative poverty &nbsp; <span class="badge badge-period">6/30/2023</span>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="/data/Publikacije/VremenskeSerije/CIS_02.xls">
+                                                                <i class="icon-doc"></i>
+                                                                HBS - Average monthly consumption by categories &nbsp; <span class="badge badge-period">6/30/2023</span>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="/data/Publikacije/VremenskeSerije/CIS_03.xls">
+                                                                <i class="icon-doc"></i>
+                                                                HBS - Housing conditions and infrastructure of the housing unit &nbsp; <span class="badge badge-period">6/30/2023</span>
+                                                            </a>
+                                                        </li>
+                                                </ul>
+                                                <nav aria-label="Page navigation" class="page-pagination"><ul class="pagination" ><li class="prev disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li><li class="active"><a>1</a></li><li class="next disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li></ul></nav>
+
+
+                                            </div>
+                                        </div>
+
+
+                                       <!-- Tab 5: Metodoloski -->
+                                        <div role="tabpanel" class="tab-pane " id="tab-metodoloski">
+                                            <div class="box__body">
+                                                
+                                                <div class="delimiter delimiter--supershort"></div>
+                                                <!-- List of documents -->
+                                                <ul class="list-unstyled list-groups list-groups--docs list-groups--docsfull">
+                                                        <li>
+                                                            <a href="/data/Publikacije/ESMS/CIS01_godisnje_istrazivanje_o_potrosnji_domacinstava.htm">
+
+                                                                <i class="icon-doc"></i>
+                                                                ESMS - Household Budget Survey (annually) &nbsp; <span class="badge badge-period">8/12/2021</span>
+                                                            </a>
+                                                        </li>
+                                                </ul>
+                                                <nav aria-label="Page navigation" class="page-pagination"><ul class="pagination" ><li class="prev disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li><li class="active"><a>1</a></li><li class="next disabled"><a aria-label = ""><i class="icon-arrow-alt" ></i></a></li></ul></nav>
+                                            </div>
+                                        </div>
+
+
+                                    <!-- Tab 6: Baze -->
+                                    <div role="tabpanel" class="tab-pane" id="tab-baze">
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> <!-- Block: Features -->
+
+</main> <!-- End Main Content -->
+<script type="text/javascript">
+    $(document).ready(function () {
+        
+
+        $(document).on("click", ".list-groups-sub li a", function (e) {
+            var statId = $(this).attr('id');
+            $.ajax({
+                url: "/Calendar/BindStatGroup",
+                type: "POST",
+                async: true,
+                contentType: 'application/json; charset=utf-8',
+                data: JSON.stringify({ statGroup: statId }),
+                success: function (data) {
+                    $('#tabs').html(data.result);
+                    $('#tabPanes').html(data.tabvalues);
+                    $('#indicators').html(data.indicatorvalues);
+                    $('#dbLink').attr('href', '/Pivot/Index/' + statId);
+                },
+                error: function (data) {
+                    alert(data);
+                }
+            });
+        });
+
+    });
+</script>
+
+
+    <!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <!-- Newsletter -->
+        <div class="newsletter">
+            <div class="form">
+                <p class="newsletter__head">Subscribe to newsletter</p>
+                <p>Receive statistics, news, and information directly into your Inbox</p>
+                <div class="form-group form-group-lg">
+                    <div class="form-prefix">
+                        <i class="icon-email picto"></i>
+                        <input id="email" class="form-control" name=" " value="" placeholder="Your email address" type="text">
+                        <button id="btnSubmit" type="submit" class="btn btn-submitnewsletter btn-withicon">SUBSCRIBE<i class="icon-arrow"></i></button>
+                    </div>
+                </div>
+                <div class="form-group"><div class="g-recaptcha" data-sitekey="6LeB27AUAAAAAPwD25WyzENmk50t9MVhb0qZlVxu"></div></div>
+                <div id="subscribemessage">
+                </div>
+            </div>
+    </div>
+
+
+    <ul class="list-inline list-soc">
+        <li><a href="https://www.facebook.com/BHAS.BIH/"><i class="icon-facebook"></i></a></li>
+        <li><a href="https://twitter.com/bhas_statistics"><i class="icon-twitter"></i></a></li>
+    </ul>
+
+    <ul class="list-inline list-links">
+        
+        <li><a href="#">Terms of use</a></li>
+        <li><a href="#">Privacy policy</a></li>
+    </ul>
+    <p class="footer__copy">&#169; 2002-2026 Agency for Statistics of Bosnia and Herzegovina</p>
+
+
+</div>
+
+</footer> <!-- End Footer -->
+<script type="text/javascript">
+    $(document).on("click", "#btnSubmit", function () {
+        var a = $('#email').val();
+            $.ajax({
+                type: 'POST',
+                url: '/Newsletter/Subscribe',
+                data: { email: $('#email').val(), captcha: $("#g-recaptcha-response").val() },
+                success: function (response) {
+                    if (response.indexOf('[[Success]]') == 0) {
+                        $("#subscribemessage").html('<div class="alert alert-success"><a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>' + response.replace("[[Success]]", "") + '</div>');
+                        $(".alert-success").delay(1000).fadeOut(1000);
+                        $('#email').val('');
+                    }
+                    else {
+                        $("#subscribemessage").html('<div class="alert alert-danger"><a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a><span>' + response + '</span></div>');
+                        $(".alert-danger").delay(1000).fadeOut(1000);
+                    }
+                },
+                cache: false
+
+            });
+        });
+</script>
+
+
+    
+
+        <script> moment.locale('en'); </script>
+
+    <script type="text/javascript">
+
+        $('#spinnercontainer, #spinner').ajaxStart(function () {
+            $(this).fadeIn('fast');
+        }).ajaxStop(function () {
+            $(this).stop().fadeOut('fast');
+        });
+
+        $("#backontop").click(function () {
+            $("html, body").animate({ scrollTop: 0 }, 1000);
+        });
+
+        /* When the user clicks on the button,
+    toggle between hiding and showing the dropdown content */
+        function ToggleClass(id) {
+            document.getElementById("dropdown" + id).classList.toggle("show");
+        }
+
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function (event) {
+            if (!event.target.matches('.dropbtn')) {
+
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+
+
+        function hideEvents() {
+            //$(".active #eventListing p").html('Resources.UITranslation.Events');
+            $('.active #eventListing').hide();
+            $('.active #CalendarTable').show();
+
+        }
+
+    </script>
+
+
+
+
+    <script type="text/template" id="sml-clndr-template">
+
+        <div id="CalendarTable">
+            <div class='clndr-controls' id="cal_control">
+                <div class='clndr-control-button'>
+                    <span class='clndr-previous-button'> <</span>
+                </div>
+                <div class='month'><%= month %> <%= year %> </div>
+                <div class='clndr-control-button rightalign'>
+                    <span class='clndr-next-button'> > </span>
+                </div>
+            </div>
+
+            <table class='clndr-table'>
+                <thead>
+                    <tr class='header-days'>
+                        <% for(var i = 0; i < daysOfTheWeek.length; i++) { %>
+                        <td class='header-day'><%= daysOfTheWeek[i] %></td>
+                        <% } %>
+                    </tr>
+                </thead>
+                <tbody class="days">
+                    <% for(var i = 0; i < numberOfRows; i++){ %>
+                    <tr>
+                        <% for(var j = 0; j < 7; j++){ %>
+                        <% var d = j + i * 7; %>
+                        <td class='<%= days[d].classes %>'>
+                            <div class='day-contents'><%= days[d].day %></div>
+                            <span class="eventInCalendar"><%=  (  _.pluck(days[d].events, "title"))%> </span>
+
+                        </td>
+                        <% } %>
+                    </tr>
+                    <% } %>
+                </tbody>
+            </table>
+        </div>
+        <div class="event-listing" hidden id="eventListing" style="max-height 400px; overflow-y scroll;">
+            <div class="event-header">
+                <p>Resources.UITranslation.Events </p>  <span class="event-x-header" onclick="hideEvents()"> X </span>
+
+            </div>
+            <div id="eventListingBody">
+                <% _.each(eventsThisMonth, function(event) {
+                %>
+
+                <% }); %>
+            </div>
+
+        </div>
+    </script>
+
+    
+    
+</body>
+
+</html>
+<script type="text/javascript">
+    function newSearch(searchTerm) {
+        window.location = '/search/results?searchTerm=' + searchTerm;
+    }
+    $(document).ready(function () {
+        $('#searchBtnMobile').click(function () {
+            newSearch($('#searchTBMobile').val());
+        });
+        $('#searchTBMobile').keypress(function (e) {
+            if (e.keyCode == 13) {
+                newSearch($('#searchTBMobile').val());
+                return false;
+            }
+        });
+    });
+</script>

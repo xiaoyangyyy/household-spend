@@ -1,0 +1,60 @@
+ 
+40 
+proportionate poverty gaps themselves. This weighting ensures implicitly that more weight is 
+placed on those who fall well below the poverty line. Said alternatively, the squared poverty 
+gap averages the squares of the poverty gaps relative to the poverty line, thereby giving more 
+weight to the poorest of the poor. Formally: 
+𝑃𝐺2 =  1
+𝑁 ∑ [𝑧 − 𝑦𝑖̇
+𝑧 ]
+2
+𝑞
+𝑖=1
+ 
+Table 3.4 below highlights an example of how the Squared Poverty Gap is calculated. 
+Table 3.4: Example of Calculating Squared Poverty Gap (Poverty Severity) Index, Assuming a Poverty Line of XCD 1,250 
+Symbol Item 
+Adult Equivalent Per Capita Consumption Expenditure for 
+each individual 
+Poverty 
+Severity Index 
+(PG2) Individual 1 Individual 2 Individual 3 Individual 4 
+z Poverty Line $ 1,250  
+yi Expenditure in 
+Saint Lucia 
+$ 1,000 $ 1,700 $ 1,200 $ 1,600 
+z- yi Poverty Gap $ 250 0 $ 50 0 
+(z- yi)/z Poverty Gap 
+Index of 
+Individual i 
+0.20 0 0.04 0 
+((z- yi)/z)2 Poverty 
+Severity of 
+Individual i 
+0.04 0 0.0016 0 0.0104 
+(=0.0416/4) 
+3.2.4.3 Inequality index  
+Inequality is a broader concept than poverty, in that it considers the distribution of resources 
+across the entire population, rather than simply considering who is above or below the poverty 
+line. The standard measure used in assessing inequality is the Gini coefficient, a metric based 
+on the distribution of co nsumption expenditure across the whole population, rather than the 
+poverty line. The closer the Gini coefficient is to 1.00 the more unequal is the distribution of 
+income in the society. On the other hand, the closer it is to zero, the lower the level of 
+inequality. The Gini indicator is more difficult to interpret and develop than the headcount or 
+other income poverty indicators, because of the complexity of the measure.  
+3.3 MULTIDIMENSIONAL POVERTY MEASUREMENT 
+Poverty is accepted to be a holistic concept cov ering, as it has been argued, many facets of 
+human life, education, health, assets, voice and other freedoms people have, to enjoy valuable 
+activities and states. Multi -dimensional poverty measurement is based on the capability 
+approach to measurement whic h argues that the quality of life should be conceived and 
+measured directly in terms of ‘functionings’ and ‘capabilities’ instead of resources or utility as 
+is reflected in the consumption expenditure -based measurement of poverty previously 
+outlined. Sen (1985)27 argues that 
+“The central feature of well-being is the ability to achieve valuable 
+functionings. The need for identification and valuation of the important 
+functionings cannot be avoided by looking at something else, such as 
+happiness, desire, fulfilment, opulence, or command over primary goods” 
+This makes the case that income or per capita expenditure poverty is not a proxy for key non-
+income/expenditure related deprivations. Franco et al (2002) show a significant lack of overlap 
+                                                
+27 Sen, A. K. (1985). Well-being, agency and freedom: the Dewey lectures 1984. The Journal of Philosophy, 82(4), 169-221. 

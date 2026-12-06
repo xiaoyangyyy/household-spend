@@ -1,0 +1,354 @@
+
+
+===== PAGE 8 =====
+2022 | bhutan living standards survey vii
+ 
+LIst oF tABLes
+Table 1.1 Sample Size Allocations by Dzongkhag & Area ............................................................3
+Table 1.2 Response Rate by Area ............................................................................................5
+Table 2.1 Average Household Size by Area and Sex of Household Head .....................................7
+Table 2.2 Distribution of Households by Area and Sex of Household Head .................................9
+Table 2.3 Age Distributions of Household Heads by Area and Sex ..............................................9
+Table 2.4 Household Composition by Number of Adults and Presence of Children .....................10
+Table 2.5 Population by Area and Sex.....................................................................................11
+Table 2.6 Distribution of Population by Broad Age Group and Area ...........................................11
+Table 2.7 Distribution of Population by Marital Status and Sex .................................................12
+Table 2.8 Distribution of Marital Status of the Population by Level of Education ........................13
+Table 3.1 Literacy Rate by Area and Sex (%) ............................................................................15
+Table 3.2 Education Attainment of Persons Aged 5 Years & above  
+by level Attained/Attending, Area and Sex (%) ...........................................................17
+Table 3.3 Educational Attainment of Persons Aged (2-4)  
+by Highest Level Attained/Attending Area and Sex (%) ...............................................17
+Table 3.4 Educational Status of Persons Aged 2 and Over by Area and Sex ................................18
+Table 3.5 School Attendance Rate by Age Group, Area and Sex ................................................19
+Table 3.6 Current and Past School Attendance of Persons  
+Aged 15 Years and Above Group, Area and Sex ........................................................19
+Table 3.7 Types of School or institute Attendance by Level of Education and Area .....................21
+Table 3.8 Distribution of Time Taken to Reach School/institute and Educational Level ...............22
+Table 3.9 Difference between the Net Attendance Ratio and  
+the Adjusted Attendance Ratio at Different Educational Level ....................................26
+Table 3.10 Primary and Middle Secondary School Completion Ratios by Area and Sex ...............27
+Table 4.1 Distribution of Persons Who Were Sick or injured 12 months before  
+the Survey by Broad Age-group, Area and Sex (%) .....................................................30
+Table 4.2 Average Health-Care Expenditure on Treatment and Services  
+Received by Those Who Were Sick or injured in last one month by Area and Sex  ........31
+Table 4.3 Distribution of Persons Who Did Not Stay Overnight at a Medical Facility  
+12 Months before the Survey by Broad Age Group, Areas, and Sex .............................32
+Table 4.4 Average Health-Care Expenditure of Those Who Did Not Stay Overnight at  
+a Medical Facility One Month before the Survey by Area and Sex .............................. 32
+Table 4.5 Distribution of Persons Who Stayed Overnight at a Medical Facility  
+12 Months before the Survey by Broad Age Group, Areas, and Sex .............................33
+Table 4.6 Average Health-Care Expenditure of Those Who Stayed at Least Overnight at  
+a Medical Facility One Month before the Survey by Area and Sex (Nu.) .......................33
+Table 4.7 Distribution of Persons Who Did Not Consult Any Health Service Provider  
+in the 12 Months before the Survey by Reasons Given, Area and Sex (%) .....................34
+
+===== PAGE 9 =====
+2022 | bhutan living standards surveyviii
+Table 5.8 Mean Monthly Per Capita Household Food and Nonfood Expenditure  
+by Per Capita Household Consumption Quintile and by Area (Nu) ..............................41
+Table 5.9 Mean Monthly Household Consumption Expenditure, Mean Monthly  
+Per Capita Household Consumption Expenditure, Mean Household Size,  
+and Number of Households by Per Capita Consumption Quintile and by Area .............42
+Table 6.1 Distribution of Households by Type of Dwelling and Area (%) .....................................47
+Table 6.2 Distribution of Households by Tenure Status and Area (%) .........................................48
+Table 6.3 Distribution of Households by Frequency of House Rent increase and Area (%) ...........49
+Table 6.4 Room Density by Area and Number of Persons per Room ..........................................50
+Table 6.5 Distribution of Households by Main Exterior Wall and Per Capita  
+Household Consumption Quintile ............................................................................52
+Table 6.6 Distribution of Households by Main Source of Drinking Water and Area (%) ................54
+Table 6.7 Distribution of Households by Type of Toilet by Extent of Sharing with  
+other Households (in %) ..........................................................................................55
+Table 6.8 Distribution of Households by Access to Electricity Services and Area (%) ...................55
+Table 6.9 Distribution of Households by Use and Source of Energy and Area (%) ........................56
+Table 6.10 Distribution of Households with Television Connection  
+by Type of Connection and Area (%) ........................................................................57
+Table 7.1 Distribution of Households that Own Assets by Per Capita  
+Consumption Quintile, Bhutan (%) ...........................................................................60
+Table 7.2 Distribution of Households that Own Assets by Per Capita  
+Consumption Quintile, Urban (%) ............................................................................61
+Table 7.3 Distribution of Households that Own Assets by Per Capita  
+Consumption Quintile, Rural (%) ..............................................................................62
+Table 7.4 Distribution of Households by Landholding and Area (%) ............................................63
+Table 7.5 Distribution of Households by Landholding and Per Capita  
+Household Consumption Quintile (no. of households) ...............................................63
+Table 7.6 Distribution of Households by Landholding and by Per Capita  
+Household Consumption Quintile (column %) ...........................................................63
+Table 7.7 Distribution of Households by Landholding and Per Capita  
+Household Consumption Quintile (row %).................................................................64
+Table 7.8 Mean, Median and selected percentiles of the size of landholdings (acres) ..................64
+Table 7.9 Distribution of Households by Ownership of Livestock and  
+Area (no. of households) .........................................................................................64
+Table 7.10 Distribution of Households by Ownership of Livestock by Per Capita  
+Household Consumption Quintile and by Area (urban or rural in %) ............................65
+Table 7.11 Distribution of Households by Source of Loan and by Area .......................................66
+Table 7.12 Distribution of Households by Main Source of Money in  
+Emergencies and by Area (%) ..................................................................................67
+Table 7.13 Distribution of Households by Use of Banking Products and Area .............................67
+
+===== PAGE 10 =====
+2022 | bhutan living standards survey ix
+ 
+Table 7.14 Distribution of Households by Predominant Way of Keeping  
+  Savings or Extra Cash and by Area .........................................................................68
+Table 7.15 Distribution of Households by insurance Product Owned and by Area (%) .................68
+Table 7.16 Distribution of Household income by main source of income ....................................69
+Table 7.18 Annual Household income by Source of income and Area ........................................69
+Table 7.17 Distribution of Household income by main source and Area (%) ................................69
+Table 7.19 Per Capita Annual Household income by Area and  
+  by Sex of Head of Household (Nu) .........................................................................70
+Table 7.20 Mean, Median, and Selected Percentiles of the Annual Household income  
+  and Per Capita Annual Household income Distribution (Nu) .....................................70
+Table 7.21 Annual Household income by Source and Dzongkhag ..............................................71
+Table 7.22 Annual Household income by Source and by Thromde ............................................72
+Table 7.23 Mean Household income by Source and by Per Capita Household  
+  Consumption Quintile ...........................................................................................72
+Table 7.24 Household Consumption Expenditure and income (Nu) ...........................................73
+Table 8.1 Distribution by Satisfaction Ratings for Frequency and Affordability of  
+Public Transport Service by area .............................................................................76
+Table 8.2 Distribution of Households Using Services and Satisfaction Rating (%) ........................76
+Table 8.3 Distribution of Households by the most important welfare Priority and Area (%) ..........77
+Table 8.4 Distribution of Food insufficiency by area (%) ............................................................78
+Table 8.6 Distribution of Households by Self-Rated Poverty and Area (%) ..................................78
+Table 8.5 Distribution of Food insufficiency severity by Area (%) ...............................................78
+Table 8.7 Distribution of Households by Poverty Rating and Per Capita  
+Household Consumption Expenditure Quintiles (%) ...................................................79
+
+===== PAGE 11 =====
+2022 | bhutan living standards surveyx
+LIst oF FIGURes
+Figure 2.1 Distribution of Households by Size .......................................................................... 8
+Figure 2.2 Average Household Size by Per Capita Consumption Quintile and Area ...................... 8
+Figure 2.3 Average Age of Household Heads by Area and Sex ...................................................9
+Figure 2.4 Distribution of Population by Age Group and Sex .....................................................10
+Figure 2.5 Dependency Rations by Area .................................................................................11
+Figure 2.6 The Median Age of the Population by Area and Sex ..................................................12
+Figure 2.7 Sex Ratios by Broad Age Group ..............................................................................12
+Figure 2.8 Mean Age of the Population by Current Marital Status and Sex .................................13
+Figure 2.9 Mean Age at First Marriage by Area and Sex ............................................................13
+Figure 2.10 Mean Age at First Marriage by Level of Education ..................................................14
+Figure 3.1 Literacy Rates by Age Group, Area and Sex .............................................................16
+Figure 3.2 Distribution of Household Heads by Educational Attainment, Area and Sex ...............18
+Figure 3.3 Proportion of Persons Aged 5 Years and Over who are Studying  
+Within and Outside Bhutan by Educational Level .....................................................20
+Figure 3.4 Usual mode of Travel to School by Area ..................................................................21
+Figure 3.5 Four Main Reasons for Not attending School by Children  
+Aged 5-18 Years by Area and Sex ...........................................................................22
+Figure 3.6 Other Type of Learning Received by Persons Aged Years and  
+Over who have Never Attended Formal School/institute ..........................................23
+Figure 3.7 a Gross Attendance Ratios by Level of Education, Area and Sex ................................23
+Figure 3.7 b Gross Attendance Ratios by Level of Education, Area and Sex................................24
+Figure 3.8 a Net Attendance Ratios by Level of Education, Area and Sex ...................................25
+Figure 3.8 b Net Attendance Ratios by Level of Education, Area and Sex ...................................25
+Figure 3.9 Net Attendance Ratios and Adjusted Net Attendance Ratios at the  
+Primary and Secondary Levels by Area ...................................................................26
+Figure 3.10 Average Educational Expenses per Student by Educational Level,  
+Area and Sex ........................................................................................................27
+Figure 4.1 Distribution of Persons Who Were Sick or injured 12 months before  
+the Survey by Broad Age-group, Area and by Sex (%) ...............................................30
+Figure 4.2 Average Expenditure on Health Related Commodities in the last one month  
+by Area and Sex of the head of the household (%) ....................................................34
+Figure 5.1 Mean Monthly Household Food Consumption Expenditure by Area,  
+Bhutan 2022 .........................................................................................................35
+Figure 5.2 Mean Monthly Per capita Household Food Consumption Expenditure  
+by Area, Bhutan 2022 ............................................................................................36
+Figure 5.3 Share of Major Food items in Mean Monthly Household Food  
+Consumption Expenditure by Area .........................................................................36
+Figure 5.4 Share of Major Food items in Mean Monthly Per Capita Household  
+Food Consumption Expenditure by Area .................................................................37
+Figure 5.5 Share of Major Food items in Per Capita Household Food Expenditure .....................37
+Figure 5.6 Mean Monthly Household Nonfood Consumption Expenditure by Area .....................38
+
+===== PAGE 12 =====
+2022 | bhutan living standards survey xi
+ 
+Figure 5.7 Mean Monthly Per Capita Household Nonfood Consumption  
+Expenditure by Area .............................................................................................39
+Figure 5.8 Share of Major Nonfood items in Mean Monthly Household Nonfood  
+Consumption Expenditure by Area .........................................................................39
+Figure 5.9 Share of Major Nonfood items in Mean Monthly Per Capita Nonfood  
+Household Consumption Expenditure by Area ........................................................40
+Figure 5.10 Share of Major Nonfood items in Household Nonfood Expenditure .........................40
+Figure 5.11 Monthly Per Capita Expenditure on Food and Nonfood items  
+  by Per Capita Consumption Quintile .....................................................................42
+Figure 5.12 Monthly Per Capita Food Expenditure by Major Food item and  
+  by Per Capita Consumption Quintile .....................................................................43
+Figure 5.13 Monthly Per Capita Food Expenditure by Major Nonfood item and  
+  by Per Capita Consumption Quintile .....................................................................43
+Figure 5.14 Expenditure (Nu) and Share of Food and Nonfood items in Monthly  
+  Per Capita Consumption Expenditure (%) in the Urban Areas of Bhutan ...................44
+Figure 5.15 Expenditure (Nu) and Share of Food and Nonfood items in Monthly  
+  Per Capita Consumption Expenditure (%) in the Rural Areas of Bhutan .....................44
+Figure 5.16 Mean Monthly Household Consumption Expenditure by Dzongkhag ........................45
+Figure 5.17 Mean Monthly Per Capita Household Consumption Expenditure  
+  by Dzongkhag .....................................................................................................45
+Figure 5.18 Mean Monthly Household Consumption Expenditure by Thromde ...........................46
+Figure 5.19 Mean Monthly Per Capita Household Consumption Expenditure by Thromde ..........46
+Figure 6.1 Mean Monthly House Rent Paid by Households by Per Capita Household  
+Consumption Quintile ...........................................................................................48
+Figure 6.2 Mean Monthly House Rent Paid by Households by Dzongkhag ..................................49
+Figure 6.3 Distribution of Households by Number of Rooms in Dwelling and Area (%) .................50
+Figure 6.4 Room Density by Per Capita Household Consumption Quintile and  
+by Number of Persons per Room ...........................................................................51
+Figure 6.5 Distribution of Households by Main Exterior Wall Material and Area (%) ....................51
+Figure 6.6 Distribution of Households by Main Roofing Material (%) ..........................................52
+Figure 6.7 Distribution of households by main flooring material and Area (in %) .........................53
+Figure 6.8 Distribution of households by main flooring material and Per Capita  
+Consumption Quintile ...........................................................................................54
+Figure 6.9 Distribution of Households Owning Computers/Laptop and  
+Mobiles phones by Area (%) ...................................................................................57
+Figure 6.10 Distribution of households by Type of internet Connection (in %) ............................57
+Figure 6.11 Share of internet Connection by Dzongkhags (in %) ................................................58
+Figure 7.1 Mean Household income by Per Capita Household Consumption Quintile ..................73
+Figure 7.2 Mean Household Consumption Expenditure and income by Per Capita  
+Household Consumption Quintile ...........................................................................74
+Figure 8.1 Frequency of Public Transport (Bus) used (%) ..........................................................75
+Figure 8.2 Distribution of Households by the most important Welfare Priorities and Area (%) ......77
+Figure 8.3 Distribution of Households by Self-Rated Poverty (%) ..............................................78
+
+===== PAGE 13 =====
+2022 | bhutan living standards surveyxii
+LIst oF AnneX tABLes
+Table A2.1 Population, Households, Average Household Size and Proportion of  
+ Female Headed Households by Dzongkhag/Thromde.............................................83
+Table A2.2 Population by Age Group, Area and Sex .................................................................84
+Table A2.3 Age Distribution by Marital Status and Area ............................................................84
+Table A2.4 Average Age at First Marriage by Dzongkhag/Thromde and Sex ...............................85
+Table A3.1 General Literacy Rates by Age, Area and Sex ..........................................................85
+Table A3.2 Literacy Rate by Dzongkhang and Sex ....................................................................86
+Table A3.3 Distribution of Population 6 Years and above by Language literacy ...........................86
+Table A3.4 Distribution of Household heads by Educational Attainment,  
+ Area and Sex .......................................................................................................87
+Table A3.5 Proportion of Students Aged 2 years and Over by Usual Mode of  
+ Travel to School/institute, Area and Sex ................................................................87
+Table A3.6 Other Type of learning Received by Persons Aged 5 Years and Over who have Never 
+Attended Formal School/ institutes ........................................................................87
+Table A3.7 Distribution of Childern Aged 5 - 16 Years but Not being in a formal  
+ school Main Reasons by Area and Sex ...................................................................88
+Table A3.8 Gross Attendance Ratios by Level of Education, Area and Sex .................................88
+Table A3.9 Net Attendance Ratios by Level of Education, Area and Sex .....................................88
+Table A3.10 Gross and Net Attendance Ratios by Dzongkhag, Education Level and Sex ..............89
+Table A3.10 Gross and Net Attendance Ratios by Dzongkhag, Education Level and Sex ..............90
+Table A3.10 Gross and Net Attendance Ratios by Dzongkhag, Education Level and Sex ..............91
+Table A3.11 Ajusted Primary net Attendance Ratios by Area and Sex ........................................92
+Table A3.12 Adjusted Primary net Attendance Ratios by Dzongkhag and Sex .............................92
+Table A3.12 Adjusted Primary net Attendance Ratios by Dzongkhag and Sex .............................93
+Table A3.13 Adjusted Lower Secondary School Net Attendance Ratios by Area and Sex .............94
+Table A3.14 Adjusted Secondary Net Attendance Ratios by Dzongkhag and Sex ........................94
+Table A3.14 Adjusted Secondary Net Attendance Ratios by Dzongkhag and Sex ........................95
+Table A3.15 Adjusted Middle Secondary School Net Attendance Ratios  
+   by Area and Sex .................................................................................................96
+Table A3.16 Adjusted Middle Secondary School Net Attendance Ratios  
+   by Dzongkhag and Sex .......................................................................................96
+Table A3.16 Adjusted Middle Secondary School Net Attendance Ratios  
+   by Dzongkhag and Sex .......................................................................................97
+Table A3.17 Adjusted higher Secondary School net Attendance Ratios  
+   by Area and Sex .................................................................................................98
+Table A3.18 Adjusted Higher Scondary net Attendance Ratios  
+   by Dzongkhag and Sex .......................................................................................98
+
+===== PAGE 14 =====
+2022 | bhutan living standards survey xiii
+ 
+Table A3.18 Adjusted Higher Scondary net Attendance Ratios  
+   by Dzongkhag and Sex .......................................................................................99
+Table A3.19 Primary and Middle Secondary School Completion by Rates  
+   by Dzongkhag and Sex .....................................................................................100
+Table A3.20 Average Educational Expenses per Student by Level of Education,  
+   Area and Sex ...................................................................................................100
+Table A4.1 Distribution of the Population that was Sick of injured 12 Months  
+ before the Survey by Dzongkhag and Sex (%) .......................................................101
+Table A5.1 Mean Monthly Household and Per Capita Food Consumption Expenditure  
+ by Area and by Sex of Household Head (Nu) ........................................................101
+Table A5.2 Mean Monthly Household Food Consumption Expenditure and  
+ Share of Major Food items by Area .....................................................................102
+Table A5.3 Per Capita Household Food Consumption Expenditure and  
+ Share of Major Food items by Area .....................................................................102
+Table A5.4 Mean Monthly Food Consumption Expenditure and Share of  
+ Food by Source and by Area ...............................................................................103
+Table A5.5 Mean Monthly Household and Per Capita Nonfood Consumption  
+ Expenditure by Area and by Sex of Household Head (Nu) ......................................104
+Table A5.6 Mean Monthly Household Nonfood Consumption Expenditure  
+ and Share of Major Food items by Area ...............................................................104
+Table A5.7 Mean Monthly Per Capita Household Nonfood Consumption  
+ Expenditure and Share of Major Food items by Area ............................................105
+Table A5.8 Nonfood Household Consumption Expenditure and Share of  
+ Major Food items by Source (Bhutan) ..................................................................105
+Table A5.9 Distribution of Nonfood Household Consumption Expenditure  
+ by Source (Bhutan) .............................................................................................106
+Table A5.10 Share of Food and Nonfood Consumption Expenditure  
+   by Dzongkhag ..................................................................................................107
+Table A6.1 Distribution of Households by Type of Dwelling,  
+ by Tenure Status and  Area (no.) ..........................................................................108
+Table A6.2 Distribution of Households by Tenure Status and Dzongkhag (no.) .........................109
+Table A6.3 Distribution of Households by Number of Rooms in Dwelling,  
+ by Household Size, and Area (no.) .......................................................................110
+Table A6.4 Mean Monthly House Rent Paid by Households by Area and  
+ Per Capita Consumption Quintile (Nu.) .................................................................110
+Table A6.5 Mean House Rent Paid by Households by Dzongkhag and by Area (Nu)...................111
+Table A6.6 Distribution of Households by Main Exterior Wall Material Used in  
+ Dwelling, by Per Capita Consumption Quintile and Area (%) ..................................112
+Table A6.7 Distribution of Households by Main Exterior Wall Material Used in  
+ Dwelling, by dzongkhag(%) .................................................................................113
+Table A6.8 Distribution of Households by Main Roofing Material Used in  
+ Dwelling, by Per Capita Consumption Quintile, and Area (%) .................................114
+
+===== PAGE 15 =====
+2022 | bhutan living standards surveyxiv
+Table A6.9 Distribution of Households by Main Roofing Material Used in  
+ Dwelling, by Dzongkhag (%) ................................................................................115
+Table A6.10 Distribution of Households by Main Flooring Material Used in  
+   Dwelling, by Per Capita Consumption Quintile and Area (%) .................................116
+Table A6.11 Distribution of Households by Main Flooring Material Used in  
+   Dwelling, by Dzongkhag (%) ..............................................................................117
+Table A6.12 Distribution of Population with Access to improved Water Source and  
+   improved Sanitation Facility,  and Using Solid Fuel  
+   by Dzongkhag and Area (%) ...............................................................................118
+Table A6.13 Distribution of Households by Access to Electricity Services and  
+   by Dzongkhag (%) .............................................................................................119
+Table A6.14 Distribution of Households by Source of Lighting by Per Capita  
+   Consumption Quintile and Area (%)w .................................................................119
+Table A6.15 Distribution of Households by Source of Lighting by Dzongkhag (%) ......................120
+Table A6.16 Distribution of Households by Source of Energy used for cooking,  
+   by dzongkhag (%) .............................................................................................121
+Table A6.17 Distribution of Households by Source of Energy used for Heating in  
+   Dwelling, by per capita Consumption Quintile, and Area (%) ................................122
+Table A6.18 Distribution of Households by Source of Energy used for Heating in  
+   Dwelling, by Dzongkhag (%) ..............................................................................123
+Table A6.19 Distribution of Households by Source of Energy used for Heating in  
+   Dwelling, by Dzongkhag (%) ..............................................................................124
+Table A6.20 Distribution of Households by type of Tv connection and  
+   by Dzonkhag (%) ..............................................................................................125
+Table A6.21 Distribution of Household by Mode of Transport to the  
+   Nearest Service Center and Area (%) ..................................................................126
+Table A6.21 Distribution of Household by Mode of Transport to the  
+   Nearest Service Center and Area (%) ..................................................................127
+Table A6.22 Distribution of Households by Time Taken to reach the  
+   Nearest Service Center and Area (%) ..................................................................128
+Table A6.22 Distribution of Households by Time Taken to reach the  
+   Nearest Service Center and Area (%) ..................................................................129
+Table A7.1 Distribution of Households by Ownership of kitchen and Laundry  
+ Appliances and by Dzongkhag (% of households) ..................................................130
+Table A7.2 Distribution of Households by Ownership of Recerational,  
+ Telecommunication,and Cultural Equipment and  
+ by Dzongkhag (% of households) .........................................................................131
+Table A7.3 Distribution of Households by Ownership of Furniture and  
+ Fixtures and by Dzongkhag (% of households) ......................................................132
+Table A7.4 Distribution of Households by Ownership of Machinery and Equipment and by  
+ Dzongkhag (% of households) .............................................................................133
+
+===== PAGE 16 =====
+2022 | bhutan living standards survey xv
+ 
+Table A7.5 Distribution of Households by Ownership of Transport Equipment and  
+ by Dzongkhag (% of households) .........................................................................134
+Table A8.1 Distribution of Households by Satisfaction Ratings for Frequency and  
+ Affordability of Public Transport Services ............................................................135
+Table A8.2 Distribution of Households Using Services and Satisfaction Rating (%) ....................135
+Table A8.3 Distribution of Households by Welfare Priorities and  
+ by Area (urban/Rural) (%) ....................................................................................136
+Table A8.4 Distribution of Households who reported Food insufficiency for  
+ Specific Months during the last 12 Months ...........................................................137
+Table A8.5 Distribution of Households by Poverty Rating and by Per Capita  
+ Household Consumption Expenditure Quintiles  
+ (Urban or Rural)(%).............................................................................................137

@@ -1,0 +1,175 @@
+
+
+===== PAGE 1 =====
+Gambia Bureau of Statistics
+Banjul, The Gambia
+ June 2017
+THE GOVERNMENT OF THE GAMBIA
+THE GAMBIA
+Statistical Abstract
+2015/16
+INTEGRATED HOUSEHOLD SURVEY
+Volume I
+
+
+===== PAGE 2 =====
+
+
+===== PAGE 3 =====
+Tel. +220 4377847:  Fax: +220 4377848
+COPYRIGHT RESERVED
+Extracts may be published
+if source is duly acknowledged.
+Additional information on the IHS 2015/16 survey can be 
+obtained from the Statistician General, Gambia Bureau of 
+Statistics, P. O. Box 3504, Serekunda, The Gambia
+
+===== PAGE 4 =====
+
+
+===== PAGE 5 =====
+
+
+===== PAGE 6 =====
+Page
+Preface 12
+Acknowledgments 13
+Definition of Concepts 14
+Special Notes Concerning Survey 16
+INTRODUCTION 17
+SAMPLE SIZE
+Table 1.1 Effective Sample Size by District 21
+Table 1.2 Sample Size for the Gambia Integrated Household Survey (IHS) 22
+DEMOGRAPHIC CHARACTERISTICS
+Table 2.1 Distribution of Population by Gender and District 24
+Table 2.2 Distribution of Households by Household Composition (size) and District 26
+Table 2.3 Distribution of Population by Gender, Broad Age-groups and Area of Residence 28
+Table 2.4 Distribution of Population (population pyramid) by Gender, Broad Age-groups and Area of 
+Residence 29
+Table 2.5 Distribution of Population Structure and Age Dependency Ratio by District 30
+Table 2.6 Distribuition of Household Members Relationship to Head and District 32
+Table 2.7 Distribution of Population (12 years and above) by Marital Status and District 34
+Table 2.8 Distribution of Population (12 years and above) by Marital Status, Gender and Broad Age-
+groups 36
+Table 2.9 Distribution of Children (0-17 years) Orphaned and Father Living at Home 37
+Table 2.10 Distribution of Children (0-17 years) Orphanedhood by District 39
+Table 2.11 Distribution of Children (0-17 years) Orphanedhood by District 41
+LITERACY AND EDUCATION
+Table 3.1 Distribution of Adult (15 years and above) Literacy Levels by Gender and District 42
+Table 3.2 Distribution of Adult (15 years and above) Literacy Levels by Area of Residence, Gender and 
+Broad Age-groups 44
+Table 3.3 Distribution of Youth (15-24 years) Literacy Levels by Gender and District (international 
+definition) 45
+Table 3.4 Distribution of Youth (15-24 years) Literacy Levels by Area of Residence, Gender and Single 
+Ages  (international definition) 47
+Table 3.5 Distribution of Youth (15-35 years) Literacy Levels by Gender and District (country definition) 48
+Table 3.6 Distribution of Youth (15-35 years) Literacy Levels by Area of Residence, Gender and Single 
+Ages (country definition) 50
+Table 3.7 Distribution Population (15 years and above) who Can do Simple Math Calculations by Gender 
+and District 51
+Table 3.8 Distribution Population (15 years and above) who Can do Simple Math Calculations by Area of 
+Residence, Gender and Broad Age-groups 53
+Table 3.9 Distribution Population (15 years and above) who Have Ever Attended Adult Literacy Course 
+by Gender and District 54
+Table of Contents
+1
+
+===== PAGE 7 =====
+Table 3.10 Distribution of Population (3 years and above) Who Have Ever Attended School by Gender 
+and District 56
+Table 3.11 Distribution of Population (3 years and above) who Ever Attended School by Gender, Area of 
+Residence and Broad Age-group 58
+Table 3.12 Distribution Population (3 years and above) who Have Ever Attended School by Gender, Type 
+of School and District 60
+Table 3.13 Distribution Population (3 years and above) who Have Ever Attended School by Reason for 
+Attending Madrassah instead of Formal School and District 62
+Table 3.14 Distribution of Children (3-18 years) by School Attendance, Gender and District 64
+Table 3.15 Distribution of Children (3-18 years) Who Have Ever Attended School by Reason Not Currently 
+Attending School and District 67
+Table 3.16 Distribution Population (3 years and above) by Highest Level of Education Attained and District 71
+Table 3.17 Distribution of Male Population (3 years and above) by Highest Level of Education Attained 
+and District 73
+Table 3.18 Distribution of Female Population (3 years and above) by Highest Level of Education Attained 
+and District 75
+Table 3.19 Distribution of Population (3 years and above) by Highest Level of Education Attained, Gender 
+and Broad Age-group 77
+Table 3.20 Gross Enrolment Rates (GER) by Level of Education, Gender and District 79
+Table 3.21 Net Enrolment Rates (NER) by Level of Education, Gender and District 81
+Table 3.22 Gross Enrolment Rates (GER) and Net Enrolment Rates (NER) for Lower Secondary School 
+(LSS) and Upper Secondary School (USS) by Gender and District 83
+Table 3.23 Gross and Net Enrolment Rates for Early Childhood (3-6 years) Education, Gender and District 85
+Table 3.24 Distribution of Children (3 years and above) Currently Attending School by Who Runs and 
+Manages the School and District 87
+Table 3.25 Distribution of Children (3 years and above) in Currently Attending School by Level of 
+Education, Who Manages the School and District 89
+Table 3.26 Distribution of Access to School for Children Currently Attending Primary School by District 92
+Table 3.27 Distribution of Transportaion Mode for Children Currently Attending Primary School by District 94
+Table 3.28 Distribution of Access to School for Children Currently Attending Secondary School by District 96
+Table 3.29 Distribution of Transportaion Mode for Children Currently Attending Secondary School by 
+District 98
+Table 3.30 Distribution of Children Attending Currently in School if Had an Interruption for a Month or more 
+in the last 12 months by District 100
+Table 3.31 Distribution of Population (3 years and above) Who Have Never Attended School by Reason 
+and District 102
+Table 3.32 Distribution of Children (3-18 years) Who Have Never Attended School by Reason and District 104
+Table 3.33 Distribution of Households by the Frequency of Listening to Radio and District 106
+Table 3.34 Distribution of Population (15 years and above) by the Frequency of Listening to Radio and 
+District 108
+Table 3.35 Distribution of Population (15 years and above) by Gender, Frequency of Listening to Radio 
+and District 110
+Table 3.36 Distribution of Population (15 years and above) by the Frequency of Listening to Radio, 
+Gender and Broad Age-groups 112
+Table 3.37 Distribution of Households by the Frequency of Reading a Daily Newspaper and District 113
+Table 3.38 Distribution of Population (15 years and above) by the Frequency of Reading a Daily 
+Newspaper and District 115
+2
+
+===== PAGE 8 =====
+Table 3.39 Distribution of Population (15 years and above) by Gender, Frequency of Reading a Daily 
+Newspaper and District 117
+Table 3.40 Distribution of Population (15 years and above) by the Frequency of Reading a Daily 
+Newspaper, Gender and Broad Age-groups 119
+HEALTH
+Table 4.1 Distribution of Population and Gender by Incidence of Sickness in the last Four Weeks and 
+District 120
+Table 4.2 Distribution of Population Sick/Injured by Main Type of Illness and District 122
+Table 4.3 Distribution of Population and Gender Sick/Injured by Type of Illness and Broad Age-groups 124
+Table 4.4 Distribution of Population Sick/Injured by Type of Illness, Area of Residence and Broad Age-
+groups 126
+Table 4.5 Distribution of Population and Gender Who Consulted a Health Practitioner (Use) by Gender 
+and District 128
+Table 4.6 Distribution of Population Who Were Sick by Type of Health Practitioner Consulted (Use) and 
+District 130
+Table 4.7 Distribution of Satisfaction Levels for Individuals who Consulted a Health Practioner and 
+District 132
+Table 4.8 Distribution of Population by Access to a Health Facility Used when Sick/Injured Within 30 
+minutes of Residence and District 134
+Table 4.9 Distribution of Women (15-49 years) Ever Pregnant and Ever Given Birth by District 136
+Table 4.10 Distribution of Women (15-49 year) Ever Pregnant and Ever Given Birth by Age-group and 
+Area of Residence 138
+Table 4.11 Distribution of Women  (15-49 years) by Children Ever Born and Living by District 139
+Table 4.12 Distribution of Women  (15-49 years) by Children Ever Born and Living by Age-groups 141
+Table 4.13 Distribution of Population (2 years and above) by Disability Status and Type of Disability by 
+District 142
+Table 4.14 Distribution of Population (15 years and above) by Ebola awareness and District 144
+Table 4.15 Distribution of Male Population (15 years and above) by Ebola awareness and District 146
+Table 4.16 Distribution of Female Population (15 years and above) by Ebola awareness and District 148
+Table 4.17 Distribution of Population (15 years and above) by Knowledge How to Prevent Ebola 
+Transmisison and District 150
+Table 4.18 Distribution of Male Population (15 years and above) by Knowledge How to Prevent Ebola 
+Transmisison and District 152
+Table 4.19 Distribution of Female Population (15 years and above) by Knowledge How to Prevent Ebola 
+Transmisison and District 154
+Table 4.20 Distribution of Population (15 years and above) and Gender by Knowledge How to Prevent 
+Ebola Transmisison and Broad Age-groups 156
+Table 4.21 Distribution of Population (15 years and above) by Knowledge How to Prevent Ebola 
+Transmisison and Area of Residence 158
+Table 4.22 Distribution of Population (10 years and above) and Gender by Smoking Characteristics and 
+District 160
+Table 4.23 Distribution of Population (10 years and above) and Gender by Smoking Characteristics, Area 
+of Residence and Broad Age-groups 162
+Table 4.24 Distribution of Population (10 years and above) and Gender by Current Smoking Habits and 
+District 164
+Table 4.25 Distribution of Population (10 years and above) and Gender by Current Smoking Habits and 
+Broad Age-groups 166
+3

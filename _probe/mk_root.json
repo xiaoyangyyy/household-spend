@@ -1,0 +1,142 @@
+[
+ {
+  "id": "VnatresnaTrgovija",
+  "type": "l",
+  "text": "Внатрешна трговија"
+ },
+ {
+  "id": "Gradeznistvo",
+  "type": "l",
+  "text": "Градежништво"
+ },
+ {
+  "id": "DelovniTend",
+  "type": "l",
+  "text": "Деловни тенденции"
+ },
+ {
+  "id": "EkSmetkiZem",
+  "type": "l",
+  "text": "Економски сметки во земјоделството"
+ },
+ {
+  "id": "Energija",
+  "type": "l",
+  "text": "Енергија"
+ },
+ {
+  "id": "ZivotnaSredina",
+  "type": "l",
+  "text": "Животна средина"
+ },
+ {
+  "id": "ZivotenStandard",
+  "type": "l",
+  "text": "Животен стандард"
+ },
+ {
+  "id": "ZdrastveniSmetki",
+  "type": "l",
+  "text": "Здравствени сметки"
+ },
+ {
+  "id": "Zemjodelstvo",
+  "type": "l",
+  "text": "Земјоделство"
+ },
+ {
+  "id": "Industrija",
+  "type": "l",
+  "text": "Индустрија"
+ },
+ {
+  "id": "InfOpstestvo",
+  "type": "l",
+  "text": "Информатичко општество"
+ },
+ {
+  "id": "Kultura",
+  "type": "l",
+  "text": "Култура"
+ },
+ {
+  "id": "NadvoresnaTrgovija",
+  "type": "l",
+  "text": "Надворешна трговија"
+ },
+ {
+  "id": "Naselenie",
+  "type": "l",
+  "text": "Население"
+ },
+ {
+  "id": "ObrazovanieNauka",
+  "type": "l",
+  "text": "Oбразование и наука"
+ },
+ {
+  "id": "OdrzlivRazvoj",
+  "type": "l",
+  "text": "Одржлив развој"
+ },
+ {
+  "id": "PazarNaTrud",
+  "type": "l",
+  "text": "Пазар на труд"
+ },
+ {
+  "id": "BDP",
+  "type": "l",
+  "text": "Бруто-домашен производ и инвестиции"
+ },
+ {
+  "id": "PoloviStat",
+  "type": "l",
+  "text": "Полови статистики"
+ },
+ {
+  "id": "DelovniSubj",
+  "type": "l",
+  "text": "Претпријатија"
+ },
+ {
+  "id": "ProstorniEdinici",
+  "type": "l",
+  "text": "Просторни единици"
+ },
+ {
+  "id": "SosijalnaStat",
+  "type": "l",
+  "text": "Социјална статистика"
+ },
+ {
+  "id": "StrukturniStat",
+  "type": "l",
+  "text": "Структурни деловни статистики"
+ },
+ {
+  "id": "Sudstvo",
+  "type": "l",
+  "text": "Судство"
+ },
+ {
+  "id": "Transport",
+  "type": "l",
+  "text": "Транспорт"
+ },
+ {
+  "id": "TirizamUgostitel",
+  "type": "l",
+  "text": "Туризам и угостителство"
+ },
+ {
+  "id": "Ceni",
+  "type": "l",
+  "text": "Цени"
+ },
+ {
+  "id": "Popisi",
+  "type": "l",
+  "text": "Пописи"
+ }
+]

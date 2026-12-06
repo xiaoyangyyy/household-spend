@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
+<!--[if IE 9 ]><html class="ie ie9" lang="en"> <![endif]-->
+<html lang="en">
+<!--<![endif]--><head>
+
+<!-- Basic Page Needs -->
+<meta charset="utf-8">
+<title>Demographic And Socio-Economic - GBoS</title>
+<meta name="description" content="GBoS - Disseminating Impartial, Timely and Accurate Statistics Data">
+<!-- Favicons-->
+<link rel="shortcut icon" href="/img/favicon.png" type="image/x-icon"/>
+<link rel="apple-touch-icon" type="image/x-icon" href="/img/favicon-57x57.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="/img/favicon.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="/img/favicon.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="/img/favicon.png">
+
+<!-- Mobile Specific Metas -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- CSS -->
+<link href="/vendor/bootstrap-3.3.7/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/vendor/font-awesome/css/font-awesome.css" rel="stylesheet" />
+<link href="/vendor/material-design-iconic-font/css/material-design-iconic-font.min.css" rel="stylesheet" />
+<link href="/vendor/fancybox/source/jquery.fancybox.css?v=2.1.4" rel="stylesheet" />
+<link href="/css/megamenu.css" rel="stylesheet" />
+
+<!-- REVOLUTION BANNER CSS SETTINGS -->
+<link href="/css/fullwidth.css" rel="stylesheet" media="screen" />
+<link href="/vendor/rs-plugin/css/settings.css" rel="stylesheet" media="screen" />
+
+<link href="/map/map.css" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Pragati+Narrow" rel="stylesheet"> 
+
+<!--[if lt IE 9]>
+<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+
+<!-- Jquery -->
+<script src="/js/jquery.js"></script>
+<!-- Support media queries for IE8 -->
+<script src="/js/respond.min.js"></script>
+
+<!-- HTML5 and CSS3-in older browsers-->
+<script src="/js/modernizr.custom.17475.js"></script>
+
+<!--[if IE 7]>
+  <link rel="stylesheet" href="font-awesome/css/font-awesome-ie7.min.css">
+<![endif]-->
+
+
+<link href="/src/jquery-sticklr-1.4-light-color.css" rel="stylesheet" type="text/css" media="screen,projection" >
+
+<link type="text/css" href="/src/css/helvetica.css" rel="stylesheet" media="all">
+
+
+<link href="/vendor/bootstrap-dialog/css/bootstrap-dialog.min.css" rel="stylesheet" />
+<link href="/vendor/bootstrap-select-1.12.4/css/bootstrap-select.min.css" rel="stylesheet" />
+<link href="/vendor/awesome-bootstrap-checkbox/awesome-bootstrap-checkbox.css" rel="stylesheet" type="text/css" />
+
+<link href="/css/style.css" rel="stylesheet" />
+<link href="/css/ticker.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/css/comment.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/css/default.css?v=20230319" rel="stylesheet" type="text/css" media="all" />
+
+
+
+<link
+rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+/>
+<style type="text/css">
+.kpi {
+    position: relative;
+    margin:10px;
+    padding:10px;
+    background:#fff;
+    border-radius:5px;
+    border:2px solid #ccc;
+}
+.kpi-text {
+    margin:0 80px 0 0;
+}
+.kpi-value {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff7700;
+}
+.kpi-unit {
+}
+.sparkline-chart {
+    height: 100px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+.swiper-wrapper {
+    padding-bottom: 20px;
+}
+</style></head>
+
+<body>
+<!--[if !IE]><!--><script>if(/*@cc_on!@*/false){document.documentElement.className+=' ie10';}</script><!--<![endif]--> <!-- Border radius fixed IE10-->
+
+<header>
+	<div class="container">
+   	  <div class="row">
+    	<div class="col-md-4 col-sm-4" id="logo"><a href="/"><img src="/img/logo-gbos.png" alt="GBoS Logo"></a></div>
+        <div class="col-md-8 col-sm-8">
+        
+        	<div id="phone" class="hidden-xs"><strong>(+220) 4377847</strong>Customer Support</div>
+            
+            <div id="menu-top">
+            	<ul>
+								<li><a href="/about-us">About GBoS</a></li>
+								<li><i class="fa fa-envelope"></i> <a href="/contact-us">Contact Us</a></li>
+								
+								<li><i class="fa fa-unlock"></i> <a href="" class="btn-login">Login</a></li>
+								<li><i class="fa fa-user"></i> <a href="" class="btn-signup">Signup</a></li>              </ul>
+							<div class="search-box">
+								<form action="/search" method="get">
+								<div class="input-group">
+									<input type="text" name="kw" class="form-control kw" placeholder="Search &hellip;" />
+									<div class="input-group-btn">
+										<button type="submit" class="btn btn-primary"><i class="fa fa-search"></i></button>
+									</div>
+								</div>
+								</form>
+           		</div>
+            </div>
+
+        </div><!-- End col-md-8-->
+        </div><!-- End row-->
+    </div><!-- End container-->
+</header><!-- End Header-->
+
+<div class="nav-block">
+	<nav>
+			<div class="megamenu_container">
+			<a id="megamenu-button-mobile" href="#">Menu</a><!-- Menu button responsive-->
+				
+				<!-- Begin Mega Menu Container -->
+				<ul class="megamenu">
+					
+					<li><a href="/" class="nodrop-down">Home</a></li>
+					<li class="drop-normal"><a href="javascript:void(0)" class="drop-down">About Us</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/about-gbos" target="">About GBoS</a></li><li><a href="/management" target="">Management</a></li><li><a href="/contact-us" target="">Contact Us</a></li></ul>
+					</div></li><li class=" active current"><a href="javascript:void(0)" class="drop-down">Data Categories</a>
+					<div id="icon-menu" class="drop-down-container">					
+						<div class="row">
+							<div class="col-sm-12">
+								<ul class="tabs-content">			
+									<li class="active" id="section-1">
+										<div class="indicator-menu">
+											<div class="row"><div class="col-sm-4"><a href="/data/1-macroeconomic-and-financial-data" title="Macroeconomic And Financial Data"><i class="fa fa-money"></i>Macroeconomic And Financial Data</a></div><div class="col-sm-4"><a href="/data/2-education" title="Education"><i class="fa fa-graduation-cap"></i>Education</a></div><div class="col-sm-4"><a href="/data/3-health" title="Health"><i class="fa fa-ambulance"></i>Health</a></div><div class="col-sm-4"><a href="/data/4-demographic-and-socio-economic" title="Demographic And Socio-Economic"><i class="fa fa-users"></i>Demographic And Socio-Economic</a></div><div class="col-sm-4"><a href="/data/5-tourism" title="Tourism"><i class="fa fa-suitcase"></i>Tourism</a></div><div class="col-sm-4"><a href="/data/6-agriculture-nutrition-and-food-insecurity" title="Agriculture, Nutrition, and Food Insecurity"><i class="fa fa-tree"></i>Agriculture, Nutrition, and Food Insecurity</a></div>
+											</div>
+										</div>
+									</li>			
+								</ul>
+					  		</div>			
+						</div>
+					</div></li><li class="drop-normal"><a href="javascript:void(0)" class="drop-down">Opportunities</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/jobs" target="">Jobs</a></li></ul>
+					</div></li><li class="drop-normal"><a href="javascript:void(0)" class="drop-down">Media</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/news" target="">News</a></li><li><a href="/data-stories" target="">Data Stories</a></li></ul>
+					</div></li><li class="drop-normal"><a href="javascript:void(0)" class="drop-down">Publications</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/downloads" target="">Downloads</a></li></ul>
+					</div></li><li><a href="https://gambia.opendataforafrica.org/bmgyepe/national-summary-data-page-nsdp" target="_blank" class="nodrop-down">Gambia Data Portal</a></li><li><a href="///microdata.gbosdata.org/index.php/home" target="" class="nodrop-down">GBoS Microdata Catalog</a></li>
+				</ul>
+			</div>
+		</nav></div>
+
+
+
+<div class="ticker-wrap">
+	<ul class="ticker"><li><i class=""></i> GDP Growth 2024: 6.0%</li><li><i class=""></i> Overall CPI (September 2026) , (January 2020=100):  186.21</li><li><i class=""></i> Industry Growth 2024: 0.9%</li><li><i class=""></i> Industry Contribution to GDP 2024: 17.9%</li><li><i class=""></i> POVERTY RATE (National, 2020):  53.4%</li><li><i class=""></i> Inflation Rate (September 2026):  6.1%</li><li><i class=""></i> Services Contribution to GDP 2023: 59.1%</li><li><i class=""></i> Agriculture Contribution to GDP 2024: 23.0%</li><li><i class=""></i> Nominal GDP 2024: GMD 169.0  billion</li><li><i class=""></i> GDP Per Capita 2024: GMD 69,787</li><li><i class=""></i> POVERTY RATE (Urban, 2020):  35.4%</li><li><i class=""></i> Agriculture Growth 2024: 8.8%</li><li><i class=""></i> GDP Per Capita 2024: USD 1,030</li><li><i class=""></i> PREVALENCE OF FOOD  INSECURITY (National, 2024):  24%</li><li><i class=""></i> Services Growth 2024: 6.6%</li><li><i class=""></i> PRODUCER PRICE INDEX (QUARTER 1) 2025: 163.52</li><li><i class=""></i> Non-Food Products and Services Index (September 2026):  161.58</li><li><i class=""></i> Services Growth 2025 Quarter 4:  6.8%</li><li><i class=""></i> Food and Non-Alcoholic Beverages Index (September 2026):  208.06</li><li><i class=""></i> POVERTY RATE (Rural, 2020):  64.6%</li><li><i class=""></i> Industry Growth 2025 Quarter 4: 19.9%</li><li><i class=""></i> Agriculture growth 2025 Quarter 4:  5.1%</li><li><i class=""></i> GDP Growth 2025 Quarter 4:  1.5 %</li><li><i class=""></i> Real GDP  2024: GMD 77.4 billion </li>
+	</ul>
+</div>
+<div class="container">
+
+	<div class="row">
+		<div class="col-md-12">
+			<h1>Demographic And Socio-Economic</h1>
+			<ul class="breadcrumb">
+				<li><a href="/">Home</a></li><li><a href="/data">All Categories</a></li><li class="active">Demographic And Socio-Economic</li>			</ul>
+		</div>
+
+
+		<div class="col-md-12">
+        		</div>
+		
+<form method="post" action="" id="f_indicators">
+<input type="hidden" name="indicator_category_id" id="indicator_category_id" value="4">
+
+		<aside  class="col-md-4 col-sm-4">
+			<div class="col-left">
+				<div class="form-group indicator-search">
+					<div class="input-group">
+						<input type="text" name="indicator_kw" class="form-control indicator-kw" autocomplete="off" placeholder="Search for topic &hellip;" />
+						<div class="input-group-btn">
+							<button type="submit" class="btn btn-warning"><i class="fa fa-search"></i></button>
+						</div>
+					</div>
+					<div class="suggestions-holder">
+						<div class="suggestions">
+							<ul>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-sm-9">
+						<h3>Browse Topics</h3>
+					</div>
+        			<!--- <div class="col-sm-3 text-right"><button type="button" class="button_medium btn-search-indicator"><i class="fa fa-search"></i></button></div> --->
+				</div>
+           		<hr class="no-margin" />
+            	<ul class="submenu-col">
+					<div class="accordion"><div><a href="/data/40-population-and-household-characteristics/40-population-and-household-characteristics" class="toggle">Population and Household Characteristics</a><div class="inner"><div><a href="/data/40-population-and-household-characteristics/1653-population-total" class="link">Population - Total</a></div><div><a href="/data/40-population-and-household-characteristics/1654-population-urban" class="link">Population - Urban</a></div><div><a href="/data/40-population-and-household-characteristics/1655-population-rural" class="link">Population - Rural</a></div><div><a href="/data/40-population-and-household-characteristics/1656-drinking-water-improved-national" class="link">Drinking Water (Improved) - National</a></div><div><a href="/data/40-population-and-household-characteristics/1657-drinking-water-improved-urban" class="link">Drinking Water (Improved) - Urban</a></div><div><a href="/data/40-population-and-household-characteristics/1658-drinking-water-improved-rural" class="link">Drinking Water (Improved) - Rural</a></div><div><a href="/data/40-population-and-household-characteristics/1659-sanitation-improved-national" class="link">Sanitation (Improved) - National</a></div><div><a href="/data/40-population-and-household-characteristics/1660-sanitation-improved-urban" class="link">Sanitation (Improved) - Urban</a></div><div><a href="/data/40-population-and-household-characteristics/1661-sanitation-improved-rural" class="link">Sanitation (Improved) - Rural</a></div><div><a href="/data/40-population-and-household-characteristics/1662-households-with-electricity-national" class="link">Households with Electricity - National</a></div><div><a href="/data/40-population-and-household-characteristics/1663-households-with-electricity-urban" class="link">Households with Electricity - Urban</a></div><div><a href="/data/40-population-and-household-characteristics/1664-households-with-electricity-rural" class="link">Households with Electricity - Rural</a></div></div><div class="inner"><div><a href="/data/718-poverty/718-poverty" class="toggle">Poverty</a><div class="inner"><div><a href="/data/718-poverty/1794-poverty-rate-headcount-national" class="link">Poverty Rate (Headcount) - National</a></div><div><a href="/data/718-poverty/1795-poverty-rate-headcount-urban" class="link">Poverty Rate (Headcount) - Urban</a></div><div><a href="/data/718-poverty/1796-poverty-rate-headcount-rural" class="link">Poverty Rate (Headcount) - Rural</a></div><div><a href="/data/718-poverty/1797-poverty-rate-headcount-banjul" class="link">Poverty Rate (Headcount) - Banjul</a></div><div><a href="/data/718-poverty/1798-poverty-rate-headcount-kanifing" class="link">Poverty Rate (Headcount) - Kanifing</a></div><div><a href="/data/718-poverty/1799-poverty-rate-headcount-brikama" class="link">Poverty Rate (Headcount) - Brikama</a></div><div><a href="/data/718-poverty/1800-poverty-rate-headcount-mansakonko" class="link">Poverty Rate (Headcount) - Mansakonko</a></div><div><a href="/data/718-poverty/1801-poverty-rate-headcount-kerewan" class="link">Poverty Rate (Headcount) - Kerewan</a></div><div><a href="/data/718-poverty/1802-poverty-rate-headcount-kuntaur" class="link">Poverty Rate (Headcount) - Kuntaur</a></div><div><a href="/data/718-poverty/1803-poverty-rate-headcount-janjanbureh" class="link">Poverty Rate (Headcount) - Janjanbureh</a></div><div><a href="/data/718-poverty/1804-poverty-rate-headcount-basse" class="link">Poverty Rate (Headcount) - Basse</a></div><div><a href="/data/718-poverty/1805-inequality-gini-index-national" class="link">Inequality (GINI INDEX) - National</a></div><div><a href="/data/718-poverty/1806-inequality-gini-index-urban" class="link">Inequality (GINI INDEX) - Urban</a></div><div><a href="/data/718-poverty/1807-inequality-gini-index-rural" class="link">Inequality (GINI INDEX) - Rural</a></div><div><a href="/data/718-poverty/1808-inequality-gini-index-banjul" class="link">Inequality (GINI INDEX) - Banjul</a></div><div><a href="/data/718-poverty/1809-inequality-gini-index-kanifing" class="link">Inequality (GINI INDEX) - Kanifing</a></div><div><a href="/data/718-poverty/1810-inequality-gini-index-brikama" class="link">Inequality (GINI INDEX) - Brikama</a></div><div><a href="/data/718-poverty/1811-inequality-gini-index-mansakonko" class="link">Inequality (GINI INDEX) - Mansakonko</a></div><div><a href="/data/718-poverty/1812-inequality-gini-index-kerewan" class="link">Inequality (GINI INDEX) - Kerewan</a></div><div><a href="/data/718-poverty/1813-inequality-gini-index-kuntaur" class="link">Inequality (GINI INDEX) - Kuntaur</a></div><div><a href="/data/718-poverty/1814-inequality-gini-index-janjanbureh" class="link">Inequality (GINI INDEX) - Janjanbureh</a></div><div><a href="/data/718-poverty/1815-inequality-gini-index-basse" class="link">Inequality (GINI INDEX) - Basse</a></div></div></div></div></div><div><a href="/data/717-poverty/717-poverty" class="toggle">Poverty</a><div class="inner"><div><a href="/data/717-poverty/1772-poverty-rate-headcount-national" class="link">Poverty Rate (Headcount) - National</a></div><div><a href="/data/717-poverty/1773-poverty-rate-headcount-urban" class="link">Poverty Rate (Headcount) - Urban</a></div><div><a href="/data/717-poverty/1774-poverty-rate-headcount-rural" class="link">Poverty Rate (Headcount) - Rural</a></div><div><a href="/data/717-poverty/1775-poverty-rate-headcount-banjul" class="link">Poverty Rate (Headcount) - Banjul</a></div><div><a href="/data/717-poverty/1776-poverty-rate-headcount-kanifing" class="link">Poverty Rate (Headcount) - Kanifing</a></div><div><a href="/data/717-poverty/1777-poverty-rate-headcount-brikama" class="link">Poverty Rate (Headcount) - Brikama</a></div><div><a href="/data/717-poverty/1778-poverty-rate-headcount-mansakonko" class="link">Poverty Rate (Headcount) - Mansakonko</a></div><div><a href="/data/717-poverty/1779-poverty-rate-headcount-kerewan" class="link">Poverty Rate (Headcount) - Kerewan</a></div><div><a href="/data/717-poverty/1780-poverty-rate-headcount-kuntaur" class="link">Poverty Rate (Headcount) - Kuntaur</a></div><div><a href="/data/717-poverty/1781-poverty-rate-headcount-janjanbureh" class="link">Poverty Rate (Headcount) - Janjanbureh</a></div><div><a href="/data/717-poverty/1782-poverty-rate-headcount-basse" class="link">Poverty Rate (Headcount) - Basse</a></div><div><a href="/data/717-poverty/1783-inequality-gini-index-national" class="link">Inequality (GINI INDEX) - National</a></div><div><a href="/data/717-poverty/1784-inequality-gini-index-urban" class="link">Inequality (GINI INDEX) - Urban</a></div><div><a href="/data/717-poverty/1785-inequality-gini-index-rural" class="link">Inequality (GINI INDEX) - Rural</a></div><div><a href="/data/717-poverty/1786-inequality-gini-index-banjul" class="link">Inequality (GINI INDEX) - Banjul</a></div><div><a href="/data/717-poverty/1787-inequality-gini-index-kanifing" class="link">Inequality (GINI INDEX) - Kanifing</a></div><div><a href="/data/717-poverty/1788-inequality-gini-index-brikama" class="link">Inequality (GINI INDEX) - Brikama</a></div><div><a href="/data/717-poverty/1789-inequality-gini-index-mansakonko" class="link">Inequality (GINI INDEX) - Mansakonko</a></div><div><a href="/data/717-poverty/1790-inequality-gini-index-kerewan" class="link">Inequality (GINI INDEX) - Kerewan</a></div><div><a href="/data/717-poverty/1791-inequality-gini-index-kuntaur" class="link">Inequality (GINI INDEX) - Kuntaur</a></div><div><a href="/data/717-poverty/1792-inequality-gini-index-janjanbureh" class="link">Inequality (GINI INDEX) - Janjanbureh</a></div><div><a href="/data/717-poverty/1793-inequality-gini-index-basse" class="link">Inequality (GINI INDEX) - Basse</a></div></div></div></div>				</ul>
+            
+            <hr>
+            
+            <!--
+            <h5>Upcoming Categories</h5>
+            <p>Suspendisse quis risus turpis, ut pharetra arcu. Donec adipiscing, quam non faucibus luctus, mi arcu blandit diam, at faucibus mi ante vel augue.</p>
+            <p><a href="#" class=" button_red_small">View Categories</a></p>
+            -->
+            
+    </div>
+    <p><img src="/img/statistics.jpg" alt="Banner" class="img-rounded img-responsive" ></p>
+</aside>
+
+<!--
+<section class="col-md-12">
+	<div class="form-group indicator-search indicator-search-full-width">
+		<form>
+			<div class="input-group">
+				<input type="text" name="indicator_kw" class="form-control indicator-kw" autocomplete="off" placeholder="Search for topic &hellip;" />
+				<div class="input-group-btn">
+					<button type="submit" class="btn btn-warning"><i class="fa fa-search"></i></button>
+				</div>
+			</div>
+			<div class="suggestions-holder">
+				<div class="suggestions">
+					<ul>
+					</ul>
+				</div>
+			</div>
+		</form>
+	</div>	
+</section>
+--->
+
+<section class="col-md-8 col-sm-8">
+   	
+
+  		
+
+	<div class="col-right" >
+   	
+	
+		<div class="main-img">
+			<img src="/media/indicator_category/population-and-demographics.jpg" alt="Demographic And Socio-Economic" class="img-responsive">
+			<p class="lead">Demographic And Socio-Economic</p>
+		</div> 
+           
+    </div><!-- end col right-->
+
+		</div>
+
+</div>
+	
+</section>
+</form>
+
+  </div><!-- end row-->
+  </div> <!-- end container-->
+
+ 
+
+ <footer>
+  <div class="container">
+  	<div class="row">
+    	<div class="col-md-4 col-sm-4" id="brand-footer">
+   	    	<p><img src="/img/logo-gbos-footer.png" alt="GBoS Logo"></p>
+            <p>Copyright © 2026</p>
+            <div class="fb"><a href="https://www.facebook.com/GambiaBureauofStatistics">Follow on Facebook</a></div> <div class="twitter"><a href="http://www.twitter.com/">Follow on Twitter</a></div>         </div>
+        <div class="col-md-4 col-sm-4" id="contacts-footer">
+        	<h4>Contacts</h4>
+            <ul>
+								<li><i class="fa fa-home"></i> Kanifing Institutional Layout,<br />
+The Gambia</li>
+								<li><i class="fa fa-phone"></i> Telephone: (+220) 4377847</li>
+                <li><i class="fa fa-envelope"></i> Email: <a href="/contact-us">Info@gbosgov.org</a></li>
+            </ul>
+                    	</div>
+        <div class="col-md-4 col-sm-4" id="quick-links">
+        	<h4>Quick links</h4>
+            <ul>
+            	<li><a href="/data/1-macroeconomic-and-financial-data">Macroeconomic And Financial Data</a></li>
+								<li><a href="/data/2-education">Education</a></li>
+								<li><a href="/data/3-health">Health</a></li>
+								<li><a href="/data/4-demographic-and-socio-economic">Demographic And Socio-Economic</a></li>
+								<li><a href="/data/5-tourism">Tourism</a></li>
+								<li><a href="/data/6-agriculture-nutrition-and-food-insecurity">Agriculture, Nutrition, and Food Insecurity</a></li>
+								<li><a href="/data/42-sdg">SDG</a></li>
+								            </ul>
+        </div>
+        
+    </div>
+  </div>
+  </footer><!-- End footer-->
+
+<div id="toTop">Back to Top</div>
+
+
+
+<script type="text/javascript" src="//platform-api.sharethis.com/js/sharethis.js#property=59ee3a8395f7b200121c2acf&product=sticky-share-buttons"></script>
+
+<!-- MEGAMENU --> 
+<script src="/js/jquery.easing.js" type="text/javascript"></script>
+<script src="/js/megamenu.js" type="text/javascript"></script>
+
+<!-- OTHER JS -->    
+<script src="/vendor/bootstrap-3.3.7/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/js/functions.js" type="text/javascript"></script>
+<script src="/assets/validate.js" type="text/javascript"></script> 
+
+<!-- FANCYBOX -->
+<script src="/vendor/fancybox/source/jquery.fancybox.pack.js?v=2.1.4" type="text/javascript"></script> 
+<script src="/vendor/fancybox/source/helpers/jquery.fancybox-media.js?v=1.0.5" type="text/javascript"></script> 
+<script src="/js/fancy_func.js" type="text/javascript"></script> 
+
+ <!-- REVOLUTION SLIDER -->
+ <script src="/vendor/rs-plugin/js/jquery.themepunch.plugins.min.js" type="text/javascript"></script>
+ <script src="/vendor/rs-plugin/js/jquery.themepunch.revolution.min.js" type="text/javascript"></script>
+ <script src="/vendor/vticker/jquery.vticker.min.js" type="text/javascript"></script>
+
+ <script src="/js/revolutio-slider-func.js?v=20170920" type="text/javascript"></script>
+
+<script src="/vendor/bootstrap-dialog/js/bootstrap-dialog.min.js" type="text/javascript"></script>
+<script src="/vendor/bootstrap-select-1.12.4/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+<script type="text/javascript" src="/src/fswit.js"></script>
+<script type="text/javascript" src="/js/default.js"></script>
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109738706-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-109738706-1');
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+<script src="/vendor/jquery-sparkline/jquery.sparkline.min.js"></script>
+
+<script type="text/javascript">
+$(document).ready(function() {
+  var swiper = new Swiper(".kpis", {
+    slidesPerView: 3,
+    spaceBetween: 30,
+    freeMode: true,
+    breakpoints: {  
+        '320': {
+          slidesPerView: 1,
+          spaceBetween: 0,},
+        '480': {
+          slidesPerView: 2,
+          spaceBetween: 20,},
+        '640': {
+          slidesPerView: 4,
+          spaceBetween: 30,}
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: true,
+    },
+  });
+
+  $(".download-xlsx").on("click", function(e) {
+	e.preventDefault();
+	postAjax("data-download", $("#f_indicators").serialize(), "download-xlsx-status", function(data) {
+	});
+  });
+	$(".cb-indicator").each(function(e) {
+		if ($(this).prop("checked")) {
+			$(this).parents(".inner").prev().addClass("active toggle-open");
+			$(this).parents(".inner").addClass("accordion-show").slideDown();
+		}
+	});
+	$("select.chart-type").on("change", function(e) {
+		var $cb = $(this);
+		var chart = _charts[$cb.data("chart")];
+		updateChartData(chart);
+	});
+	$(".cb-indicator").on("click", function(e) {
+		e.stopPropagation();
+        var $cb = $(this);
+        var id = $(this).data("id");
+        var chart = _charts[$cb.data("chart")];
+		updateChartData(chart);
+	});
+	$("select.date-from, select.date-to").on("change", function(e) {
+        var $cb = $(this);
+        var chart = _charts[$cb.data("chart")];
+		updateChartData(chart);
+	});
+	$(".btn-select-all").on("click", function(e) {
+		e.stopPropagation();
+        var $cb = $(this);
+		var i = 0;
+		$(".cb-indicator").each(function(e) {
+			$(this).prop("checked", true);
+			i++;
+		});
+        var chart = _charts[$cb.data("chart")];
+		updateChartData(chart, (i > 10)?true:false);
+		if (i > 10) {
+			$("#tab_table").trigger("click");
+		}
+	});
+
+	handleDashboardSparkline();
+	if ($("#chart").length) {
+		updateChartData(_charts['chart']);
+	}
+});
+
+var COLOR_RED = "#FF0000";
+var COLOR_BLUE = "#00FF00";
+var COLOR_ORANGE = "#FFFF00";
+var COLOR_GREEN = "#0000FF";
+var COLOR_GREY = "#CCCCCC";
+var COLOR_BLACK = "#000000";
+var handleDashboardSparkline = function() {
+	"use strict";
+	var options = {
+        type: "bar",
+		height: "30px",
+		width: "100%",
+		fillColor: "transparent",
+        lineColor: COLOR_RED,
+        highlightLineColor: COLOR_RED,
+        highlightSpotColor: COLOR_RED,
+		lineWidth: 1,
+		spotRadius: "1",
+		highlightLineColor: COLOR_BLUE,
+		highlightSpotColor: COLOR_BLUE,
+		spotColor: false,
+		minSpotColor: false,
+		maxSpotColor: false
+	};
+	function renderDashboardSparkline() {
+		var value = [];
+        $(".sparkline-chart").each(function() {
+            value = $(this).data("values").toString().split(",");
+    
+            $(this).sparkline(value, options);
+        });
+
+	}
+    
+	renderDashboardSparkline();
+
+	$(window).on("resize", function() {
+		$(".sparkline-chart").empty();
+		renderDashboardSparkline();
+	});
+};
+
+function updateChartType($cb) {
+	var chart = _charts[$cb.data("chart")];
+	  chart.update({
+		chart: {
+		  type: $cb.find(":selected").data("type"),
+		  options3d: {
+			enabled: false
+		  }
+		}
+	  });
+	  chart.redraw();
+}
+
+
+function updateChartData(chart, table_only) {
+	postAjax("indicators", $("#f_indicators").serialize(), "status", function(data) {
+		if (typeof(table_only) === "undefined") table_only = false;
+		if (!table_only) { 
+		while(chart.series.length > 0) chart.series[0].remove(true);
+		for(var i = 0; i < data.chart.series.length; i++) {
+			chart.addSeries({                        
+				name: data.chart.series[i].name,
+				data: data.chart.series[i].data,
+				showInLegend: true,
+				visible: true
+			});
+		}
+		chart.update({
+			title: {
+				text: data.chart.title
+			},
+			subtitle: {
+				text: data.chart.subtitle
+			},
+			chart: {
+				type: data.chart.type,
+				options3d: {
+					enabled: data.chart.chart_3d
+				}
+			},
+			plotOptions: {
+				series: {
+					stacking: data.chart.stacking
+				}
+			},/*
+			categories: data.chart.categories,
+			series:data.chart.series,
+			yAxis:data.chart.yaxis,
+			legend: {
+				enabled: data.chart.legend
+			}*/
+		});
+		/*
+		if (data.chart.type != "pie") {
+			chart.update({
+				chart: {
+				options3d: {
+					alpha: 10,
+					beta: 5,
+					depth: 100
+				}
+				}
+			});
+		}
+		else {
+			chart.update({
+				chart: {
+				options3d: {
+					alpha: 45,
+					beta: 0,
+					depth: 50
+				}
+				}
+			});
+		}
+		*/
+		chart.redraw();
+		chart.xAxis[0].setCategories(data.chart.categories, true, true);
+	}
+		$(".t-indicators").html(data.html);
+	});
+  }
+
+
+
+</script><!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109738706-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-109738706-1');
+</script>
+</body>
+</html>

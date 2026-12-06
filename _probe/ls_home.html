@@ -1,0 +1,748 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lesotho Bureau of Statistics | Official Website</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* TOP BAR */
+.top-bar {
+    background:#008000;
+    color:white;
+    font-size:14px;
+    padding:8px 0;
+}
+
+.top-bar a {
+    color:white;
+    text-decoration:none;
+}
+
+
+/* HEADER */
+.header {
+    width:98%;
+    margin:auto;
+    background-color:#f5f5f5;
+    padding:15px 0;
+}
+
+.logo {
+    height:90px;
+    object-fit:contain;
+}
+
+.bos-title {
+    text-align:center;
+}
+
+.bos-title h1 {
+    color:#003366;
+    font-weight:700;
+    margin:0;
+}
+
+.bos-title p {
+    margin:0;
+    color:#555;
+}
+
+
+/* NAVIGATION */
+.navbar {
+    background:#004aad;
+}
+
+.navbar .nav-link {
+    color:white !important;
+    font-weight:500;
+    margin-right: 30px;
+
+}
+
+.navbar .nav-link:hover {
+    background:#00509e;
+    border-radius:5px;
+}
+
+
+/* HERO */
+
+       .hero {
+    background:
+    linear-gradient(rgba(0,51,102,.85),
+    rgba(0,51,102,.85)),
+    url("assets/images/lesotho-map.png");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+    padding:10px 20px;
+    text-align:center;
+
+}
+
+
+.hero h2 {
+    font-size:30px;
+    font-weight:700;
+}
+
+/* CARDS */
+
+.stat-card {
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.stat-card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+
+.icon-box {
+    font-size:35px;
+    color:#000000;
+}
+
+
+/* SECTION TITLE */
+
+.section-title {
+    color:black;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+.section-title1 {
+    color:green;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background:#2a52be;
+    color:white;
+    padding:25px 0;
+}
+
+
+.footer-bar {
+    background:#00ab66;
+    padding:10px;
+    text-align:center;
+    color:#ffffff;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffd700;   /* Optional: gold on hover */
+    text-decoration: underline;
+}
+
+
+
+@media(max-width:768px){
+
+.logo{
+    height:70px;
+}
+
+.bos-title h1{
+    font-size:25px;
+}
+
+.hero h2{
+    font-size:32px;
+}
+
+}
+
+.menu-button {
+    background: white;
+    color: #004aad;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-weight: 700;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu-button:hover {
+    background: #f0f0f0;
+    color: #003366;
+}
+
+.menu-button i {
+    font-size: 18px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+
+    <div class="container-fluid px-3">
+
+        <div class="row">
+
+            <div class="col-md-6">
+                <i class="fa fa-calendar"></i>
+                <span id="currentDate"></span>
+            </div>
+
+        <div class="col-md-6 text-md-end">
+                <a href="https://www.bos.gov.ls/" target="_blank">
+                  <i class="fa fa-globe"></i>
+
+                    bos.gov.ls
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="row align-items-center">
+
+
+<div class="col-md-3 text-start">
+
+<img src="new_pa1.png" class="logo" alt="Government of Lesotho">
+</div>
+
+<div class="col-md-6 bos-title">
+
+
+
+<h1>
+Lesotho Bureau of Statistics
+</h1>
+
+<p>
+Ministry of Finance and Development Planning
+</p>
+
+</div>
+
+
+<div class="col-md-3 text-end">
+
+<img src="new_pa2.png" class="logo" alt="Bureau of Statistics">
+
+</div>
+
+</div>
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<button class="navbar-toggler menu-button"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false">
+    <i class="fas fa-bars"></i>
+    <span>MENU</span>
+</button>
+
+
+<div class="collapse navbar-collapse"
+id="menu">
+
+
+<ul class="navbar-nav mx-auto">
+
+
+<li class="nav-item">
+<a class="nav-link" href="index.htm">
+Home
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="about.htm">
+About Us
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="census.htm">
+Census
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="publications.htm">
+Publications
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="contacts.htm">
+Contacts
+</a>
+</li>
+
+
+</ul>
+
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero text-center">
+
+
+<h4>
+Welcome to the Bureau of Statistics
+</h4>
+
+
+<p>
+Bureau of Statistics is Government department under the Ministry of Finance and Development Planning mandated to set up a system for national official statistics on economic, social, demographic, including human resources, and environmental areas in relation to the development needs of Lesotho; and official statistics for purposes of economic and social planning, research, public information and international cooperation, and for related matter.
+</p>
+
+
+<a href="publications.htm"
+class="btn btn-success btn-lg mt-3">
+
+View Publications
+
+</a>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="container my-2">
+
+<h4 class="section-title text-center">
+Key Indicators
+</h4>
+
+<div class="row g-4 justify-content-center">
+
+<div class="col-md-2">
+
+<div class="card stat-card text-center p-3" style="background-color: #fefefa;">
+
+<div class="icon-box">
+<i class="fa fa-users"></i>
+</div>
+
+<h3>
+2,007,201
+</h3>
+
+<p>
+2016 Population & Housing Census
+</p>
+
+
+</div>
+
+</div>
+
+
+<div class="col-md-2">
+
+<div class="card stat-card text-center p-3" style="background-color: #fefefa;">
+
+<div class="icon-box">
+<i class="fa fa-money-bill-trend-up"></i>
+</div>
+
+<h3>
+3.5%
+</h3>
+
+<p>
+Inflation Rate (October 2026)
+</p>
+
+
+</div>
+
+</div>
+
+
+<div class="col-md-2">
+
+<div class="card stat-card text-center p-3" style="background-color: #fefefa;">
+
+<div class="icon-box">
+<i class="fa fa-briefcase"></i>
+</div>
+
+
+<h3>
+30.1%</h3>
+
+<p>
+Unemployment Rate (2024 LFS)
+</p>
+
+
+</div>
+
+</div>
+
+
+<div class="col-md-2">
+
+<div class="card stat-card text-center p-3" style="background-color: #fefefa;">
+
+<div class="icon-box">
+<i class="fa fa-chart-line"></i>
+</div>
+
+
+<h3>
+2.8%
+</h3>
+
+<p>
+GDP Growth (1st Quarter 2026)</p>
+
+
+</div>
+
+</div>
+
+<!-- GDP at Current Prices -->
+<div class="col-md-2">
+
+    <div class="card stat-card text-center p-3" style="background-color: #fefefa;">
+
+        <div class="icon-box">
+            <i class="fa fa-money-bill-wave"></i>
+        </div>
+
+        <h3>
+            11,524
+        </h3>
+
+        <p>
+            GDP at Current Prices<br>
+            <small>Million Maloti</small>
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- GDP at Constant Prices -->
+<div class="col-md-2">
+
+    <div class="card stat-card text-center p-3" style="background-color: #fefefa;">
+
+        <div class="icon-box">
+            <i class="fa fa-chart-column"></i>
+        </div>
+
+        <h3>
+            5,684
+        </h3>
+
+        <p>
+            GDP at Constant Prices<br>
+            <small>Million Maloti</small>
+        </p>
+
+    </div>
+
+</div>
+</div>
+
+</section>
+
+
+<!-- CENSUS SECTION -->
+
+<section class="container my-5">
+
+    <div class="card shadow border-0" style="background-color: #fefefa;">
+
+        <div class="card-body p-5">
+
+            <h5 class="section-title1">
+                Population and Housing Census 2026
+            </h5>
+
+            <p>
+                The Lesotho Population and Housing Census 2026 provides essential
+                information on population characteristics, housing conditions and
+                socio-economic development indicators.
+            </p>
+
+            <a href="census.htm" class="btn btn-primary">
+                Explore Census 2026
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PUBLICATIONS -->
+
+
+<section class="container my-5" id="latest-publications">
+
+    <h4 class="section-title text-center">
+        Latest Publications
+    </h4>
+
+
+<div class="row g-4 justify-content-center">
+
+<div class="col-lg-3">
+            <div class="pub-card">
+                <img src="cpi.png" class="img-fluid" alt="Consumer Price Index">
+                <div class="pub-body">
+
+<h6>
+Consumer Price Index (CPI) October 2026 Report
+</h6>
+<br>
+<p>Monthly inflation trends in Lesotho</p><br><br>
+
+
+                    <a href="BoS_reports/Copy%20of%20Economics/CPI_October_2026.zip" class="btn btn-success">Download PDF</a>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-3">
+            <div class="pub-card">
+                <img src="Foreign_Trade1.png" class="img-fluid" alt="Foreign Trade">
+                <div class="pub-body">
+
+<h6>
+Foreign Trade Statistics Report 2026 Quarter 2
+</h6>
+<br>
+<p>Overview of Lesotho’s imports, exports, major commodities, trading partners and trade balance for April–June 2026.</p>
+
+
+                    <a href="BoS_reports/Copy%20of%20Economics/Foreign_Trade_Statistics_Report_2026_Q2" class="btn btn-success">Download PDF</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-3">
+            <div class="pub-card">
+                <img src="QGDP_Publications_Tables.png" class="img-fluid" alt="GDP Publications Tables">
+                <div class="pub-body">
+
+<h6>
+QGDP Publication Tables - 1st Quarter 2026</h6>
+<br>
+<p>detailed Gross Domestic Product tables by economic activity at current and constant prices</p>
+
+                    <a href="BoS_reports/Copy%20of%20Economics/QGDP_Publication%20tables_1st_Quarter_2026.zip" class="btn btn-success">Download PDF</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-lg-3">
+            <div class="pub-card">
+                <img src="QGDP_quarterly_report.png" class="img-fluid" alt="GDP quarterly Report">
+                <div class="pub-body">
+
+<h6>Quarterly GDP Report 1st Quarter 2026</h6>
+
+<br><br>
+
+
+<p>Analysis of Lesotho's economic performance during the first quarter of 2026</p>
+
+                    <a href="BoS_reports/Copy%20of%20Economics/QGDP_Final_Report_1st_Quarter%202026.zip" class="btn btn-success">Download PDF</a>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<div class="container">
+
+
+<div class="row">
+
+
+<div class="col-md-4">
+
+<h5>
+Related Links
+</h5>
+
+<p>
+<a href="https://www.gov.ls/" target="_blank">Government of Lesotho</a><br>
+<a href="https://www.finance.gov.ls/" target="_blank">Ministry of Finance</a><br>
+<a href="https://www.education.gov.ls/" target="_blank">Ministry of Education</a><br>
+<a href="https://www.health.gov.ls/" target="_blank">Ministry of Health</a><br>
+<a href="https://centralbank.org.ls/" target="_blank">Central Bank of Lesotho</a><br>
+<a href="https://www.rsl.org.ls//" target="_blank">Revenue Services Lesotho</a>
+</p>
+
+</div>
+
+
+<div class="col-md-4">
+
+<h5>
+Quick Links
+</h5>
+
+<p>
+<a href="Statistics%20Act%202001.pdf" target="_blank">Statistics Act 2001</a><br>
+<a href="Lesotho%20NSDS%20II%20Final%20Report.pdf" target="_blank">National Strategy for the Development of Statistics (NSDS)</a><br>
+<a href="BOS%20Data%20Dissemination%20Policy.pdf" target="_blank">Data Dissemination Policy</a><br>
+<a href="Communication,Advocacy%20and%20Dissemination%20Strategy.pdf" target="_blank">Communication, advocacy and Dissemination Strategy</a><br>
+<a href="Lesotho_Concepts_and_Definitions.pdf" target="_blank">Concepts and Definitions</a><br>
+</p>
+
+</div>
+
+
+<div class="col-md-4">
+
+<h5>
+Address
+</h5>
+
+<p>
+Lesotho Bureau of Statistics<br>
+Nightingale Road<br>
+Box 455<br>
+Maseru 100, Lesotho<br>
+Tel: +266 22 323852</p>
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="footer-bar">
+
+© 2026 Lesotho Bureau of Statistics. All Rights Reserved.
+
+</div>
+
+
+</footer>
+
+<script>
+
+const today = new Date();
+
+    const dateOptions = {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+    };
+
+    document.getElementById("currentDate").textContent =
+        today.toLocaleDateString('en-GB', dateOptions);
+
+    document.getElementById("footerYear").textContent =
+        today.getFullYear();
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

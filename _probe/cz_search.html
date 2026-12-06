@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><link href="/vdbvo2/faces/cs/javax.faces.resource/themes/sam/theme.css?ln=icefaces.ace" rel="stylesheet" type="text/css" /><script src="/vdbvo2/faces/cs/javax.faces.resource/jsf.js?ln=javax.faces&amp;v=503695810" type="text/javascript"></script><script src="/vdbvo2/faces/cs/javax.faces.resource/icepush.js?v=503695810" type="text/javascript"></script><script src="/vdbvo2/faces/cs/javax.faces.resource/bridge.js?v=503695810" type="text/javascript"></script><script src="/vdbvo2/faces/cs/javax.faces.resource/compat.js" type="text/javascript"></script><script src="/vdbvo2/faces/cs/javax.faces.resource/icefaces-compat.js" type="text/javascript"></script>
+      <meta content="no-cache" http-equiv="pragma" />
+      <meta content="width=device-width" name="viewport" />
+     
+  <title>Vyhled&#225;v&#225;n&#237; objektů VDB</title>
+     
+  <script> window.ctxRoot = '/vdbvo2'; window.kodjaz = '203'; window.verze = '2.1.88'; </script>
+      <link href="/vdbvo2/min/libs-2.1.88.css?2.1.88" media="all" rel="stylesheet" type="text/css" />
+      <link href="/vdbvo2/min/statistikyhandler-2.1.88.css?2.1.88" media="all" rel="stylesheet" type="text/css" />
+    <script src="/vdbvo2/min/libs-2.1.88.js?2.1.88" type="text/javascript"></script>
+    <script src="/vdbvo2/min/statistikyhandler-2.1.88.js?2.1.88" type="text/javascript"></script>
+  <script type="text/javascript">
+    var i18n = {"novy-quickparam":"Nový výběr","test":"\u003css"};
+    $(function(){ setTimeout(function(){ window.onbeforeunload = null; }, 500); /* ice.dispose.window */ });
+  </script></head><body class="kodjaz203 page-vyhledavani">
+       <div class="loading fixedLoadingSpinner" style="display: block;">
+         <span>
+           <img alt="Načítání stránky" src="./img/loading45.gif" title="Načítání stránky" />
+         </span>  
+       </div>
+<form action="/vdbvo2/faces/cs/index.jsf" enctype="application/x-www-form-urlencoded" id="j_idt54" method="post" name="j_idt54">
+<input name="j_idt54" type="hidden" value="j_idt54" />
+<input name="ice.window" type="hidden" value="gv_1796263911919" /><input name="ice.view" type="hidden" value="v8bvy6a1s5x" /><script id="j_idt54:j_idt54_captureSubmit" type="text/javascript">ice.captureSubmit('j_idt54',false);ice.captureEnterKey('j_idt54');</script><div class="icePnlGrp container" id="j_idt54:j_idt55"><div class="icePnlGrp main" id="j_idt54:j_idt56"><div class="icePnlGrp header-fixed" id="j_idt54:j_idt57"><div class="icePnlGrp header" id="j_idt54:j_idt58"><div class="icePnlGrp header-left" id="j_idt54:j_idt59">
+                  <a class="logo" href="http://www.czso.cz" target="_blank" title="Český statistický úřad"></a>
+                  <a class="logo-text DBNAZEV" href="/vdbvo2/faces/cs/index.jsf?page=home" style="text-decoration: none;"><span class="iceOutTxt" id="j_idt54:j_idt61">Veřejná databáze</span>
+                  </a></div><div class="icePnlGrp header-right" id="j_idt54:header-right:j_idt63"><div class="icePnlGrp header-right-mutace" id="j_idt54:header-right:j_idt64">     
+          <a class="ODKAZ_SEDY notLoading kodjazX203" href="/vdbvo2/faces/en/index.jsf" onclick="if(/faces/.test(window.location.href)) this.href = window.location.href.replace(/faces(\/cs)?/,'faces/en')" title="English"><span class="iceOutTxt" id="j_idt54:header-right:j_idt66">English</span></a></div><div class="icePnlGrp header-right-vyhledavani" id="j_idt54:header-right:j_idt68">
+  <div class="pole-vyhledavani">
+    <div class="polickolbg">
+      
+      <script charset="UTF-8" type="text/javascript">
+        var termDefault = '';
+         
+        jQuery(function() {
+           var naseptavacInput = jQuery('#obalka-input');
+           
+          
+           naseptavacInput.keydown(function(event){
+               if (jQuery(event.target).attr("id") != 'obalka-input')
+                 return;
+
+               if(event.keyCode == 13)
+               {
+                 event.preventDefault();
+               
+                 if (jQuery(event.target).val() == termDefault)
+                   return false;
+                 
+                 if (jQuery(event.target).val().trim().length < 2)
+                 {
+                   alert('Pro vyhledávání zadejte alespoň 2 znaky!');
+                   return false;
+                 }
+                 else
+                 {
+                   var url = '/vdbvo2/faces/cs/index.jsf?page=vyhledavani&katalog=all&vyhltext=' + encodeURIComponent(jQuery('#obalka-input').val()) + '';
+window.location.href=url;
+                   return false;
+                 }
+               }
+             });        
+           
+             
+        });
+        
+        jQuery('#obalka-input_button').livequery(function (){
+          jQuery(this).on('click', function(event){
+               event.preventDefault();
+          
+               nas = jQuery('#' + jQuery(this).attr('naseptavacid'));
+               if (nas.val() == termDefault)
+                   return false;
+               
+               if (nas.val().trim().length < 2)
+               {
+                 alert('Pro vyhledávání zadejte alespoň 2 znaky!');
+               }
+               else
+               {
+                 var url = '/vdbvo2/faces/cs/index.jsf?page=vyhledavani&katalog=all&vyhltext=' + encodeURIComponent(jQuery('#obalka-input').val()) + '';
+window.location.href=url;
+               }  
+               
+               return false;
+             });
+        });
+        
+      </script>
+      
+      <table cellpadding="0" cellspacing="0" class="hledtbl">
+        <tr>
+          <td>
+            <div class="polickocbg">
+              <input class="vyhledavani-input" id="obalka-input" size="30" type="text" value="vydaje" />
+            </div>
+          </td>
+          <td class="submitcell">
+            <div class="polickorbg">
+              <a class="vyhledavani-submit vyhledavani-submit-a vyhledavani-submit" href="#" id="obalka-input_button" naseptavacid="obalka-input" title="Spustit vyhledávání"></a>
+            </div>  
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div></div><div class="icePnlGrp header-right-odkazy" id="j_idt54:header-right:j_idt75">
+      <ul class="vertical-navigation" style="z-index: 100001;">
+         
+        <li>
+          
+          
+          <a class="ODKAZ_SEDY notLoading" href="/vdbvo2/faces/cs/index.jsf?page=faq" title="Časté dotazy">Čast&#233; dotazy</a>
+                  
+                  
+        </li>
+        <li class="kontakty">
+          <a class="notLoading" href="#"><span class="iceOutTxt ODKAZ_SEDY notLoading" id="j_idt54:header-right:j_idt79" title="Kontakty">Kontakty</span></a>
+          <ul>
+              <li>
+              <a class="ODKAZ_SEDY notLoading" href="mailto:vdb@czso.cz?subject=Dotaz k VDB" title="vdb@czso.cz">Technick&#225; podpora</a>
+            </li>
+              <li>
+              <a class="ODKAZ_SEDY notLoading" href="mailto:infoservis@czso.cz?subject=Dotaz k prezentaci VDB" title="infoservis@czso.cz">Informačn&#237; služby</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a class="ODKAZ_SEDY notLoading" href="javascript:openJsWindow('napovedapop');logujPristup('NAPOVEDA');" title="Nápověda">N&#225;pověda</a>
+        </li>
+         
+      </ul></div></div></div><div class="icePnlGrp topmenu" id="j_idt54:j_idt92"><div class="icePnlGrp menu-odkazy" id="j_idt54:menu-odkazy-header:j_idt93">
+    <ul>
+      <li class="polozka home">
+        <a class="HLAVNIODKAZ home home" href="/vdbvo2/faces/cs/index.jsf?page=home" title="Domů"><span class="iceOutTxt" id="j_idt54:menu-odkazy-header:j_idt95" title="Domů"></span>
+        </a>
+      </li>  
+      <li class="polozka-selected">
+        <a class="menu-header-statistiky-link HLAVNIODKAZ-selected" href="/vdbvo2/faces/cs/index.jsf?page=statistiky" title="Předdefinované výstupy z VDB"><span class="iceOutTxt" id="j_idt54:menu-odkazy-header:j_idt97" title="Předdefinované výstupy z VDB">Statistiky</span>
+        </a>
+      </li>  
+      <li class="polozka">
+        <a class="HLAVNIODKAZ" href="/vdbvo2/faces/cs/index.jsf?page=profil-uzemi" title="Profil území - vybrané údaje za zvolené téma a území"><span class="iceOutTxt" id="j_idt54:menu-odkazy-header:j_idt99" title="Profil území - vybrané údaje za zvolené téma a území">Vše o &#250;zem&#237;</span>
+        </a>
+      </li>
+      <li class="polozka">
+        <a class="HLAVNIODKAZ" href="/vdbvo2/faces/cs/index.jsf?page=uziv-dotaz#new" title="Sestavení vlastního výstupu za zvolené ukazatele, území a období"><span class="iceOutTxt" id="j_idt54:menu-odkazy-header:j_idt101" title="Sestavení vlastního výstupu za zvolené ukazatele, území a období">Vlastn&#237; v&#253;běr</span>
+        </a>
+      </li>
+      <li class="polozka">
+        <a class="HLAVNIODKAZ" href="/vdbvo2/faces/cs/index.jsf?page=metodika-uvod" title="Seznam statistických ukazatelů, jejich definic a odkazů na předdefinované výstupy"><span class="iceOutTxt" id="j_idt54:menu-odkazy-header:j_idt103" title="Seznam statistických ukazatelů, jejich definic a odkazů na předdefinované výstupy">Ukazatele</span>
+        </a>
+      </li>                                
+                                      
+    </ul></div><div class="icePnlGrp menu-vedlejsi" id="j_idt54:j_idt117">
+                  <ul class="vertical-navigation" style="z-index: 100000;">
+                    <li style="z-index: 150;">
+                      <a class="HLAVNIODKAZ" href="javascript:doLogIn()" id="registrace-link" style="display: none" text="Přihlášení | Registrace" titlein="Přihlášení | Registrace" titleout="Přihlášený uživatel"><span>Přihl&#225;šen&#237; | Registrace</span></a>
+                    </li>  
+                  </ul>  
+                  
+                  <div id="login-holder" style="display: none">
+                    <ul id="user-options">
+                      <li class="opt-saved-pvo" data-handle-add="Přidat objekt do oblíbených" data-handle-remove="Odebrat objekt z oblíbených"><a class="ODKAZ" href="javascript:openJsWindow('udlist', 'typPref=300')" title="Kliknutím zobrazíte seznam oblíbených PVO">Obl&#237;ben&#233; objekty</a></li>
+                      <li class="opt-saved-ud"><a class="ODKAZ" href="javascript:openJsWindow('udlist', 'typPref=200')" title="Kliknutím zobrazíte uložené uživatelské dotazy">Uložen&#233; vlastn&#237; tabulky</a></li>
+                        <li><a class="ODKAZ" href="javascript:openJsWindow('userprofile');" title="Správa účtu (změna hesla, zasílání pravidelných informací)">Můj &#250;čet</a> </li>
+                      <li><a class="ODKAZ" href="javascript:doLogOut()" title="Odhlásit se">Odhl&#225;sit se</a> </li>
+                    </ul>  
+                  </div>
+                  <div id="username-holder" style="display: none"></div></div></div><div class="icePnlGrp drobeckova-navigace" id="j_idt54:drobeckova-navigacedrob-index:j_idt125"><a class="DROBNAV" href="/vdbvo2/faces/cs/index.jsf?page=home" id="j_idt54:drobeckova-navigacedrob-index:j_idt126:0:_t128" name="j_idt54:drobeckova-navigacedrob-index:j_idt126:0:_t128" title="Stránka: Úvod">&#218;vod</a><span id="j_idt54:drobeckova-navigacedrob-index:j_idt126:1:_t127">&#160;&gt;&#160;</span><a class="DROBNAV" href="/vdbvo2/faces/cs/index.jsf?page=statistiky" id="j_idt54:drobeckova-navigacedrob-index:j_idt126:1:_t128" name="j_idt54:drobeckova-navigacedrob-index:j_idt126:1:_t128" title="Stránka: Statistiky">Statistiky</a><span id="j_idt54:drobeckova-navigacedrob-index:j_idt126:2:_t127">&#160;&gt;&#160;</span><a class="DROBNAV" href="/vdbvo2/faces/cs/index.jsf?page=vyhledavani&amp;vyhltext=vydaje&amp;bkvt=dnlkYWpl&amp;katalog=all" id="j_idt54:drobeckova-navigacedrob-index:j_idt126:2:_t128" name="j_idt54:drobeckova-navigacedrob-index:j_idt126:2:_t128" title="Stránka: Výsledky vyhledávání">V&#253;sledky vyhled&#225;v&#225;n&#237;</a><span id="j_idt54:drobeckova-navigacedrob-index:j_idt126:3:_t127">&#160;&gt;&#160;</span><span class="iceOutTxt DROBNAVAKT" id="j_idt54:drobeckova-navigacedrob-index:j_idt126:3:j_idt129" title=" Příjmy, výdaje a životní podmínky domácností">Př&#237;jmy, v&#253;daje a životn&#237; podm&#237;nky dom&#225;cnost&#237;</span></div>
+              <hr class="cleaner" /><div class="icePnlGrp page-header" id="j_idt54:j_idt132">
+                <hr class="cleaner" /></div>  
+              
+              
+              <hr class="cleaner" /></div>  
+            <hr class="cleaner" /><div class="icePnlGrp data" id="j_idt54:j_idt246"><div class="icePnlGrp statistiky" id="j_idt54:statistiky:j_idt291">
+    <table class="layout-table">
+      <tr>
+        <td class="left" style="vertical-align: top; /* parametr stat.strom.leva... */ min-width:300px; white-space: nowrap;">
+        <div class="stat-left">
+          
+          <div class="div-oblibene hidden-spec-folder" id="folder-oblibene">
+              <a class="MODRYODKAZ oblibene-polozky " href="./index.jsf?page=statistiky&amp;katalog=obl&amp;kodjaz=203">Obl&#237;ben&#233; položky</a>
+          </div>
+          <div class="hidden-spec-folder" id="folder-ulozene-ud">
+              <a class="MODRYODKAZ ulozene-ud " href="./index.jsf?page=statistiky&amp;katalog=ud&amp;kodjaz=203">Uložen&#233; uživatelsk&#233; dotazy</a>
+          </div>
+          
+          <div id="stat_tree" params="?page=vyhledavani&amp;vyhltext=vydaje&amp;bkvt=dnlkYWpl&amp;kodjaz=203&amp;"></div>
+          
+          <a class="MODRYODKAZ vsechny-objekty " href="javascript: loadAllPvoTables('./statistiky-embed.jsf?page=vyhledavani&amp;vyhltext=vydaje&amp;bkvt=dnlkYWpl&amp;kodjaz=203&amp;');">V&#253;sledky vyhled&#225;v&#225;n&#237;</a>
+        </div>
+        </td>
+        
+        <td class="right" id="right-content">
+          
+        </td>
+        
+      </tr>
+    </table></div></div></div></div><div class="icePnlGrp paticka" id="j_idt54:j_idt633">
+          <div class="paticka-left">
+              
+            
+            <span class="paticka_logo_in" id="logo2">
+              <a class="notLoading" href="http://ec.europa.eu/" target="_blank">
+                <img alt="Evropský fond pro regionální rozvoj" src="./img/eu_paticka.png" title="Evropský fond pro regionální rozvoj" width="282" />
+              </a>
+            </span>  
+          </div>
+          
+          
+          
+          <div class="paticka-right"> 
+            <div class="statistika">
+              <div id="podminky"><a class="ODKAZ_SEDY" href="https://www.czso.cz/csu/czso/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu" target="_blank">Podmínky užívání dat ČSÚ</a>
+                
+              </div>
+              <div class="paticka-radkovani" id="gdpr-link"><a class="ODKAZ_SEDY" href="javascript:gdprDialog()" title="Použití cookies v prezentaci Veřejné databáze">Informace o používání cookies</a>
+              </div>
+            </div>
+          
+            <div class="aplikace">
+              <div data-gen-str="Vygenerováno" data-t="1796263911999" data-t-str="03.12.2026 03:11:51" data-zdroj-tisk="Zdroj: Český statistický úřad, Veřejná databáze" id="gen"><span class="iceOutTxt" id="j_idt54:j_idt639">Vygenerov&#225;no 03.12.2026 03:11:51</span>
+              </div>
+              
+              <div class="paticka-radkovani" id="verze">
+                 <a class="ODKAZ_SEDY" href="javascript:openJsWindow('verzepop')" title="vdb 2.1.88 (VDBE.CSU)">vdb 2.1.88 (VDBE.CSU)
+                </a>
+              </div>
+            </div>  
+          </div></div><a class="iceCmdLnk" href="javascript:;" id="j_idt54:j_idt673" onblur="setFocus('');" onclick="var form=formOf(this);form['j_idt54:j_idcl'].value='j_idt54:j_idt673';form['IDENT'].value='null';form['TYPLNK'].value='null';iceSubmit(form,this,event);form['j_idt54:j_idcl'].value='';form['IDENT'].value='';form['TYPLNK'].value='';return false;" onfocus="setFocus(this.id);"></a><span id="j_idt54hdnFldsDiv"><input name="icefacesCssUpdates" type="hidden" value="" /><input name="IDENT" type="hidden" /><input name="j_idt54:j_idcl" type="hidden" /><input name="TYPLNK" type="hidden" /></span><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="6076112414981081153:5557742691440824012" autocomplete="off" />
+</form>
+
+      <div id="popuwindow"> 
+      </div>
+      
+       <span id="index-texty">{ &#34;logout&#34;      : &#34;odhl&#225;sit&#34;,
+                                &#34;close_text&#34;  : &#34;Zavř&#237;t&#34;,
+                                &#34;info&#34;        : &#34;Informace&#34;,
+                                &#34;varovani&#34;    : &#34;Varov&#225;n&#237;&#34;,
+                                &#34;chyba&#34;       : &#34;Chyba&#34;,
+                                &#34;running&#34;     : &#34;Vyřizuje se předchoz&#237; požadavek, počkejte na jeho dokončen&#237;&#34;}</span>
+                                
+       <span id="gdpr-texty">{ &#34;gdpr_cookie&#34;  : &#34;VDB_COOKIE_SUPPORT&#34;,
+                               &#34;gdpr_expiry&#34;  : &#34;9480&#34;,
+                               &#34;gdpr_header&#34;  : &#34;Informace o použ&#237;v&#225;n&#237; cookies&#34;,
+                               &#34;gdpr_text&#34;    : &#34;K zajištěn&#237; chodu webov&#253;ch str&#225;nek Veřejn&#233; datab&#225;ze použ&#237;v&#225;me pouze nezbytn&#233; cookies. Popis jednotliv&#253;ch cookies, dobu jejich zpracov&#225;n&#237; a dalš&#237; informace naleznete na str&#225;nce&#34;,
+                               &#34;gdpr_lnk_txt&#34; : &#34;V&#237;ce o cookies&#34;,
+                               &#34;gdpr_lnk_url&#34; : &#34;https://www.czso.cz/csu/czso/vice-o-cookies&#34;,
+                               &#34;gdpr_secure&#34;  : &#34;true&#34;}</span>
+      <script type="text/javascript">
+        
+      </script><span id="dynamic-code-compat"><script type="text/javascript"></script></span><span id="v8bvy6a1s5x_icefaces_config"><script>ice.setupBridge('v8bvy6a1s5x_icefaces_config', 'v8bvy6a1s5x', 'gv_1796263911919', {deltaSubmit: false,disableDefaultErrorPopups: false,standardFormSerialization: false,sendDisposeWindow: true,blockUIOnSubmit: false});</script></span>
+<form action="/vdbvo2/faces/cs/index.jsf" id="v8bvy6a1s5x" method="post" name="v8bvy6a1s5x">
+<input name="v8bvy6a1s5x" type="hidden" value="v8bvy6a1s5x" />
+<input name="ice.window" type="hidden" value="gv_1796263911919" /><input name="ice.view" type="hidden" value="v8bvy6a1s5x" /><script id="v8bvy6a1s5x:v8bvy6a1s5x_captureSubmit" type="text/javascript">ice.captureSubmit('v8bvy6a1s5x',false);ice.captureEnterKey('v8bvy6a1s5x');</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="6076112414981081153:5557742691440824012" autocomplete="off" />
+</form><span id="v8bvy6a1s5x_icepush"><script type="text/javascript">ice.push.configuration.contextPath="/vdbvo2";ice.push.configuration.blockingConnectionURI="/vdbvo2/faces/cs/javax.faces.resource/listen.icepush.xml";ice.push.configuration.createPushIdURI="/vdbvo2/faces/cs/javax.faces.resource/create-push-id.icepush.txt";ice.push.configuration.notifyURI="/vdbvo2/faces/cs/javax.faces.resource/notify.icepush.txt";ice.push.configuration.addGroupMemberURI="/vdbvo2/faces/cs/javax.faces.resource/add-group-member.icepush.txt";ice.push.configuration.removeGroupMemberURI="/vdbvo2/faces/cs/javax.faces.resource/remove-group-member.icepush.txt";</script></span><span id="v8bvy6a1s5x_icefaces_compat_config"><script type="text/javascript">ice.DefaultIndicators({connectionLostRedirectURI: null,sessionExpiredRedirectURI: null,connection: { context: '/vdbvo2/'},messages: {sessionExpired: 'User Session Expired',connectionLost: 'Network Connection Interrupted',serverError: 'Server Internal Error',description: 'To reconnect click the Reload button on the browser or click the button below',buttonText: 'Reload'}},'v8bvy6a1s5x_icefaces_compat_config');</script></span></body>
+  </html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<!--<div class="site-error">
+  <div class="alert alert-danger" style="width:100%;border-radius:0;">
+        <h1>Oops!</h1>
+        <br>
+    <h3>Something went wrong.....I think</h3>
+        <br>
+    <ul>
+        <li></li>
+        <li>On Line :- </li>
+        <li>On File :- </li>
+    </ul>    
+  </div>
+</div>-->
+<div class="container" style="text-align:center;">
+    <br><br><br><br>
+    <img src="/assets/img/logo-dosm-English.png" style="height:80px;"><br><br><br>
+    <h3>Sorry, this page no longer exists</h3><br>
+    <a href="https://dosm.gov.my/portal-main/home">Go to homepage</a>
+</div>

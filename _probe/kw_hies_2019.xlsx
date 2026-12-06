@@ -1,0 +1,1805 @@
+
+<!DOCTYPE html>
+<!--[if IE 8]>			<html class="ie ie8"> <![endif]-->
+<!--[if IE 9]>			<html class="ie ie9"> <![endif]-->
+<!--[if gt IE 9]><!-->
+
+<style>
+  .social-icon1 {
+    width: 32px;
+    height: 32px;
+    margin: 0 5px;
+    fill: #6c757d; /* رمادي */
+    transition: fill 0.3s;
+  }
+
+  .social-icon1:hover {
+    fill: #0074D9;  /* أزرق غامق */
+  }
+</style>
+<html lang="ar">
+
+
+
+  
+
+<!--<![endif]-->
+<head><meta charset="utf-8" /><title>
+	الإدارة المركزية للإحصاء - الإحصاءات و النشرات 
+</title><meta name="google-site-verification" content="KGVVP7gnfdcMjwSQTG80Wn6ZvEVhuhoezw1PeFvoxk8" /><meta name="keywords" content="الإدارة المركزية للإحصاء - دولة الكويت,التعداد السكانى فى الكويت,الثروة الزراعية,الثروة السمكية,labour" /><meta name="description" content="الثروة الزراعية , الثروة السمكية,إحصاء, المجموعة الإحصائية, اللمحة الإحصائية ,
+                     الادارة المركزية للاحصاء , الادارة المركزية للاحصاء, الإحصاء,الكويت , التعداد, تعداد الكويت , المناخ , البيئة
+                     , الأرقام الرسمية للكويت , النمو , التضخم , البطالة,التعداد السكانى فى الكويت , السكان 
+                    , موقع الادارة المركزية للإحصاء الجديد , 
+            الإدارة المركزية للإحصاء - دولة الكويت , 
+                    الادارة المركزية للإحصاء" /><meta name="Auther" content="web portal section CSB [https://www.csb.gov.kw/]" />
+    <!-- mobile settings -->
+    <meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0" /><link href="/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+     <!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><![endif]-->
+    <!-- WEB FONTS : use %7C instead of | (pipe) -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400%7CRaleway:300,400,500,600,700%7CLato:300,400,400italic,600,700" rel="stylesheet" type="text/css" />
+
+    <!-- CORE CSS -->
+    <link href="/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <!-- REVOLUTION SLIDER -->
+    <link href="/assets/plugins/slider.revolution/css/extralayers.css" rel="stylesheet" type="text/css" /><link href="/assets/plugins/slider.revolution/css/settings.css" rel="stylesheet" type="text/css" />
+    <!-- THEME CSS -->
+    <link href="/assets/css/essentials.css" rel="stylesheet" type="text/css" /><link href="/assets/css/layout.css" rel="stylesheet" type="text/css" />
+    <!-- PAGE LEVEL SCRIPTS -->
+    <link href="/assets/css/header-1.css" rel="stylesheet" type="text/css" /><link id="color_scheme" href="/assets/css/color_scheme/darkblue.css" rel="stylesheet" type="text/css" /><link href="/assets/plugins/styleswitcher/styleswitcher.css" rel="stylesheet" type="text/css" /><link href="/assets/plugins/bootstrap/RTL/bootstrap-rtl.min.css" rel="stylesheet" type="text/css" /><link href="/assets/css/layout-RTL.css" rel="stylesheet" type="text/css" /><link href="/Content/Site_ar.css" rel="stylesheet" type="text/css" />
+
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-37187185-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-37187185-1');
+</script>
+    <script src="/Scripts/JScript_for_google_search.js" type="text/javascript"></script>
+  
+    
+
+    
+    
+	<script type="text/javascript">
+         window.rsConf = { general: { usePost: true } };
+    </script>
+<script src="https://cdn-me.readspeaker.com/script/7780/webReader/webReader.js?pids=wr" type="text/javascript" id="rs_req_Init"></script>
+    
+
+    
+
+
+
+    <style>
+        /* JF Flat regular*/
+      @font-face {
+          font-family: "JF Flat regular";
+          src: url("/fonts/JF Flat regular.ttf"),
+               url("/fonts/JF Flat regular.eot");
+      }
+
+      .rsbtn.rsexpanded {
+
+width: 375px !important;
+
+}
+
+
+         .rsbtn_tooltoggle{
+                visibility: hidden;
+            }
+    </style>
+
+    <style media="print">
+        .noPrint {display: none !important; }
+        .yesPrint { display: block !important; }
+        html, body { height: auto !important;}
+    </style>
+   
+</head>
+
+<body class="smoothscroll enable-animation boxed pattern11" style="font-family: 'JF Flat regular' !important;">
+
+    <form method="post" action="./Statistics?ID=16&amp;ParentCatID=1" id="ctl01">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTE1MzMxMjMzNDAPFgQeBkNhdF9JRAIQHgxQYXJlbnRDYXRfSUQCARYCZg9kFgICAw9kFhACBg8WAh4EVGV4dAXfAzxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTE4JlBhcmVudENhdElEPTInID48c3Bhbj7Yp9mE2YXYrNmF2YjYudipINin2YTYpdit2LXYp9im2YrYqSDYp9mE2LPZhtmI2YrYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0xOSZQYXJlbnRDYXRJRD0yJyA+PHNwYW4+2KfZhNmE2YXYrdipINin2YTYpdit2LXYp9im2YrYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD02NiZQYXJlbnRDYXRJRD0yJyA+PHNwYW4+2K7Yt9ipINin2YTZhti02LEg2KfZhNil2K3Ytdin2KbZijwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD03MSZQYXJlbnRDYXRJRD0yJyA+PHNwYW4+2KPZh9iv2KfZgSDYp9mE2KrZhtmF2YrYqSDYp9mE2YXYs9iq2K/Yp9mF2Kk8L3NwYW4+PC9hPjwvbGk+ZAIHDxYCHwIFyQ08bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD02NyZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2KrZgtiv2YrYsdin2Kog2KfZhNiz2YPYp9mGICA8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NiZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2KfZhNiq2LnYr9in2K8g2KfZhNi52KfZhSDZhNmE2LPZg9in2YY8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NyZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2KrYudiv2KfYryDYp9mE2YXYqNin2YbZiSDZiNin2YTZhdiz2KfZg9mGPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTgmUGFyZW50Q2F0SUQ9MScgPjxzcGFuPtin2YTYqti52K/Yp9ivINin2YTYudin2YUg2YTZhNmF2YbYtNin2ZHYqjwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGNsYXNzPSdkcm9wZG93bi10b2dnbGUnIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MTAmUGFyZW50Q2F0SUQ9MScgPjxpIGNsYXNzPSdldC1sYXllcnMnPiA8L2k+INin2YTYpdit2LXYp9ih2KfYqiDYp9mE2K3ZitmI2YrYqSA8L2E+IAk8dWwgY2xhc3M9J2Ryb3Bkb3duLW1lbnUnPjxsaT48YSAgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0xMCZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+INin2YTZhdmI2KfZhNmK2K8g2YjYp9mE2YjZgdmK2KfYqjwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MTImUGFyZW50Q2F0SUQ9MScgPjxzcGFuPiDYp9mE2LLZiNin2Kwg2YjYp9mE2LfZhNin2YI8L3NwYW4+PC9hPjwvbGk+PC91bD48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTYzJlBhcmVudENhdElEPTEnID48c3Bhbj7Yp9mE2YXYqti52LfZhNmK2YYg2LnZhiDYp9mE2LnZhdmEINmF2YYg2YjYp9mC2Lkg2K/ZitmI2KfZhiDYp9mE2K7Yr9mF2Kkg2KfZhNmF2K/ZhtmK2Kk8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MTMmUGFyZW50Q2F0SUQ9MScgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTYudin2YXZhNmK2YYg2KjYp9mE2YLYt9in2Lkg2KfZhNit2YPZiNmF2YkgKNmD2YjZitiq2YogLyDYutmK2LEg2YPZiNmK2KrZiiApPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTc5JlBhcmVudENhdElEPTEnID48c3Bhbj7Ypdit2LXYp9ih2KfYqiDYp9mE2LnYp9mF2YTZitmGINio2KfZhNmC2LfYp9i5INin2YTYrtin2LUgKNmD2YjZitiq2YogLyDYutmK2LEg2YPZiNmK2KrZiiApPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTY0JlBhcmVudENhdElEPTEnID48c3Bhbj7Zhdiz2K0g2KfZhNmC2YjZiSDYp9mE2LnYp9mF2YTYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0xNiZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2YXYs9itINin2YTYr9iu2YQg2YjYp9mE2KXZhtmB2KfZgiDYp9mE2KPYs9ix2Yo8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NTYmUGFyZW50Q2F0SUQ9MScgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTZh9is2LHYqTwvc3Bhbj48L2E+PC9saT5kAggPFgIfAgWIGDxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTY5JlBhcmVudENhdElEPTMnID48c3Bhbj7YqtmC2K/Zitix2KfYqiDYp9mE2YbYp9iq2Kwg2KfZhNmF2K3ZhNmKINin2YTYpdis2YXYp9mE2Yog2KfZhNix2KjYudmKPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTgwJlBhcmVudENhdElEPTMnID48c3Bhbj7YqtmC2K/Zitix2KfYqiDYp9mE2YbYp9iq2Kwg2KfZhNmF2K3ZhNmKINin2YTYpdis2YXYp9mE2Yog2KjYp9mE2KPYs9i52KfYsSDYp9mE2KzYp9ix2YrYqSDZiCDYp9mE2KvYp9io2KrYqSAo2KfZhNiz2YTYp9iz2YQg2KfZhNiy2YXZhtmK2KkgKSA8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NTUmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTYqtmC2K/Zitix2KfYqiDYp9mE2YXYudiv2YTYqSDZiCDYp9mE2KfZiNmE2YrYqSDZhNmE2K3Ys9in2KjYp9iqINin2YTZgtmI2YXZitipIC0g2KfZhNin2LPYudin2LEg2KfZhNis2KfYsdmK2Kk8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MjMmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTYqtmC2K/Zitix2KfYqiDYp9mE2YXYudiv2YTYqSDZiCDYp9mE2KfZiNmE2YrYqSDZhNmE2K3Ys9in2KjYp9iqINin2YTZgtmI2YXZitipIC0g2KfZhNin2LPYudin2LEg2KfZhNmF2KvYqNiq2Kk8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MjQmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTYpdit2LXYp9ih2KfYqiDYp9mE2YXYp9mE2YrYqSDZhNmE2K3Zg9mI2YXYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0yNSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNit2LPYp9io2KfYqiDYp9mE2YLZiNmF2YrYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0yNiZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNit2LPYp9io2KfYqiDYp9mE2YLZiNmF2YrYqSDZiNis2K/ZiNmEINin2YTZhdiv2K7ZhNin2Kog2YjYp9mE2YXYrtix2KzYp9iqPC9zcGFuPjwvYT48L2xpPjxsaT48YSAgY2xhc3M9J2Ryb3Bkb3duLXRvZ2dsZScgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0yOCZQYXJlbnRDYXRJRD0zJyA+PGkgY2xhc3M9J2V0LWxheWVycyc+IDwvaT4g2KfZhNio2K3YqyDYp9mE2LPZhtmI2Yog2YTZhNmF2YbYtNii2KogPC9hPiAJPHVsIGNsYXNzPSdkcm9wZG93bi1tZW51Jz48bGk+PGEgIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MjgmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYqtis2KfYsdipINin2YTYrNmF2YTYqSDZiCDYp9mE2KrYrNiy2KbYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MjkmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2KrYtNmK2YrYryDZiNin2YTYqNmG2KfYoTwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MzAmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2LXZhtin2LnZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSAgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0zMSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+INin2YTYrtiv2YXYp9iqINin2YTYutmK2LEg2YXYp9mE2YrYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9MzImUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2YfZitim2KfYqiDYp9mE2K7Yp9i12Kkg2KfZhNiq2Yog2YTYpyDYqtmH2K/ZgSDYp9mE2Ykg2KfZhNix2KjYrSDZiCDYqtiu2K/ZhSDYp9mE2LnYp9im2YTYp9iqPC9zcGFuPjwvYT48L2xpPjwvdWw+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0zNCZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KfZhNij2LHZgtin2YUg2KfZhNmC2YrYp9iz2YrYqSDZhNij2LPYudin2LEg2KfZhNmF2LPYqtmH2YTZgzwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0zNSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KfZhNij2LHZgtin2YUg2KfZhNmC2YrYp9iz2YrYqSDZhNij2LPYudin2LEg2KfZhNis2YXZhNipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTM2JlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2YbYtNix2Kkg2KfZhNmB2LXZhNmK2Kkg2YTYo9iz2LnYp9ixINin2YTYqtis2LLYptipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTM3JlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2YbYtNix2Kkg2KfZhNmB2LXZhNmK2Kkg2YTYo9iz2LnYp9ixINin2YTYrNmF2YTYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NTQmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2K7Yr9mF2KfYqiDYp9mE2YXYp9mE2YrYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD02MSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KfZhNmG2LTYsdipINin2YTYp9it2LXYp9im2YrYqSDZhNmF2LPYrSDYp9mE2KfYs9iq2KvZhdin2LEg2KfZhNmF2KjYp9i02LE8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NjImUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTYo9ix2YLYp9mFINin2YTZgtmK2KfYs9mK2Kkg2YTYo9iz2LnYp9ixINin2YTZhdmG2KrYrNmK2YY8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NzMmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtmF2YXYq9mE2KfYqiDYp9mE2YLZiNipINin2YTYtNix2KfYptmK2Kk8L3NwYW4+PC9hPjwvbGk+ZAIJDxYCHwIF9wQ8bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD0zOCZQYXJlbnRDYXRJRD00JyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNiq2KzYp9ix2Kkg2KfZhNiu2KfYsdis2YrYqSA8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NjUmUGFyZW50Q2F0SUQ9NCcgPjxzcGFuPtin2YTYo9ix2YLYp9mFINin2YTZgtmK2KfYs9mK2Kkg2YTYp9it2LXYp9ih2KfYqiDYp9mE2KrYrNin2LHYqSDYp9mE2K7Yp9ix2KzZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTQyJlBhcmVudENhdElEPTQnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNiy2LHYp9i52YrYqTwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD00MyZQYXJlbnRDYXRJRD00JyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNir2LHZiNipINin2YTYs9mF2YPZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTQ0JlBhcmVudENhdElEPTQnID48c3Bhbj7Ypdit2LXYp9ih2KfYqiDYp9mE2KjZitim2Kk8L3NwYW4+PC9hPjwvbGk+ZAIKDxYCHwIF3wU8bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD02MCZQYXJlbnRDYXRJRD03MCcgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTYp9iq2LXYp9mE2KfYqiDZiNiq2YPZhtmI2YTZiNis2YrYpyDYp9mE2YXYudmE2YjZhdin2Ko8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NDAmUGFyZW50Q2F0SUQ9NzAnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNin2KzYqtmF2KfYudmK2KkgPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTU4JlBhcmVudENhdElEPTcwJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNiq2LnZhNmK2YU8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdGF0aXN0aWNzLmFzcHg/SUQ9NTkmUGFyZW50Q2F0SUQ9NzAnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNi12K3ZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTQxJlBhcmVudENhdElEPTcwJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNmG2YLZhCDZiNin2YTZhdmI2KfYtdmE2KfYqjwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0YXRpc3RpY3MuYXNweD9JRD04MSZQYXJlbnRDYXRJRD03MCcgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTYs9mK2KfYrdipIDwvc3Bhbj48L2E+PC9saT5kAgsPFgIfAgWNATxsaT48YSBocmVmPScvUGFnZXMvU3RhdGlzdGljcy5hc3B4P0lEPTg0JlBhcmVudENhdElEPTgyJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2K/ZiNmEINmF2KzZhNizINin2YTYqti52KfZiNmGINin2YTYrtmE2YrYrNmKPC9zcGFuPjwvYT48L2xpPmQCDA8WAh8CBfQKPGxpPjxhIGhyZWY9Jy9QYWdlcy9TdHVkaWVzLmFzcHg/SUQ9NTcmUGFyZW50Q2F0SUQ9IDUnID48c3Bhbj7Yo9io2K3Yp9irINmI2KrZgtin2LHZitixPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3R1ZGllcy5hc3B4P0lEPTQ1JlBhcmVudENhdElEPSA1JyA+PHNwYW4+2LHYpNmK2Kkg2YPZiNmK2KrZitipINmE2KrYt9mI2YrYsSDZhti02LEg2Ygg2KrYqNin2K/ZhCDYp9mE2YXYudmE2YjZhdin2Kog2KfZhNin2K3Ytdin2KbZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3R1ZGllcy5hc3B4P0lEPTQ2JlBhcmVudENhdElEPSA1JyA+PHNwYW4+2KrYrdiv2YrYryDYrti3INin2YTZhdi52YrYtNipINin2YTYp9iv2YbZiSDZhNmE2YPZiNmK2KrZitmK2YYg2YXZhiDYsNmI2Yog2KfZhNiv2K7ZhCDYp9mE2YXYrdiv2YjYryA8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdHVkaWVzLmFzcHg/SUQ9NDgmUGFyZW50Q2F0SUQ9IDUnID48c3Bhbj7Zhdik2LTYsdin2Kog2YXYs9in2YjYp9ipINin2YTZhtmI2Lk8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdHVkaWVzLmFzcHg/SUQ9NDkmUGFyZW50Q2F0SUQ9IDUnID48c3Bhbj7Yp9mE2YXYpNi02LHYp9iqINin2YTYr9mK2YXZiNi62LHYp9mB2YrYqSDZiCDYp9mE2KfZgtiq2LXYp9iv2YrYqSDYp9mE2LHYptmK2LPZitipINmE2YTZhdix2KPYqSDYp9mE2YPZiNmK2KrZitipIDwvc3Bhbj48L2E+PC9saT48bGk+PGEgaHJlZj0nL1BhZ2VzL1N0dWRpZXMuYXNweD9JRD01MCZQYXJlbnRDYXRJRD0gNScgPjxzcGFuPtmF2KTYtNix2KfYqiDYp9mC2KrYtdin2K/ZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3R1ZGllcy5hc3B4P0lEPTUxJlBhcmVudENhdElEPSA1JyA+PHNwYW4+2YXYpNi02LHYp9iqINix2KfYsyDYp9mE2YXYp9mEINin2YTYqNi02LHZiiA8L3NwYW4+PC9hPjwvbGk+PGxpPjxhIGhyZWY9Jy9QYWdlcy9TdHVkaWVzLmFzcHg/SUQ9NTImUGFyZW50Q2F0SUQ9IDUnID48c3Bhbj7Zhdik2LTYsdin2Kog2K/ZitmF2YjYutix2KfZgdmK2KkgPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3R1ZGllcy5hc3B4P0lEPTUzJlBhcmVudENhdElEPSA1JyA+PHNwYW4+2YXYs9itINin2YTYr9iu2YQg2Ygg2KfZhNin2YbZgdin2YIg2YHZiiDYp9mE2YLYt9in2Lkg2KfZhNi52KfYptmE2YogPC9zcGFuPjwvYT48L2xpPjxsaT48YSBocmVmPScvUGFnZXMvU3R1ZGllcy5hc3B4P0lEPTY4JlBhcmVudENhdElEPSA1JyA+PHNwYW4+2KfZhNmG2LTYsdipINin2YTYsdio2LnZitipINmE2KXYrdi12KfYodin2Kog2KfZhNir2LHZiNipINin2YTYs9mF2YPZitipPC9zcGFuPjwvYT48L2xpPmQCDQ9kFigCAQ8WAh8CBY8EPHVsIHN0eWxlPSdtYXJnaW4tYm90dG9tOjVweDsnPjxsaSA+PGEgaWQ9JzE4JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTE4JlBhcmVudENhdElEPTInID48c3Bhbj7Yp9mE2YXYrNmF2YjYudipINin2YTYpdit2LXYp9im2YrYqSDYp9mE2LPZhtmI2YrYqTwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPScxOScgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0xOSZQYXJlbnRDYXRJRD0yJyA+PHNwYW4+2KfZhNmE2YXYrdipINin2YTYpdit2LXYp9im2YrYqTwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc2NicgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02NiZQYXJlbnRDYXRJRD0yJyA+PHNwYW4+2K7Yt9ipINin2YTZhti02LEg2KfZhNil2K3Ytdin2KbZijwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc3MScgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD03MSZQYXJlbnRDYXRJRD0yJyA+PHNwYW4+2KPZh9iv2KfZgSDYp9mE2KrZhtmF2YrYqSDYp9mE2YXYs9iq2K/Yp9mF2Kk8L3NwYW4+PC9hPjwvbGk+PC91bD5kAgMPFgIfAgWJDjx1bCBzdHlsZT0nbWFyZ2luLWJvdHRvbTo1cHg7Jz48bGkgPjxhIGlkPSc2NycgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02NyZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2KrZgtiv2YrYsdin2Kog2KfZhNiz2YPYp9mGICA8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nNicgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02JlBhcmVudENhdElEPTEnID48c3Bhbj7Yp9mE2KrYudiv2KfYryDYp9mE2LnYp9mFINmE2YTYs9mD2KfZhjwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc3JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTcmUGFyZW50Q2F0SUQ9MScgPjxzcGFuPtiq2LnYr9in2K8g2KfZhNmF2KjYp9mG2Ykg2YjYp9mE2YXYs9in2YPZhjwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc4JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTgmUGFyZW50Q2F0SUQ9MScgPjxzcGFuPtin2YTYqti52K/Yp9ivINin2YTYudin2YUg2YTZhNmF2YbYtNin2ZHYqjwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0xMCZQYXJlbnRDYXRJRD0xJyBjbGFzcz0ncGFyZW50JyA+PHNwYW4+2KfZhNil2K3Ytdin2KHYp9iqINin2YTYrdmK2YjZitipIDwvc3Bhbj48L2E+IDx1bCBjbGFzcz0ndG9nZ2xlLWNvbnRlbnQnIHN0eWxlPSdwYWRkaW5nLXJpZ2h0OiAzMHB4Oyc+PGxpPjxhICBpZD0nMTAnIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0xMCZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+INin2YTZhdmI2KfZhNmK2K8g2YjYp9mE2YjZgdmK2KfYqjwvc3Bhbj48L2E+PC9saT48bGk+PGEgIGlkPScxMicgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTEyJlBhcmVudENhdElEPTEnID48c3Bhbj4g2KfZhNiy2YjYp9isINmI2KfZhNi32YTYp9mCPC9zcGFuPjwvYT48L2xpPjwvdWw+PC9saT48bGkgPjxhIGlkPSc2MycgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02MyZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2KfZhNmF2KrYudi32YTZitmGINi52YYg2KfZhNi52YXZhCDZhdmGINmI2KfZgti5INiv2YrZiNin2YYg2KfZhNiu2K/ZhdipINin2YTZhdiv2YbZitipPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzEzJyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTEzJlBhcmVudENhdElEPTEnID48c3Bhbj7Ypdit2LXYp9ih2KfYqiDYp9mE2LnYp9mF2YTZitmGINio2KfZhNmC2LfYp9i5INin2YTYrdmD2YjZhdmJICjZg9mI2YrYqtmKIC8g2LrZitixINmD2YjZitiq2YogKTwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc3OScgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD03OSZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNi52KfZhdmE2YrZhiDYqNin2YTZgti32KfYuSDYp9mE2K7Yp9i1ICjZg9mI2YrYqtmKIC8g2LrZitixINmD2YjZitiq2YogKTwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc2NCcgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02NCZQYXJlbnRDYXRJRD0xJyA+PHNwYW4+2YXYs9itINin2YTZgtmI2Ykg2KfZhNi52KfZhdmE2Kk8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nMTYnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MTYmUGFyZW50Q2F0SUQ9MScgPjxzcGFuPtmF2LPYrSDYp9mE2K/YrtmEINmI2KfZhNil2YbZgdin2YIg2KfZhNij2LPYsdmKPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzU2JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTU2JlBhcmVudENhdElEPTEnID48c3Bhbj7Ypdit2LXYp9ih2KfYqiDYp9mE2YfYrNix2Kk8L3NwYW4+PC9hPjwvbGk+PC91bD5kAgUPFgIfAgXbGDx1bCBzdHlsZT0nbWFyZ2luLWJvdHRvbTo1cHg7Jz48bGkgPjxhIGlkPSc2OScgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02OSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KrZgtiv2YrYsdin2Kog2KfZhNmG2KfYqtisINin2YTZhdit2YTZiiDYp9mE2KXYrNmF2KfZhNmKINin2YTYsdio2LnZijwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc4MCcgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD04MCZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KrZgtiv2YrYsdin2Kog2KfZhNmG2KfYqtisINin2YTZhdit2YTZiiDYp9mE2KXYrNmF2KfZhNmKINio2KfZhNij2LPYudin2LEg2KfZhNis2KfYsdmK2Kkg2Ygg2KfZhNir2KfYqNiq2KkgKNin2YTYs9mE2KfYs9mEINin2YTYstmF2YbZitipICkgPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzU1JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTU1JlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2KrZgtiv2YrYsdin2Kog2KfZhNmF2LnYr9mE2Kkg2Ygg2KfZhNin2YjZhNmK2Kkg2YTZhNit2LPYp9io2KfYqiDYp9mE2YLZiNmF2YrYqSAtINin2YTYp9iz2LnYp9ixINin2YTYrNin2LHZitipPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzIzJyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTIzJlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2KrZgtiv2YrYsdin2Kog2KfZhNmF2LnYr9mE2Kkg2Ygg2KfZhNin2YjZhNmK2Kkg2YTZhNit2LPYp9io2KfYqiDYp9mE2YLZiNmF2YrYqSAtINin2YTYp9iz2LnYp9ixINin2YTZhdir2KjYqtipPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzI0JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTI0JlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNmF2KfZhNmK2Kkg2YTZhNit2YPZiNmF2Kk8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nMjUnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MjUmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTYrdiz2KfYqNin2Kog2KfZhNmC2YjZhdmK2Kk8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nMjYnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MjYmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTYrdiz2KfYqNin2Kog2KfZhNmC2YjZhdmK2Kkg2YjYrNiv2YjZhCDYp9mE2YXYr9iu2YTYp9iqINmI2KfZhNmF2K7Ysdis2KfYqjwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0yOCZQYXJlbnRDYXRJRD0zJyBjbGFzcz0ncGFyZW50JyA+PHNwYW4+2KfZhNio2K3YqyDYp9mE2LPZhtmI2Yog2YTZhNmF2YbYtNii2KogPC9zcGFuPjwvYT4gPHVsIGNsYXNzPSd0b2dnbGUtY29udGVudCcgc3R5bGU9J3BhZGRpbmctcmlnaHQ6IDMwcHg7Jz48bGk+PGEgIGlkPScyOCcgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTI4JlBhcmVudENhdElEPTMnID48c3Bhbj4g2KrYrNin2LHYqSDYp9mE2KzZhdmE2Kkg2Ygg2KfZhNiq2KzYstim2Kk8L3NwYW4+PC9hPjwvbGk+PGxpPjxhICBpZD0nMjknIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0yOSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+INin2YTYqti02YrZitivINmI2KfZhNio2YbYp9ihPC9zcGFuPjwvYT48L2xpPjxsaT48YSAgaWQ9JzMwJyBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MzAmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2LXZhtin2LnZitipPC9zcGFuPjwvYT48L2xpPjxsaT48YSAgaWQ9JzMxJyBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MzEmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2K7Yr9mF2KfYqiDYp9mE2LrZitixINmF2KfZhNmK2Kk8L3NwYW4+PC9hPjwvbGk+PGxpPjxhICBpZD0nMzInIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0zMiZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+INin2YTZh9mK2KbYp9iqINin2YTYrtin2LXYqSDYp9mE2KrZiiDZhNinINiq2YfYr9mBINin2YTZiSDYp9mE2LHYqNitINmIINiq2K7Yr9mFINin2YTYudin2KbZhNin2Ko8L3NwYW4+PC9hPjwvbGk+PC91bD48L2xpPjxsaSA+PGEgaWQ9JzM0JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTM0JlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2KPYsdmC2KfZhSDYp9mE2YLZitin2LPZitipINmE2KPYs9i52KfYsSDYp9mE2YXYs9iq2YfZhNmDPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzM1JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTM1JlBhcmVudENhdElEPTMnID48c3Bhbj7Yp9mE2KPYsdmC2KfZhSDYp9mE2YLZitin2LPZitipINmE2KPYs9i52KfYsSDYp9mE2KzZhdmE2Kk8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nMzYnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MzYmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTZhti02LHYqSDYp9mE2YHYtdmE2YrYqSDZhNij2LPYudin2LEg2KfZhNiq2KzYstim2Kk8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nMzcnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9MzcmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTZhti02LHYqSDYp9mE2YHYtdmE2YrYqSDZhNij2LPYudin2LEg2KfZhNis2YXZhNipPC9zcGFuPjwvYT48L2xpPjxsaT48YSAgaWQ9JzU0JyBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9NTQmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPiDYp9mE2K7Yr9mF2KfYqiDYp9mE2YXYp9mE2YrYqTwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc2MScgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02MSZQYXJlbnRDYXRJRD0zJyA+PHNwYW4+2KfZhNmG2LTYsdipINin2YTYp9it2LXYp9im2YrYqSDZhNmF2LPYrSDYp9mE2KfYs9iq2KvZhdin2LEg2KfZhNmF2KjYp9i02LE8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nNjInICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9NjImUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtin2YTYo9ix2YLYp9mFINin2YTZgtmK2KfYs9mK2Kkg2YTYo9iz2LnYp9ixINin2YTZhdmG2KrYrNmK2YY8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nNzMnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9NzMmUGFyZW50Q2F0SUQ9MycgPjxzcGFuPtmF2YXYq9mE2KfYqiDYp9mE2YLZiNipINin2YTYtNix2KfYptmK2Kk8L3NwYW4+PC9hPjwvbGk+PC91bD5kAgcPFgIfAgWqBTx1bCBzdHlsZT0nbWFyZ2luLWJvdHRvbTo1cHg7Jz48bGkgPjxhIGlkPSczOCcgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD0zOCZQYXJlbnRDYXRJRD00JyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNiq2KzYp9ix2Kkg2KfZhNiu2KfYsdis2YrYqSA8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nNjUnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9NjUmUGFyZW50Q2F0SUQ9NCcgPjxzcGFuPtin2YTYo9ix2YLYp9mFINin2YTZgtmK2KfYs9mK2Kkg2YTYp9it2LXYp9ih2KfYqiDYp9mE2KrYrNin2LHYqSDYp9mE2K7Yp9ix2KzZitipPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzQyJyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTQyJlBhcmVudENhdElEPTQnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNiy2LHYp9i52YrYqTwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc0MycgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD00MyZQYXJlbnRDYXRJRD00JyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNir2LHZiNipINin2YTYs9mF2YPZitipPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzQ0JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTQ0JlBhcmVudENhdElEPTQnID48c3Bhbj7Ypdit2LXYp9ih2KfYqiDYp9mE2KjZitim2Kk8L3NwYW4+PC9hPjwvbGk+PC91bD5kAgkPFgIfAgWVBjx1bCBzdHlsZT0nbWFyZ2luLWJvdHRvbTo1cHg7Jz48bGkgPjxhIGlkPSc2MCcgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD02MCZQYXJlbnRDYXRJRD03MCcgPjxzcGFuPtil2K3Ytdin2KHYp9iqINin2YTYp9iq2LXYp9mE2KfYqiDZiNiq2YPZhtmI2YTZiNis2YrYpyDYp9mE2YXYudmE2YjZhdin2Ko8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nNDAnICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9NDAmUGFyZW50Q2F0SUQ9NzAnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNin2KzYqtmF2KfYudmK2KkgPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzU4JyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTU4JlBhcmVudENhdElEPTcwJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNiq2LnZhNmK2YU8L3NwYW4+PC9hPjwvbGk+PGxpID48YSBpZD0nNTknICBocmVmPSdTdGF0aXN0aWNzLmFzcHg/SUQ9NTkmUGFyZW50Q2F0SUQ9NzAnID48c3Bhbj7Yp9mE2KXYrdi12KfYodin2Kog2KfZhNi12K3ZitipPC9zcGFuPjwvYT48L2xpPjxsaSA+PGEgaWQ9JzQxJyAgaHJlZj0nU3RhdGlzdGljcy5hc3B4P0lEPTQxJlBhcmVudENhdElEPTcwJyA+PHNwYW4+2KXYrdi12KfYodin2Kog2KfZhNmG2YLZhCDZiNin2YTZhdmI2KfYtdmE2KfYqjwvc3Bhbj48L2E+PC9saT48bGkgPjxhIGlkPSc4MScgIGhyZWY9J1N0YXRpc3RpY3MuYXNweD9JRD04MSZQYXJlbnRDYXRJRD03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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['ctl01'];
+if (!theForm) {
+    theForm = document.ctl01;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=MCVcjLnY4v--MRThDQbfNjpZWScsCuEyVsGaBbUUhcqJcDiBACooAwSDMihapZ9tkqVHN5DtkT5RXfazmk4DBDoQUoRQ0mRSM1NXlhYvFns1&amp;t=638901644248157332" type="text/javascript"></script>
+
+
+<script src="../Scripts/WebForms/MsAjax/MicrosoftAjax.js" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="../Scripts/WebForms/MsAjax/MicrosoftAjaxWebForms.js" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C7728677" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdADVEW1FanPH5thHe4uTDnY8DjgA2MAZ7TaZDsrl3LEZECWuX1orbJ+Zk6Kwz9+63L5SqadBa1aDz1U90PL1yYFniGaMini8z1MSywgLwlI5JOX558xhsUJJxivtG3jqNYPAIwEcYdXwUVIQkAE0ngcV2r6t91YBBb5/onlSpgG6JjkGz+A+CdWjTePbFGVRy1d9Klar2X4czItQo63B+auDvOaBnrYYDF1+QJhCukOC4FbjIkDJhu7pQs602GIb36BYvONyKiilx2k/DGZNF0stCa6uPmvDEjUtslhghqCD/WTOUwEGzI8dAfd6l8C/ywnL9CkC+dja6gJEzx0bcj7OjWtqHWtl6tqz5ug+Kc0S18Hyn865Hi/jh/R8fyFjFOLzu7Nrl2NjuFeLaKd/b7CTGkWMDUiawmshsuNYVTg3QqGF7Dt9nYBcVAPJmvMN9nINbEJ1L1iA0pc5Hqd69Il2Rl5TNQs9voyMCWIuHEM92vs22zZCqS6CjDb6B2nlUzoxDaNrHnplShZwPbLuWxAPwjPm9rRJjt8tlZrKWwTvJ7fLdVNiZ9nYXqt5HTTFiI6Epl+O4yrD+hL3FzOaFc7t9kL2U/mPpOn2OiGBHapvhq4l/RQQCk7xscbPEjsbJiER8WjRrlTDRsX/3ekB/WBZcdoNEsQHCipN6uqED7x0CBuQDjnhy1jsfugr0yyAkhfmTMcnnNnINCIEg0XjjFqNrPDQruWxy03fP+fVTkW7pHPueRWIb2a2Un4bw3kcf6N/fvUHA4O96gwElLa32AHRA47mUOwxS1enrFkVgh0zMHGWEgvKSm7fGQOXpKkqbYA6II+p86tsQE5oJWVAgLsIgYKpRhW2LXLcJc8VrZePgsZmL8Za4G7xJSrIM22YOqhWuRgYpRqNBFS4oW8h4uXhnfNIKCeCnWoJ8SlpzykMoQCIu8FF9yoNwu7I1vUXVngVwxB0gwZ5RnfHfOITDWITDtDAcjv6hO7NdWJZAiQRw+JUxWSoZoSqTivOmoN4MQqqu07cRMwMAI7jx1hQV+h6iho3rGwBb++fHuYl7HB/D5cU8V8oD7jb+VMgHAHGeB3iOa7QwSlknt/3Cvq1IXLdn7SgUDHbPQhvmG0qSCxd6Ga4CeMJNJhji7R5OUikeqJ6x02n6whydRTUTLQRIia0x" />
+</div>
+
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'ctl01', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+        <!-- SLIDE TOP -->
+        <div id="slidetop" class="noPrint">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <!--CSB Message-->
+                    <div class="col-md-4">
+                        <h6><i class="icon-star"></i>&nbsp; رسالة الإدارة </h6>
+                        <p>
+                            توفير البيانات والمعلومات الإحصائية الدقيقة في وقتها المناسب لجميع المستفيدين بهدف دعم التنمية والتخطيط ومتخذي القرار،
+                                بالشراكة مع جمع الأطراف ذات الصلة ، وذلك من خلال استخدام نظم عالمية متطورة وبناء قوة عمل محترفة.
+                        </p>
+                    </div>
+
+                    <!-- CSB Vision -->
+                    <div class="col-md-4">
+                        <h6><i class="icon-heart"></i>&nbsp; رؤية الإدارة  </h6>
+                        <p>
+                            بناء نظام إحصائي وطني متكامل يلبي بفعالية احتياجات مستخدمي البيانات
+                                ويضمن تميز الإدارة المركزية للإحـصـاء كجهاز وطني يعمل وفق المعايير العالمية .
+                        </p>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="col-md-4">
+                        <h6><i class="icon-envelope"></i>&nbsp; إتصل بنا  </h6>
+                        <ul class="list-unstyled">
+                            <li><b>العنـوان : </b>الشرق - شـــارع الخليج العربـى - بـجوار مسجد الــدولـة الـكبير</li>
+                            <li><b>التليفون : </b>22428200</li>
+                            <li><b>الفــاكس : </b>22437048</li>
+                            <li><b>البريد الإلكترونى : </b><a style="display: inline !important;" href="mailto:info@csb.gov.kw">info@csb.gov.kw</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a class="slidetop-toggle" href="#"> <!-- toggle button --> </a>
+
+        </div>
+        <!-- /SLIDE TOP -->
+
+        <!-- wrapper -->
+        <div id="wrapper">
+
+            <!-- Top Bar -->
+            <div id="topBar">
+                <div class="container noPrint">
+
+                    <!-- right -->
+                    <ul class="top-links list-inline">
+
+                        <li class="text-welcome hidden-xs">مرحبا بكم فى الإدارة المركزية للإحصاء 
+                        </li>
+
+                        <li class="noborder">
+                            <a class="dropdown-toggle no-text-underline" data-toggle="dropdown" href="#" style="width: 85px;">
+                                <img class="flag-lang" src="/assets/images/flags/kw.png" width="16" height="11" alt="lang" />
+                                العربية
+                            </a>
+                            <ul class="dropdown-langs dropdown-menu">
+                                <li class="divider"></li>
+                                <li >
+                                    <a id="LnkEnglish" tabindex="-1" href="javascript:__doPostBack(&#39;ctl00$LnkEnglish&#39;,&#39;&#39;)" style="display:inline-block;width:85px;">
+                                        <img class="flag-lang" src="/assets/images/flags/us.png" width="16" height="11" alt="lang" />
+                                        English
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                       
+                            <li class="search">
+                                
+								<a href="javascript:;" onclick="show()" style="padding:5px !important;display:inline-block;">
+									<i class="fa fa-search" style="font-size:18px;"></i>
+								</a>
+								<div class="search-box" style="display: none;padding-top:8px;">
+                                    <input type="hidden" name="ctl00$hfsearch" id="hfsearch" value="0" />
+										<div class="input-group">
+											 <input name="ctl00$txt_search" type="text" id="txt_search" style="height:30px" class="form-control " placeholder="ادخل كلمة البحث" />
+                                <span class="input-group-btn">
+                                    <a id="btn_Search" class="btn btn-primary  text-white" href="javascript:__doPostBack(&#39;ctl00$btn_Search&#39;,&#39;&#39;)" style="height:30px;line-height:20px"><i class="fa fa-search"></i></a>
+                                   
+                                   
+                                </span>
+										</div>
+									
+								</div>
+                                        
+							</li>
+                       
+                       
+                         </ul>
+                    
+                    <!-- left -->
+                    <ul class="top-links list-inline pull-left ">
+
+                        <li class="noborder hidden-xs">
+                            <a  href="/ContactUs.aspx">إتصال
+                            </a>
+                        </li>
+                    
+                    </ul>
+
+                 <!-- Start of Readspeaker -->
+
+
+
+                      <ul class="top-links list-inline pull-left ">
+                        <li >   
+                            <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve" >
+    <a rel="nofollow" class="rsbtn_play" accesskey="L" title="ReadSpeaker webReader إستمع إلى هذه الصفحةِ مستخدماً" href="https://app-me.readspeaker.com/cgi-bin/rsent?customerid=7780&amp;lang=ar_ar&amp;readid=wrapper&amp;url=http://www.csb.gov.kw/Pages/Statistics?ID=16&ParentCatID=1">
+                                    <span class="rsbtn_left rsimg rspart">
+                                        <span class="rsbtn_text">
+                                            <span style="font-family: 'JF Flat regular' !important;" >استمع</span>
+                                        </span>
+                                    </span>
+                                    <span class="rsbtn_right rsimg rsplay rspart"></span>
+                                </a>
+                            </div>
+                        </li>
+                    </ul> 
+                    <!-- End of Readspeaker -->
+
+                </div>
+            </div>
+            <!-- /Top Bar -->
+
+            <div id="header" class="sticky shadow-after-3 clearfix noPrint">
+
+                <!-- TOP NAV -->
+                <header id="topNav">
+                    <div class="container">
+
+                        <!-- Mobile Menu Button -->
+                        <a class="btn btn-mobile hidden-lg hidden-md hidden-print" data-toggle="collapse" data-target=".nav-main-collapse">
+                            <i class="fa fa-bars"></i>
+                        </a>
+
+                        <!-- CSB Logo -->
+                        <a class="logo pull-right" href="/Default.aspx">
+                            <img style="width:100px ; height:90px" src="/images/newkwlogocsb.png" alt="" />
+                        </a>
+
+                        <!-- AVAILABLE CLASSES:
+                            submenu-dark = dark sub menu
+                         -->
+
+                         <!-- New Kuwait Logo -->
+                       
+
+                        <!-- Top Nav -->
+                        <div class="navbar-collapse nav-main-collapse collapse submenu-color">
+                            <nav class="nav-main">
+
+                                <ul id="topMain" class="nav nav-pills nav-main">
+
+                                    <!--Home-->
+                                    <li>
+                                        <a href="../Default.aspx">الرئيسية</a>
+                                    </li>
+
+                               <!-- About US -->
+                                    <li  class="dropdown" >
+                                        <a class="dropdown-toggle" href="#">نبذة عن الإدارة</a>
+                                          <ul class="dropdown-menu" >
+                                              <li><a href="/About.aspx?ID=Historical" >نبذة تاريخية</a></li>
+                                                    <li><a href="/About.aspx?ID=LOW" >قانون الإحصاء</a></li>
+                                                    <li><a href="/About.aspx?ID=Strategy" >الإستراتيجية</a></li>
+                                                    <li><a href="/About.aspx?ID=MSTRUCTURE" >الهيكل التنظيمي</a></li>
+                                                    <li><a href="/About.aspx?ID=princepels" >المبادئ والممارسات الإحصائية</a></li>
+                                                    <li><a href="/About.aspx?ID=Ethics" >أخلاقيات العمل الإحصائي</a></li>
+
+                                                </ul>
+                                    </li>
+
+                                    <!-- Statistics & Bulletins -->
+                                    <li class="dropdown">
+
+                                        <a class="dropdown-toggle" href="#">الإحصاءات والنشرات
+                                        </a>
+                                        <ul class="dropdown-menu" >
+                                            <li class="dropdown" >
+                                                <a  class="dropdown-toggle" href="#">
+                                                    <i  class="et-layers"></i>الإحصاءات العامة
+                                                </a>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href='/Pages/Statistics.aspx?ID=18&ParentCatID=2' ><span>المجموعة الإحصائية السنوية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=19&ParentCatID=2' ><span>اللمحة الإحصائية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=66&ParentCatID=2' ><span>خطة النشر الإحصائي</span></a></li><li><a href='/Pages/Statistics.aspx?ID=71&ParentCatID=2' ><span>أهداف التنمية المستدامة</span></a></li>
+                                                </ul>
+
+
+                                            <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i   class="et-layers"></i>الإحصاءات السكانية
+                                                </a>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href='/Pages/Statistics.aspx?ID=67&ParentCatID=1' ><span>تقديرات السكان  </span></a></li><li><a href='/Pages/Statistics.aspx?ID=6&ParentCatID=1' ><span>التعداد العام للسكان</span></a></li><li><a href='/Pages/Statistics.aspx?ID=7&ParentCatID=1' ><span>تعداد المبانى والمساكن</span></a></li><li><a href='/Pages/Statistics.aspx?ID=8&ParentCatID=1' ><span>التعداد العام للمنشاّت</span></a></li><li><a  class='dropdown-toggle' href='/Pages/Statistics.aspx?ID=10&ParentCatID=1' ><i class='et-layers'> </i> الإحصاءات الحيوية </a> 	<ul class='dropdown-menu'><li><a  href='/Pages/Statistics.aspx?ID=10&ParentCatID=1' ><span> المواليد والوفيات</span></a></li><li><a  href='/Pages/Statistics.aspx?ID=12&ParentCatID=1' ><span> الزواج والطلاق</span></a></li></ul></li><li><a href='/Pages/Statistics.aspx?ID=63&ParentCatID=1' ><span>المتعطلين عن العمل من واقع ديوان الخدمة المدنية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=13&ParentCatID=1' ><span>إحصاءات العاملين بالقطاع الحكومى (كويتي / غير كويتي )</span></a></li><li><a href='/Pages/Statistics.aspx?ID=79&ParentCatID=1' ><span>إحصاءات العاملين بالقطاع الخاص (كويتي / غير كويتي )</span></a></li><li><a href='/Pages/Statistics.aspx?ID=64&ParentCatID=1' ><span>مسح القوى العاملة</span></a></li><li><a href='/Pages/Statistics.aspx?ID=16&ParentCatID=1' ><span>مسح الدخل والإنفاق الأسري</span></a></li><li><a href='/Pages/Statistics.aspx?ID=56&ParentCatID=1' ><span>إحصاءات الهجرة</span></a></li>
+                                                </ul>
+
+                                            </li>
+
+
+                                            <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i class="et-layers"></i>الإحصاءات الاقتصادية
+                                                </a>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href='/Pages/Statistics.aspx?ID=69&ParentCatID=3' ><span>تقديرات الناتج المحلي الإجمالي الربعي</span></a></li><li><a href='/Pages/Statistics.aspx?ID=80&ParentCatID=3' ><span>تقديرات الناتج المحلي الإجمالي بالأسعار الجارية و الثابتة (السلاسل الزمنية ) </span></a></li><li><a href='/Pages/Statistics.aspx?ID=55&ParentCatID=3' ><span>التقديرات المعدلة و الاولية للحسابات القومية - الاسعار الجارية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=23&ParentCatID=3' ><span>التقديرات المعدلة و الاولية للحسابات القومية - الاسعار المثبتة</span></a></li><li><a href='/Pages/Statistics.aspx?ID=24&ParentCatID=3' ><span>الإحصاءات المالية للحكومة</span></a></li><li><a href='/Pages/Statistics.aspx?ID=25&ParentCatID=3' ><span>إحصاءات الحسابات القومية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=26&ParentCatID=3' ><span>إحصاءات الحسابات القومية وجدول المدخلات والمخرجات</span></a></li><li><a  class='dropdown-toggle' href='/Pages/Statistics.aspx?ID=28&ParentCatID=3' ><i class='et-layers'> </i> البحث السنوي للمنشآت </a> 	<ul class='dropdown-menu'><li><a  href='/Pages/Statistics.aspx?ID=28&ParentCatID=3' ><span> تجارة الجملة و التجزئة</span></a></li><li><a  href='/Pages/Statistics.aspx?ID=29&ParentCatID=3' ><span> التشييد والبناء</span></a></li><li><a  href='/Pages/Statistics.aspx?ID=30&ParentCatID=3' ><span> الصناعية</span></a></li><li><a  href='/Pages/Statistics.aspx?ID=31&ParentCatID=3' ><span> الخدمات الغير مالية</span></a></li><li><a  href='/Pages/Statistics.aspx?ID=32&ParentCatID=3' ><span> الهيئات الخاصة التي لا تهدف الى الربح و تخدم العائلات</span></a></li></ul></li><li><a href='/Pages/Statistics.aspx?ID=34&ParentCatID=3' ><span>الأرقام القياسية لأسعار المستهلك</span></a></li><li><a href='/Pages/Statistics.aspx?ID=35&ParentCatID=3' ><span>الأرقام القياسية لأسعار الجملة</span></a></li><li><a href='/Pages/Statistics.aspx?ID=36&ParentCatID=3' ><span>النشرة الفصلية لأسعار التجزئة</span></a></li><li><a href='/Pages/Statistics.aspx?ID=37&ParentCatID=3' ><span>النشرة الفصلية لأسعار الجملة</span></a></li><li><a  href='/Pages/Statistics.aspx?ID=54&ParentCatID=3' ><span> الخدمات المالية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=61&ParentCatID=3' ><span>النشرة الاحصائية لمسح الاستثمار المباشر</span></a></li><li><a href='/Pages/Statistics.aspx?ID=62&ParentCatID=3' ><span>الأرقام القياسية لأسعار المنتجين</span></a></li><li><a href='/Pages/Statistics.aspx?ID=73&ParentCatID=3' ><span>ممثلات القوة الشرائية</span></a></li>
+                                                </ul>
+                                            </li>
+
+
+                                            <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i class="et-layers"></i>الإحصاءات التجارية والزراعية  &nbsp; &nbsp;
+                                                </a>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href='/Pages/Statistics.aspx?ID=38&ParentCatID=4' ><span>إحصاءات التجارة الخارجية </span></a></li><li><a href='/Pages/Statistics.aspx?ID=65&ParentCatID=4' ><span>الأرقام القياسية لاحصاءات التجارة الخارجية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=42&ParentCatID=4' ><span>الإحصاءات الزراعية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=43&ParentCatID=4' ><span>إحصاءات الثروة السمكية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=44&ParentCatID=4' ><span>إحصاءات البيئة</span></a></li>
+                                                </ul>
+                                            </li>
+
+
+                                            <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i class="et-layers"></i>الإحصاءات الإجتماعية والخدمات  &nbsp; &nbsp;
+                                                </a>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href='/Pages/Statistics.aspx?ID=60&ParentCatID=70' ><span>إحصاءات الاتصالات وتكنولوجيا المعلومات</span></a></li><li><a href='/Pages/Statistics.aspx?ID=40&ParentCatID=70' ><span>الإحصاءات الاجتماعية </span></a></li><li><a href='/Pages/Statistics.aspx?ID=58&ParentCatID=70' ><span>إحصاءات التعليم</span></a></li><li><a href='/Pages/Statistics.aspx?ID=59&ParentCatID=70' ><span>الإحصاءات الصحية</span></a></li><li><a href='/Pages/Statistics.aspx?ID=41&ParentCatID=70' ><span>إحصاءات النقل والمواصلات</span></a></li><li><a href='/Pages/Statistics.aspx?ID=81&ParentCatID=70' ><span>إحصاءات السياحة </span></a></li>
+                                                </ul>
+                                            </li>
+
+
+                                             <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i class="et-layers"></i>الإحصاءات الخليجية  &nbsp; &nbsp;
+                                                </a>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href='/Pages/Statistics.aspx?ID=84&ParentCatID=82' ><span>إحصاءات دول مجلس التعاون الخليجي</span></a></li>
+                                                </ul>
+                                            </li>
+
+                                        </ul>
+                                    </li>
+
+                                    <!-- CSB Achievements -->
+                                    <li class="dropdown mega-menu">
+
+                                        <a href="/Achievments.aspx">إنجازات الإدارة
+                                        </a>
+
+                                    </li>
+
+                                    <!-- Studies & Reports   -->
+                                    <li class="dropdown">
+
+                                        <a class="dropdown-toggle" href="#">الدراسات و التقارير
+                                        </a>
+
+                                        <ul class="dropdown-menu">
+                                            <li><a href='/Pages/Studies.aspx?ID=57&ParentCatID= 5' ><span>أبحاث وتقارير</span></a></li><li><a href='/Pages/Studies.aspx?ID=45&ParentCatID= 5' ><span>رؤية كويتية لتطوير نشر و تبادل المعلومات الاحصائية</span></a></li><li><a href='/Pages/Studies.aspx?ID=46&ParentCatID= 5' ><span>تحديد خط المعيشة الادنى للكويتيين من ذوي الدخل المحدود </span></a></li><li><a href='/Pages/Studies.aspx?ID=48&ParentCatID= 5' ><span>مؤشرات مساواة النوع</span></a></li><li><a href='/Pages/Studies.aspx?ID=49&ParentCatID= 5' ><span>المؤشرات الديموغرافية و الاقتصادية الرئيسية للمرأة الكويتية </span></a></li><li><a href='/Pages/Studies.aspx?ID=50&ParentCatID= 5' ><span>مؤشرات اقتصادية</span></a></li><li><a href='/Pages/Studies.aspx?ID=51&ParentCatID= 5' ><span>مؤشرات راس المال البشري </span></a></li><li><a href='/Pages/Studies.aspx?ID=52&ParentCatID= 5' ><span>مؤشرات ديموغرافية </span></a></li><li><a href='/Pages/Studies.aspx?ID=53&ParentCatID= 5' ><span>مسح الدخل و الانفاق في القطاع العائلي </span></a></li><li><a href='/Pages/Studies.aspx?ID=68&ParentCatID= 5' ><span>النشرة الربعية لإحصاءات الثروة السمكية</span></a></li>
+                                        </ul>
+                                    </li>
+
+                                    <!-- Electronic Services -->
+                                    <li class="dropdown">
+
+                                        <a class="dropdown-toggle" href="#">خدمات إلكترونية
+                                        </a>
+
+                                        <ul class="dropdown-menu">
+
+
+                                            <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i class="et-layers"></i>أنظمة ألكترونية
+                                                </a>
+
+                                                <ul class="dropdown-menu">
+ <li><a href="https://sdg.csb.gov.kw/" target="_blank">موقع أهداف التنمية المستدامة</a></li>
+<li><a href="https://census.csb.gov.kw/" target="_blank">موقع التعداد</a></li>
+
+                                                    <li><a href="/Development/Plogin.aspx" target="_blank">مستهدفات الخطة الانمائية</a></li>
+<li><a href="https://sdgdata.csb.gov.kw/" target="_blank">نظام أهداف التنمية المستدامة</a></li>
+                                                    <li><a href="/Petrol/Pet_Login.aspx" target="_blank">بيانات وزارة النفط والشركات النفطية</a></li>
+                                                    <li><a href="/Mosal/Mosal_login.aspx" target="_blank">بيانات وزارة الشئون الاجتماعية والعمل</a></li>
+                                                    <li><a href="/External/ExtLogin.aspx" target="_blank">نظام تبادل البيانات الخارجية</a></li>
+                                                    <li><a href="https://cprice.csb.gov.kw/" target="_blank">نظام أسعار المستهلك</a></li>
+                                                    <li><a href="https://htl.csb.gov.kw/login.aspx" target="_blank">نظام الفنادق</a></li>
+                                                       <li><a href="https://gcm.csb.gov.kw/GulfLogin" target="_blank">نظام السوق الخليجية المشتركة </a></li>
+
+                                                </ul>
+                                            </li>
+
+
+                                            <li><a href="/Pages/CSB_Services.aspx" >متطلبات المعاملات الإحصائية</a></li>
+                                            
+                                            
+                                         
+                                             <li><a href="/EForms.aspx">نماذج إلكترونية   </a></li>
+                                              
+
+                                                                                        <li class="dropdown">
+                                                <a class="dropdown-toggle" href="#">
+                                                    <i class="et-layers"></i>خدمات معرفية/ تعليمية
+                                                </a>
+
+                                                <ul class="dropdown-menu">
+ <li><a href="/StatGame/GamesHome.aspx" target="_blank">منصة الإحصائي الصغير </a></li>
+
+
+                                                </ul>
+                                            </li>
+
+
+
+                                        </ul>
+
+                                    </li>
+
+                                    
+                                             <li class="dropdown mega-menu">
+
+                                        <a href="/Practies.aspx">ممارسات و مناقصات
+                                        </a>
+
+                                    </li>
+                                      
+
+
+                                </ul>
+
+                            </nav>
+                        </div>
+
+                    </div>
+                </header>
+                <!-- /Top Nav -->
+
+            </div>
+            <div  ID="=MContent">
+  <div ID="Maincontent"class ="container body-content padding-0 yesPrint">
+                
+
+    
+    <section class="page-header page-header-xs">
+        <div class="container">
+            <ol class="breadcrumb breadcrumb-inverse" id="breadcrumb_top">
+                <li><i class="fa fa-home"></i><a href="/Default.aspx"> الرئيسية</a></li>
+                <li class="active"> الاحصاءات والنشرات  </li>
+            </ol>
+        </div>
+    </section> 
+
+
+    <section class="Statistics_home padding-top-0 padding-bottom-0">
+
+        <div class="container">
+
+            <div class="row">
+                
+
+                <div class="col-md-3">
+                   
+                    <div class="toggle toggle-transparent toggle-accordion nomargin" >
+                        <div class="toggle nomargin" >
+                            <label id="lbl_div_1">الاحصاءات العامة</label>
+                            <div class="toggle-content" id="div_1">
+                                <ul style='margin-bottom:5px;'><li ><a id='18'  href='Statistics.aspx?ID=18&ParentCatID=2' ><span>المجموعة الإحصائية السنوية</span></a></li><li ><a id='19'  href='Statistics.aspx?ID=19&ParentCatID=2' ><span>اللمحة الإحصائية</span></a></li><li ><a id='66'  href='Statistics.aspx?ID=66&ParentCatID=2' ><span>خطة النشر الإحصائي</span></a></li><li ><a id='71'  href='Statistics.aspx?ID=71&ParentCatID=2' ><span>أهداف التنمية المستدامة</span></a></li></ul>
+                            </div>
+                        </div>
+
+                        <div class="toggle nomargin">
+                            <label id="lbl_div_2">الاحصاءات السكانية</label>
+                            <div class="toggle-content" id="div_2">
+                                <ul style='margin-bottom:5px;'><li ><a id='67'  href='Statistics.aspx?ID=67&ParentCatID=1' ><span>تقديرات السكان  </span></a></li><li ><a id='6'  href='Statistics.aspx?ID=6&ParentCatID=1' ><span>التعداد العام للسكان</span></a></li><li ><a id='7'  href='Statistics.aspx?ID=7&ParentCatID=1' ><span>تعداد المبانى والمساكن</span></a></li><li ><a id='8'  href='Statistics.aspx?ID=8&ParentCatID=1' ><span>التعداد العام للمنشاّت</span></a></li><li ><a href='Statistics.aspx?ID=10&ParentCatID=1' class='parent' ><span>الإحصاءات الحيوية </span></a> <ul class='toggle-content' style='padding-right: 30px;'><li><a  id='10' href='Statistics.aspx?ID=10&ParentCatID=1' ><span> المواليد والوفيات</span></a></li><li><a  id='12' href='Statistics.aspx?ID=12&ParentCatID=1' ><span> الزواج والطلاق</span></a></li></ul></li><li ><a id='63'  href='Statistics.aspx?ID=63&ParentCatID=1' ><span>المتعطلين عن العمل من واقع ديوان الخدمة المدنية</span></a></li><li ><a id='13'  href='Statistics.aspx?ID=13&ParentCatID=1' ><span>إحصاءات العاملين بالقطاع الحكومى (كويتي / غير كويتي )</span></a></li><li ><a id='79'  href='Statistics.aspx?ID=79&ParentCatID=1' ><span>إحصاءات العاملين بالقطاع الخاص (كويتي / غير كويتي )</span></a></li><li ><a id='64'  href='Statistics.aspx?ID=64&ParentCatID=1' ><span>مسح القوى العاملة</span></a></li><li ><a id='16'  href='Statistics.aspx?ID=16&ParentCatID=1' ><span>مسح الدخل والإنفاق الأسري</span></a></li><li ><a id='56'  href='Statistics.aspx?ID=56&ParentCatID=1' ><span>إحصاءات الهجرة</span></a></li></ul>
+                            </div>
+                        </div>
+
+                        <div class="toggle nomargin" >
+                            <label id="lbl_div_3" >الإحصاءات الاقتصادية</label>
+                            <div class="toggle-content" id="div_3"">
+                                <ul style='margin-bottom:5px;'><li ><a id='69'  href='Statistics.aspx?ID=69&ParentCatID=3' ><span>تقديرات الناتج المحلي الإجمالي الربعي</span></a></li><li ><a id='80'  href='Statistics.aspx?ID=80&ParentCatID=3' ><span>تقديرات الناتج المحلي الإجمالي بالأسعار الجارية و الثابتة (السلاسل الزمنية ) </span></a></li><li ><a id='55'  href='Statistics.aspx?ID=55&ParentCatID=3' ><span>التقديرات المعدلة و الاولية للحسابات القومية - الاسعار الجارية</span></a></li><li ><a id='23'  href='Statistics.aspx?ID=23&ParentCatID=3' ><span>التقديرات المعدلة و الاولية للحسابات القومية - الاسعار المثبتة</span></a></li><li ><a id='24'  href='Statistics.aspx?ID=24&ParentCatID=3' ><span>الإحصاءات المالية للحكومة</span></a></li><li ><a id='25'  href='Statistics.aspx?ID=25&ParentCatID=3' ><span>إحصاءات الحسابات القومية</span></a></li><li ><a id='26'  href='Statistics.aspx?ID=26&ParentCatID=3' ><span>إحصاءات الحسابات القومية وجدول المدخلات والمخرجات</span></a></li><li ><a href='Statistics.aspx?ID=28&ParentCatID=3' class='parent' ><span>البحث السنوي للمنشآت </span></a> <ul class='toggle-content' style='padding-right: 30px;'><li><a  id='28' href='Statistics.aspx?ID=28&ParentCatID=3' ><span> تجارة الجملة و التجزئة</span></a></li><li><a  id='29' href='Statistics.aspx?ID=29&ParentCatID=3' ><span> التشييد والبناء</span></a></li><li><a  id='30' href='Statistics.aspx?ID=30&ParentCatID=3' ><span> الصناعية</span></a></li><li><a  id='31' href='Statistics.aspx?ID=31&ParentCatID=3' ><span> الخدمات الغير مالية</span></a></li><li><a  id='32' href='Statistics.aspx?ID=32&ParentCatID=3' ><span> الهيئات الخاصة التي لا تهدف الى الربح و تخدم العائلات</span></a></li></ul></li><li ><a id='34'  href='Statistics.aspx?ID=34&ParentCatID=3' ><span>الأرقام القياسية لأسعار المستهلك</span></a></li><li ><a id='35'  href='Statistics.aspx?ID=35&ParentCatID=3' ><span>الأرقام القياسية لأسعار الجملة</span></a></li><li ><a id='36'  href='Statistics.aspx?ID=36&ParentCatID=3' ><span>النشرة الفصلية لأسعار التجزئة</span></a></li><li ><a id='37'  href='Statistics.aspx?ID=37&ParentCatID=3' ><span>النشرة الفصلية لأسعار الجملة</span></a></li><li><a  id='54' href='Statistics.aspx?ID=54&ParentCatID=3' ><span> الخدمات المالية</span></a></li><li ><a id='61'  href='Statistics.aspx?ID=61&ParentCatID=3' ><span>النشرة الاحصائية لمسح الاستثمار المباشر</span></a></li><li ><a id='62'  href='Statistics.aspx?ID=62&ParentCatID=3' ><span>الأرقام القياسية لأسعار المنتجين</span></a></li><li ><a id='73'  href='Statistics.aspx?ID=73&ParentCatID=3' ><span>ممثلات القوة الشرائية</span></a></li></ul>
+                            </div>
+                        </div>
+
+                        <div class="toggle nomargin">
+                            <label id="lbl_div_4">الإحصاءات التجارية والزراعية </label>
+                            <div class="toggle-content"  id="div_4" >
+                                <ul style='margin-bottom:5px;'><li ><a id='38'  href='Statistics.aspx?ID=38&ParentCatID=4' ><span>إحصاءات التجارة الخارجية </span></a></li><li ><a id='65'  href='Statistics.aspx?ID=65&ParentCatID=4' ><span>الأرقام القياسية لاحصاءات التجارة الخارجية</span></a></li><li ><a id='42'  href='Statistics.aspx?ID=42&ParentCatID=4' ><span>الإحصاءات الزراعية</span></a></li><li ><a id='43'  href='Statistics.aspx?ID=43&ParentCatID=4' ><span>إحصاءات الثروة السمكية</span></a></li><li ><a id='44'  href='Statistics.aspx?ID=44&ParentCatID=4' ><span>إحصاءات البيئة</span></a></li></ul>
+                            </div>
+                        </div>
+
+                        <div class="toggle nomargin">
+                            <label id="lbl_div_5">الاحصاءات الاجتماعية والخدمات </label>
+                            <div class="toggle-content" id="div_5">
+                                <ul style='margin-bottom:5px;'><li ><a id='60'  href='Statistics.aspx?ID=60&ParentCatID=70' ><span>إحصاءات الاتصالات وتكنولوجيا المعلومات</span></a></li><li ><a id='40'  href='Statistics.aspx?ID=40&ParentCatID=70' ><span>الإحصاءات الاجتماعية </span></a></li><li ><a id='58'  href='Statistics.aspx?ID=58&ParentCatID=70' ><span>إحصاءات التعليم</span></a></li><li ><a id='59'  href='Statistics.aspx?ID=59&ParentCatID=70' ><span>الإحصاءات الصحية</span></a></li><li ><a id='41'  href='Statistics.aspx?ID=41&ParentCatID=70' ><span>إحصاءات النقل والمواصلات</span></a></li><li ><a id='81'  href='Statistics.aspx?ID=81&ParentCatID=70' ><span>إحصاءات السياحة </span></a></li></ul>
+                            </div>
+                        </div>
+
+
+
+                        <div class="toggle nomargin">
+                            <label id="lbl_div_6">الاحصاءات الخليجية </label>
+                            <div class="toggle-content" id="div_6">
+                                <ul style='margin-bottom:5px;'><li ><a id='84'  href='Statistics.aspx?ID=84&ParentCatID=82' ><span>إحصاءات دول مجلس التعاون الخليجي</span></a></li></ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="col-md-9">
+                    
+
+                    <ul class="nav nav-tabs">
+                        <li id="TT2" ><a href="#T2"  data-toggle="tab">الموضوع </a></li>
+                        <li id="TT3" class="active" ><a href="#T3"  data-toggle="tab">النشرات الإحصائية </a></li>
+                        <li id="TT4"><a href="#T4" data-toggle="tab">البيانات الوصفية </a></li>
+                          <li id="TT5"><a href="#T5" data-toggle="tab">التقارير </a></li>
+                    </ul>
+
+                    <div class="tab-content">
+
+                        <div class="tab-pane fade" id="T2">
+                            <div class="row">
+
+                                <div class="col-md-12">
+                                    
+                                </div>
+
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-12">
+
+                                    <div class="list-group">
+
+                                        <a href="#" class="list-group-item active">التعريف</a>
+                                        <a href="#" class="list-group-item">
+                                            <span id="MainContent_lbl_defention"><b></b>
+<b></b></span></a>
+                                        <a href="#" class="list-group-item">
+                                            
+
+                                        </a>
+
+                                        <a href="#" class="list-group-item active">المكونات</a>
+                                        <a href="#" class="list-group-item">
+                                            <span id="MainContent_lbl_component"><strong>الأهداف الرئيسية للمسح: <br/></strong>
+
+
+
+<strong>1- التعرف على
+السلع والخدمات التي يستهلكها المجتمع بمستوياته المختلفة لتقدير الطلب الحالي
+وهيكله لتحديد ما يجب أن يكون عليه هذا الطلب عند تحديد مستوى الاستهلاك في الخطط
+القومية . <br/></strong>
+<strong>2- معرفة التوزيع
+النسبي للإنفاق على مجموعات الإنفاق الاستهلاكي حتى يمكن استخدام هذا التوزيع في
+خلق أوزان تخدم في تركيب الرقم القياسي لنفقة المعيشة . <br/></strong>
+<strong>3- حساب المرونات
+السلعية التي يمكن استخدامها في التنبؤ بالاستهلاك في المستقبل . <br/></strong>
+<strong>4- دراسة العلاقة
+بين السمات السكانية للأسرة وإنفاقها الاستهلاكي . <br/></strong>
+<strong>5- محاولة الحصول
+على مؤشرات لدخل القطاع العائلي ومصادره المختلفة . <br/></strong></span></a>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="tab-pane fade in active " id="T3">
+                            <div class="row">
+                                <div class="col-md-6 col-sm-6">
+                                    <label>الفترة المرجعية</label>
+                                    <select name="ctl00$MainContent$ddl_tbls" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$MainContent$ddl_tbls\&#39;,\&#39;\&#39;)&#39;, 0)" id="ddl_tbls" class="form-control select2">
+	<option selected="selected" value="0">-- كل السنوات--</option>
+	<option value="2021">2021</option>
+	<option value="2013">2013</option>
+	<option value="2007">2007</option>
+	<option value="2000">2000</option>
+	<option value="1999">1999</option>
+
+</select>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6">
+                                    <label>نوع الاصدار</label>
+                                    <select name="ctl00$MainContent$ddl_vertypes" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$MainContent$ddl_vertypes\&#39;,\&#39;\&#39;)&#39;, 0)" id="ddl_vertypes" class="form-control select2">
+	<option selected="selected" value="0">--- الكل ---</option>
+	<option value="سنوية">سنوية</option>
+	<option value="نصف سنوية">نصف سنوية</option>
+	<option value="ربع سنوية">ربع سنوية</option>
+	<option value="شهرية">شهرية</option>
+
+</select>
+                                </div>
+                            </div>
+
+                             <div class="row">
+
+                                <div class="col-md-12 col-sm-12">
+                                     <div class="container toast-bottom-full-width padding-0" ID="marq" style="background-color: white;">
+
+         
+
+            <div class="col-md-12 nomargin ltr" style="color: red; font-size: 17px; direction:rtl;">
+                    
+             
+            </div>
+
+        </div>
+                                
+
+
+                                    <div class="container toast-bottom-full-width padding-0">
+                                        
+
+                                         
+
+                                                <table class="table table-striped table-bordered table-hover table-responsive" id="sample_3">
+
+                                                     <thead>
+                                                        <tr style="background-color: #004080 !important; color: #fff;">
+                            
+                                                            <th class="text-center">العنوان </th>
+                                                            <th class="text-center">تحميل </th>
+                                                            <th class="text-center">نوع الاصدار </th>
+                                                            <th class="text-center">الفترة المرجعية </th>
+                                                            <th class="text-center">مرات التحميل </th>
+                                                            <th style="display: none;"></th>
+
+                                                        </tr>
+                                                    </thead>
+
+                                                    <tbody>
+                                            
+                                                <tr>
+                                                    <td  class="text-welcome">
+                                                        مسح الدخل والإنفاق الأسري 2021/2019
+                                                    </td>
+
+                                                    <td class="text-center">
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton3_0" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl01$LinkButton3&#39;,&#39;&#39;)">
+                                                              <img src="../images/pdf_icon_16x16.png" alt=" ملف pdf" title="تحميل ملف pdf"/> 
+                                                        </a>
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton4_0" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl01$LinkButton4&#39;,&#39;&#39;)">
+                                                            <img src="../images/icon_xls.png" alt=" ملف Excel" title="تحميل ملف Excel" /> 
+                                                        </a>
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        سنوية
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        2021
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;">3128 </span>
+                                                    </td>
+
+                                                    <td style="display: none;"></td>
+
+
+                                                </tr>
+
+
+                                            
+                                                <tr>
+                                                    <td  class="text-welcome">
+                                                        مسح الدخل والإنفاق العائلى 2013
+                                                    </td>
+
+                                                    <td class="text-center">
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton3_1" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl02$LinkButton3&#39;,&#39;&#39;)">
+                                                              <img src="../images/pdf_icon_16x16.png" alt=" ملف pdf" title="تحميل ملف pdf"/> 
+                                                        </a>
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton4_1" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl02$LinkButton4&#39;,&#39;&#39;)">
+                                                            <img src="../images/icon_xls.png" alt=" ملف Excel" title="تحميل ملف Excel" /> 
+                                                        </a>
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        سنوية
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        2013
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;">25405 </span>
+                                                    </td>
+
+                                                    <td style="display: none;"></td>
+
+
+                                                </tr>
+
+
+                                            
+                                                <tr>
+                                                    <td  class="text-welcome">
+                                                        مسح الدخل والإنفاق الأسري 2007 - 2008 
+                                                    </td>
+
+                                                    <td class="text-center">
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton3_2" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl03$LinkButton3&#39;,&#39;&#39;)">
+                                                              <img src="../images/pdf_icon_16x16.png" alt=" ملف pdf" title="تحميل ملف pdf"/> 
+                                                        </a>
+
+                                                        
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        سنوية
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        2007
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;">3121 </span>
+                                                    </td>
+
+                                                    <td style="display: none;"></td>
+
+
+                                                </tr>
+
+
+                                            
+                                                <tr>
+                                                    <td  class="text-welcome">
+                                                        مسح الدخل والإنفاق في القطاع العائلي في دولة الكويت 1999 - 2000 
+                                                    </td>
+
+                                                    <td class="text-center">
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton3_3" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl04$LinkButton3&#39;,&#39;&#39;)">
+                                                              <img src="../images/pdf_icon_16x16.png" alt=" ملف pdf" title="تحميل ملف pdf"/> 
+                                                        </a>
+
+                                                        
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        سنوية
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        2000
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;">819 </span>
+                                                    </td>
+
+                                                    <td style="display: none;"></td>
+
+
+                                                </tr>
+
+
+                                            
+                                                <tr>
+                                                    <td  class="text-welcome">
+                                                        مسح الدخل والإنفاق العائلى 1999 - 2000
+                                                    </td>
+
+                                                    <td class="text-center">
+
+                                                        <a id="MainContent_RPT_Statistic_LinkButton3_4" href="javascript:__doPostBack(&#39;ctl00$MainContent$RPT_Statistic$ctl05$LinkButton3&#39;,&#39;&#39;)">
+                                                              <img src="../images/pdf_icon_16x16.png" alt=" ملف pdf" title="تحميل ملف pdf"/> 
+                                                        </a>
+
+                                                        
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        سنوية
+
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        1999
+                                                    </td>
+
+                                                    <td class="text-center">
+                                                        <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;">776 </span>
+                                                    </td>
+
+                                                    <td style="display: none;"></td>
+
+
+                                                </tr>
+
+
+                                            
+                                                    </tbody>
+					                            </table>
+
+
+                                            
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="tab-pane fade" id="T4">
+                            <div class="row">
+
+                                <div class="col-md-12">
+                                    <a onclick="return confirm(&#39;هل تريد تحميل الملف&#39;);" id="MainContent_lnk_downs" href="javascript:__doPostBack(&#39;ctl00$MainContent$lnk_downs&#39;,&#39;&#39;)"><img src="../images/pdf.jpg" alt="" /></a>
+                                </div>
+
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-12">
+
+                                    <span id="MainContent_lbl_calc_title">مسح الدخل والإنفاق الأسري 2013</span>
+                                    <span id="MainContent_lbl_calc_details"><strong> </strong><strong><br />
+</strong></span>
+
+                                </div>
+                            </div>
+
+
+                        </div>
+
+
+   <div class="tab-pane fade" id="T5">
+                            <div class="row">
+                                <div class="col-md-6 col-sm-6">
+                                    <label>الفترة المرجعية</label>
+                                    <select name="ctl00$MainContent$DDLtbls1" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$MainContent$DDLtbls1\&#39;,\&#39;\&#39;)&#39;, 0)" id="DDLtbls1" class="form-control select2">
+	<option selected="selected" value="0">-- كل السنوات--</option>
+	<option value="2021">2021</option>
+	<option value="2013">2013</option>
+	<option value="2007">2007</option>
+	<option value="2000">2000</option>
+	<option value="1999">1999</option>
+
+</select>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6">
+                                    <label>نوع الاصدار</label>
+                                    <select name="ctl00$MainContent$ddl_vertypes1" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$MainContent$ddl_vertypes1\&#39;,\&#39;\&#39;)&#39;, 0)" id="ddl_vertypes1" class="form-control select2">
+	<option selected="selected" value="0">--- الكل ---</option>
+	<option value="سنوية">سنوية</option>
+	<option value="نصف سنوية">نصف سنوية</option>
+	<option value="ربع سنوية">ربع سنوية</option>
+	<option value="شهرية">شهرية</option>
+
+</select>
+                                </div>
+                            </div>
+
+                             <div class="row">
+
+                                <div class="col-md-12 col-sm-12">
+                                     <div class="container toast-bottom-full-width padding-0" ID="marq" style="background-color: white;">
+
+         
+
+            <div class="col-md-12 nomargin ltr" style="color: red; font-size: 17px; direction:rtl;">
+                    
+             
+            </div>
+
+        </div>
+                                
+
+
+                                    <div class="container toast-bottom-full-width padding-0">
+                                        
+
+                                         
+
+                                                <table class="table table-striped table-bordered table-hover table-responsive" id="sample_3">
+
+                                                     <thead>
+                                                        <tr style="background-color: #004080 !important; color: #fff;">
+                            
+                                                            <th class="text-center">العنوان </th>
+                                                            <th class="text-center">تحميل </th>
+                                                            <th class="text-center">نوع الاصدار </th>
+                                                            <th class="text-center">الفترة المرجعية </th>
+                                                            <th class="text-center">مرات التحميل </th>
+                                                            <th style="display: none;"></th>
+
+                                                        </tr>
+                                                    </thead>
+
+                                                    <tbody>
+                                            
+                                                    </tbody>
+					                            </table>
+
+
+                                            
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+                                                 <input type="hidden" name="ctl00$MainContent$Cat_itemID" id="Cat_itemID" />
+     <input type="hidden" name="ctl00$MainContent$HF_Tabid" id="HF_Tabid" value="100" />
+                                                 <input type="hidden" name="ctl00$MainContent$Cat_item_ParentD" id="Cat_item_ParentD" />
+
+
+	
+      
+    <script type="text/javascript"  src="../assets/plugins/jquery/jquery-2.1.4.min.js"></script>
+    <div id="Panel_Statistic" class="modal fade exampleModalLongTitle" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true" style="position:absolute; top: 0% !important;right:15%;overflow:visible;">
+                <div  class="modal-dialog modal-lg" style="width:80%;">
+                    <div class="modal-content">
+
+                        <div id="model2_header" class="modal-header">
+                            <button type="button"  id="btn_x_STC" class="close" onclick="close_Model()" data-dismiss="modal" aria-label="Close" style="float: left"><span aria-hidden="true">&times;</span></button>
+                            <h4 class="modal-title" id="myModalLabel_STC">
+                                <span id="MainContent_lbl_MTitle">مسح الدخل والإنفاق الأسري 2021/2019</span>
+                            </h4>
+                        </div>
+
+                        <div class="modal-body" >
+                            
+                             <div class="container" style="max-height:600px; overflow-y:auto">
+
+                                
+
+                                        <table class="table table-striped table-bordered table-hover table-responsive" id="sample_3">
+                                            <thead>
+                                                <tr style="background-color: #004080 !important; color: #fff;">
+                                                    <th class="text-center">العنوان </th>
+                                                    <th class="text-center">تحميل </th>
+                                                    <th class="text-center">نوع الاصدار </th>
+                                                    <th class="text-center">الفترة المرجعية </th>
+                                                    <th class="text-center">مرات التحميل </th>
+                                                    <th style="display: none;"></th>
+
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                مسح الدخل والإنفاق الأسري 2021/2019
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton3_0" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl01$LinkButton3&#39;,&#39;&#39;)" style="margin-left: 5px; margin-right: 5px;">
+                                                   <img src="../images/pdf_icon_16x16.png" alt="" />
+                                                </a>
+
+                                                
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 1368 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                أ . خصائص الأسر المعيشية
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_1" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl02$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 262 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ب. ظروف سكن الأسر المعيشية
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_2" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl03$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 134 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ج.  إنفاق الأسر المعيشية على السلع والخدمات
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_3" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl04$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 301 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌د.  توزيع الأسر المعيشية حسب فئات الإنفاق
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_4" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl05$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 176 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ز.  إيرادات الأسر المعيشية ومكوناتها
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_5" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl06$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 187 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ح.  متوسط نصيب الأسرة من الإيراد الشهري للأسر
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_6" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl07$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 146 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ط. متوسط نصيب الفرد من الإيراد الشهري للأسر
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_7" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl08$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 142 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ه.  متوسط نصيب الأسرة من الإنفاق الشهري للأسر
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_8" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl09$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 153 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌و.  متوسط نصيب الفرد من الإنفاق الشهري للأسر
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_9" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl10$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 137 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        <tr>
+                                 
+                                            <td  class="text-welcome">
+
+                                                ‌ي.  متوسط نصيب المتكسب من الإيراد الشهري للأسر
+                                                               
+                                            </td>
+                                            <td class="text-center">
+
+                                                
+
+                                                <a id="MainContent_RepeaterForChild_LinkButton4_10" href="javascript:__doPostBack(&#39;ctl00$MainContent$RepeaterForChild$ctl11$LinkButton4&#39;,&#39;&#39;)">
+                                                    <img src="../images/icon_xls.png" alt="" /> 
+                                                </a>
+
+                                            </td>
+
+                                            <td class="text-center">  سنوية  </td>
+
+                                            <td class="text-center">
+                                                2021
+                                            </td>
+                                            <td class="text-center">
+                                                   <span class="badge-aqua btn-xs badge-corner" data-toggle="tooltip" data-original-title="عدد مرات التحميل " style="border-radius: 10px;text-align:center; color: #fff !important;"> 122 </span>
+                                            </td>
+
+                                            <td style="display: none;"></td>
+
+
+                                        </tr>
+
+
+                                    
+                                        </tbody>
+					        </table>
+
+                                    
+                    </div>
+
+
+                        </div>
+                        <div class="modal-footer" style="text-align:center">
+                            <Button  id="btn_closeSTC" class="btn btn-default" onclick="close_Model()"  data-dismiss="modal">إغــــلاق</Button>
+                        </div>
+                    </div>
+                </div>
+
+        </div>
+
+    
+
+          
+
+     	<!---------------------------- End of Model ---------------------------------->
+
+     <script type="text/javascript">
+         //$.noConflict();
+        function ShowPop()
+        {
+             $("#Panel_Statistic").removeClass("modal fade bs-example-modal-lg");
+             $("#Panel_Statistic").addClass("modal fade bs-example-modal-lg in");
+             $("#Panel_Statistic").css("display", "block");
+            
+
+             ToggleItems($('#Cat_item_ParentD').val(), $('#Cat_itemID').val());
+         }
+
+        function close_Model() {
+
+            $("#Panel_Statistic").removeClass("modal fade bs-example-modal-lg in");
+            $("#Panel_Statistic").addClass("modal fade bs-example-modal-lg");
+            $("#Panel_Statistic").css("display", "none");
+           
+        }
+
+
+        function ToggleItems(Category_DivID , ItemID) {
+
+            $(document).ready(function () {
+
+                // Fill the hidden fields
+                $('#Cat_itemID').val(ItemID);
+                $('#Cat_item_ParentD').val(Category_DivID);
+                var tabid1 = $('#HF_Tabid').val();
+                if (tabid1 == 73) {
+                    $('#TT3').removeClass("active");
+                    $('#T3').removeClass("in active");
+                    $('#TT5').removeClass("active");
+                    $('#T5').removeClass("in active");
+                    $('#TT2').addClass("active");
+                     $('#T2').addClass("in active");
+
+                    //tab-pane fade 
+                }
+                else if (tabid1 == 9999)
+                {
+                    $('#TT3').removeClass("active");
+                    $('#T3').removeClass("in active");
+                    $('#TT2').removeClass("active");
+                    $('#T2').removeClass("in active");
+                    $('#TT5').addClass("active");
+                    $('#T5').addClass("in active");
+                }
+                else {
+                   $('#TT2').removeClass("active");
+                    $('#T2').removeClass("in active");
+                    $('#TT5').removeClass("active");
+                    $('#T5').removeClass("in active");
+                    $('#TT3').addClass("active");
+                     $('#T3').addClass("in active");
+
+                }
+                
+                // toggle the category
+                $('#' + Category_DivID).slideToggle("slow");
+
+                // Activate the item in the category
+                $('#' + ItemID).focus();
+                $('#' + ItemID).attr("style", "color:Red;")
+
+                //Updating the breadcrumb
+                $('#breadcrumb_top').empty();
+                $('#breadcrumb_top').html(" <li><i class='fa fa-home'></i><a href='/Default.aspx'> الرئيسية</a></li>" +
+                                            "<li> الاحصاءات والنشرات</li>" +
+                                            "<li> " + $('#lbl_' + Category_DivID).text() + "</li>" +
+                                            "<li class='active'> " + $('#' + ItemID).text() + "</li>");
+               
+            
+            });
+        }
+
+        function ToggleSelItem() {
+            var cat= $('#Cat_item_ParentD').val();
+            var item = $('#Cat_itemID').val()
+            ToggleItems(cat, item)
+        }
+     </script>
+
+    <style type="text/css">
+
+        .select2-container {
+            width:100% !important;
+        }
+
+    </style>
+     <!-- PRELOADER -->
+        <div id="preloader" class="noPrint">
+            <div class="inner">
+                <span class="loader"></span>
+            </div>
+        </div>
+        <!-- /PRELOADER -->
+
+                <hr />
+            </div>
+            </div>
+         
+            <!-- FOOTER -->
+            <footer id="footer" class="noPrint">
+                <div class="container padding-top-30 margin-bottom-20">
+
+                    <div class="row">
+
+                        <div class="col-md-4">
+                            <!-- Footer Logo -->
+                            <img class="footer-logo" style="margin-right: -16px; width:300px" src="/images/newKWLOGOcsb3.png" alt="logo" />
+
+                            <!-- Small Description -->
+                            <!--<p>Integer posuere erat a ante venenatis dapibus posuere velit aliquet.</p>-->
+                            <!-- Contact Address -->
+                            <address>
+                                <ul class="list-unstyled">
+                                    <li>  <a style="cursor:pointer;" target="_blank" href="//www.google.com/maps/place/Central+Statistical+Bureau/@29.380899,47.9737919,17z/data=!3m1!4b1!4m2!3m1!1s0x0:0xc7b6d6e697f208d8"  class="wiew_map">
+                                                <i class="fa fa-map-marker fa-3x"></i>شرق - شـارع الخليج العربى - بجوار مسجد الدولة الكبير
+                                              </a>
+                                        </li>
+
+                                    <li><i class="fa fa-phone fa-2x"></i>هاتف : 22428200</li>
+
+                                    <li><i class="fa fa-phone fa-2x"></i>الرقم الداخلي : 1148- 1231 - 1320</li>
+
+                                    <li><i class="fa fa-envelope fa-2x"></i><a href="mailto:info@csb.gov.kw">info@csb.gov.kw</a></li>
+                                     
+
+                                </ul>
+                            </address>
+                            <!-- /Contact Address -->
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <!-- Latest Blog Post -->
+                            <h4 class="letter-spacing-1">روابط هامة</h4>
+                            <ul class="footer-posts list-unstyled">
+                                <li>
+                                    <a href="https://lmis.csb.gov.kw/" target="_blank">نظام معلومات سوق العمل</a>
+                                    <!--<small>29 June 2015</small>-->
+                                </li>
+
+                                <li>
+                                    <a href="https://www.e.gov.kw/sites/KGOArabic/Pages/HomePage.aspx" target="_blank">البوابة الإلكترونية لدولة الكويت</a>
+                                    <!--<small>29 June 2015</small>-->
+                                </li>
+
+                                <li>
+                                    <a href="http://www.csc.net.kw:8888/csc/ar/home.jsp" target="_blank">البوابة الألكترونية للخدمة المدنية</a>
+                                    <!--<small>29 June 2015</small>-->
+                                </li>
+
+                                <li>
+                                    <a href="https://www.paci.gov.kw/Default.aspx" target="_blank">الهيئة العامه للمعلومات المدنية</a>
+                                </li>
+                                
+                              
+
+                               <li>
+                                   <a href="/pages/Special_websites.aspx">مواقع متخصصة</a>
+                               </li>
+
+                                <li>
+                                   <a href="PrivcyPolicy.aspx">سياسة استخدام البيانات</a>
+                               </li>
+
+
+                                 <li>
+                                   <a href="/Documents/Functional-behaviour.pdf">مدونة السلوك لموظفي الجهات الحكومية </a>
+                               </li>
+
+                            </ul>
+                            <!-- /Latest Blog Post -->
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <!-- Newsletter Form -->
+                            <h4 class="letter-spacing-1">تواصل معنا</h4>
+                            <p>
+                                اشترك فى النشرة البريدية لتصلك أخر الاخبار
+                            </p>
+
+                            
+                            <div class="input-group validate">
+                                <span class="input-group-addon"><i class="fa fa-envelope"></i></span>
+                                <input id="txt_mail" type="email" name="email" class="form-control required" placeholder="ادخل البريد الإلكترونى" />
+                                <span class="input-group-btn">
+                                    <input id="btn_Subscribe" onclick='SubscribeEmail();' type="button" value="إشتراك" class="btn btn-success bg-blue text-white" />
+                                </span>
+                            </div>
+                          
+
+                            <!-- /Newsletter Form -->
+
+                            <!-- Social Icons -->
+                            <div class="margin-top-20">
+                         <a href="https://x.com/CSBkw" target="_blank" title="X">
+  <svg class="social-icon1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path d="M4.5 3h5.9l3.6 5.3L18.7 3H21l-6.4 7.2L21 21h-5.9l-4-5.8L5 21H3.2l6.9-7.7L3 3z"/>
+  </svg>
+</a>
+
+<a href="https://www.instagram.com/csb.kw/" target="_blank" title="Instagram">
+  <svg class="social-icon1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-2a1.5 1.5 0 100 3 1.5 1.5 0 000-3z"/>
+  </svg>
+</a>
+
+<a href="https://www.youtube.com/channel/UCB5e6PjBao0D3dJ0UvEaPdg" target="_blank" title="YouTube">
+  <svg class="social-icon1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path d="M10 15l5.2-3-5.2-3v6zm12-6.2v6.4c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V8.8c0-1.1.9-2 2-2h16c1.1 0 2 .9 2 2z"/>
+  </svg>
+</a>
+
+                                <a href="https://www.facebook.com/Kuwait-Central-Statistical-Bureau-581402578552972/" target="_blank"  title="Facebook">
+  <svg class="social-icon1" xmlns="http://www.w3.org/2000/svg"viewBox="0 0 24 24">
+    <path d="M22.675 0H1.325C0.593 0 0 0.593 0 1.325v21.351C0 23.407 0.593 24 1.325 24h11.495v-9.294H9.691v-3.622h3.129V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.466 0.099 2.798 0.143v3.24l-1.918 0.001c-1.504 0-1.796 0.715-1.796 1.763v2.31h3.59l-0.467 3.622h-3.123V24h6.116C23.407 24 24 23.407 24 22.676V1.325C24 0.593 23.407 0 22.675 0z"/>
+  </svg>
+</a>
+
+
+
+                            </div>
+                            <!-- /Social Icons -->
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="copyright">
+                    <div class="container text-center height-20">
+                        <p>جميع الحقوق محفوظة &copy; 2026 -    الإدارة المركزية للإحصاء</p>
+                    </div>
+                </div>
+            </footer>
+            <!-- /FOOTER -->
+
+            <!-- Modal -->
+            <div class="modal fade bs-example-modal-sm noPrint" id="Msg_Alert" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-sm">
+                    <div class="modal-content noPrint" style="border-top-color: #1265a8 !important;">
+
+                        <!-- header modal -->
+                        <div class="modal-header noPrint">
+                            <button type="button" class="close" onclick="close_Run_msg()" data-dismiss="modal" style="float: left;" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                            <h4 class="modal-title" style="float: right;" id="mySmallModalLabel1">تنبيه</h4>
+                        </div>
+
+                        <!-- body modal -->
+                        <div class="modal-body noPrint" style="padding-bottom: 50px !important; padding-top: 20px !important; direction: rtl;">
+
+                            <span id="lbl_alertmsg" style="float: right; font-size: 14px !important; font-weight: bold !important;"></span>
+                        </div>
+
+                        <div class="modal-footer noPrint">
+                            <button type="button" class="btn btn-default" onclick="close_Run_msg()" style="float: left; font-size: 16px !important; font-weight: bold !important;" data-dismiss="modal">إغلاق</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- /Modal -->
+
+            <script type="text/javascript">
+
+                // Subscribe with email
+                function SubscribeEmail() {
+                    $.ajax({
+                        type: "GET",
+                        url: "/Utillities_Handler.ashx?fun=Subscribe&email=" + $("#txt_mail").val(),
+                        //data: "{ 'fun': 'Subscribe' , 'email':'" + $("#txt_mail").val() + "'}",
+                        contentType: "application/json; charset=utf-8",
+                        //dataType: "json",
+                        success: function (response) {
+                            if (response == "Email_NotValid") { Run_msg('يجب ادخال بريد الكترونى صحيح') }
+                            else if (response == "MoreThan50") { Run_msg('يجب ألا يزيد البريد الكترونى عن 50 حرف') }
+                            else if (response == "Subscibed") { Run_msg('تم الأشتراك بنجاح فى النشرة البريدية') }
+                            else if (response == "Subscibed_Before") { Run_msg('أنت مشترك بالفعل فى النشرة البريدية') }
+
+                        },
+                        error: function (response) {
+                            Run_msg(response.error.toString());
+                        }
+
+                    });
+                }
+
+                ///////////////////for alert messages/////////////////////////////////////////
+
+                function Run_msg(msg_txt) {
+
+                    $("#lbl_alertmsg").text('');
+                    $("#lbl_alertmsg").text(msg_txt);
+                    $("#Msg_Alert").removeClass("modal fade bs-example-modal-sm");
+                    $("#Msg_Alert").addClass("modal fade bs-example-modal-sm in");
+                    $("#Msg_Alert").css("display", "block");
+                }
+
+
+                function close_Run_msg(msg_txt) {
+
+                    $("#lbl_alertmsg").text('');
+                    $("#lbl_alertmsg").text(msg_txt);
+                    $("#Msg_Alert").removeClass("modal fade bs-example-modal-sm in");
+                    $("#Msg_Alert").addClass("modal fade bs-example-modal-sm");
+                    $("#Msg_Alert").css("display", "none");
+
+                }
+
+                function show() {
+                    var Hval = $("#hfsearch").val();
+                    if (Hval == 0) {
+
+                        $(".search-box").css("display", "inline-table");
+                        $("#hfsearch").val("1");
+                    }
+                    else {
+                        $(".search-box").css("display", "none");
+                        $("#hfsearch").val("0");
+                    }
+                }
+
+            </script>
+
+        </div>
+        <!-- /wrapper-->
+
+        <!-- SCROLL TO TOP -->
+        <a href="#" id="toTop"></a>
+
+        <!-- PRELOADER -->
+      
+        <!-- /PRELOADER -->
+
+        <!-- JAVASCRIPT FILES -->
+        <script type="text/javascript">var plugin_path = '/assets/plugins/';</script>
+        <script type="text/javascript" src="/assets/plugins/jquery/jquery-2.1.4.min.js"></script>
+        <script type="text/javascript" src="/assets/js/scripts.js"></script>
+
+        <!-- REVOLUTION SLIDER -->
+        <script type="text/javascript" src="/assets/plugins/slider.revolution/js/jquery.themepunch.tools.min.js"></script>
+        <script type="text/javascript" src="/assets/plugins/slider.revolution/js/jquery.themepunch.revolution.min.js"></script>
+        <script type="text/javascript" src="/assets/js/view/demo.revolution_slider.js"></script>
+        <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+        <script type="text/javascript" src="assets/plugins/smoothscroll.js"></script>
+
+
+        <script type="text/javascript" src="/assets/plugins/owl-carousel/owl.carousel.min.js"></script>
+        <script type="text/javascript" src="/assets/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
+        <script type="text/javascript" src="/assets/plugins/mixitup/jquery.mixitup.min.js"></script>
+        <script type="text/javascript" src="/assets/plugins/form.validate/jquery.form.min.js"></script>
+        <script type="text/javascript" src="/assets/plugins/form.validate/jquery.validation.min.js"></script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+ShowPop();//]]>
+</script>
+</form>
+
+</body>
+
+</html>

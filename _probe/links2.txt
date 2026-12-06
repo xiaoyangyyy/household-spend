@@ -1,0 +1,120 @@
+
+== md_hbs.html 348813 ==
+TITLE Household Budget Survey (HBS)
+English | https://statistica.gov.md/en/household-budget-survey-hbs-9925.html
+Household Budget Survey (HBS) | https://statistica.gov.md/en/household-budget-survey-hbs-9925.html
+Structure | https://statistica.gov.md/en/structure-9.html
+Objective of the survey | https://statistica.gov.md/en/household-budget-survey-hbs-9925.html
+Statbank / Social statistics / Living standard of the population | https://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Metadata / Population incomes and expenditures (Household Budget Survey) | https://statistica.gov.md/files/files/Metadate/en/CBGC_en.pdf
+CPI&nbsp;Calculator | https://statbank.statistica.md/pxweb/application/calculatoripc/Default.aspx?lang=en-US
+
+== md_living.html 73708 ==
+TITLE Living standard of the population
+Household Budget Survey (HBS) | https://statistica.gov.md/en/household-budget-survey-hbs-9925.html
+Structure | https://statistica.gov.md/en/structure-9.html
+Subsistence level, lei | https://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV050/
+Absolute poverty rate, % | https://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV070__NIV0710/
+Disposable incomes, lei | https://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV010/
+Consumption expenditures, lei | https://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV020/
+ | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2025-9442_62396.html 
+Population incomes and expenditures in 2025 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2025-9442_62396.html 
+ | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2024-9442_61726.html 
+Population incomes and expenditures in 2024 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2024-9442_61726.html 
+ | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2023-9442_61079.html 
+Population incomes and expenditures in 2023 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2023-9442_61079.html 
+ | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2022-9442_60379.html 
+Population incomes and expenditures in 2022 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2022-9442_60379.html 
+ | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2021-9442_49900.html 
+Population incomes and expenditures in 2021 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2021-9442_49900.html 
+ | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2020-9442_49901.html 
+Population incomes and expenditures in 2020 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2020-9442_49901.html 
+Population incomes and expenditures in 2019 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2019-9442_3267.html 
+Population incomes and expenditures in 2018 | https://statistica.gov.md/en/population-incomes-and-expenditures-in-2018-9442_3138.html 
+Household incomes | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV010/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Household expenditures | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV020/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Household characteristics | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV030/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Living conditions | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV040/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Living subsistence | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV050/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Food consumption | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV060/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+Poverty and inequality | http://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__04%20NIV__NIV070/?rxid=b2ff27d7-0b96-43c9-934b-42e1a2a9a774
+The National Bureau of Statistics conducts trainings on testing the modern methods for data collection for interviewers and supervisors involved in the Househol | https://statistica.gov.md/en/-12_59964.html
+Household Budget Survey - for time series starting with 2019 | https://statistica.gov.md/files/files/Metadate/en/CBGC_en.pdf
+Household Budget Survey - for time series 2006-2018 | https://statistica.gov.md/files/files/Metadate/en/CBGC_2006-2018_en.pdf
+Household budget survey in 2019 | https://statistica.gov.md/files/files/ComPresa/nivel%20de%20trai/2020/1_NBS_Moldova_2019_HBS_key_indicators_eng.pdf
+UNData | http://data.un.org/DataMartInfo.aspx
+CPI&nbsp;Calculator | https://statbank.statistica.md/pxweb/application/calculatoripc/Default.aspx?lang=en-US
+
+== mk_living.html 65891 ==
+TITLE Archive - State Statistical Office of the Republic of Macedonia
+Македонски | Default.aspx
+Shqip | Default_al.aspx
+Contact | Contact_en.aspx
+Links | NSO_en.aspx
+Site map | MapaNaSajtot_eng.aspx
+ | RSS_Pocetna_en.aspx
+ | Default_en.aspx
+Statistics | SoopstenijaPoOblasti_en.aspx
+Agriculture Census | OblastOpsto_en.aspx?id=33
+Bussines Entities | OblastOpsto_en.aspx?id=22
+Bussines Tendencies | OblastOpsto_en.aspx?id=36
+Census of Catering Trade Capacities | OblastOpsto_en.aspx?id=34
+Census of Retail Trade Capacities | OblastOpsto_en.aspx?id=35
+Construction | OblastOpsto_en.aspx?id=20
+Crime | OblastOpsto_en.aspx?id=6
+Crop Production | OblastOpsto_en.aspx?id=16
+Culture | OblastOpsto_en.aspx?id=4
+Economic Accounts for Agriculture | OblastOpsto_en.aspx?id=10
+Education and Science | OblastOpsto_en.aspx?id=5
+Energy | OblastOpsto_en.aspx?id=21
+Environment | OblastOpsto_en.aspx?id=28
+Foreign Trade | OblastOpsto_en.aspx?id=23
+Forestry | OblastOpsto_en.aspx?id=18
+General and Regional Statistics | OblastOpsto_en.aspx?id=37
+Gross Domestic Product | OblastOpsto_en.aspx?id=7
+Health accounts | OblastOpsto_en.aspx?id=40
+Industry | OblastOpsto_en.aspx?id=19
+Information Society | OblastOpsto_en.aspx?id=27
+Internal Trade | OblastOpsto_en.aspx?id=26
+Investments | OblastOpsto_en.aspx?id=8
+Labour Market | OblastOpsto_en.aspx?id=14
+Livestock and fisheries | OblastOpsto_en.aspx?id=17
+Population | OblastOpsto_en.aspx?id=2
+Population Census | OblastOpsto_en.aspx?id=31
+Prices | OblastOpsto_en.aspx?id=15
+Purchasing Power Parity | OblastOpsto_en.aspx?id=9
+Regional Accounts | OblastOpsto_en.aspx?id=12
+Social Welfare and Health Care | OblastOpsto_en.aspx?id=3
+Standard of Living | OblastOpsto_en.aspx?id=13
+Structural Business Statistics | OblastOpsto_en.aspx?id=39
+Structure of Agricultural Holdings | OblastOpsto_en.aspx?id=38
+Sustainable Development | OblastOpsto_en.aspx?id=29
+Territorial Units | OblastOpsto_en.aspx?id=1
+Tourism and Catering | OblastOpsto_en.aspx?id=25
+Transport and Communications | OblastOpsto_en.aspx?id=24
+Publications | PublikaciiPoOblasti_en.aspx
+Activities | Aktivnosti_en.aspx
+User Support | KorisnickaPodrska_en.aspx
+About us | ZaNas_en.aspx
+Cookie Policy. | http://www.stat.gov.mk/CookiePolicy_en.aspx
+Laeken indicator of at risk of poverty rate | PrikaziSoopstenie_en.aspx?rbrtxt=115
+Time Series | IndikatoriTS_en.aspx?id=13
+Consumer basket, prices and wages | PrikaziSoopstenie_en.aspx?rbrtxt=42
+Laeken poverty indicators | PrikaziSoopstenie_en.aspx?rbrtxt=115
+Poverty | PrikaziSoopstenie_en.aspx?rbrtxt=37
+Time use survey | PrikaziSoopstenie_en.aspx?rbrtxt=91
+Archive | Arhiva_en.aspx?id=13
+Household Consumption in the Republic of Macedonia | PrikaziPoslednaPublikacija_en.aspx?id=2
+Time Use Survey | PrikaziPoslednaPublikacija_en.aspx?id=58
+Survey on Income and Living Conditions | PrikaziPoslednaPublikacija_en.aspx?id=68
+MAKSTAT Database | https://makstat.stat.gov.mk/PXWeb/pxweb/mk/MakStat/MakStat__ZivotenStandard
+Metadata | EsmsIzvestai_en.aspx
+SDDS Plus-Special Data Dissemination System Plus | SDDS_voved_en.aspx
+Gender statistics indicators | http://makstat.stat.gov.mk/PXWeb/pxweb/en/MakStat/MakStat__PoloviStat/125_PoloviStatistiki_en.px/?rxid=46ee0f64-2992-4b45-a2d9-cb4e5f7ec5ef
+TransMonEE | TransMonee_en.aspx
+International Projects | ZaNas_en.aspx?id=15
+Revision of data | RevizijaNaPodatocite_en.aspx
+Methodologies | Metodologii_en.aspx
+Classifications | Klasifikacii_en.aspx
+SSO Library | Biblioteka_en.aspx
+Authorized Bearers in the National Statistical System | NSO_en.aspx

@@ -1,0 +1,43 @@
+64
+TONGA 2021 HIES REPORT
+APPENDIX 1: SAMPLING ERRORS
+The tables in this section present the Relative Sampling Errors (RSEs) for the income and expenditure 
+aggregates. It is beyond the scope of this report to present sampling errors at a finer level of 
+disaggregation, however it should be noted that there is an increased degree of error with finer 
+levels of disaggregation, especially where income and expenditure categories have few transactions 
+and the sample is relatively small.
+As a general guide, the below thresholds can be used to help with interpretation of the RSEs and to 
+guide the robustness of each aggregated income and expenditure estimate.
+Data quality thresholds
+Colour code legend  
+RSE of 0.00% to 4.99% Reliable estimate
+RSE of 5.00% to 14.99% Somewhat reliable estimate (use with some caution)
+RSE of 15.00% to 24.99% Somewhat unreliable (use with caution)
+RSE of 25.00% to 100.00% Unreliable estimate (do not use)
+Relative sampling errors for expenditure aggregates
+Table 16 presents the RSEs for the total expenditure aggregates, by COICOP division and Urban–
+Rural disaggregation. According to the data quality thresholds presented above, it can be seen that 
+total RSE is 2.5% (i.e., national HH expenditure estimates are very reliable). Disaggregated by Urban–
+Rural, average annual HH expenditure estimates reach 3.1% in urban areas and 3.2% in rural areas, 
+making the strata disaggregated HH expenditure estimates reliable.
+Looking at the RSEs of HH expenditure by COICOP division, it can be seen that the estimates are 
+reasonably reliable at a national level and tend to get slightly higher when disaggregated by Urban–
+Rural. RSEs of expenditure in commonly consumed items, such as those that fall into the categories 
+of ‘Food and non-alcoholic beverages’, ‘Water, housing, electricity and gas’, ‘Restaurants and Hotels’ 
+are very reliable across Urban–Rural disaggregation. RSEs of expenditure for items that are not 
+consumed by all HHs, such as ‘Health, ‘Recreation and Culture’, and ‘Cash transfers’ are higher and 
+the estimates should therefore be used with caution given the potential for being inaccurate. 
+Tables 17 and 18 present the RSEs for expenditure aggregates by COICOP group and COICOP class 
+and Urban–Rural. It can be seen that national estimates by COICOP group and COICOP class are 
+moderately reliable, although the potential for error greatly increases as expenditure estimates are 
+disaggregated by COICOP (not shown here). Geographical expenditure estimates by COICOP group 
+and class (and hence Sub-class and COICOP) should generally be treated with caution given the RSE 
+increase the more we disaggregate the estimates. 
+Table 16.  Average household expenditure and RSE by COICOP division
+COICOP Division NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Food and non-alcoholic beverages 3,531 1.9% 3,775 3.2% 3,462 2.3%
+Alcoholic beverages, tobacco, narcotics 408 5.9% 565 8.8% 363 7. 6%
+Clothing, footwear 258 2.9% 324 4.6% 240 3.6%
+Housing, water, electricity, gas 1,480 2.4% 1,918 4.1% 1,356 3.0%
+Furnishings, HH aequipment 334 3.0% 404 4.3% 314 3.7%

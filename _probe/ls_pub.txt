@@ -1,0 +1,858 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lesotho Bureau of Statistics | Official Website</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* TOP BAR */
+.top-bar {
+    background:#008000;
+    color:white;
+    font-size:14px;
+    padding:8px 0;
+}
+
+.top-bar a {
+    color:white;
+    text-decoration:none;
+}
+
+
+/* HEADER */
+.header {
+    width:98%;
+    margin:auto;
+    background-color:#f5f5f5;
+    padding:15px 0;
+}
+
+.logo {
+    height:90px;
+    object-fit:contain;
+}
+
+.bos-title {
+    text-align:center;
+}
+
+.bos-title h1 {
+    color:#003366;
+    font-weight:700;
+    margin:0;
+}
+
+.bos-title p {
+    margin:0;
+    color:#555;
+}
+
+
+/* ==============================
+   PROFESSIONAL NAVIGATION
+   ============================== */
+
+.navbar {
+    background: #004aad !important;
+    padding: 0;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin-right: 30px;
+    padding: 12px 16px !important;
+    background: transparent !important;
+    border-radius: 0;
+    position: relative;
+    transition: all 0.25s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+    background: #004aad !important;
+    border-radius: 5px;
+}
+
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+    color: #ffffff !important;
+    background: #003b8f !important;
+    box-shadow: none !important;
+    outline: none !important;
+    border-radius: 5px;
+}
+
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+.navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 4px;
+    height: 3px;
+    background: #ffd700;
+    border-radius: 3px;
+}
+
+
+/* HERO */
+
+       .hero {
+    background:
+    linear-gradient(rgba(0,51,102,.85),
+    rgba(0,51,102,.85)),
+    url("assets/images/lesotho-map.png");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+    padding:10px 20px;
+    text-align:center;
+    "Segoe UI", Arial, sans-serif font-size:13px; 
+}
+
+/* CARDS */
+
+.stat-card {
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.stat-card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+
+.icon-box {
+    font-size:35px;
+    color:#000000;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    color:black;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+.section-title1 {
+    color:green;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background:#2a52be;
+    color:white;
+    padding:25px 0;
+}
+
+
+.footer-bar {
+    background:#00ab66;
+    padding:10px;
+    text-align:center;
+    color:#00008B;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffd700;   /* Optional: gold on hover */
+    text-decoration: underline;
+}
+
+
+@media(max-width:768px){
+
+.logo{
+    height:70px;
+}
+
+.bos-title h1{
+    font-size:25px;
+}
+
+.hero h2{
+    font-size:32px;
+}
+
+}
+
+
+/* PUBLICATIONS CATALOGUE */
+    body { background:#fff; color:#17365d; }
+    main.publications-main {
+      width: calc(100% - 50px);
+      max-width: 1500px;
+      margin: 22px auto 42px;
+      padding: 0;
+    }
+    .publication-controls {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) 114px;
+      gap:12px;
+      margin-bottom:20px;
+    }
+    .publication-search-wrap { position:relative; }
+    .publication-search-icon {
+      position:absolute; left:25px; top:50%; transform:translateY(-50%);
+      color:#23466f; font-size:14px;
+    }
+    #search {
+      width:100%; height:43px; padding:0 18px 0 62px;
+      border:1px solid #c8d8ef; border-radius:7px; outline:none;
+      color:#17365d; background:#fff; font-size:13px;
+    }
+    #search:focus, #yearSelect:focus { border-color:#00b49f; box-shadow:0 0 0 2px rgba(0,180,159,.08); }
+    #yearSelect {
+      height:43px; border:1px solid #c8d8ef; border-radius:7px;
+      padding:0 10px; background:#fff; color:#17365d; font-size:13px;
+    }
+    .publication-types { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:22px; }
+    .type-chip {
+      border:1px solid #c8d8ef; background:#fff; color:#24466e;
+      border-radius:22px; padding:7px 14px; font-size:10.5px;
+      line-height:1.3; cursor:pointer; white-space:nowrap;
+    }
+    .type-chip:hover { border-color:#00b49f; }
+    .type-chip.active { color:#fff; background:#142f5c; border-color:#142f5c; font-weight:600; }
+    .publication-count { font-size:12px; color:#526d91; margin-bottom:17px; }
+    #reportContainer { display:flex; flex-direction:column; gap:12px; }
+    .publication-card {
+      position:relative; display:grid; grid-template-columns:46px minmax(0,1fr) auto;
+      gap:14px; align-items:start; padding:20px 19px 19px 21px;
+      border:1px solid #80e4d9; border-left:4px solid #00b49f;
+      border-radius:7px; background:#fff; min-height:142px;
+    }
+    .publication-icon { color:#00ad9b; font-size:16px; padding-top:12px; text-align:left; }
+    .publication-content { min-width:0; }
+    .publication-meta { display:flex; align-items:center; flex-wrap:wrap; gap:11px; margin:0 0 7px; }
+    .publication-type { color:#009c91; font-size:13px; font-weight:700; letter-spacing:.35px; text-transform:uppercase; }
+    .publication-date { color:#58708f; font-size:13px; }
+    .publication-badge { color:#009c91; background:#e1f8f5; border-radius:4px; padding:4px 8px; font-size:13px; font-weight:700;}
+    .publication-title { color:#102e58; font-family:Georgia,'Times New Roman',serif; font-size:17px; font-weight:700; margin:0 0 7px; }
+    .publication-description { color:#526d91; font-size:15px; margin:0 0 13px; line-height:1.5; }
+    .publication-details { display:flex; gap:17px; flex-wrap:wrap; color:#526d91; font-size:15px; }
+    .publication-download {
+      display:inline-flex; align-items:center; gap:7px; white-space:nowrap;
+      margin:1px 0 0 14px; padding:9px 13px; background:#00a995; color:#fff;
+      border-radius:7px; text-decoration:none; font-size:13px; font-weight:700;
+      transition:background .2s;
+    }
+    .publication-download:hover { color:#fff; background:#008f80; }
+    .no-publications { border:1px dashed #c8d8ef; border-radius:7px; padding:28px; color:#526d91; text-align:center; }
+    @media(max-width:650px) {
+      main.publications-main { width:calc(100% - 28px); margin-top:15px; }
+      .publication-controls { grid-template-columns:minmax(0,1fr) 105px; gap:8px; }
+      #search { padding-left:40px; }
+      .publication-search-icon { left:15px; }
+      .type-chip { padding:7px 10px; }
+      .publication-card { grid-template-columns:24px minmax(0,1fr); gap:10px; padding:15px 12px; }
+      .publication-icon { padding-top:7px; }
+      .publication-download { grid-column:2; justify-self:start; margin:0; }
+      .publication-title { font-size:16px; }
+    }
+
+    .custom-toggler {
+    border: 2px solid white !important;
+    background: white !important;
+    padding: 8px 12px;
+}
+
+.custom-toggler .navbar-toggler-icon {
+    filter: none;
+}
+
+
+.menu-button {
+    background: #004aad !important;
+    color: #ffffff !important;
+    border: 2px solid #ffffff !important;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-weight: 700;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+}
+
+.menu-button:hover,
+.menu-button:focus,
+.menu-button:active {
+    background: #003b8f !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.menu-button i {
+    font-size: 18px;
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+
+<div class="container-fluid px-3">
+
+<div class="row">
+
+<div class="col-md-6">
+<i class="fa fa-calendar"></i>
+<span id="date"></span>
+</div>
+
+
+<div class="col-md-6 text-md-end">
+                <a href="https://www.bos.gov.ls/" target="_blank">
+                  <i class="fa fa-globe"></i>
+www.bos.gov.ls</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="row align-items-center">
+
+
+<div class="col-md-3 text-start">
+
+<img src="new_pa1.png" class="logo" alt="Government of Lesotho">
+</div>
+
+
+
+<div class="col-md-6 bos-title">
+
+
+
+<h1>
+Lesotho Bureau of Statistics
+</h1>
+
+<p>
+Ministry of Finance and Development Planning
+</p>
+
+</div>
+
+
+
+<div class="col-md-3 text-end">
+
+<img src="new_pa2.png" class="logo" alt="Bureau of Statistics">
+
+</div>
+
+
+</div>
+
+</header>
+
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<button class="navbar-toggler menu-button"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false">
+    <i class="fas fa-bars"></i>
+    <span>MENU</span>
+</button>
+
+
+<div class="collapse navbar-collapse"
+id="menu">
+
+
+<ul class="navbar-nav mx-auto">
+
+
+<li class="nav-item">
+<a class="nav-link" href="index.htm">
+Home
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="about.htm">
+About Us
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="census.htm">
+Census
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="publications.htm">
+Publications
+</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="contacts.htm">
+Contacts
+</a>
+</li>
+
+
+</ul>
+
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero text-center">
+
+
+<h6>
+Publications & Statistical Reports
+</h6>
+
+<p>
+This page provides access to statistical publications and reports produced by the Bureau of Statistics. Publications are grouped according to the division responsible for their production, making it easier for users to find reports by subject area.</p>
+
+</section>
+
+
+
+<!-- PUBLICATIONS CATALOGUE -->
+<main class="publications-main">
+  <div class="publication-controls">
+    <div class="publication-search-wrap">
+      <i class="fa fa-search publication-search-icon" aria-hidden="true"></i>
+      <input type="text" id="search" placeholder="Search by publication title..." aria-label="Search by publication title">
+    </div>
+    <select id="yearSelect" aria-label="Filter by year">
+      <option value="All Years">All Years</option>
+    </select>
+  </div>
+
+  <div class="publication-types" id="divisionFilters" aria-label="Filter by division">
+    <button type="button" class="type-chip active" data-division="All divisions">All divisions</button>
+    <button type="button" class="type-chip" data-division="National Accounts &amp; Enterprise Statistics">National Accounts &amp; Enterprise Statistics</button>
+    <button type="button" class="type-chip" data-division="Foreign Trade &amp; Price Statistics">Foreign Trade &amp; Price Statistics</button>
+    <button type="button" class="type-chip" data-division="Population Statistics">Population Statistics</button>
+    <button type="button" class="type-chip" data-division="Socio-economic Statistics">Socio-economic Statistics</button>
+    <button type="button" class="type-chip" data-division="Agriculture &amp; Food Security Statistics">Agriculture &amp; Food Security Statistics</button>
+    <button type="button" class="type-chip" data-division="Energy &amp; Environment Statistics">Energy &amp; Environment Statistics</button>
+    <button type="button" class="type-chip" data-division="Census &amp; Household Surveys">Census &amp; Household Surveys</button>
+  </div>
+
+  <div class="publication-count" id="publicationCount" aria-live="polite"></div>
+  <div id="reportContainer"></div>
+</main>
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<div class="container">
+
+
+<div class="row">
+
+
+<div class="col-md-4">
+
+<h5>
+Related Links
+</h5>
+
+<p>
+<a href="https://www.gov.ls/" target="_blank">Government of Lesotho</a><br>
+<a href="https://www.finance.gov.ls/" target="_blank">Ministry of Finance</a><br>
+<a href="https://www.education.gov.ls/" target="_blank">Ministry of Education</a><br>
+<a href="https://www.health.gov.ls/" target="_blank">Ministry of Health</a><br>
+<a href="https://centralbank.org.ls/" target="_blank">Central Bank of Lesotho</a><br>
+<a href="https://www.rsl.org.ls//" target="_blank">Revenue Services Lesotho</a>
+</p>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<h5>
+Quick Links
+</h5>
+
+<p>
+<a href="Statistics%20Act%202001.pdf" target="_blank">Statistics Act 2001</a><br>
+<a href="Lesotho%20NSDS%20II%20Final%20Report.pdf" target="_blank">National Strategy for the Development of Statistics (NSDS)</a><br>
+<a href="BOS%20Data%20Dissemination%20Policy.pdf" target="_blank">Data Dissemination Policy</a><br>
+<a href="Communication,Advocacy%20and%20Dissemination%20Strategy.pdf" target="_blank">Communication, advocacy and Dissemination Strategy</a><br>
+<a href="Lesotho_Concepts_and_Definitions.pdf" target="_blank">Concepts and Definitions</a><br>
+</p>
+
+</div>
+
+
+<div class="col-md-4">
+
+<h5>
+Address
+</h5>
+
+<p>
+Lesotho Bureau of Statistics<br>
+Nightingale Road<br>
+Box 455<br>
+Maseru 100, Lesotho<br>
+Tel: +266 22 323852</p>
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<div class="footer-bar">
+
+© 2026 Lesotho Bureau of Statistics. All Rights Reserved.
+
+</div>
+
+
+</footer>
+
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+   
+
+const today = new Date();
+
+document.getElementById("date").innerHTML =
+today.toDateString();
+
+
+ 
+
+    // Existing catalogue records are retained and displayed as publication cards.
+    const catalogueData = [
+      
+  {
+    category: "National Accounts & Enterprise Statistics",
+    reports: [
+      { title: "Quarterly GDP Report 1st Quarter 2026", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Final_Report_1st_Quarter%202026.zip" },
+      { title: "Quarterly GDP Report 3rd Quarter 2025", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Final_Report_3rd_Quarter%202025.zip" },
+      { title: "Quarterly GDP Report 2nd Quarter 2025", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Final_Report_2nd_Quarter%202025.zip" },
+      { title: "Quarterly GDP Report 1st Quarter 2025", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Final_Report_1st_Quarter%202025.zip" },
+      { title: "Quarterly GDP Report 4th Quarter 2024", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Final_Report_4th_Quarter%202024.zip" },
+      { title: "Annual National Accounts 2012-2024", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/Annual_National_Accounts_2024.zip" },
+      { title: "Annual NA Publications Tables 2024", type: "excel", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/Publications_tables_2024.zip" },
+      { title: "QGDP Publication Tables 1st Quarter 2026", type: "excel", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Publication%20tables_1st_Quarter_2026.zip" },
+      { title: "QGDP Publication Tables 3rd Quarter 2025", type: "excel", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Publication%20tables_3rd_Quarter_2025.zip" },
+      { title: "QGDP Publication Tables 2nd Quarter 2025", type: "excel", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Publication%20tables_2nd_Quarter_2025.zip" },
+      { title: "QGDP Publication Tables 1st Quarter 2025", type: "excel", file: "../Bos_Reports/Copy%20of%20Economics/QGDP_Publication%20tables_1st_Quarter_2025.zip" },
+      { title: "Manufacturing Report 1st Quarter 2026", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/Manufacturing_1st_Quarter_2026.zip" },
+      { title: "Manufacturing Report 3rd Quarter 2025", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Manufacturing_3rd_Quarter_2025.zip" },
+      { title: "Manufacturing Report 2nd Quarter 2025", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Manufacturing_2nd_Quarter_2025.zip" },
+      { title: "Manufacturing Report 1st Quarter 2025", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Manufacturing_1st_Quarter_2025.zip" },
+    ]
+  },
+  
+  {
+    category: "Foreign Trade & Price Statistics",
+    reports: [
+      { title: "CPI Report October 2026", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/CPI_October_2026.zip" },
+      { title: "CPI Monthly Series October 2026", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/CPI_Series_October_2026.zip" },
+      { title: "CPI Report September 2026", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/CPI_September_2026.zip" },
+      { title: "CPI Report August 2026", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/CPI_August_2026.zip" },
+      { title: "CPI Report July 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_July_2026.zip" },
+      { title: "CPI Report June 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_June_2026.zip" },
+      { title: "CPI Report May 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_May_2026.zip" },
+      { title: "CPI Report March 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_March_2026.zip" },
+      { title: "CPI Report February 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_February_2026.zip" },
+      { title: "CPI Report January 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_January_2026.zip" },
+      { title: "Lesotho_Consumer_Price_Index_Metadata", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Lesotho_Consumer_Price_Index_Metadata.zip" },
+      { title: "CPI Monthly Historical Series", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/CPI_Historical_Series.xlsx" },
+      { title: "Foreign Trade Statistics Report 2026 Quarter 2", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/Foreign_Trade_Statistics_Report_2026_Q2.zip" },    
+      { title: "Foreign Trade Statistics Report 2026 Quarter 1", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Foreign_Trade_Statistics_Report_2026_Q1.zip" },    
+      { title: "Annual Foreign Trade Statistics Report 2025", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Economics/Foreign_Trade_Statistics_Report_2025.zip" },
+      { title: "Annual Foreign Trade Statistics Report 2024", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Foreign_Trade_Statistics_Report_2024.zip" },
+      { title: "Annual Foreign Trade Statistics Report 2023", type: "pdf", file: "../Bos_Reports/Copy%20of%20Economics/Foreign_Trade_Statistics_Report_2023.zip" },
+    ]
+  },
+
+ {
+        category: "Population Statistics",
+        reports: [
+      { title: "Health Statistics Report 2024", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Demography/Health_Statistics_Report_2024.zip" },
+      { title: "Vital Statistics Report 2023", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Vital_Statistics_Report_2023.zip" },
+      { title: "Vital Statistics (Divorces) 2020", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Vital_Statistics_Report_Divorce_2020.zip" },
+      { title: "Vital Statistics (Marriages) 2021", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Vital_Statistics_Report_Marriage_2021.zip" },
+      { title: "Vital Statistics (Births & Deaths) 2021", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Vital_Statistics_Report_Births_and_Deaths_2021.zip" },
+      { title: "Gender Report 2023", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2023_Gender_Report.pdf" },
+    ]
+      },
+      {
+        category: "Socio-economic Statistics",
+    reports: [
+      { title: "Labour Force Survey 2024 Indicators", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Demography/Lesotho_Labour_Force_Survey_2024_Indicators.zip" },
+      { title: "2024 Labour Force Survey Report", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Demography/2024_Labour_Force_Survey_Report.zip" },
+      { title: "Labour Force Survey 2019 Indicators", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Lesotho_Labour_Force_Survey_2019_Indicators.zip" },
+      { title: "Labour Force Survey 2019 Report", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2019_Lesotho_LFS_report.zip" },
+      { title: "Labour Force Survey 2019 Statistical Tables", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2019_Lesotho_LFS_Tables.zip" },
+      { title: "Crime Statistics 2025", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Demography/2025_Crime_Statistics_report.zip" },
+      { title: "Education Statistical Report 2023", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2023_Education_Report.zip" },
+      { title: "Correctional Services Report for 2021", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2021_Correctional_Services_Statistics_Report.zip" },
+ ]
+  },
+
+  {
+    category: "Agriculture & Food Security Statistics",
+    reports: [
+      { title: "2025/26 Crop Forecasting Report", type: "pdf", latest: true, file: "../Bos_Reports/Copy%20of%20Agriculture/2025_2026_Crop_Forecasting_Report.zip" },
+      { title: "2024/25 Crop Forecasting Report", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/2024_2025_Crop_Forecasting_Report.zip" },
+      { title: "Availability and Utilization of Cereals 2025/26", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/Cereal_Production_Report_2025_26.zip" },
+      { title: "Availability and Utilization of Cereals 2024/25", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/Cereal_Production_Report_2024_25.zip" },
+      { title: "Livestock Report 2024/25", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/2024_25_Livestock_Report.zip" },
+      { title: "Livestock Report 2023/24", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/2023_24_Livestock_Report.zip" },
+      { title: "Livestock Products 2024/25", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/2024_25_Livestock_Products.zip" },
+      { title: "Livestock Products 2023/24", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/2023_24_Livestock_Products.zip" },
+      { title: "2022/23 Agricultural Production Survey - Crops", type: "pdf", file: "../Bos_Reports/Copy%20of%20Agriculture/2022_2023_Agricultural_Production_Survey_Crops.zip" },
+      
+    ]
+  },
+  {
+    category: "Energy & Environment Statistics",
+    reports: [
+      { title: "2024 Energy Report", type: "pdf", file: "../Bos_Reports/Environment%20and%20Energy/2024_Energy_Report.zip"  },
+      { title: "2023_Environment_Report", type: "pdf", file: "../Bos_Reports/Environment%20and%20Energy/2023_Environment_Report.zip"  },
+
+    ]
+  },
+  {
+  category: "Census & Household Surveys",
+  reports: [
+    { title: "2024 Labour Force Survey Report", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2024_Labour_force_Survey_Report.pdf" },
+    { title: "2022 BioEnergy Pilot Report", type: "pdf", file: "../Bos_Reports/Environment%20and%20Energy/2022_BioEnergy_Pilot_Report.pdf" },
+    { title: "2021 LDS Vol IIIA Population Dynamics Analytical Report", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2021_LDS_Vol_IIIA_Population_Dynamics_Analytical_Report.zip" },
+    { title: "2021 LDS Vol IIIB Socio-economic Characteristics Analytical Report", type: "pdf", file: "2021 LDS Vol IIIB Socio-economic Characteristics Analytical Report.zip" },
+    { title: "2021 LDS Vol IV Gender Based Violence (GBV) Analytical Report", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2021_LDS_Vol_IV_GBV_Analytical_Report.zip" },
+    { title: "Agric Census 2019/20: Vol I Household Characteristics and Crops Statistics", type: "pdf", file: "../../Bos_Reports/Copy%20of%20Agriculture/2019_2020_Lesotho_Agric_Census_Volume_I_Household_Characteristics_and_Crops_Statistics.zip" },
+    { title: "Agric Census 2019/20: Vol II Livestock Statistics", type: "pdf", file: "../../Bos_Reports/Copy%20of%20Agriculture/2019_2020_Lesotho_Agric_Census_Volume_II_Livestock_Statistics.zip" },
+    { title: "Agric Census 2019/20: Vol III Commercial Farming Statistics", type: "pdf", file: "../../Bos_Reports/Copy%20of%20Agriculture/2019_2020_Lesotho_Agric_Census_Volume_III_Commercial_Farming_Statistics.zip" },
+    { title: "Agric Census 2019/20: Vol IV Community Profile Report", type: "pdf", file: "../../Bos_Reports/Copy%20of%20Agriculture/2019_2020_Lesotho_Agric_Census_Volume_IV_community_profile.zip" },
+    { title: "Agric Census 2019/20: Vol V Technical Report", type: "pdf", file: "../../Bos_Reports/Copy%20of%20Agriculture/2019_2020_Lesotho_Agric_Census_Volume_V_Technical_Report.zip" },
+    { title: "Agric Census 2019/20: Vol VI Post Enumeration Survey", type: "pdf", file: "../../Bos_Reports/Copy%20of%20Agriculture/2019_2020_Lesotho_Agric_Census_Volume_VI_Post_Enumeration_Survey.zip" },
+    { title: "2021 Lesotho Child Poverty Report Highlights", type: "pdf", file: "../Bos_Reports/copy%20of%20Economics/2021_Lesotho_Child_Poverty_Report_Highlights.zip" },
+    { title: "2021 Lesotho Child Poverty Report", type: "pdf", file: "../Bos_Reports/copy%20of%20Economics/2021_Lesotho_Child_Poverty_Report.zip" },
+    { title: "Lesotho Multiple Indicator Cluster Survey (MICS) 2018", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2018_Lesotho_Multiple_Indicator_Cluster_Survey_Report.zip" },
+    { title: "Lesotho MICS Key Findings 2018", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2018_Lesotho_Multiple_Indicator_Cluster_Survey_Key_Findings.zip" },
+    { title: "Census 2016: Village List", type: "Excel", file: "../Bos_Reports/Copy%20of%20Demography/2016_POPULATION_CENSUS_VILLAGE_LIST.zip" },
+    { title: "Lesotho Population Projections Report 2016 - 2036", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Lesotho_Population_Projections_Report_2016_2036.zip" },
+    { title: "Census 2016: Vol IIIA Population Dynamics", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2016_Census_Analytical_Report_Volume_IIIA_Population_Dynamics.zip" },
+    { title: "Census 2016: Vol IIIB Socio-Economic Characteristics", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2016_Analytical_Report_Volume_IIIB_Socio-Economic_Characteristics.zip" },
+    { title: "Labour Force Survey 2019 Report", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2019_Lesotho_LFS_report.zip" },
+    { title: "Labour Force Survey 2019 Statistical Tables", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2019_Lesotho_LFS_Tables.zip" },
+{ title: "Census 2006: Village List", type: "Excel", file: "../Bos_Reports/Copy%20of%20Demography/2006_POPULATION_CENSUS_VILLAGE_LIST.zip" },
+    { title: "Lesotho Population Projections Report 2006 - 2026", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/Lesotho_Population_Projections_Report_2006_2026.zip" },
+    { title: "Census 2006: Vol IIIA Population Dynamics", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2006_Census_Analytical_Report_Volume_IIIA_Population_Dynamics.zip" },
+    { title: "Census 2006: Vol IIIB Socio-Economic Characteristics", type: "pdf", file: "../Bos_Reports/Copy%20of%20Demography/2006_Analytical_Report_Volume_IIIB_Socio-Economic_Characteristics.zip" }
+  ]
+}
+,
+];
+
+    const publicationCount = document.getElementById("publicationCount");
+    const reportContainer = document.getElementById("reportContainer");
+    const yearSelect = document.getElementById("yearSelect");
+    let activeDivision = "All divisions";
+
+    function getYear(item) {
+      const match = item.title.match(/20\d{2}|19\d{2}/);
+      return match ? match[0] : "Year not specified";
+    }
+
+    function getDisplayType(item) {
+      const title = item.title.toLowerCase();
+      if (title.includes("technical note") || title.includes("technical report")) return "Technical Note";
+      if (title.includes("cpi") || title.includes("consumer price") || title.includes("inflation")) return "Press Release";
+      if (title.includes("yearbook") || title.includes("annual national accounts")) return "Statistical Yearbook";
+      if (title.includes("methodology") || title.includes("metadata") || title.includes("concepts and definitions")) return "Methodology Paper";
+      if (title.includes("infographic") || title.includes("highlights")) return "Infographic";
+      return "Research Report";
+    }
+
+    function getDescription(category) {
+      const descriptions = {
+        "Population Statistics": "Population, demographic and vital statistics for Lesotho.",
+        "Socio-economic Statistics": "Statistical information on labour, education, crime and social conditions.",
+        "National Accounts & Enterprise Statistics": "National accounts, economic activity and sector performance statistics.",
+        "Foreign Trade & Price Statistics": "Consumer prices, inflation and foreign trade statistics.",
+        "Agriculture & Food Security Statistics": "Agricultural production, livestock and food security statistics.",
+        "Energy & Environment Statistics": "Statistics on energy, environment and sustainable development.",
+        "Census & Household Surveys": "Census and household survey reports, analytical findings and statistical tables."
+      };
+      return descriptions[category] || "Statistical publication produced by the Lesotho Bureau of Statistics.";
+    }
+
+    const publications = catalogueData.flatMap(group =>
+      group.reports.map(item => ({
+        ...item, category: group.category, year: getYear(item),
+        displayType: getDisplayType(item), description: getDescription(group.category)
+      }))
+    );
+
+    [...new Set(publications.map(p => p.year).filter(y => y !== "Year not specified"))]
+      .sort((a, b) => Number(b) - Number(a))
+      .forEach(year => {
+        const option = document.createElement("option");
+        option.value = year; option.textContent = year; yearSelect.appendChild(option);
+      });
+
+    // Search publication titles only; ignore case, accents and punctuation.
+    function normalizeSearchText(value) {
+      return String(value || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+    }
+
+    function renderReports() {
+      const rawQuery = document.getElementById("search").value.trim();
+      const queryTerms = normalizeSearchText(rawQuery).split(/\s+/).filter(Boolean);
+      const selectedYear = yearSelect.value;
+      const filtered = publications.filter(item => {
+        const searchableTitle = normalizeSearchText(item.title);
+        const matchesSearch = queryTerms.every(term => searchableTitle.includes(term));
+        const matchesDivision = activeDivision === "All divisions" || item.category === activeDivision;
+        const matchesYear = selectedYear === "All Years" || item.year === selectedYear;
+        return matchesSearch && matchesDivision && matchesYear;
+      });
+
+      publicationCount.textContent = `Showing ${filtered.length} publication${filtered.length === 1 ? "" : "s"}`;
+      reportContainer.innerHTML = "";
+      if (!filtered.length) {
+        reportContainer.innerHTML = '<div class="no-publications">No publications match your search. Try another keyword or filter.</div>';
+        return;
+      }
+
+      filtered.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "publication-card";
+        const icon = item.displayType === "Statistical Yearbook" ? "fa-award" :
+          item.displayType === "Press Release" ? "fa-newspaper" :
+          item.displayType === "Infographic" ? "fa-chart-column" : "fa-list";
+        const dateLabel = item.year === "Year not specified" ? item.category : item.year;
+        const badge = item.latest ? '<span class="publication-badge">Latest</span>' : "";
+        const format = (item.type || "file").toUpperCase();
+        card.innerHTML = `
+          <div class="publication-icon"><i class="fa ${icon}" aria-hidden="true"></i></div>
+          <div class="publication-content">
+            <div class="publication-meta">
+              <span class="publication-type">${item.displayType}</span>
+              <span class="publication-date">${dateLabel}</span>${badge}
+            </div>
+            <h2 class="publication-title"></h2>
+            <p class="publication-description">${item.description}</p>
+            <div class="publication-details">
+              <span><i class="fa fa-folder-open" aria-hidden="true"></i> ${item.category}</span>
+              <span><i class="fa fa-file-arrow-down" aria-hidden="true"></i> ${format}</span>
+            </div>
+          </div>
+          <a class="publication-download" href="${item.file}" target="_blank" rel="noopener">
+            <i class="fa fa-download" aria-hidden="true"></i> Download
+          </a>`;
+        card.querySelector(".publication-title").textContent = item.title;
+        reportContainer.appendChild(card);
+      });
+    }
+
+    document.getElementById("search").addEventListener("input", renderReports);
+    yearSelect.addEventListener("change", renderReports);
+    document.querySelectorAll(".type-chip").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".type-chip").forEach(chip => chip.classList.remove("active"));
+        button.classList.add("active");
+        activeDivision = button.dataset.division;
+        renderReports();
+      });
+    });
+    renderReports();
+  </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

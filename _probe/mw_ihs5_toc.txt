@@ -1,0 +1,663 @@
+
+
+===== PAGE 1 =====
+ 
+  
+ 
+Malawi Government 
+1.  
+ 
+ 
+ 
+ 
+ 
+THE FIFTH INTEGRATED HOUSEHOLD SURVEY 
+(IHS5) 2020 REPORT 
+`  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+November 2020 
+Published by National Statistical Office 
+  
+
+
+===== PAGE 2 =====
+i 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+For More Information, please contact: 
+ 
+The Commissioner of Statistics National Statistical Office Chimbiya Road, 
+P.O. Box 333, Zomba. Malawi 
+Tel: +265(0)1524 377/111 
+Fax: +265(0)1525 130 
+email: enquiries@nso.gov.mw  
+website: www.nsomalawi.mw
+
+===== PAGE 3 =====
+i 
+ 
+ 
+KEY SUMMARY FINDINGS 
+ 
+Indicators IHS3 IHS4 IHS5 
+Education       
+Literacy Rates 65.4 72.8 75.5 
+Never Attended School 21.1 14.2 13.2 
+      Enrolment Rates 
+Gross enrolment rate (Primary School) 120.0 121.8 123.8 
+Net enrolment rate (Primary School) 85.8 87.8 88.0 
+Gross enrolment rate (Secondary School) 30.1 42.2 39.8 
+Net enrolment rate (Secondary School) 13.0 14.3 14.5 
+      Dropout rate 
+Primary School 1.3 2.0 1.6 
+Secondary School 11.9 10.4 8.4 
+Credits and Loans 
+Interaction with credit market     
+Households applied for a loan 14.2 18.4 24.6 
+Households that obtained a loan 8.3 12.5 17.7 
+Household Enterprises 
+Household non-farm enterprises    
+Wholesale, Retail trade, Restaurant and Hotels 58.1 72.4 63.1 
+Manufacturing 30.5 16.3 15.6 
+Transportation, Storage and Communication 3.9 4.2 9.0 
+Construction 1.4 1.1 1.4 
+Mining and Quarrying 0.4 0.2 0.6 
+Financing, Insurance, Real Estate and Business Services 0.2 0.8 3.8 
+Housing Infrastructure and Environment 
+Households by type of housing tenure     
+Owner Occupied 81.0 72.9 74.3 
+Rented 10.6 12.3 12.4 
+Households by type of construction materials     
+Permanent 28.7 26.7 45.9 
+Semi-Permanent 24.7 35.9 25.0 
+Traditional 46.6 37.5 29.1 
+Access to improved water source 78.7 87.1 88.3 
+Use of solid fuel for cooking 97.4 98.0 98.8 
+Agriculture 
+Households engaged in Agriculture activities    
+Agriculture Households 85.1 82.7 84.7 
+Livestock 44.4 36.9 43.4 
+Cropping patterns    
+Intercropped 30.8 53.4 83.4 
+Welfare 
+Households reporting inadequate consumption of food, Housing and Health 
+care    
+Inadequate Food 38.3 63.8 63.5 
+Inadequate Housing 40.5 55.6 52.1 
+Inadequate Health care 32.7 54.8 52.3 
+Food Security Status 
+High food Secure 57.6 24.0 23.8 
+Marginal Food Secure 2.1 2.6 3.4 
+Low Food Secure 7.9 12.0 9.9 
+Very low Food Secure 32.5 61.4 62.9 
+Source: National Statistical Office, IHS5 2019-2020 
+  
+
+===== PAGE 4 =====
+ii 
+ 
+FOREWORD 
+ 
+The Integrated Household Survey (IHS5) was conducted by the National  
+Statistical Office (NSO) over a period  April 2019 to March 2020. The 
+survey is a multi-topic data collection instrument that is conducted once 
+in every three years.  
+                                           The main objective of the survey is to provide timely and reliable 
+information on welfare and socio-economic indicators. The survey highlights an understanding of 
+the living conditions of the population, while at the same time serving the needs of planning and 
+monitoring progress towards attainment of development goals as stipulated in the Malawi Growth 
+and Development Strategy (MGDS III) and the Sustainable Development Goals (SDGs).  
+Among other crucial indicators, the information includes consumption and expenditure, 
+demographic characteristics, health, education, labour force participat ion, credit and loan, 
+household enterprises, agriculture, housing infrastructure and asset ownership  and food security 
+indicators.  
+The survey also provides researchers with dataset that would allow further analysis to inform policy 
+making process. 
+Finally, I would like to thank the World Bank for their financial and technical support over the 
+implementation of the fifth Integrated Household Survey.  
+ 
+ 
+Right Honourable Dr Saulos Klaus Chilima  
+THE VICE PRESIDENT OF THE REPUBLIC OF MALAWI  
+  
+
+===== PAGE 5 =====
+iii 
+ 
+PREFACE 
+ 
+Household Survey which is commonly referred to as IHS1. The second was conducted in 2004/05 
+and is referred to as IHS2.  The Third Integrated Household Survey was conducted in 2010/11 and 
+is referred to as IHS3. The fourth Integrated Household Survey was conducted in 2016/17 and is 
+referred to as IHS4. The current survey was conducted over the period April 2019 to March 2020 
+and is being referred to as IHS5.  
+The main objective of the survey is to provide and update information on various aspects of welfare 
+and socio-economic status of the population of Malawi and are presented at various levels such as 
+national; urban-rural; region and districts as well as disaggregated by sex. 
+This is a detailed survey that collects information on consumption patterns of househ olds both in 
+terms of food and non-food over a period of one year. It enables further analysis of the survey results 
+to produce poverty profile of the country which feeds into the programming and evaluation of the 
+country’s medium development framework, th e Malawi Growth and Development Strategy 
+(MGDS III). Specifically, the survey collected information on expenditure, consumption  
+demographic characteristics, health, education, labour force participation, credit and loan, 
+household enterprises, agriculture,  housing infrastructure and asset ownership, food security and 
+mortality indicators. 
+I recognize the important role that members of staff from the National Statistical Office played in 
+making this survey a success. My gratitude also goes to the field teams, community leaders for their 
+effort and support towards the successful implementation of the survey. Special mention should go 
+to the respondents for taking their time in answering the questions.  
+Finally, I would like to thank the World Bank for financial and technical support for the 
+implementation of the Fifth Integrated Household Survey. 
+ 
+ 
+Mercy Kanyuka 
+COMMISSIONER OF STATISTICS 
+ 
+This is the fifth report of a series of the integrated household surveys which 
+was conducted  by the National Statistica l Office. Through the Integrated 
+Household Survey Program, the NSO conducts Integrated Household Survey 
+every three years. The first such surve y was conducted in 1990 and was 
+referred to as the Household Expenditure and Small  Scale Economic  
+Activities (HESSEA). This was followed by the 1997/98 Integrated 
+
+===== PAGE 6 =====
+iv 
+ 
+ 
+ABBREVIATIONS 
+ 
+CAPI              Computer Assisted Personal Interviews  
+CHAM            Christian Hospital Association of Malawi  
+CPI                  Consumer Price Index 
+EA                   Enumeration Area  
+GER                Gross Enrolment Rate  
+GPS                 Geographical Positioning System  
+HESSEA         Household Expenditure and Small Scale Economic Activities  
+ISA                 Integrated Surveys on Agriculture  
+IHS1               First Integrated Household Survey, 1998  
+IHS2               Second Integrated Household Survey, 2005  
+IHS3               Third Integrated Household Survey, 2011  
+IHS4               Fourth Integrated Household Survey, 2016  
+IFPRI              International Food Policy Research Institute  
+LSMS             Living Standards Measurement Surveys  
+LSMS-ISA     Living Standards Measurement Surveys–Integrated Surveys on Agriculture  
+MCA              Millennium Challenge Account  
+MFEPD          Ministry of Finance, Economic Planning and Development  
+MGDS            Malawi Growth and Development Strategy  
+NER                Net Enrolment Rate  
+NSO                National Statistical Office  
+PSU                Primary Sampling Unit  
+SDGs              Sustainable Development Goals  
+WB                 World Bank 
+  
+
+===== PAGE 7 =====
+v 
+ 
+ 
+TABLE OF CONTENTS 
+KEY SUMMARY FINDINGS .............................................................................................................. i 
+FOREWORD ........................................................................................................................................ ii 
+PREFACE ............................................................................................................................................ iii 
+ABBREVIATIONS ............................................................................................................................. iv 
+LIST OF TABLES ............................................................................................................................... xi 
+LIST OF FIGURES ............................................................................................................................ xv 
+1. INTRODUCTION 1 
+1.0: Background .................................................................................................................................... 1 
+1.1: Objectives of the survey ................................................................................................................. 2 
+2. DEMOGRAPHIC CHARACTERISTICS 3 
+2.0: Introduction .................................................................................................................................... 3 
+2.1: Age and Sex Distribution ............................................................................................................... 3 
+2.2: Household Size .............................................................................................................................. 6 
+2.3: Households by Sex of Household Head ......................................................................................... 9 
+2.4: Dependency Ratio ........................................................................................................................ 11 
+2.5: Orphan Hood ................................................................................................................................ 13 
+2.6: Migration ...................................................................................................................................... 17 
+3. EDUCATION 22 
+3.0: Introduction .................................................................................................................................. 22 
+3.1: Literacy Rates .............................................................................................................................. 22 
+3.2: School Attendance ....................................................................................................................... 24 
+3.3: Reasons for Never Attending School ........................................................................................... 25 
+3.4: Enrolment Rates in Primary and Secondary Schools .................................................................. 27 
+3.5: School Attendance by Type of School ......................................................................................... 30 
+3.5.1: School Attendance-Primary School Education ................................................................... 30 
+3.5.2: School Attendance-Secondary School Education ............................................................... 30 
+3.6: Highest Education Qualification Attainment ............................................................................... 31 
+3.7: Dropout Rate and Reasons for Dropout ....................................................................................... 33 
+3.7.1: Dropout Rate-Primary Education ........................................................................................ 33 
+3.7.2: Dropout Rate-Secondary Education .................................................................................... 33 
+4. HEALTH 36 
+
+===== PAGE 8 =====
+vi 
+ 
+4.0: Introduction .................................................................................................................................. 36 
+4.1: Incidence of Sickness in the Last Two weeks ............................................................................. 36 
+4.1.1: Major Types of Illnesses ..................................................................................................... 37 
+4.1.2: Action Taken in the Face of Illness or Injury ..................................................................... 38 
+4.2: Incidence of Chronic Illnesses ..................................................................................................... 39 
+4.2.1: Major Types of Chronic Illnesses ....................................................................................... 40 
+4.2.2: Diagnosis of Chronic Illnesses ............................................................................................ 40 
+4.3: Reproductive Health .................................................................................................................... 42 
+4.3.1: Place of Delivery ................................................................................................................. 42 
+4.3.2: Type of Assistance during Delivery .................................................................................... 43 
+4.4: Use of Bed Nets ........................................................................................................................... 44 
+5. CREDIT AND LOANS 46 
+5.0: Introduction .................................................................................................................................. 46 
+5.1: Households and the Credit Market ............................................................................................... 46 
+5.2: Proportion of Households that Obtained Credit or Loans ............................................................ 47 
+5.3: Purpose of Obtaining Credit or Loans .......................................................................................... 47 
+5.4: Sources of Credit and Loans ......................................................................................................... 49 
+5.5: Reasons for Not Applying for a Loan .......................................................................................... 51 
+6. HOUSEHOLD NON FARM ENTERPRISES 53 
+6.0: Introduction .................................................................................................................................. 53 
+6.1: Households Operating Non-Farm Enterprises and Type of Industry ........................................... 53 
+6.1.1: Household Operating Non-farm Enterprises ....................................................................... 53 
+6.1.2: Activities of Household Non-Farm Enterprises .................................................................. 54 
+6.2: Ownership of Enterprises ............................................................................................................. 55 
+6.3: Source of Start-Up Capital for Non-farm Enterprises ................................................................. 57 
+6.4: Business Operating Premises ..................................................................................................... 121 
+6.5: Principal Market for Products and Services ............................................................................... 122 
+6.6: Registration of Non-farm Enterprises ........................................................................................ 124 
+6.6.1: Formal Registration of Non-farm enterprises ................................................................... 124 
+6.6.2: Formal Registration Agencies ........................................................................................... 124 
+6.6.3: Business Associations ....................................................................................................... 124 
+6.7: Enterprises Engaged in Sales of Forest-Based Products and Source of Forest Based Products 126 
+6.7.1: Enterprises Engaged in Sales of Forest-Based Products ................................................... 126 
+6.7.1: Sources of Forest Based Products ..................................................................................... 126 
+
+===== PAGE 9 =====
+vii 
+ 
+6.8: Persons Engaged in Non-Farm Household Enterprise ............................................................... 127 
+6.9: Non-Household Members Engaged in Enterprises .................................................................... 128 
+6.10: Costs of Operating Household Non-Farm Enterprises ............................................................ 129 
+6.11 Income Generating Activities ................................................................................................... 131 
+6.12 Average Weekly Hours Worked ............................................................................................... 132 
+6.13 Domestic Activities ................................................................................................................... 133 
+7. HOUSING INFRASTRUCTURE AND OWNERSHIP OF ASSETS 136 
+7.0: Introduction ................................................................................................................................ 136 
+7.1: Type of Housing Tenure ............................................................................................................ 136 
+7.2: Types of Dwelling Structure ...................................................................................................... 137 
+7.3: Room Occupancy ....................................................................................................................... 139 
+7.4: Main Fuels Used for Lighting .................................................................................................... 140 
+7.5: Main Fuels Used for Cooking .................................................................................................... 141 
+7.6: Water and Sanitation .................................................................................................................. 142 
+7.6.1: Access to Improved Water Sources .................................................................................. 142 
+7.6.2: Access to Improved Toilet Facility ................................................................................... 144 
+7.6.3: Use of Rubbish Disposal Facility ...................................................................................... 146 
+7.7: Household Assets ....................................................................................................................... 147 
+7.7.1: Proportion of Households Owning Durable Goods and Appliances ................................ 147 
+7.7.2: Proportion of Households Owning Agricultural Tools and Equipment............................ 149 
+8. AGRICULTURE 151 
+8.0: Introduction ................................................................................................................................ 151 
+8.1: Households Engaged in Agricultural Activities ........................................................................ 151 
+8.2: Garden acquisition ..................................................................................................................... 152 
+8.3: Average Size of Cultivated Garden ........................................................................................... 154 
+8.4: Use of Labour Inputs ................................................................................................................. 154 
+8.5: Household Farming practices .................................................................................................... 155 
+8.5.1: Land Preparation Methods ................................................................................................ 156 
+8.5.2: Farm Implements Used in Land Preparations ................................................................... 157 
+8.5.3: Non Labour Input Use ....................................................................................................... 157 
+8.5.4 Cropping systems ............................................................................................................... 158 
+8.5.5: Intercropping ..................................................................................................................... 159 
+8.6: Farm Input Subsidy Programme ................................................................................................ 160 
+8.7: Plots by Type of Maize Seed ..................................................................................................... 162 
+
+===== PAGE 10 =====
+viii 
+ 
+8.8: Harvested Maize Storage ........................................................................................................... 163 
+8.8.1: Storage Methods ................................................................................................................ 164 
+8.8.2: Treatment Methods for Maize under Storage ................................................................... 164 
+8.9: Cultivation of Tree Crops .......................................................................................................... 165 
+8.10: Livestock production ............................................................................................................... 166 
+8.11: Extension Services ................................................................................................................... 167 
+9. WELFARE 169 
+9.0: Introduction ................................................................................................................................ 169 
+9.1: Food Adequacy .......................................................................................................................... 169 
+9.2: Housing Adequacy ..................................................................................................................... 169 
+9.3: Health Care Adequacy ............................................................................................................... 170 
+9.4: Assessment on Current Economic Well-Being .......................................................................... 171 
+9.4.1: Self-Assessment on Current Economic Well-Being ......................................................... 172 
+9.4.2: Assessment of Own Welfare against Neighbours ............................................................. 172 
+9.4.3: Assessment against Friends............................................................................................... 173 
+9.5: Adequacy of Households’ Current Income ................................................................................ 174 
+9.6: Welfare in terms of Changes of Clothing and Types of Sleeping Materials ............................. 175 
+9.6.1: Adequacy of Clothing ....................................................................................................... 176 
+9.6.2: Adequacy of Sleeping on Materials .................................................................................. 176 
+9.6.3: Sleeping Materials Used in Cold Season .......................................................................... 177 
+9.6.4: Sleeping Materials used in Hot Season ............................................................................. 179 
+9.7. Shocks and Mitigation Measures ............................................................................................... 180 
+9.7.1: Households Affected by Shocks ....................................................................................... 180 
+9.7.2: Number Shocks Experienced by Households ................................................................... 181 
+9.7.3: Mitigation Measures for Overcoming Shocks by Households ......................................... 183 
+9.8: Social Safety Nets ...................................................................................................................... 184 
+9.8.1: Benefits from Food Related Programmes ......................................................................... 184 
+9.8.2: Benefits from Education Related Programmes ................................................................. 186 
+9.8.3: Benefits from Cash Transfer and Other Programmes ....................................................... 188 
+10. FOOD SECURITY 190 
+10.0: Introduction .............................................................................................................................. 190 
+10.1: Definitions of Categories of Food Severity ............................................................................. 190 
+10.2: Food Security Assessment ....................................................................................................... 191 
+10.3: Food Security and Coping Strategies ....................................................................................... 192 
+
+===== PAGE 11 =====
+ix 
+ 
+10.3.1: Relying on Less Preferred or Less Expensive Foods ...................................................... 193 
+10.3.2: Limiting Portions of Food ............................................................................................... 193 
+10.3.3: Reduced Number of Meals Taken in a Day .................................................................... 193 
+10.3.4: Restricting Consumption of Food by Adults .................................................................. 194 
+10.3.5: Borrowed Food or Relied on Assistance from Others .................................................... 194 
+10.4: Household Food Consumption Profile ..................................................................................... 196 
+10.4.1: Number of Meals Taken by Adults ................................................................................. 196 
+10.4.2: Number of Meals Taken by Children Under Five Years of Age .................................... 196 
+10.5: Food Shortages ......................................................................................................................... 198 
+10.5.1: Households that Experience Food Shortages .................................................................. 198 
+10.5.2: Causes of Food Shortages ............................................................................................... 198 
+10.5.3: Number of Months Households experienced Food Shortages ........................................ 200 
+11. ANTHROPOMETRY 202 
+11.0: Introduction .............................................................................................................................. 202 
+11.1: Extent and Distribution of Malnutrition .................................................................................. 202 
+11.1.1: Incidence of Underweight among Children Aged 0-59 Months ..................................... 202 
+11.1.2: Incidence of Stunting Among Children Aged 0-59 Months ........................................... 203 
+11.1.3: Incidence of Wasting Among Children Aged 0-59 Months ........................................... 203 
+11.2: Nutritional and Under Five Clinic Programmes ...................................................................... 205 
+11.2.1: Nutritional Programmes .................................................................................................. 205 
+11.2.2: Under-Five Clinic Participation ...................................................................................... 206 
+11.2.3: Measles Immunization Coverage .................................................................................... 207 
+11.2.4: Prevalence of Oedema ..................................................................................................... 208 
+ANNEX 1: SURVEY DESIGN AND ORGANISATION ............................................................... 209 
+Annex 1.1: Sampling Design ............................................................................................................ 209 
+Annex 1.2: Questionnaires ................................................................................................................ 209 
+Annex 1.3: Organization of the survey ............................................................................................. 210 
+Annex 1.3.1: Training ................................................................................................................. 210 
+Annex 1.3.2: Fieldwork ............................................................................................................... 210 
+Annex 1.4: Data Processing .............................................................................................................. 211 
+Annex 1.5: Sample results ................................................................................................................ 211 
+ANNEX 2: DEMOGRAPHIC CHARACTERISTICS ..................................................................... 212 
+ANNEX 3: EDUCATION ................................................................................................................ 219 
+ANNEX 4: HEALTH ........................................................................................................................ 228 
+
+===== PAGE 12 =====
+x 
+ 
+ANNEX 5: CREDIT AND LOANS ................................................................................................. 235 
+ANNEX 6: NON-FARM ENTERPRISES ....................................................................................... 237 
+ANNEX 7: HOUSING ...................................................................................................................... 246 
+ANNEX 8: AGRICULTURE ........................................................................................................... 255 
+ANNEX 9: WELFARE ..................................................................................................................... 272 
+ANNEX 10: FOOD SECURITY ...................................................................................................... 283 
+ANNEX 11: ANTHROPOMETRY .................................................................................................. 288 
+REPORT AUTHORS ....................................................................................................................... 291 
+ 
+ 
+  
+
+===== PAGE 13 =====
+xi 
+ 
+LIST OF TABLES 
+Table 2-1: Percentage Distribution of Population by Five-Year Age Groups and Place of Residence, 
+IHS5 2019-2020 ..................................................................................................................................... 5 
+Table 2-2: Mean Household Sizes by Place of Residence, Region and Sex, Education Level, Marital 
+Status of the Household Head, IHS5 2019-2020 .................................................................................... 7 
+Table 2-3: Percentage Distribution of Usual Household Members by Place of Residence, Region and 
+Sex, Education Level, Marital Status of the Household Head, IHS5 2019-2020 ................................... 9 
+Table 2-4: Percentage Distribution of Households by Sex of Household Head and Place of Residence, 
+Age, Education Level and Marital Status of the Household Head, IHS5 2019-2020 .......................... 11 
+Table 2-5: Dependency ratio by background characteristics, IHS5 2019-2020 ................................... 13 
+Table 2-6: Proportion of Orphans by Place of Residence, Sex, Education Level and Marital Status of 
+Household Head, IHS5 2019-2020 ....................................................................................................... 15 
+Table 2-7: Orphan Hood Status by Place of Residence and Sex, Education Level and Marital Status of 
+Household Head, IHS5 2019-2020 ....................................................................................................... 17 
+Table 2-8: Proportion of In-migrants by Place of Residence, and Sex, Education level and Marital 
+Status of Household Head, IHS5 2019-2020 ........................................................................................ 19 
+Table 2-9: Proportion of Migrants by Movement Pattern by Place of Residence, Sex, Age, Marital 
+Status and Reasons for Migrating, IHS5 2019-2020 ............................................................................ 21 
+Table 3-1: Literacy Rate for Population Aged 5 Years and Above by Background Characteristics, 
+IHS5 2019-2020 ................................................................................................................................... 23 
+Table 3-2: Literacy Rates for Population Aged 15 Years and Above by Background Characteristics, 
+IHS5 2019-2020 ................................................................................................................................... 24 
+Table 3-3: Proportion of Individuals that Never Attended School and Reasons for Not Attending 
+School for Population Aged 5 Years and Above by Background Characteristics, IHS5 2019-2020 ... 26 
+Table 3-4: Proportion Never Attended School and Reasons for Not Attending School for Population 
+Aged 15 Years and Above by Background Characteristics, IHS5 2019-2020 ..................................... 27 
+Table 3-5: Enrolment Rates at Primary School by Background Characteristics, IHS5 2019-2020 ..... 28 
+Table 3-6: Enrolment Rates at Secondary School by Background Characteristics, IHS5 2019-2020 . 30 
+Table 3-7: Type of School Attended by Pupils According to Background Characteristics, IHS5 2019-
+2020 ...................................................................................................................................................... 31 
+Table 3-8: Proportion of Population Aged 5 Years and Above by Highest Education Qualification 
+Acquired and Background Characteristics, IHS5 2019 -2020 ............................................................. 32 
+Table 3-9: Proportion of Highest Education Qualification Acquired by Population Aged 15 years and 
+above according to Background Characteristics, IHS5 2019-2020 ...................................................... 33 
+Table 3-10: Dropout and Reasons for Dropout at Primary School, IHS5 2019-2020 .......................... 34 
+Table 3-11: Dropout and Reasons for Dropout at Secondary School, IHS5 2019-2020 ...................... 35 
+Table 4-1: Proportion of Persons Reporting Illness/Injury and Percentage Distribution of Top Most 
+Reported Diseases in Malawi by Background Characteristics, IHS5 2019-2020 ................................ 37 
+Table 4-2: Actions Taken in Face of Illness/Injury by Background Characteristics, IHS5 2019-2020 39 
+Table 4-3: Proportion of Reported Chronic Illness and its Distribution by Background Characteristics, 
+IHS5 2019-2020 ................................................................................................................................... 40 
+Table 4-4: Percentage Distribution of those who Diagnosed Chronic Illnesses by Background 
+Characteristics, IHS52019-2020 ........................................................................................................... 41 
+Table 4-5: Proportion of Women by Place of Delivery for Women Aged 12-49 years by Background 
+Characteristics, IHS5 2019-2020 .......................................................................................................... 43 
+
+===== PAGE 14 =====
+xii 
+ 
+Table 4-6: Proportion of Births Assisted by Skilled Health Personnel by Background Characteristics, 
+IHS5 2019-2020 ................................................................................................................................... 44 
+Table 4-7: Proportion of Households with Members Sleeping under a Bed Net, IHS5 2019-2020 .... 45 
+Table 5-1: Proportion of Households where at least One Member Obtained a Loan and Reasons for 
+Obtaining the Loan by Background Characteristics, IHS5 2019-2020 ................................................ 48 
+Table 5-2: Percentage Distribution of Sources of Loans by Background Characteristics, IHS5 2019 -
+2020 ...................................................................................................................................................... 50 
+Table 5-3: Proportion of Households that Never Applied for a Loan by Reasons for and Background 
+Characteristics, IHS5 2019-2020 .......................................................................................................... 52 
+Table 6-1: Proportion of Households that Operated Non- farm Enterprises by Industry, IHS5 2019-
+2020 ...................................................................................................................................................... 55 
+Table 6-2: Percentage Distribution of Sources of Start-Up Capital of Non-Farm Enterprises, IHS5 
+2019-2020 ............................................................................................................................................. 58 
+Table 6-3: Percentage Distribution of Non-farm Enterprises by Place of Operation and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 122 
+Table 6-4: Percentage Distribution of Market for Products and services of Non-Farm Enterprises, 
+IHS5 2019-2020 ................................................................................................................................. 123 
+Table 6-5:Proportion of Registered Enterprises and Owners by Registration Agencies, IHS5 2019-
+2020 .................................................................................................................................................... 125 
+Table 6-6: Proportion of Enterprises Engaged in Sales of Forest-based Products and Sources, IHS5 
+2019-2020 ........................................................................................................................................... 127 
+Table 6-7: Percentage Distribution of Non-Household Members Engaged in the Enterprise by 
+Number of Employees, IHS5 2019-2020 ........................................................................................... 129 
+Table 6-8: Percentage Distribution of Enterprise Total Expenditure by Item, IHS5 2019-2020 ....... 130 
+Table 6-9: Proportion of Individuals Aged between 15 and 64 Years Engaged in Income Generating 
+Activities by Type of Tasks and Background Characteristics, IHS5 2019-2020 ............................... 132 
+Table 6-10: Proportion of Persons Aged between 15 and 64 Years by Tasks and Average Weekly 
+Hours Worked by Background Characteristics, IHS5 2019-2020 ..................................................... 133 
+Table 6-11: Proportion of Persons Aged between 15 and 64 Years who Collected Water and Firewood 
+and Average Daily Hours Worked by Background Characteristics, IHS5 2019-2020 ...................... 135 
+Table 7-1: Percentage Distribution of Dwelling Units by Type of Housing Tenure and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 137 
+Table 7-2: Percentage Distribution of Dwelling Units by Type of Dwelling Structure, IHS5 2019-
+2020 .................................................................................................................................................... 139 
+Table 7-3: Percentage Distribution of Households by Number of Persons per Room and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 140 
+Table 7-4: Proportion of Households by Main Fuels Used for Lighting and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 141 
+Table 7-5: Proportion of Households by Main Fuels Used for Cooking and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 142 
+Table 7-6: Proportion of Households with Access to Improved Water Source of Drinking Water and 
+Percentage Distribution of Households by Main Source and Background Characteristics, IHS5 2019-
+2020 .................................................................................................................................................... 144 
+Table 7-7: Proportion of Households with Access to Toilet facility and Percentage Distribution of 
+Households by Type of Toilet Facilities by Background Characteristics, IHS5 2019-2020 ............. 146 
+
+===== PAGE 15 =====
+xiii 
+ 
+Table 7-8: Percentage Distribution of Households by Kind of Rubbish Disposal Facility Used by 
+Background Characteristics, IHS5 2019-2020 ................................................................................... 147 
+Table 7-9: Proportion of Household which own Durable Goods by Background Characteristics, IHS5 
+2019-2020 ........................................................................................................................................... 149 
+Table 7-10: Proportion of households which own agricultural tools and equipment by background 
+characteristics, Malawi2019/2020 ...................................................................................................... 150 
+Table 8-1: Proportion of Households Engaged in Agricultural Activities by Type, IHS5 2019-2020
+ ............................................................................................................................................................ 152 
+Table 8-2: Percentage Distribution of Gardens by Means of Acquiring them, IHS5 2019-2020 ........ 153 
+Table 8-3: Average Cultivated Plot Size (Acres) and Percentage Distribution of Plots by Size (Acres), 
+IHS5 2019-2020 ................................................................................................................................. 154 
+Table 8-4: Proportion of Plots by Type of Labour Input Used in Various Non-harvest Agricultural 
+Activities, IHS5 2019-2020 ................................................................................................................ 155 
+Table 8-5: Percentage Distribution of Plots by Method of Land Preparation for Planting on [Plot] 
+during the 2018/2019 Rainy Season, IHS5 2019-2020 ...................................................................... 156 
+Table 8-6: Percent of Plots by Equipment Used for Land Preparation, IHS5 2019-2020 ................. 157 
+Table 8-7: Proportion of Plots by Various Non Labour Input Use, IHS5 2019-2020 ......................... 158 
+Table 8-8: Percentage Distribution of Cultivated Plots by Type of Crop Stand, IHS5 2019-2020 ...... 159 
+Table 8-9: Proportion of Plots Intercropped during the 2018/2019 Rainy Season and Number of Crops 
+Intercropped, IHS5 2019-2020 .............................................................................................................. 160 
+Table 8-10: Proportion of Households which Received any Input Coupon and Use Status of the 
+Coupon, IHS5 2019-2020 ................................................................................................................... 162 
+Table 8-11: Percentage Distribution of Cultivated Plots by Maize Seed Variety, IHS5 2019-2020 . 163 
+Table 8-12: Proportion of Households that had the Harvested Maize Crop in Storage by Storage 
+Method Used, IHS5 2019-2020 .......................................................................................................... 164 
+Table 8-13: Percentage Distribution of Households by Treatment Methods Used to Protect the 
+Harvested Maize Crop under Storage ................................................................................................. 165 
+Table 8-14: Percentage Distribution of Plots Planted with Trees by Type, IHS5 2019-2020 ........... 166 
+Table 8-15: Percentage Distribution of Households by Types of Livestock, IHS5 2019-2020 ......... 167 
+Table 8-16: Proportion of Households by Various Extension Services Received, IHS5 2019-2020 168 
+Table 9-1: Proportion of Households by Adequacy of Food, Housing and Health Care by Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 171 
+Table 9-2:  Percentage Distribution of Households Perceived Current Economic Well-being by 
+Background Characteristics, IHS5 2019-2020 ................................................................................... 174 
+Table 9-3: Percentage Distribution of Perceived Adequacy of Households’ Current Income by 
+Background Characteristics, IHS5 2019-2020 ................................................................................... 175 
+Table 9-4: Proportion of Household Heads with At Least Three Changes of Clothes and Sleeping 
+Materials Used by Background Characteristics, IHS5 2019-2020 ..................................................... 177 
+Table 9-5: Percentage Distribution of Households by Sleeping Materials for the Head of Household 
+during Cold Season and Background Characteristics, IHS5 2019-2020 ............................................ 178 
+Table 9-6: Proportion of Households by Sleeping Materials for the Head of Household during Hot 
+Season and Background Characteristics, IHS5 2019-2020 ................................................................ 180 
+Table 9-7:  Proportion of Households Affected by Shocks during the Last 12 Months by Location, 
+Sex and Region, IHS5 2019-2020 ...................................................................................................... 181 
+Table 9-8: Percentage Distribution of Households by Number of Shock Experienced in the Last 12 
+Months, IHS5 2019-2020 ................................................................................................................... 182 
+
+===== PAGE 16 =====
+xiv 
+ 
+Table 9-9: Percentage Distribution of Households by Mitigation Measures for Overcoming Shocks by 
+Background Characteristics, IHS5 2019-2020 ................................................................................... 184 
+Table 9-10: Proportion of Households by Food Programmes and Background Characteristics, IHS5 
+2019-2020 ........................................................................................................................................... 186 
+Table 9-11: Proportion of Households by Education Programmes and Background Characteristics, 
+IHS5 2019-2020 ................................................................................................................................. 188 
+Table 9-12: Proportion of Households by Cash Transfer and Other Programmes and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 189 
+Table 10-1: Percentage Distribution of Households by Food Security Status and Background 
+Characteristics, IHS5 2019-2020 ........................................................................................................ 192 
+Table 10-2: Proportion of Households that was Food Insecure by Coping Mechanisms and 
+Background Characteristics, IHS5 2019-2020 ................................................................................... 195 
+Table 10-3: Percentage Distribution of Households by Number of Meals Taken per Day by Adults 
+and Children Under 5 Years of Age and Background Characteristics, IHS5 2019-2020 .................. 197 
+Table 10-4: Proportion of the Households that Experienced Food Shortage and Distribution of causes 
+of Food Shortages by Background Characteristics, IHS5 2019-2020. ............................................... 199 
+Table 10-5: Percentage Distribution of Households by Months they Experienced Food Shortage, IHS5 
+2019-2020 ........................................................................................................................................... 201 
+Table 11-1: Nutritional Status of Children Aged 0-59 Months by Background Characteristics, IHS5 
+2019-2020 ........................................................................................................................................... 204 
+Table 11-2: Proportion of Children Aged 0-59 months who participated in Nutrition and Under-Five 
+Clinic Programmes by Background Characteristics, IHS5 2019-2020 .............................................. 207 
+Table 11-3: Proportion of Children aged 0-59 Months who were Oedematic and Children who 
+Received Measles Vaccine by Background Characteristics, IHS5 2019-2020 .................................. 208 
+ 
+  
+
+===== PAGE 17 =====
+xv 
+ 
+LIST OF FIGURES 
+Figure 2-1: Percentage Distribution of Population by Sex, IHS5 2019-2020 ........................................ 3 
+Figure 2-2: Percentage Distribution of Population by Place of Residence, IHS5 2019-2020 ................ 4 
+Figure 2-3: Population Pyramid for Malawi, IHS5 2019-2020 .............................................................. 6 
+Figure 2-4: Percentage Distribution of In-migrants by Sex and Reasons for Migrating, IHS5 2019-
+2020 ...................................................................................................................................................... 20 
+Figure 5-1:  Proportion of Households that had Interaction with the Credit Market, IHS5 2019-2020 46 
+Figure 6-1: Proportion of Non- farm Enterprises Owned by Sole Proprietors by Place of Residence 
+and Region, IHS5 2019-2020 ............................................................................................................... 56 
+Figure 6-2: Proportion of Non- farm Enterprises Owned by Pole Proprietors by Sex and Education of 
+Household Head, IHS5 2019-2020 ....................................................................................................... 57 
+Figure 6-3: Percentage Distribution of Persons Engaged in Non-Farm Enterprises, IHS5 2019-2020
+ ............................................................................................................................................................ 128 
+ 
+  
+
+===== PAGE 18 =====
+1 
+ 
+ 
+ 
+CHAPTER 1 
+ 
+1. INTRODUCTION 
+ 
+1.0: Background 
+The Integrated Household Survey (IHS) is one of the surveys implemented by the Government of 
+Malawi through the National Statistical Office to monitor and evaluate the changing conditions of 
+Malawian households. The data have, among other i nsights, provided b enchmark poverty and 
+vulnerability indicators to foster evidence-based policy formulation and monitor the progress of 
+meeting the Sustainable  Development Goals (SDGs) and the goals listed as  part of the Malawi 
+Growth and Development Strategy (MGDS III). 
+ 
+The First Integrated Household Survey (IHS1) was conducted in Malawi from November 1997 
+through October 1998 with support from the World Bank and IFPRI. The Second Integrated 
+Household Survey (IHS2) was conducted from March 2004 to February 2005 and was implemented 
+with technical assistance from the World Bank to compare the situation with that of 1997-1998. The 
+IHS3 was conducted from March 2010 to March 2011 and it expanded on the agricultural content 
+of the I HS2 and was  implemented under the umbrella of the World Ba nk Living Standards 
+Measurement Study–Integrated Surveys on Agriculture (LSMS-ISA) initiative,  whose   primary  
+objective   is  to  provide  financial  and   technical  support  to governments in sub-Saharan Africa 
+in the design and implementation of nationally- representative multi-topic panel household surveys 
+with a  strong focus on agriculture. 
+ 
+The Fourth Integrated Household Survey (IHS4) was implemented from April 2016 to April 2017 
+and was conducted with financial support from the World Bank and the Millennium Challenge 
+Account (MCA). 
+ 
+The Fifth Integrated Household Survey (IHS5) was conducted from April 2019 to March 2020 

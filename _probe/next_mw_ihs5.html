@@ -1,0 +1,2028 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Edge-specific header fix -->
+    <style>
+        /* Force header to top edge - Edge fix */
+        .abp-custom-header.abp-white-header {
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            z-index: 9999 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            -webkit-transform: translateZ(0) !important;
+            transform: translateZ(0) !important;
+            -webkit-backface-visibility: hidden !important;
+            backface-visibility: hidden !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: none !important;
+        }
+        
+        /* Push content down by the real header height (--abp-header-h is measured by the
+           script right after the header; 124px/64px/60px are only no-JS fallbacks) */
+        body {
+            padding-top: var(--abp-header-h, 124px) !important;
+            margin: 0 !important;
+        }
+        
+        /* Remove any top margin on html/body */
+        html {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        /* Admin bar override - Edge fix */
+        .admin-bar .abp-custom-header.abp-white-header {
+            top: 0 !important;
+        }
+        
+        /* WordPress admin bar fix for Edge */
+        .admin-bar #wpadminbar {
+            position: fixed !important;
+            top: 0 !important;
+            z-index: 99999 !important;
+        }
+        
+        @media (max-width: 991px) {
+            body {
+                padding-top: var(--abp-header-h, 64px) !important;
+            }
+        }
+        
+        @media (max-width: 782px) {
+            .admin-bar .abp-custom-header.abp-white-header {
+                top: 0 !important;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding-top: var(--abp-header-h, 60px) !important;
+            }
+        }
+    </style>
+    
+    <title>IHS5 &#8211; Fifth Integrated Household Survey (2019-2020) &#8211; National Statistical Office of Malawi</title>
+<meta name='robots' content='max-image-preview:large' />
+
+<!-- Search & sharing (theme inc/seo.php) -->
+<meta name="description" content="About the survey The Fifth Integrated Household Survey (IHS5) was conducted from April 2019 to March 2020. The total sample size was 12,000 households sampled…">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="National Statistical Office of Malawi">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IHS5 &#8211; Fifth Integrated Household Survey (2019-2020)">
+<meta property="og:description" content="About the survey The Fifth Integrated Household Survey (IHS5) was conducted from April 2019 to March 2020. The total sample size was 12,000 households sampled…">
+<meta property="og:url" content="https://nsomalawi.mw/statistical-report/ihs5-fifth-integrated-household-survey-2019-2020/">
+<meta property="og:image" content="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png">
+<meta property="og:image:width" content="150">
+<meta property="og:image:height" content="155">
+<meta property="og:image:alt" content="IHS5 &#8211; Fifth Integrated Household Survey (2019-2020)">
+<meta property="article:published_time" content="2026-06-22T10:18:08+00:00">
+<meta property="article:modified_time" content="2026-11-22T18:21:52+00:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="IHS5 &#8211; Fifth Integrated Household Survey (2019-2020)">
+<meta name="twitter:description" content="About the survey The Fifth Integrated Household Survey (IHS5) was conducted from April 2019 to March 2020. The total sample size was 12,000 households sampled…">
+<meta name="twitter:image" content="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png">
+<!-- / Search & sharing -->
+
+<script data-api-url="https://nsomalawi.mw/wp-json/wordpress-popular-posts" data-debug="0" data-lang="0" data-post-id="6168" data-sampling-rate="100" data-sampling="0" data-token="c851593638" id="wpp-js" src="https://nsomalawi.mw/wp-content/plugins/wordpress-popular-posts/assets/js/wpp.min.js?ver=7.3.5"></script>
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://nsomalawi.mw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnsomalawi.mw%2Fstatistical-report%2Fihs5-fifth-integrated-household-survey-2019-2020%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://nsomalawi.mw/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnsomalawi.mw%2Fstatistical-report%2Fihs5-fifth-integrated-household-survey-2019-2020%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://nsomalawi.mw/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5' media='all' />
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="wp-job-openings-blocks-style-inline-css">
+.wp-block-create-block-wjo-block{background-color:#21759b;border:1px dotted red;color:#fff;padding:2px}.awsm-b-row{display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;display:flexbox;-webkit-flex-flow:row wrap;margin:0 -15px;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-ms-flex-flow:row wrap;flex-flow:row wrap}.awsm-b-row,.awsm-b-row *,.awsm-b-row :after,.awsm-b-row :before{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-b-grid-item{display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;float:left;padding:0 15px!important;width:33.333%;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-flex-direction:column}.awsm-b-grid-col-4 .awsm-b-grid-item{width:25%}.awsm-b-grid-col-2 .awsm-b-grid-item{width:50%}.awsm-b-grid-col .awsm-b-grid-item{width:100%}.awsm-b-job-hide{display:none!important}.awsm-job-show{display:block!important}.awsm-b-job-item{background:#fff;font-size:14px;padding:20px}a.awsm-b-job-item{text-decoration:none!important}.awsm-b-grid-item .awsm-b-job-item{border:1px solid #dddfe3;border-radius:2px;-webkit-box-shadow:0 1px 4px 0 rgba(0,0,0,.05);box-shadow:0 1px 4px 0 rgba(0,0,0,.05);display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;margin-bottom:30px;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-flex-direction:column;-webkit-box-flex:1;-ms-flex-positive:1;flex-grow:1;-webkit-flex-grow:1;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-b-grid-item .awsm-b-job-item:focus,.awsm-b-grid-item .awsm-b-job-item:hover{-webkit-box-shadow:0 3px 15px -5px rgba(0,0,0,.2);box-shadow:0 3px 15px -5px rgba(0,0,0,.2)}.awsm-b-grid-item .awsm-job-featured-image{margin-bottom:14px}.awsm-b-job-item h2.awsm-b-job-post-title{font-size:18px;margin:0 0 15px;text-align:left}.awsm-b-job-item h2.awsm-b-job-post-title a{font-size:18px}.awsm-b-grid-item .awsm-job-info{margin-bottom:10px;min-height:83px}.awsm-b-grid-item .awsm-job-info p{margin:0 0 8px}.awsm-b-job-wrap:after{clear:both;content:"";display:table}.awsm-b-filter-wrap,.awsm-b-filter-wrap *{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-b-filter-wrap{margin:0 -10px 20px}.awsm-b-filter-wrap form{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap}.awsm-b-filter-wrap .awsm-b-filter-items{display:none}.awsm-b-filter-wrap.awsm-b-full-width-search-filter-wrap .awsm-b-filter-item-search,.awsm-b-filter-wrap.awsm-b-full-width-search-filter-wrap .awsm-b-filter-items,.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-items{width:100%}.awsm-b-filter-toggle{border:1px solid #ccc;border-radius:4px;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-flow:wrap;-ms-flex-flow:wrap;flex-flow:wrap;margin:0 10px 10px;outline:none!important;padding:12px;width:46px}.awsm-b-filter-toggle.awsm-on{background:#ccc}.awsm-b-filter-toggle svg{height:20px;width:20px}.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-toggle{width:100%;-webkit-box-align:center;-webkit-align-items:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;-ms-flex-pack:justify;justify-content:space-between;text-decoration:none}.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-toggle svg{height:22px;width:22px}@media(min-width:768px){.awsm-b-filter-wrap .awsm-b-filter-items{display:-webkit-box!important;display:-webkit-flex!important;display:-ms-flexbox!important;display:flex!important;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;width:calc(100% - 250px)}.awsm-b-filter-toggle{display:none}.awsm-b-filter-item-search{width:250px}}.awsm-b-filter-wrap .awsm-b-filter-item{padding:0 10px 10px}.awsm-b-filter-item-search{padding:0 10px 10px;position:relative}@media(max-width:768px){.awsm-b-filter-wrap .awsm-b-filter-items{width:100%}.awsm-b-filter-item-search{width:calc(100% - 66px)}.awsm-b-filter-wrap .awsm-b-filter-item .awsm-selectric-wrapper{min-width:100%}}.awsm-b-filter-wrap .awsm-b-filter-item .awsm-b-job-form-control{min-height:48px;padding-right:58px}.awsm-b-filter-item-search .awsm-b-job-form-control{min-height:48px;padding-right:48px}.awsm-b-filter-item-search-in{position:relative}.awsm-b-filter-item-search .awsm-b-job-search-icon-wrapper{color:#ccc;cursor:pointer;font-size:16px;height:100%;line-height:48px;position:absolute;right:0;text-align:center;top:0;width:48px}.awsm-b-jobs-none-container{padding:25px}.awsm-b-jobs-none-container p{margin:0;padding:5px}.awsm-b-row .awsm-b-jobs-pagination{padding:0 15px;width:100%}.awsm-b-jobs-pagination{float:left;width:100%}.awsm-b-load-more-main a.awsm-b-load-more,.awsm-load-more-classic a.page-numbers{background:#fff;border:1px solid #dddfe3;-webkit-box-shadow:0 1px 4px 0 rgba(0,0,0,.05);box-shadow:0 1px 4px 0 rgba(0,0,0,.05);display:block;margin:0!important;outline:none!important;padding:20px;text-align:center;text-decoration:none!important;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-load-more-classic a.page-numbers,.awsm-load-more-classic span.page-numbers{font-size:90%;padding:5px 10px}.awsm-load-more-classic{text-align:center}.awsm-b-load-more-main a.awsm-load-more:focus,.awsm-b-load-more-main a.awsm-load-more:hover,.awsm-load-more-classic a.page-numbers:focus,.awsm-load-more-classic a.page-numbers:hover{-webkit-box-shadow:0 3px 15px -5px rgba(0,0,0,.2);box-shadow:0 3px 15px -5px rgba(0,0,0,.2)}.awsm-b-jobs-pagination.awsm-load-more-classic ul{list-style:none;margin:0;padding:0}.awsm-b-jobs-pagination.awsm-load-more-classic ul li{display:inline-block}.awsm-b-lists{border:1px solid #ededed}.awsm-b-list-item{width:100%}.awsm-b-list-item h2.awsm-job-b-post-title{margin-bottom:0}.awsm-b-list-item .awsm-job-featured-image{float:left;margin-right:10px}.awsm-b-list-item .awsm-job-featured-image img{height:50px;width:50px}.awsm-b-list-item .awsm-b-job-item{border-bottom:1px solid rgba(0,0,0,.13)}.awsm-b-list-item .awsm-b-job-item:after{clear:both;content:"";display:table}.awsm-b-list-left-col{float:left;width:50%}.awsm-b-list-right-col{float:left;text-align:right;width:50%}.awsm-b-list-item .awsm-job-specification-wrapper{display:inline-block;vertical-align:middle}.awsm-b-list-item .awsm-job-specification-item{display:inline-block;margin:0 15px 0 0;vertical-align:middle}a.awsm-b-job-item .awsm-job-specification-item{color:#4c4c4c}.awsm-b-list-item .awsm-job-more-container{display:inline-block;vertical-align:middle}.awsm-job-more-container .awsm-job-more span:before{content:"→"}.awsm-b-lists .awsm-b-jobs-pagination{margin-top:30px}.awsm-job-specification-item>[class^=awsm-job-icon-]{margin-right:6px}.awsm-job-specification-term:after{content:", "}.awsm-job-specification-term:last-child:after{content:""}.awsm-job-single-wrap,.awsm-job-single-wrap *,.awsm-job-single-wrap :after,.awsm-job-single-wrap :before{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-job-single-wrap{margin-bottom:1.3em}.awsm-job-single-wrap:after{clear:both;content:"";display:table}.awsm-job-content{padding-bottom:32px}.awsm-job-single-wrap.awsm-col-2 .awsm-job-content{float:left;padding-right:15px;width:55%}.awsm-job-single-wrap.awsm-col-2 .awsm-job-form{float:left;padding-left:15px;width:45%}.awsm-job-head,.awsm_job_spec_above_content{margin-bottom:20px}.awsm-job-head h1{margin:0 0 20px}.awsm-job-list-info span{margin-right:10px}.awsm-job-single-wrap .awsm-job-expiration-label{font-weight:700}.awsm-job-form-inner{background:#fff;border:1px solid #dddfe3;padding:35px}.awsm-job-form-inner h2{margin:0 0 30px}.awsm-job-form-group{margin-bottom:20px}.awsm-job-form-group input[type=checkbox],.awsm-job-form-group input[type=radio]{margin-right:5px}.awsm-job-form-group label{display:block;margin-bottom:10px}.awsm-job-form-options-container label,.awsm-job-inline-group label{display:inline;font-weight:400}.awsm-b-job-form-control{display:block;width:100%}.awsm-job-form-options-container span{display:inline-block;margin-bottom:10px;margin-left:10px}.awsm-job-submit{background:#0195ff;border:1px solid #0195ff;color:#fff;padding:10px 30px}.awsm-job-submit:focus,.awsm-job-submit:hover{background:rgba(0,0,0,0);color:#0195ff}.awsm-job-form-error{color:#db4c4c;font-weight:500}.awsm-b-job-form-control.awsm-job-form-error,.awsm-b-job-form-control.awsm-job-form-error:focus{border:1px solid #db4c4c}.awsm-error-message,.awsm-success-message{padding:12px 25px}.awsm-error-message p:empty,.awsm-success-message p:empty{display:none}.awsm-error-message p,.awsm-success-message p{margin:0!important;padding:0!important}.awsm-success-message{border:1px solid #1ea508}.awsm-error-message{border:1px solid #db4c4c}ul.awsm-error-message li{line-height:1.8em;margin-left:1.2em}.awsm-expired-message{padding:25px}.awsm-expired-message p{margin:1em 0}.awsm-job-container{margin:0 auto;max-width:1170px;padding:50px 0;width:100%}.awsm-jobs-loading{position:relative}.awsm-b-job-listings:after{content:"";height:100%;left:0;opacity:0;position:absolute;top:0;-webkit-transition:all .3s ease;transition:all .3s ease;visibility:hidden;width:100%}.awsm-b-job-listings.awsm-jobs-loading:after{opacity:1;visibility:visible}.awsm-b-sr-only{height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;clip:rect(0,0,0,0);border:0}@media(max-width:1024px){.awsm-b-grid-col-4 .awsm-b-grid-item{width:33.333%}}@media(max-width:992px){.awsm-job-single-wrap.awsm-col-2 .awsm-job-content{padding-right:0;width:100%}.awsm-job-single-wrap.awsm-col-2 .awsm-job-form{padding-left:0;width:100%}}@media(max-width:768px){.awsm-b-grid-col-3 .awsm-b-grid-item,.awsm-b-grid-col-4 .awsm-b-grid-item,.awsm-b-grid-item{width:50%}.awsm-b-list-left-col{padding-bottom:10px;width:100%}.awsm-b-list-right-col{text-align:left;width:100%}}@media(max-width:648px){.awsm-b-grid-col-2 .awsm-b-grid-item,.awsm-b-grid-col-3 .awsm-b-grid-item,.awsm-b-grid-col-4 .awsm-b-grid-item,.awsm-b-grid-item{width:100%}.awsm-b-list-item .awsm-job-specification-wrapper{display:block;float:none;padding-bottom:5px}.awsm-b-list-item .awsm-job-more-container{display:block;float:none}}.awsm-job-form-plugin-style .awsm-b-job-form-control{border:1px solid #ccc;border-radius:4px;color:#060606;display:block;font:inherit;line-height:1;min-height:46px;padding:8px 15px;-webkit-transition:all .3s ease;transition:all .3s ease;width:100%}.awsm-job-form-plugin-style .awsm-b-job-form-control:focus{border-color:#060606;-webkit-box-shadow:none;box-shadow:none;outline:none}.awsm-job-form-plugin-style .awsm-b-job-form-control.awsm-job-form-error{border-color:#db4c4c}.awsm-job-form-plugin-style textarea.awsm-b-job-form-control{min-height:80px}.awsm-job-form-plugin-style .awsm-application-submit-btn,.awsm-job-form-plugin-style .awsm-jobs-primary-button{background:#060606;border-radius:45px;color:#fff;padding:16px 32px;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-job-form-plugin-style .awsm-application-submit-btn:focus,.awsm-job-form-plugin-style .awsm-application-submit-btn:hover,.awsm-job-form-plugin-style .awsm-jobs-primary-button:focus,.awsm-job-form-plugin-style .awsm-jobs-primary-button:hover{background:#060606;color:#fff;outline:none}.awsm-job-form-plugin-style .awsm-jobs-primary-button{cursor:pointer}.awsm-job-form-plugin-style .awsm-jobs-primary-button:disabled{opacity:.5;pointer-events:none}.awsm-job-form-plugin-style .awsm-selectric{border-color:#ccc;border-radius:4px;-webkit-box-shadow:none;box-shadow:none}.awsm-job-form-plugin-style .awsm-selectric-open .awsm-selectric{border-color:#060606}.awsm-job-form-plugin-style .awsm-selectric .label{margin-left:15px}.awsm-jobs-is-block-theme .site-branding{padding:0 2.1rem}.awsm-jobs-is-block-theme .site-content{padding:0 2.1rem 3rem}.awsm-jobs-is-block-theme .site-title{margin-bottom:0}.awsm-b-job-wrap,.awsm-b-job-wrap *{-webkit-box-sizing:border-box;box-sizing:border-box}
+
+/*# sourceURL=https://nsomalawi.mw/wp-content/plugins/wp-job-openings/blocks/build/style-index.css */
+</style>
+<link rel='stylesheet' id='awsm-jobs-general-css' href='https://nsomalawi.mw/wp-content/plugins/wp-job-openings/assets/css/general.min.css?ver=3.5.4' media='all' />
+<link rel='stylesheet' id='awsm-jobs-style-css' href='https://nsomalawi.mw/wp-content/plugins/wp-job-openings/assets/css/style.min.css?ver=3.5.4' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+:where(.wp-block-latest-posts.is-layout-flex){gap: 1.25em;}:where(.wp-block-latest-posts.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='abp-styles-css' href='https://nsomalawi.mw/wp-content/plugins/article-builder-plugin/includes/abp-styles.css?ver=1796352139' media='all' />
+<link rel='stylesheet' id='abp-tablechart-styles-css' href='https://nsomalawi.mw/wp-content/plugins/article-builder-plugin/includes/abp-tablechart.css?ver=1796043671' media='all' />
+<link rel='stylesheet' id='wordpress-popular-posts-css-css' href='https://nsomalawi.mw/wp-content/plugins/wordpress-popular-posts/assets/css/wpp.css?ver=7.3.5' media='all' />
+<link rel='stylesheet' id='abp-cookie-consent-css' href='https://nsomalawi.mw/wp-content/themes/abp-custom-theme/assets/css/cookie-consent.css?ver=1795808364' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://nsomalawi.mw/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0' media='all' />
+<link rel='stylesheet' id='abp-custom-theme-style-css' href='https://nsomalawi.mw/wp-content/themes/abp-custom-theme/assets/css/theme-style.css?ver=1796023324' media='all' />
+<style id="abp-search-suggest-inline-css">
+.abp-suggest{position:fixed;z-index:100000;background:#fff;border:1px solid #e0e0e0;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.14);overflow-x:hidden;overflow-y:auto;max-height:60vh;font-family:inherit;box-sizing:border-box}
+.abp-suggest[hidden]{display:none}
+.abp-suggest-item{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 14px;cursor:pointer;font-size:14px;line-height:1.35;color:#1a1a1a}
+.abp-suggest-item+.abp-suggest-item{border-top:1px solid #f1f1f1}
+.abp-suggest-item:hover,.abp-suggest-item.is-active{background:#eef8f7}
+.abp-suggest-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.abp-suggest-text mark{background:none;color:#1a7f75;font-weight:700}
+.abp-suggest-meta{flex-shrink:0;font-size:11px;color:#888;white-space:nowrap}
+/*# sourceURL=abp-search-suggest-inline-css */
+</style>
+<script id="jquery-core-js" src="https://nsomalawi.mw/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://nsomalawi.mw/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://nsomalawi.mw/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://nsomalawi.mw/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel="canonical" href="https://nsomalawi.mw/statistical-report/ihs5-fifth-integrated-household-survey-2019-2020/" />
+<link rel='shortlink' href='https://nsomalawi.mw/?p=6168' />
+            <style id="wpp-loading-animation-styles">@-webkit-keyframes bgslide{from{background-position-x:0}to{background-position-x:-200%}}@keyframes bgslide{from{background-position-x:0}to{background-position-x:-200%}}.wpp-widget-block-placeholder,.wpp-shortcode-placeholder{margin:0 auto;width:60px;height:3px;background:#dd3737;background:linear-gradient(90deg,#dd3737 0%,#571313 10%,#dd3737 100%);background-size:200% auto;border-radius:3px;-webkit-animation:bgslide 1s infinite linear;animation:bgslide 1s infinite linear}</style>
+            <!-- Analytics by WP Statistics - https://wp-statistics.com -->
+<meta name="generator" content="Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" sizes="32x32" />
+<link rel="icon" href="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" />
+<meta name="msapplication-TileImage" content="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" />
+<style id="wp-custom-css">
+/* ==========================================================================
+   HEADER MALAWI FLAG LINE
+   ========================================================================== */
+header::after, .elementor-location-header::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 5px; /* Adjust thickness here */
+    background: linear-gradient(to right, #000000 33.33%, #D21034 33.33%, #D21034 66.66%, #007A33 66.66%);
+}
+
+/* ==========================================================================
+   HEADER-ONLY DROPDOWN SUBMENU FIX (LEVEL 2 & 3)
+   ========================================================================== */
+
+/* 1. Target deep list containers ONLY inside the header navigation */
+header nav ul li ul, 
+header .menu-item-has-children ul,
+header ul.dropdown-menu,
+header ul.sub-menu,
+.elementor-location-header nav ul li ul, 
+.elementor-location-header .menu-item-has-children ul,
+.elementor-location-header ul.dropdown-menu,
+.elementor-location-header ul.sub-menu {
+    background-color: #ffffff !important;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 4px !important;
+    padding: 8px 0 !important;
+    min-width: 230px !important;
+}
+
+/* 2. Style header text links clearly */
+header nav ul li ul li a,
+header .menu-item-has-children ul li a,
+header ul.dropdown-menu a,
+header ul.sub-menu a,
+.elementor-location-header nav ul li ul li a,
+.elementor-location-header .menu-item-has-children ul li a,
+.elementor-location-header ul.dropdown-menu a,
+.elementor-location-header ul.sub-menu a {
+    color: #222222 !important; 
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    padding: 10px 20px !important;
+    display: block !important;
+    text-transform: none !important;
+    background: transparent !important;
+    transition: background 0.2s, color 0.2s !important;
+}
+
+/* 3. Header Link Hover Properties */
+header nav ul li ul li a:hover,
+header .menu-item-has-children ul li a:hover,
+header ul.dropdown-menu a:hover,
+header ul.sub-menu a:hover,
+.elementor-location-header nav ul li ul li a:hover,
+.elementor-location-header .menu-item-has-children ul li a:hover,
+.elementor-location-header ul.dropdown-menu a:hover,
+.elementor-location-header ul.sub-menu a:hover {
+    background-color: #f7f7f7 !important;
+    color: #007A33 !important; 
+}
+
+/* 4. Nesting Level 3 Positioning (Header only) */
+header nav ul li ul li, 
+header .menu-item-has-children ul li,
+.elementor-location-header nav ul li ul li, 
+.elementor-location-header .menu-item-has-children ul li {
+    position: relative !important;
+}
+
+header nav ul li ul li ul,
+header .menu-item-has-children ul ul,
+header ul.dropdown-menu ul,
+header ul.sub-menu ul,
+.elementor-location-header nav ul li ul li ul,
+.elementor-location-header .menu-item-has-children ul ul,
+.elementor-location-header ul.dropdown-menu ul,
+.elementor-location-header ul.sub-menu ul {
+    position: absolute !important;
+    top: 0 !important;
+    left: 100% !important; 
+    margin-top: -8px !important; 
+    display: none !important;
+}
+
+/* Trigger display toggles smoothly on hover blocks */
+header nav ul li ul li:hover > ul,
+header .menu-item-has-children ul li:hover > ul,
+header ul.dropdown-menu li:hover > ul,
+header ul.sub-menu li:hover > ul,
+.elementor-location-header nav ul li ul li:hover > ul,
+.elementor-location-header .menu-item-has-children ul li:hover > ul,
+.elementor-location-header ul.dropdown-menu li:hover > ul,
+.elementor-location-header ul.sub-menu li:hover > ul {
+    display: block !important;
+}
+/* ==========================================================================
+   TRUE FAINT MALAWI FLAG GRADIENT BACKGROUND
+   ========================================================================== */
+footer, .elementor-location-footer, #colophon {
+    /* Clear out any solid background colors hiding underneath */
+    background-color: transparent !important; 
+    
+    /* Stronger layer blending with crisp flag colors at 6% opacity */
+    background-image: linear-gradient(
+        to right, 
+        rgba(0, 0, 0, 0.2) 0%,        /* Faint Black */
+        rgba(210, 16, 52, 0.2) 33.33%, /* Faint Red begins */
+        rgba(210, 16, 52, 0.2) 66.66%, /* Faint Red ends */
+        rgba(0, 122, 51, 0.2) 100%     /* Faint Green */
+    ) !important;
+    
+    padding-top: 40px !important;
+    padding-bottom: 30px !important;
+}
+</style>
+</head>
+<body class="wp-singular abp_report-template-default single single-abp_report postid-6168 wp-custom-logo wp-theme-abp-custom-theme eio-default elementor-default elementor-kit-1368">
+
+<!-- White Custom Header -->
+<header class="abp-custom-header abp-white-header" id="abp-main-header">
+    <div class="abp-header-container">
+
+        <!-- ── Row 1: Logo + Search + Social ── -->
+        <div class="abp-topbar abp-topbar-row1">
+
+            <!-- Logo -->
+            <div class="abp-header-logo">
+                                    <a href="https://nsomalawi.mw/" class="custom-logo-link" rel="home"><img width="622" height="74" src="https://nsomalawi.mw/wp-content/uploads/2025/04/nso1.png" class="custom-logo" alt="National Statistical Office of Malawi" decoding="async" srcset="https://nsomalawi.mw/wp-content/uploads/2025/04/nso1.png 622w, https://nsomalawi.mw/wp-content/uploads/2025/04/nso1-300x36.png 300w" sizes="(max-width: 622px) 100vw, 622px" /></a>                            </div>
+
+            <!-- Inline search form (always visible, desktop) -->
+            <div class="abp-inline-search">
+                <form class="abp-search-form abp-search-form-inline" role="search" action="https://nsomalawi.mw/publications/" method="get">
+                    <div class="abp-search-inner">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                        </svg>
+                        <input type="search" class="abp-search-input" data-abp-suggest="1" name="search" placeholder="Search…" autocomplete="off" aria-label="Search">
+                    </div>
+                    <button type="submit" class="abp-search-submit">
+                    </button>
+                </form>
+            </div>
+
+            <!-- Social icons (desktop) -->
+            <div class="abp-social-links">
+                                                                                                        <a href="https://www.facebook.com/nsomalawi" target="_blank" rel="noopener noreferrer" class="abp-social-btn abp-facebook" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>                            </a>
+                                                                                                <a href="https://www.youtube.com/@NSO-MW" target="_blank" rel="noopener noreferrer" class="abp-social-btn abp-youtube" aria-label="YouTube">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 461.001 461.001" fill="currentColor"><path d="M365.257,67.393H95.744C42.866,67.393,0,110.259,0,163.137v134.728c0,52.878,42.866,95.744,95.744,95.744h269.513c52.878,0,95.744-42.866,95.744-95.744V163.137C461.001,110.259,418.135,67.393,365.257,67.393z M300.506,237.056l-126.06,60.123c-3.359,1.602-7.239-0.847-7.239-4.568V168.607c0-3.774,3.982-6.22,7.348-4.514l126.06,63.881C304.363,229.873,304.298,235.248,300.506,237.056z"/></svg>                            </a>
+                                                                        </div>
+
+            <!-- Mobile: search icon toggle -->
+            <button class="abp-mobile-search-btn" id="abp-search-toggle-mobile" aria-label="Open search" aria-expanded="false">
+                <svg class="abp-icon-search" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                </svg>
+                <svg class="abp-icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+                    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <!-- Hamburger (mobile only) -->
+            <button class="abp-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div><!-- /.abp-topbar-row1 -->
+
+        <!-- ── Row 2: Primary Navigation (desktop) ── -->
+        <div class="abp-navbar-row2">
+            <nav class="abp-header-nav abp-desktop-nav" id="abp-main-nav">
+                <ul id="menu-nso-menu" class="abp-nav-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Agriculture and Environment</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-census-of-agriculture&#038;theme=agriculture-and-environment">National Census of Agriculture</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tobacco-workers-survey&#038;theme=agriculture-and-environment">Tobacco Workers Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=welfare-monitoring-survey&#038;theme=agriculture-and-environment">Welfare Monitoring Survey</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-census-of-agriculture&#038;theme=agriculture-and-environment">National Census of Agriculture</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tobacco-workers-survey&#038;theme=agriculture-and-environment">Tobacco Workers Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=welfare-monitoring-survey&#038;theme=agriculture-and-environment">Welfare Monitoring Survey</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item abp-mega-parent"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false" data-mega="true">Economic Statistics</a><div class="abp-mega-panel" role="region" aria-label="Submenu"><div class="abp-mega-inner abp-mega-cols-3"><div class="abp-mega-col abp-mega-type-abp_report_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Reports</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index&#038;theme=economy">Consumer Price Index (CPI)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci&#038;theme=economy">Construction Cost Index(CCI)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index&#038;theme=economy">Producer Price Index(PPI)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance&#038;theme=economy">Trade Statistics</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts&#038;theme=economy">National Accounts</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report&#038;theme=economy">Tourism Statistics Report</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production&#038;theme=economy">index of industrial production</a></li></ul></div><div class="abp-mega-col abp-mega-type-abp_survey_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Census &amp; Surveys</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities&#038;theme=economy">Census of Economic Actitvities</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey&#038;theme=economy">Annual Economic Survey</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs&#038;theme=economy">Integrated Household Survey (IHS)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report&#038;theme=economy">Poverty Report</a></li></ul></div><div class="abp-mega-col abp-mega-type-abp_data_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-database" aria-hidden="true"></i> Data</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_data_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></li></ul></div></div></div><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Reports</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index&#038;theme=economy">Consumer Price Index (CPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci&#038;theme=economy">Construction Cost Index(CCI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index&#038;theme=economy">Producer Price Index(PPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance&#038;theme=economy">Trade Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts&#038;theme=economy">National Accounts</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report&#038;theme=economy">Tourism Statistics Report</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production&#038;theme=economy">index of industrial production</a><div class="abp-mobile-section-head"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Census &amp; Surveys</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities&#038;theme=economy">Census of Economic Actitvities</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey&#038;theme=economy">Annual Economic Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs&#038;theme=economy">Integrated Household Survey (IHS)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report&#038;theme=economy">Poverty Report</a><div class="abp-mobile-section-head"><i class="fa-solid fa-database" aria-hidden="true"></i> Data</div><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></div>
+<ul class="abp-sub-menu abp-dropdown abp-mega-mobile-list">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index&#038;theme=economy">Consumer Price Index (CPI)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci&#038;theme=economy">Construction Cost Index(CCI)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index&#038;theme=economy">Producer Price Index(PPI)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities&#038;theme=economy">Census of Economic Actitvities</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance&#038;theme=economy">Trade Statistics</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts&#038;theme=economy">National Accounts</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey&#038;theme=economy">Annual Economic Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs&#038;theme=economy">Integrated Household Survey (IHS)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_data_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report&#038;theme=economy">Poverty Report</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report&#038;theme=economy">Tourism Statistics Report</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production&#038;theme=economy">index of industrial production</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Population</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census&#038;theme=population">Census Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=population-projections&#038;theme=population">Population Projections</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=constituency-reports&#038;theme=population">Districts and Constituency Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=thematic-reports&#038;theme=population">Thematic Reports</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census&#038;theme=population">Census Reports</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=population-projections&#038;theme=population">Population Projections</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=constituency-reports&#038;theme=population">Districts and Constituency Reports</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=thematic-reports&#038;theme=population">Thematic Reports</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Social Statistics</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=gender&#038;theme=social-statistics">Gender Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-demographic-and-health-survey&#038;theme=social-statistics">Malawi Demographic and Health Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-labour-force-survey&#038;theme=social-statistics">Malawi Labour Force Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=micronutrient-survey&#038;theme=social-statistics">Micronutrient Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-child-labour-survey&#038;theme=social-statistics">National Child Labour Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=multiple-indicator-cluster-survey&#038;theme=social-statistics">Multiple Indicator Cluster Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-mdg-endline-survey&#038;theme=social-statistics">Malawi MDG Endline Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=justice&#038;theme=social-statistics">Justice</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=gender&#038;theme=social-statistics">Gender Statistics</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-demographic-and-health-survey&#038;theme=social-statistics">Malawi Demographic and Health Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-labour-force-survey&#038;theme=social-statistics">Malawi Labour Force Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=micronutrient-survey&#038;theme=social-statistics">Micronutrient Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-child-labour-survey&#038;theme=social-statistics">National Child Labour Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=multiple-indicator-cluster-survey&#038;theme=social-statistics">Multiple Indicator Cluster Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-mdg-endline-survey&#038;theme=social-statistics">Malawi MDG Endline Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=justice&#038;theme=social-statistics">Justice</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item abp-mega-parent"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false" data-mega="true">National Statistical System</a><div class="abp-mega-panel" role="region" aria-label="Submenu"><div class="abp-mega-inner abp-mega-cols-2"><div class="abp-mega-col abp-mega-type-abp_publication_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-book" aria-hidden="true"></i> Publications</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures&#038;theme=nss">Malawi in figures</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin&#038;theme=nss">Monthly Bulletin</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin&#038;theme=nss">Quarterly Bulletin</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book&#038;theme=nss">Year Book</a></li></ul></div><div class="abp-mega-col abp-mega-type-abp_planning"><span class="abp-mega-col-heading"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> NSS Guiding Documents</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1&#038;theme=nss">National  Statistics Act</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1&#038;theme=nss">NSS Standards Framework  Guidelines</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></li></ul></div></div></div><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-book" aria-hidden="true"></i> Publications</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures&#038;theme=nss">Malawi in figures</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin&#038;theme=nss">Monthly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin&#038;theme=nss">Quarterly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book&#038;theme=nss">Year Book</a><div class="abp-mobile-section-head"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> NSS Guiding Documents</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1&#038;theme=nss">National  Statistics Act</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1&#038;theme=nss">NSS Standards Framework  Guidelines</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></div>
+<ul class="abp-sub-menu abp-dropdown abp-mega-mobile-list">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1&#038;theme=nss">National  Statistics Act</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1&#038;theme=nss">NSS Standards Framework  Guidelines</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures&#038;theme=nss">Malawi in figures</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin&#038;theme=nss">Monthly Bulletin</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin&#038;theme=nss">Quarterly Bulletin</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book&#038;theme=nss">Year Book</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Data Portals</a><div class="abp-mega-mobile-list"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive(MNADA)</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-menu-item abp-submenu-item"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive(MNADA)</a></li>
+</ul>
+</li>
+</ul>            </nav>
+        </div><!-- /.abp-navbar-row2 -->
+
+        <!-- ── Search bar (slides in on mobile) ── -->
+        <div class="abp-search-bar" id="abp-search-bar" inert>
+            <form class="abp-search-form" role="search" action="https://nsomalawi.mw/publications/" method="get">
+                <div class="abp-search-inner">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                    </svg>
+                    <input type="search" id="abp-header-search-input" class="abp-search-input" data-abp-suggest="1" name="search" placeholder="Search reports, publications, datasets…" autocomplete="off" aria-label="Search">
+                    <button type="submit" class="abp-search-submit">Search</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- ── Mobile nav drawer ── -->
+        <div class="abp-mobile-drawer" id="abp-mobile-drawer" inert>
+            <nav class="abp-header-nav abp-mobile-nav">
+                <ul id="menu-nso-menu-1" class="abp-nav-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Agriculture and Environment</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-census-of-agriculture">National Census of Agriculture</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tobacco-workers-survey">Tobacco Workers Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=welfare-monitoring-survey">Welfare Monitoring Survey</a></div></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Economic Statistics</a><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Reports</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index">Consumer Price Index (CPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci">Construction Cost Index(CCI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index">Producer Price Index(PPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance">Trade Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts">National Accounts</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report">Tourism Statistics Report</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production">index of industrial production</a><div class="abp-mobile-section-head"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Census &amp; Surveys</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities">Census of Economic Actitvities</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey">Annual Economic Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs">Integrated Household Survey (IHS)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report">Poverty Report</a><div class="abp-mobile-section-head"><i class="fa-solid fa-database" aria-hidden="true"></i> Data</div><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></div></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Population</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census">Census Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=population-projections">Population Projections</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=constituency-reports">Districts and Constituency Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=thematic-reports">Thematic Reports</a></div></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Social Statistics</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=gender">Gender Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-demographic-and-health-survey">Malawi Demographic and Health Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-labour-force-survey">Malawi Labour Force Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=micronutrient-survey">Micronutrient Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-child-labour-survey">National Child Labour Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=multiple-indicator-cluster-survey">Multiple Indicator Cluster Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-mdg-endline-survey">Malawi MDG Endline Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=justice">Justice</a></div></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">National Statistical System</a><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-book" aria-hidden="true"></i> Publications</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures">Malawi in figures</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin">Monthly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin">Quarterly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book">Year Book</a><div class="abp-mobile-section-head"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> NSS Guiding Documents</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1">National  Statistics Act</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1">NSS Standards Framework  Guidelines</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></div></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Data Portals</a><div class="abp-mega-mobile-list"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive(MNADA)</a></div></li>
+</ul>            </nav>
+            <!-- Social handles inside drawer -->
+            <div class="abp-drawer-social">
+                                                                                        <a href="https://www.facebook.com/nsomalawi" target="_blank" rel="noopener noreferrer" class="abp-drawer-social-btn abp-facebook" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>                                Facebook                            </a>
+                                                                                                <a href="https://www.youtube.com/@NSO-MW" target="_blank" rel="noopener noreferrer" class="abp-drawer-social-btn abp-youtube" aria-label="YouTube">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 461.001 461.001" fill="currentColor"><path d="M365.257,67.393H95.744C42.866,67.393,0,110.259,0,163.137v134.728c0,52.878,42.866,95.744,95.744,95.744h269.513c52.878,0,95.744-42.866,95.744-95.744V163.137C461.001,110.259,418.135,67.393,365.257,67.393z M300.506,237.056l-126.06,60.123c-3.359,1.602-7.239-0.847-7.239-4.568V168.607c0-3.774,3.982-6.22,7.348-4.514l126.06,63.881C304.363,229.873,304.298,235.248,300.506,237.056z"/></svg>                                YouTube                            </a>
+                                                                        </div>
+        </div>
+
+    </div><!-- /.abp-header-container -->
+</header>
+
+<script>
+/* Publish the real header height as --abp-header-h so body padding, the mobile drawer
+   and the plugin's scroll offsets all follow the header instead of hard-coded pixels.
+   The slide-down search bar is excluded: it sits inside the header and would otherwise
+   push the whole page down every time it opens. */
+(function () {
+    // Diagnostic: anything printed before <!DOCTYPE> (PHP notice, BOM, stray whitespace/text)
+    // puts the browser in quirks mode, which changes form margins and other layout details.
+    if (document.compatMode !== 'CSS1Compat') {
+        console.warn('[ABP] Page is rendering in quirks mode: something is output before <!DOCTYPE html>. Check View Source for text above the doctype.');
+    }
+    // Real visible page width (excludes any scrollbar, unlike 100vw)
+    function syncVw() {
+        document.documentElement.style.setProperty('--abp-vw', document.documentElement.clientWidth + 'px');
+    }
+    syncVw();
+    window.addEventListener('resize', syncVw);
+    window.addEventListener('load', syncVw);
+
+    var header = document.getElementById('abp-main-header');
+    if (!header) { return; }
+    var bar  = document.getElementById('abp-search-bar');
+    var root = document.documentElement;
+    var last = 0;
+
+    function sync() {
+        var h = header.getBoundingClientRect().height;
+        if (bar) { h -= bar.getBoundingClientRect().height; }
+        h = Math.round(h);
+        if (h > 0 && h !== last) {
+            last = h;
+            root.style.setProperty('--abp-header-h', h + 'px');
+        }
+    }
+
+    sync();
+    if (window.ResizeObserver) {
+        var ro = new ResizeObserver(sync);
+        ro.observe(header);
+        if (bar) { ro.observe(bar); }
+    } else {
+        window.addEventListener('resize', sync);
+    }
+    window.addEventListener('load', sync);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(sync); }
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    var toggle     = document.querySelector('.abp-nav-toggle');
+    var drawer     = document.getElementById('abp-mobile-drawer');
+    var searchBar  = document.getElementById('abp-search-bar');
+    var searchInput = document.getElementById('abp-header-search-input');
+    var searchBtns = document.querySelectorAll('#abp-search-toggle, #abp-search-toggle-mobile');
+
+    /* ================================================================
+       MEGA MENU — JS-driven open/close
+       Why JS and not CSS :hover?
+       The panel is position:fixed, which takes it out of the <li> DOM
+       subtree.  As soon as the mouse enters the panel the browser sees
+       it has left the <li>, so :hover fires "off" and the panel closes.
+       Solution: track mouseenter/mouseleave on BOTH the <li> AND the
+       panel, sharing a single close-delay timer so the transition from
+       one to the other is seamless.
+    ================================================================ */
+
+    var megaParents    = document.querySelectorAll('.abp-mega-parent');
+    var dropdownParents = document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li > a[data-dropdown]');
+    var closeTimers    = new WeakMap();   // one timer per <li>
+    var CLOSE_DELAY    = 120;             // ms grace period for mouse travel
+
+    function openMega(li) {
+        // Cancel any pending close for this item
+        clearTimeout(closeTimers.get(li));
+
+        // Close every OTHER open mega first
+        megaParents.forEach(function(other) {
+            if (other !== li) closeMegaImmediate(other);
+        });
+
+        li.classList.add('abp-mega-open');
+        var link = li.querySelector(':scope > a[data-dropdown]');
+        if (link) link.setAttribute('aria-expanded', 'true');
+    }
+
+    function scheduleMegaClose(li) {
+        clearTimeout(closeTimers.get(li));
+        closeTimers.set(li, setTimeout(function() {
+            closeMegaImmediate(li);
+        }, CLOSE_DELAY));
+    }
+
+    function closeMegaImmediate(li) {
+        clearTimeout(closeTimers.get(li));
+        li.classList.remove('abp-mega-open');
+        var link = li.querySelector(':scope > a[data-dropdown]');
+        if (link) link.setAttribute('aria-expanded', 'false');
+    }
+
+    megaParents.forEach(function(li) {
+        var panel = li.querySelector(':scope > .abp-mega-panel');
+        var link  = li.querySelector(':scope > a[data-dropdown]');
+
+        // Click the parent link — toggle open/closed
+        if (link) {
+            link.addEventListener('click', function(e) {
+                if (window.matchMedia('(max-width: 991px)').matches) return;
+                e.preventDefault();
+                e.stopPropagation();
+                if (li.classList.contains('abp-mega-open')) {
+                    closeMegaImmediate(li);
+                } else {
+                    openMega(li);
+                    checkFlip(li, panel);
+                }
+            });
+        }
+
+        // Mouse enters the <li> — open
+        li.addEventListener('mouseenter', function() {
+            if (window.matchMedia('(max-width: 991px)').matches) return;
+            openMega(li);
+            checkFlip(li, panel);
+        });
+
+        // Mouse leaves the <li> — schedule close
+        li.addEventListener('mouseleave', function() {
+            if (window.matchMedia('(max-width: 991px)').matches) return;
+            scheduleMegaClose(li);
+        });
+
+        if (panel) {
+            // Mouse enters the panel — cancel close
+            panel.addEventListener('mouseenter', function() {
+                clearTimeout(closeTimers.get(li));
+            });
+
+            // Mouse leaves the panel — schedule close
+            panel.addEventListener('mouseleave', function() {
+                scheduleMegaClose(li);
+            });
+        }
+    });
+
+    function checkFlip(li, panel) {
+        if (!panel) return;
+        li.classList.remove('abp-mega-flip');
+        var rect = panel.getBoundingClientRect();
+        if (rect.right > window.innerWidth - 16) {
+            li.classList.add('abp-mega-flip');
+        }
+    }
+
+    // Click anywhere outside the header closes any open mega or dropdown
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.abp-custom-header')) {
+            megaParents.forEach(function(li) { closeMegaImmediate(li); });
+            // Also close any open standard dropdowns
+            document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li.abp-dropdown-open').forEach(function(li) {
+                li.classList.remove('abp-dropdown-open');
+                var a = li.querySelector(':scope > a');
+                if (a) a.setAttribute('aria-expanded', 'false');
+            });
+        }
+    });
+
+    /* ── Non-mega dropdown parents: click to toggle, never navigate ── */
+    dropdownParents.forEach(function(link) {
+        var li = link.closest('li');
+        // Skip mega parents — already handled above
+        if (li.classList.contains('abp-mega-parent')) return;
+
+        link.addEventListener('click', function(e) {
+            if (window.matchMedia('(max-width: 991px)').matches) return;
+            e.preventDefault();
+            e.stopPropagation();
+            var isOpen = li.classList.contains('abp-dropdown-open');
+            // Close all other open dropdowns and megas
+            document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li.abp-dropdown-open').forEach(function(other) {
+                if (other !== li) {
+                    other.classList.remove('abp-dropdown-open');
+                    var a = other.querySelector(':scope > a');
+                    if (a) a.setAttribute('aria-expanded', 'false');
+                }
+            });
+            megaParents.forEach(function(other) { closeMegaImmediate(other); });
+            if (isOpen) {
+                li.classList.remove('abp-dropdown-open');
+                link.setAttribute('aria-expanded', 'false');
+            } else {
+                li.classList.add('abp-dropdown-open');
+                link.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+
+    // Escape key closes mega and standard dropdowns
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            megaParents.forEach(function(li) { closeMegaImmediate(li); });
+            document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li.abp-dropdown-open').forEach(function(li) {
+                li.classList.remove('abp-dropdown-open');
+                var a = li.querySelector(':scope > a');
+                if (a) a.setAttribute('aria-expanded', 'false');
+            });
+        }
+    });
+
+    /* ── Search helpers ── */
+    function openSearch() {
+        searchBar.classList.add('abp-search-open');
+        searchBar.removeAttribute('inert');
+        searchBtns.forEach(function(btn) {
+            btn.setAttribute('aria-expanded', 'true');
+            btn.querySelector('.abp-icon-search').style.display = 'none';
+            btn.querySelector('.abp-icon-close').style.display  = 'block';
+        });
+        setTimeout(function() { if (searchInput) searchInput.focus(); }, 280);
+    }
+
+    function closeSearch() {
+        if (searchInput === document.activeElement) searchBtns[0].focus();
+        searchBar.classList.remove('abp-search-open');
+        searchBar.setAttribute('inert', '');
+        searchBtns.forEach(function(btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.querySelector('.abp-icon-search').style.display = 'block';
+            btn.querySelector('.abp-icon-close').style.display  = 'none';
+        });
+    }
+
+    searchBtns.forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            searchBar.classList.contains('abp-search-open') ? closeSearch() : openSearch();
+        });
+    });
+
+    if (searchInput) {
+        searchInput.addEventListener('keypress', function(e) {
+            if (e.which === 13) {
+                e.preventDefault();
+                var query = this.value.trim();
+                if (query) {
+                    window.location.href = 'https://nsomalawi.mw/publications/?search=' + encodeURIComponent(query);
+                }
+            }
+        });
+    }
+
+    /* ── Drawer helpers ── */
+    function openDrawer() {
+        drawer.style.display = 'block';        // make visible before animating
+        requestAnimationFrame(function() {
+            drawer.classList.add('abp-drawer-open');
+        });
+        drawer.removeAttribute('inert');
+        toggle.classList.add('abp-toggle-active');
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+        if (drawer.contains(document.activeElement)) toggle.focus();
+        drawer.classList.remove('abp-drawer-open');
+        toggle.classList.remove('abp-toggle-active');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        drawer.setAttribute('inert', '');
+        // Collapse any open submenus
+        drawer.querySelectorAll('.abp-sub-open').forEach(function(li) {
+            li.classList.remove('abp-sub-open');
+        });
+    }
+
+    if (toggle && drawer) {
+        toggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            drawer.classList.contains('abp-drawer-open') ? closeDrawer() : openDrawer();
+        });
+
+        document.addEventListener('click', function(e) {
+            if (drawer.classList.contains('abp-drawer-open') &&
+                !e.target.closest('.abp-custom-header')) {
+                closeDrawer();
+            }
+            if (searchBar && searchBar.classList.contains('abp-search-open') &&
+                !e.target.closest('.abp-custom-header')) {
+                closeSearch();
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                if (drawer.classList.contains('abp-drawer-open')) closeDrawer();
+                if (searchBar && searchBar.classList.contains('abp-search-open')) closeSearch();
+            }
+        });
+    }
+
+    /* ── Mobile submenu accordion toggle ── */
+    document.querySelectorAll('.abp-mobile-nav .abp-nav-menu > li > a').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            if (!window.matchMedia('(max-width: 991px)').matches) return;
+            var li = this.closest('li');
+            var childList = li.querySelector('.abp-mega-mobile-list');
+            // No child list — let the link navigate normally
+            if (!childList) return;
+            // Has children — always toggle, never navigate
+            e.preventDefault();
+            e.stopPropagation();
+            var isOpen = li.classList.contains('abp-sub-open');
+            // Close all siblings first
+            li.parentElement.querySelectorAll('.abp-sub-open').forEach(function(sib) {
+                if (sib !== li) {
+                    sib.classList.remove('abp-sub-open');
+                    var sibLink = sib.querySelector(':scope > a');
+                    if (sibLink) sibLink.setAttribute('aria-expanded', 'false');
+                }
+            });
+            // Toggle current
+            if (!isOpen) {
+                li.classList.add('abp-sub-open');
+                this.setAttribute('aria-expanded', 'true');
+            } else {
+                li.classList.remove('abp-sub-open');
+                this.setAttribute('aria-expanded', 'false');
+            }
+        });
+    });
+
+    // Close drawer on window resize to desktop
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 991 && drawer.classList.contains('abp-drawer-open')) {
+            closeDrawer();
+        }
+    });
+
+    // Edge-specific fix: ensure header stays at top
+    function fixHeaderEdge() {
+        var header = document.getElementById('abp-main-header');
+        if (header) {
+            header.style.top = '0px';
+            header.style.position = 'fixed';
+        }
+    }
+    fixHeaderEdge();
+    window.addEventListener('scroll', fixHeaderEdge);
+    window.addEventListener('resize', fixHeaderEdge);
+
+});
+</script>
+
+<main class="site-main">
+<div class="abp-shortcode-wrapper"><div class="abp-hero-section-bg abp-hero-section-bg--stat" style=""><div class="abp-hero-overlay abp-hero-overlay--centered"><div class="abp-hero-stat-block"><h1 class="abp-subtitle">IHS5 - Fifth Integrated Household Survey (2019-2020)</h1><p class="abp-hero-stat">50.7%</p><p class="abp-period">Population living in poverty, 2019/20</p></div></div></div><nav class="abp-breadcrumb" aria-label="Breadcrumb"><ol class="abp-breadcrumb__list" itemscope itemtype="https://schema.org/BreadcrumbList"><li class="abp-breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a class="abp-breadcrumb__link" href="https://nsomalawi.mw/" itemprop="item"><span itemprop="name">Home</span></a><meta itemprop="position" content="1"><span class="abp-breadcrumb__sep" aria-hidden="true">/</span></li><li class="abp-breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a class="abp-breadcrumb__link" href="https://nsomalawi.mw/publications/?content_type=report" itemprop="item"><span itemprop="name">Reports</span></a><meta itemprop="position" content="2"><span class="abp-breadcrumb__sep" aria-hidden="true">/</span></li><li class="abp-breadcrumb__item abp-breadcrumb__item--current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><span class="abp-breadcrumb__current" itemprop="name" aria-current="page">IHS5 - Fifth Integrated Household Survey (2019-2020)</span><meta itemprop="position" content="3"></li></ol></nav><div class="abp-main-container"><div class="abp-sidebar" id="abp-sidebar"><div class="abp-sidebar-inner"><div class="abp-nav-section"><ul><li><a href="#abp-indicator-cards">Key indicators</a></li><li><a href="#abp-downloads-section">Resources</a></li></ul></div><div class="abp-nav-section abp-related-pages-nav"><h6>RELATED PAGES</h6><ul><li class="abp-auto-related"><a href="https://nsomalawi.mw/statistical-report/sixth-integrated-household-survey/">Sixth Integrated Household Survey (IHS6) 2024/25<span class="abp-related-meta">Statistical Report · June 2026</span></a></li><li class="abp-auto-related"><a href="https://nsomalawi.mw/statistical-report/ihs4-fourth-integrated-household-survey-2016-2017/">IHS4 &#8211; Fourth Integrated Household Survey (2016-2017)<span class="abp-related-meta">Statistical Report · June 2011</span></a></li><li class="abp-auto-related"><a href="https://nsomalawi.mw/statistical-report/ihs3-third-integrated-household-survey-2010-2011/">IHS3 - Third Integrated Household Survey (2010-2011)<span class="abp-related-meta">Statistical Report · February 2011</span></a></li></ul></div><div class="abp-nav-section abp-related-pages-nav abp-popular-nav"><h6>MOST VIEWED IN ECONOMIC STATISTICS</h6><ul><li class="abp-auto-related abp-popular-item"><a href="https://nsomalawi.mw/statistical-report/malawi-trade-balance-march-2026/">Malawi Trade Balance<span class="abp-related-meta">Statistical Report · May 2026</span></a></li><li class="abp-auto-related abp-popular-item"><a href="https://nsomalawi.mw/statistical-report/consumer-price-index-april-2026/">Malawi Inflation April 2026<span class="abp-related-meta">Statistical Report · May 2026</span></a></li><li class="abp-auto-related abp-popular-item"><a href="https://nsomalawi.mw/statistical-report/consumer-price-index-june-2026/">Malawi Inflation June 2026<span class="abp-related-meta">Statistical Report · July 2026</span></a></li></ul></div></div></div><div class="abp-content"><div class="abp-callout abp-callout--info"><span class="abp-callout__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span><div class="abp-callout__body"><p><strong>Key findings – IHS5 (2019/20)</strong></p><ul><li>The proportion of the population that was poor was <strong>50.7 percent</strong> in 2019/2020, slightly lower than 51.5 percent in 2016/2017.</li><li><strong>20.5 percent</strong> of the population lived in extreme poverty, compared to 20.1 percent in 2016/2017.</li><li><strong>56.6 percent</strong> of people in rural areas were poor compared to <strong>19.2 percent</strong> in urban areas.</li><li>Central region had the highest proportion of poor people (<strong>55.8 percent</strong>), followed by Southern (51.0 percent) and Northern (32.9 percent).</li><li>The literacy rate for the population aged 15 years and above was <strong>75.5 percent</strong>.</li></ul></div></div><div class="abp-indicator-cards-container" id="abp-indicator-cards"><div class="abp-indicator-cards-container"><h2 class="abp-indicator-section-title">Key indicators</h2><div class="abp-indicator-cards-grid abp-kpi-grid">
+        <div class="abp-indicator-card abp-card-kpi abp-card-segs-3">
+            <p class="abp-card-kpi-label">POVERTY, 2019/20</p>
+            <div class="abp-card-segs-wrap">
+            <div class="abp-card-seg">
+                <div class="abp-card-kpi-header">
+                    <div class="abp-card-kpi-icon" style="background:rgba(239,68,68,0.1);color:#ef4444;border-color:rgba(239,68,68,0.25);">
+                        <i class="fa fa-users"></i>
+                    </div>
+                    
+                </div>
+                <div class="abp-card-kpi-body">
+                    <p class="abp-card-seg-label">Poor</p>
+                    <h3 class="abp-card-kpi-value" style="color:#ef4444;">50.7</h3>
+                    <p class="abp-card-kpi-unit">%</p>
+                    <p class="abp-card-kpi-trend-label">2016/17: 51.5%</p>
+                </div>
+            </div><div class="abp-card-seg-divider"></div>
+            <div class="abp-card-seg">
+                <div class="abp-card-kpi-header">
+                    <div class="abp-card-kpi-icon" style="background:rgba(245,158,11,0.1);color:#f59e0b;border-color:rgba(245,158,11,0.25);">
+                        <i class="fa fa-exclamation-triangle"></i>
+                    </div>
+                    
+                </div>
+                <div class="abp-card-kpi-body">
+                    <p class="abp-card-seg-label">Extreme poverty</p>
+                    <h3 class="abp-card-kpi-value" style="color:#f59e0b;">20.5</h3>
+                    <p class="abp-card-kpi-unit">%</p>
+                    <p class="abp-card-kpi-trend-label">2016/17: 20.1%</p>
+                </div>
+            </div><div class="abp-card-seg-divider"></div>
+            <div class="abp-card-seg">
+                <div class="abp-card-kpi-header">
+                    <div class="abp-card-kpi-icon" style="background:rgba(16,185,129,0.1);color:#10b981;border-color:rgba(16,185,129,0.25);">
+                        <i class="fa fa-tree"></i>
+                    </div>
+                    
+                </div>
+                <div class="abp-card-kpi-body">
+                    <p class="abp-card-seg-label">Rural poverty</p>
+                    <h3 class="abp-card-kpi-value" style="color:#10b981;">56.6</h3>
+                    <p class="abp-card-kpi-unit">%</p>
+                    <p class="abp-card-kpi-trend-label">Urban: 19.2%</p>
+                </div>
+            </div></div>
+        </div>
+        <div class="abp-indicator-card abp-card-kpi abp-card-segs-3">
+            <p class="abp-card-kpi-label">LIVING CONDITIONS, 2019/20</p>
+            <div class="abp-card-segs-wrap">
+            <div class="abp-card-seg">
+                <div class="abp-card-kpi-header">
+                    <div class="abp-card-kpi-icon" style="background:rgba(99,102,241,0.1);color:#6366f1;border-color:rgba(99,102,241,0.25);">
+                        <i class="fa fa-book"></i>
+                    </div>
+                    
+                </div>
+                <div class="abp-card-kpi-body">
+                    <p class="abp-card-seg-label">Literacy (15 years and above)</p>
+                    <h3 class="abp-card-kpi-value" style="color:#6366f1;">75.5</h3>
+                    <p class="abp-card-kpi-unit">%</p>
+                    <p class="abp-card-kpi-trend-label">5 years and above: 65.4%</p>
+                </div>
+            </div><div class="abp-card-seg-divider"></div>
+            <div class="abp-card-seg">
+                <div class="abp-card-kpi-header">
+                    <div class="abp-card-kpi-icon" style="background:rgba(14,165,233,0.1);color:#0ea5e9;border-color:rgba(14,165,233,0.25);">
+                        <i class="fa fa-tint"></i>
+                    </div>
+                    
+                </div>
+                <div class="abp-card-kpi-body">
+                    <p class="abp-card-seg-label">Improved water source</p>
+                    <h3 class="abp-card-kpi-value" style="color:#0ea5e9;">88.3</h3>
+                    <p class="abp-card-kpi-unit">% of households</p>
+                    <p class="abp-card-kpi-trend-label">Boreholes: 64.5%</p>
+                </div>
+            </div><div class="abp-card-seg-divider"></div>
+            <div class="abp-card-seg">
+                <div class="abp-card-kpi-header">
+                    <div class="abp-card-kpi-icon" style="background:rgba(38,166,154,0.1);color:#26a69a;border-color:rgba(38,166,154,0.25);">
+                        <i class="fa fa-home"></i>
+                    </div>
+                    
+                </div>
+                <div class="abp-card-kpi-body">
+                    <p class="abp-card-seg-label">Households interviewed</p>
+                    <h3 class="abp-card-kpi-value" style="color:#26a69a;">11,434</h3>
+                    
+                    <p class="abp-card-kpi-trend-label">April 2019 – March 2020</p>
+                </div>
+            </div></div>
+        </div></div></div></div><div class="abp-section-box abp-article-content" id="abp-article-section-0"><p><b>About the survey</b></p><p>The Fifth Integrated Household Survey (IHS5) was conducted from April 2019 to March 2020. The total sample size was 12,000 households sampled from 750 enumeration areas; at the end of the survey, a total of 11,434 households were interviewed due to COVID-19.</p><p><b>Poverty</b></p><p>The proportion of the population that was poor was 50.7 percent in 2019/2020. This was slightly lower than 51.5 percent reported during 2016/2017. Overall, 20.5 percent of the population lived in extreme poverty in 2019/2020, compared to 20.1 percent recorded in 2016/2017.</p><p>Analysis by place of residence shows that 56.6 percent of people from rural areas were poor compared to 19.2 percent in urban areas. At regional level, Central region had the highest proportion of population that was poor (55.8 percent), followed by Southern region (51.0 percent) and Northern region (32.9 percent). The level of ultra-poverty in rural areas was 23.6 percent compared to 3.3 percent in urban areas; Central region had the highest ultra-poverty rate (25.4 percent), followed by Southern region (19.1 percent) and Northern region (8.6 percent).</p><p><b>Literacy</b></p><p>The literacy rate for the population aged 15 years and above was 75.5 percent. For the population aged 5 years and above it was 65.4 percent: 68.5 percent of males and 62.6 percent of females. Urban areas registered a higher literacy rate (84.4 percent) compared to rural areas (61.9 percent).</p><p><b>Water and lighting</b></p><p>Overall, 88.3 percent of households had access to improved water sources, with 64.5 percent of households using boreholes as their main source of drinking water, followed by 17.8 percent with stand pipes. A higher proportion (79.7 percent) of households was using dry cell battery/torches for lighting, followed by 11.2 percent that were using electricity and 3.9 percent candles.</p></div>        <div class="abp-section-box abp-ts-section"
+             data-ts-id="abp-table-0"
+             data-ts-charts="[{&quot;title&quot;:&quot;Poor and ultra-poor population by region, 2019\/20 (%)&quot;,&quot;chart_type&quot;:&quot;bar&quot;,&quot;x_col&quot;:0,&quot;y_cols&quot;:[1,2],&quot;labels&quot;:[&quot;Poor (%)&quot;,&quot;Ultra-poor (%)&quot;],&quot;x_axis_label&quot;:&quot;Region&quot;,&quot;line_origin&quot;:1,&quot;show_data_labels&quot;:1}]"
+             data-ts-date-filter="0"
+             data-ts-display-mode="chart"
+             data-ts-shared="1"
+             id="abp-table-0">
+
+            
+            <div class="abp-ts-content-wrap">
+            
+                        <div class="abp-ts-table-outer" style="display:none;">
+
+            
+            <div class="abp-ts-table-pane">
+                <table class="abp-ts-table">
+                    <thead><tr>
+                                                    <th class="abp-ts-th-date" 
+                                data-col-index="0"
+                                >
+                                                                Region                            </th>
+                                                    <th class="abp-ts-num" 
+                                data-col-index="1"
+                                data-ts-series="1">
+                                                                    <span class="abp-ts-dot" style="background:rgba(38,166,154,0.9);" aria-hidden="true"></span>
+                                                                Poor (%)                            </th>
+                                                    <th class="abp-ts-num" 
+                                data-col-index="2"
+                                data-ts-series="1">
+                                                                    <span class="abp-ts-dot" style="background:rgba(255,99,132,0.9);" aria-hidden="true"></span>
+                                                                Ultra-poor (%)                            </th>
+                                            </tr></thead>
+                    <tbody class="abp-ts-tbody">
+                                                    <tr data-ts-date="Northern">
+                                                                    <td class="">
+                                        Northern                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        32.9                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        8.6                                    </td>
+                                                            </tr>
+                                                    <tr data-ts-date="Central">
+                                                                    <td class="">
+                                        Central                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        55.8                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        25.4                                    </td>
+                                                            </tr>
+                                                    <tr data-ts-date="Southern">
+                                                                    <td class="">
+                                        Southern                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        51.0                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        19.1                                    </td>
+                                                            </tr>
+                                                <tr class="abp-ts-no-rows" style="display:none;">
+                            <td colspan="3">
+                                No data matches the selected date range.                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        </div><!-- /.abp-ts-table-outer -->
+
+                        <div class="abp-ts-charts-container abp-ts-charts-grid-single">
+                                    <div class="abp-ts-chart-card" data-chart-index="0">
+                        <div class="abp-ts-chart-card-header">
+                            <h4 class="abp-ts-chart-title">Poor and ultra-poor population by region, 2019/20 (%)</h4>
+                            <div class="abp-ts-action-wrap abp-ts-action-chart"><button type="button" class="abp-ts-action-trigger abp-ts-action-icon" aria-haspopup="menu" aria-expanded="false" aria-controls="abp-table-0-chart-menu-0" aria-label="Chart options: Poor and ultra-poor population by region, 2019/20 (%)" title="Chart options"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button><ul class="abp-ts-action-menu" id="abp-table-0-chart-menu-0" role="menu" hidden><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-fs-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span class="abp-ts-menu-label">View fullscreen</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-png-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span class="abp-ts-menu-label">Download image</span><span class="abp-ts-menu-fmt">PNG</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-csv-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="abp-ts-menu-label">Download chart data</span><span class="abp-ts-menu-fmt">CSV</span></button></li><li role="separator" class="abp-ts-menu-divider"></li><li role="presentation" class="abp-ts-menu-head"><span>Download data</span><span class="abp-ts-menu-hint"></span></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-table-csv-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="abp-ts-menu-label">Table as CSV</span><span class="abp-ts-menu-fmt">CSV</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-export-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg><span class="abp-ts-menu-label">Table as Excel</span><span class="abp-ts-menu-fmt">XLSX</span></button></li></ul></div>                        </div>
+                        <div class="abp-ts-chart-pane">
+                            <canvas class="abp-ts-chart-canvas" aria-label="Poor and ultra-poor population by region, 2019/20 (%)" role="img"></canvas>
+                        </div>
+                    </div>
+                            </div>
+            
+                        <div class="abp-ts-source">
+                <span class="abp-ts-source-prefix">Source:</span>
+                                    <span>Source: NSO, Malawi Poverty Report 2020 (IHS5)</span>
+                            </div>
+                        </div><!-- /.abp-ts-content-wrap -->
+
+        <style>
+        .abp-ts-charts-container {
+            display: grid;
+            gap: 20px;
+            margin-top: 6px;   /* small gap — controls bar already has margin-bottom */
+            width: 100%;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-single {
+            grid-template-columns: 1fr;
+            /* Width is now constrained by .abp-ts-content-wrap, not here */
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-single .abp-ts-chart-card {
+            width: 100%;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-two {
+            grid-template-columns: 1fr 1fr;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-multi {
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        }
+        
+        .abp-ts-chart-card {
+            background: #fff;
+            border: 1px solid var(--usd-border, #e0e0e0);
+            border-radius: 8px;
+            padding: 16px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .abp-ts-chart-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        /* header row: title centred, dropdown pinned right (chart-only mode) */
+        .abp-ts-chart-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .abp-ts-chart-card-header .abp-ts-chart-title {
+            margin: 0;
+        }
+        /* In the card header the dropdown menu opens downward from the right */
+        .abp-ts-chart-card-header .abp-ts-action-wrap {
+            margin-left: 0;   /* reset the auto-margin used in the controls bar */
+            flex-shrink: 0;
+        }
+        
+        .abp-ts-chart-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--usd-text-dark, #1a1a1a);
+            margin: 0 0 6px;
+            text-align: center;
+        }
+        
+        .abp-ts-chart-pane {
+            position: relative;
+            height: 240px;
+            width: 100%;
+        }
+        
+        .abp-ts-chart-canvas {
+            width: 100% !important;
+            height: 100% !important;
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .abp-ts-charts-container.abp-ts-charts-grid-two {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .abp-ts-charts-container.abp-ts-charts-grid-multi {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .abp-ts-chart-pane {
+                height: 200px;
+            }
+        }
+        </style>
+
+                </div><!-- /.abp-ts-section (was never closed, so each table/chart section swallowed the
+                    ones after it and their charts picked up the other sections' rows) -->
+                <div class="abp-section-box abp-ts-section"
+             data-ts-id="abp-table-1"
+             data-ts-charts="[{&quot;title&quot;:&quot;Poor and ultra-poor population, urban and rural, 2019\/20 (%)&quot;,&quot;chart_type&quot;:&quot;bar&quot;,&quot;x_col&quot;:0,&quot;y_cols&quot;:[1,2],&quot;labels&quot;:[&quot;Poor (%)&quot;,&quot;Ultra-poor (%)&quot;],&quot;x_axis_label&quot;:&quot;Area&quot;,&quot;line_origin&quot;:1,&quot;show_data_labels&quot;:1}]"
+             data-ts-date-filter="0"
+             data-ts-display-mode="chart"
+             data-ts-shared="1"
+             id="abp-table-1">
+
+            
+            <div class="abp-ts-content-wrap">
+            
+                        <div class="abp-ts-table-outer" style="display:none;">
+
+            
+            <div class="abp-ts-table-pane">
+                <table class="abp-ts-table">
+                    <thead><tr>
+                                                    <th class="abp-ts-th-date" 
+                                data-col-index="0"
+                                >
+                                                                Area                            </th>
+                                                    <th class="abp-ts-num" 
+                                data-col-index="1"
+                                data-ts-series="1">
+                                                                    <span class="abp-ts-dot" style="background:rgba(38,166,154,0.9);" aria-hidden="true"></span>
+                                                                Poor (%)                            </th>
+                                                    <th class="abp-ts-num" 
+                                data-col-index="2"
+                                data-ts-series="1">
+                                                                    <span class="abp-ts-dot" style="background:rgba(255,99,132,0.9);" aria-hidden="true"></span>
+                                                                Ultra-poor (%)                            </th>
+                                            </tr></thead>
+                    <tbody class="abp-ts-tbody">
+                                                    <tr data-ts-date="Urban">
+                                                                    <td class="">
+                                        Urban                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        19.2                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        3.3                                    </td>
+                                                            </tr>
+                                                    <tr data-ts-date="Rural">
+                                                                    <td class="">
+                                        Rural                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        56.6                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        23.6                                    </td>
+                                                            </tr>
+                                                <tr class="abp-ts-no-rows" style="display:none;">
+                            <td colspan="3">
+                                No data matches the selected date range.                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        </div><!-- /.abp-ts-table-outer -->
+
+                        <div class="abp-ts-charts-container abp-ts-charts-grid-single">
+                                    <div class="abp-ts-chart-card" data-chart-index="0">
+                        <div class="abp-ts-chart-card-header">
+                            <h4 class="abp-ts-chart-title">Poor and ultra-poor population, urban and rural, 2019/20 (%)</h4>
+                            <div class="abp-ts-action-wrap abp-ts-action-chart"><button type="button" class="abp-ts-action-trigger abp-ts-action-icon" aria-haspopup="menu" aria-expanded="false" aria-controls="abp-table-1-chart-menu-0" aria-label="Chart options: Poor and ultra-poor population, urban and rural, 2019/20 (%)" title="Chart options"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button><ul class="abp-ts-action-menu" id="abp-table-1-chart-menu-0" role="menu" hidden><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-fs-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span class="abp-ts-menu-label">View fullscreen</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-png-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span class="abp-ts-menu-label">Download image</span><span class="abp-ts-menu-fmt">PNG</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-csv-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="abp-ts-menu-label">Download chart data</span><span class="abp-ts-menu-fmt">CSV</span></button></li><li role="separator" class="abp-ts-menu-divider"></li><li role="presentation" class="abp-ts-menu-head"><span>Download data</span><span class="abp-ts-menu-hint"></span></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-table-csv-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="abp-ts-menu-label">Table as CSV</span><span class="abp-ts-menu-fmt">CSV</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-export-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg><span class="abp-ts-menu-label">Table as Excel</span><span class="abp-ts-menu-fmt">XLSX</span></button></li></ul></div>                        </div>
+                        <div class="abp-ts-chart-pane">
+                            <canvas class="abp-ts-chart-canvas" aria-label="Poor and ultra-poor population, urban and rural, 2019/20 (%)" role="img"></canvas>
+                        </div>
+                    </div>
+                            </div>
+            
+                        <div class="abp-ts-source">
+                <span class="abp-ts-source-prefix">Source:</span>
+                                    <span>Source: NSO, Malawi Poverty Report 2020 (IHS5)</span>
+                            </div>
+                        </div><!-- /.abp-ts-content-wrap -->
+
+        <style>
+        .abp-ts-charts-container {
+            display: grid;
+            gap: 20px;
+            margin-top: 6px;   /* small gap — controls bar already has margin-bottom */
+            width: 100%;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-single {
+            grid-template-columns: 1fr;
+            /* Width is now constrained by .abp-ts-content-wrap, not here */
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-single .abp-ts-chart-card {
+            width: 100%;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-two {
+            grid-template-columns: 1fr 1fr;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-multi {
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        }
+        
+        .abp-ts-chart-card {
+            background: #fff;
+            border: 1px solid var(--usd-border, #e0e0e0);
+            border-radius: 8px;
+            padding: 16px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .abp-ts-chart-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        /* header row: title centred, dropdown pinned right (chart-only mode) */
+        .abp-ts-chart-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .abp-ts-chart-card-header .abp-ts-chart-title {
+            margin: 0;
+        }
+        /* In the card header the dropdown menu opens downward from the right */
+        .abp-ts-chart-card-header .abp-ts-action-wrap {
+            margin-left: 0;   /* reset the auto-margin used in the controls bar */
+            flex-shrink: 0;
+        }
+        
+        .abp-ts-chart-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--usd-text-dark, #1a1a1a);
+            margin: 0 0 6px;
+            text-align: center;
+        }
+        
+        .abp-ts-chart-pane {
+            position: relative;
+            height: 240px;
+            width: 100%;
+        }
+        
+        .abp-ts-chart-canvas {
+            width: 100% !important;
+            height: 100% !important;
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .abp-ts-charts-container.abp-ts-charts-grid-two {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .abp-ts-charts-container.abp-ts-charts-grid-multi {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .abp-ts-chart-pane {
+                height: 200px;
+            }
+        }
+        </style>
+
+                </div><!-- /.abp-ts-section (was never closed, so each table/chart section swallowed the
+                    ones after it and their charts picked up the other sections' rows) -->
+                <div class="abp-section-box abp-ts-section"
+             data-ts-id="abp-table-2"
+             data-ts-charts="[{&quot;title&quot;:&quot;Poor and extremely poor population, 2016\/17 and 2019\/20 (%)&quot;,&quot;chart_type&quot;:&quot;bar&quot;,&quot;x_col&quot;:0,&quot;y_cols&quot;:[1,2],&quot;labels&quot;:[&quot;Poor (%)&quot;,&quot;Extreme poverty (%)&quot;],&quot;x_axis_label&quot;:&quot;Survey&quot;,&quot;line_origin&quot;:1,&quot;show_data_labels&quot;:1}]"
+             data-ts-date-filter="0"
+             data-ts-display-mode="chart"
+             data-ts-shared="1"
+             id="abp-table-2">
+
+            
+            <div class="abp-ts-content-wrap">
+            
+                        <div class="abp-ts-table-outer" style="display:none;">
+
+            
+            <div class="abp-ts-table-pane">
+                <table class="abp-ts-table">
+                    <thead><tr>
+                                                    <th class="abp-ts-th-date" 
+                                data-col-index="0"
+                                >
+                                                                Survey                            </th>
+                                                    <th class="abp-ts-num" 
+                                data-col-index="1"
+                                data-ts-series="1">
+                                                                    <span class="abp-ts-dot" style="background:rgba(38,166,154,0.9);" aria-hidden="true"></span>
+                                                                Poor (%)                            </th>
+                                                    <th class="abp-ts-num" 
+                                data-col-index="2"
+                                data-ts-series="1">
+                                                                    <span class="abp-ts-dot" style="background:rgba(255,99,132,0.9);" aria-hidden="true"></span>
+                                                                Extreme poverty (%)                            </th>
+                                            </tr></thead>
+                    <tbody class="abp-ts-tbody">
+                                                    <tr data-ts-date="IHS4 (2016/17)">
+                                                                    <td class="">
+                                        IHS4 (2016/17)                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        51.5                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        20.1                                    </td>
+                                                            </tr>
+                                                    <tr data-ts-date="IHS5 (2019/20)">
+                                                                    <td class="">
+                                        IHS5 (2019/20)                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        50.7                                    </td>
+                                                                    <td class="abp-ts-num">
+                                        20.5                                    </td>
+                                                            </tr>
+                                                <tr class="abp-ts-no-rows" style="display:none;">
+                            <td colspan="3">
+                                No data matches the selected date range.                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        </div><!-- /.abp-ts-table-outer -->
+
+                        <div class="abp-ts-charts-container abp-ts-charts-grid-single">
+                                    <div class="abp-ts-chart-card" data-chart-index="0">
+                        <div class="abp-ts-chart-card-header">
+                            <h4 class="abp-ts-chart-title">Poor and extremely poor population, 2016/17 and 2019/20 (%)</h4>
+                            <div class="abp-ts-action-wrap abp-ts-action-chart"><button type="button" class="abp-ts-action-trigger abp-ts-action-icon" aria-haspopup="menu" aria-expanded="false" aria-controls="abp-table-2-chart-menu-0" aria-label="Chart options: Poor and extremely poor population, 2016/17 and 2019/20 (%)" title="Chart options"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button><ul class="abp-ts-action-menu" id="abp-table-2-chart-menu-0" role="menu" hidden><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-fs-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span class="abp-ts-menu-label">View fullscreen</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-png-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span class="abp-ts-menu-label">Download image</span><span class="abp-ts-menu-fmt">PNG</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-chart-csv-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="abp-ts-menu-label">Download chart data</span><span class="abp-ts-menu-fmt">CSV</span></button></li><li role="separator" class="abp-ts-menu-divider"></li><li role="presentation" class="abp-ts-menu-head"><span>Download data</span><span class="abp-ts-menu-hint"></span></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-table-csv-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="abp-ts-menu-label">Table as CSV</span><span class="abp-ts-menu-fmt">CSV</span></button></li><li role="none"><button type="button" role="menuitem" tabindex="-1" class="abp-ts-menu-item abp-ts-export-btn" data-chart-index="0"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg><span class="abp-ts-menu-label">Table as Excel</span><span class="abp-ts-menu-fmt">XLSX</span></button></li></ul></div>                        </div>
+                        <div class="abp-ts-chart-pane">
+                            <canvas class="abp-ts-chart-canvas" aria-label="Poor and extremely poor population, 2016/17 and 2019/20 (%)" role="img"></canvas>
+                        </div>
+                    </div>
+                            </div>
+            
+                        <div class="abp-ts-source">
+                <span class="abp-ts-source-prefix">Source:</span>
+                                    <span>Source: NSO, Malawi Poverty Report 2020 (IHS5)</span>
+                            </div>
+                        </div><!-- /.abp-ts-content-wrap -->
+
+        <style>
+        .abp-ts-charts-container {
+            display: grid;
+            gap: 20px;
+            margin-top: 6px;   /* small gap — controls bar already has margin-bottom */
+            width: 100%;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-single {
+            grid-template-columns: 1fr;
+            /* Width is now constrained by .abp-ts-content-wrap, not here */
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-single .abp-ts-chart-card {
+            width: 100%;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-two {
+            grid-template-columns: 1fr 1fr;
+        }
+        
+        .abp-ts-charts-container.abp-ts-charts-grid-multi {
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        }
+        
+        .abp-ts-chart-card {
+            background: #fff;
+            border: 1px solid var(--usd-border, #e0e0e0);
+            border-radius: 8px;
+            padding: 16px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .abp-ts-chart-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        /* header row: title centred, dropdown pinned right (chart-only mode) */
+        .abp-ts-chart-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .abp-ts-chart-card-header .abp-ts-chart-title {
+            margin: 0;
+        }
+        /* In the card header the dropdown menu opens downward from the right */
+        .abp-ts-chart-card-header .abp-ts-action-wrap {
+            margin-left: 0;   /* reset the auto-margin used in the controls bar */
+            flex-shrink: 0;
+        }
+        
+        .abp-ts-chart-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--usd-text-dark, #1a1a1a);
+            margin: 0 0 6px;
+            text-align: center;
+        }
+        
+        .abp-ts-chart-pane {
+            position: relative;
+            height: 240px;
+            width: 100%;
+        }
+        
+        .abp-ts-chart-canvas {
+            width: 100% !important;
+            height: 100% !important;
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .abp-ts-charts-container.abp-ts-charts-grid-two {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .abp-ts-charts-container.abp-ts-charts-grid-multi {
+                grid-template-columns: 1fr;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            .abp-ts-chart-pane {
+                height: 200px;
+            }
+        }
+        </style>
+
+                </div><!-- /.abp-ts-section (was never closed, so each table/chart section swallowed the
+                    ones after it and their charts picked up the other sections' rows) -->
+        <div class="abp-callout abp-callout--note"><span class="abp-callout__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></span><div class="abp-callout__body"><p><strong>About this survey.</strong> Literacy and water figures are from the IHS5 Final Report; poverty figures are from the Malawi Poverty Report 2020. Integrated Household Survey series: <a href="https://nsomalawi.mw/statistical-report/ihs2-second-integrated-household-survey-2004-2005/">IHS2 (2004/05)</a>, <a href="https://nsomalawi.mw/statistical-report/ihs3-third-integrated-household-survey-2010-2011/">IHS3 (2010/11)</a>, <a href="https://nsomalawi.mw/statistical-report/ihs4-fourth-integrated-household-survey-2016-2017/">IHS4 (2016/17)</a>, <a href="https://nsomalawi.mw/statistical-report/ihs5-fifth-integrated-household-survey-2019-2020/">IHS5 (2019/20)</a> and <a href="https://nsomalawi.mw/statistical-report/sixth-integrated-household-survey/">IHS6 (2024/25)</a>.</p></div></div><div class="abp-section-box" id="abp-downloads-section"><h2 class="abp-section-title">Resources</h2><div class="abp-doc-sections"><div class="abp-doc-section-group"><h3 class="abp-doc-section-subtitle">Main reports</h3><div class="abp-doc-cards-grid"><a class="abp-doc-card abp-doc-card--pdf" href="https://nsomalawi.mw/wp-content/uploads/2026/06/IHS5_Final_Report.pdf" download title="IHS5 Final Report (2019-2020)"><span class="abp-doc-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM9.8 17H8.3v-5H10c.5 0 .9.1 1.2.4.3.2.5.6.5 1.1s-.2.9-.5 1.2c-.3.2-.7.4-1.3.4H9.8V17zm0-3h.2c.5 0 .7-.3.7-.8s-.2-.8-.7-.8H9.8V14zm5.2 3H13v-5h2c.5 0 .9.1 1.2.3.3.2.6.5.7.9.2.4.2.8.2 1.3v.9c0 .5-.1.9-.2 1.3-.2.4-.4.7-.7.9-.3.3-.7.4-1.2.4zm.1-4.2h-.6v3h.6c.3 0 .5-.1.7-.4.1-.3.2-.7.2-1.1v-.9c0-.5-.1-.9-.2-1.1-.2-.4-.4-.5-.7-.5zm3.8-.8h-2.3v1.1H19V15h-2.4v2H15v-5h4v.8-.5z"/></svg></span><span class="abp-doc-card__info"><span class="abp-doc-card__name">IHS5 Final Report (2019-2020)</span><span class="abp-doc-card__size">5.09 MB</span><span class="abp-doc-card__type-label">PDF</span></span></a><a class="abp-doc-card abp-doc-card--pdf" href="https://nsomalawi.mw/wp-content/uploads/2026/06/Malawi_Poverty_Report_Final.pdf" download title="Malawi Poverty Report 2020"><span class="abp-doc-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM9.8 17H8.3v-5H10c.5 0 .9.1 1.2.4.3.2.5.6.5 1.1s-.2.9-.5 1.2c-.3.2-.7.4-1.3.4H9.8V17zm0-3h.2c.5 0 .7-.3.7-.8s-.2-.8-.7-.8H9.8V14zm5.2 3H13v-5h2c.5 0 .9.1 1.2.3.3.2.6.5.7.9.2.4.2.8.2 1.3v.9c0 .5-.1.9-.2 1.3-.2.4-.4.7-.7.9-.3.3-.7.4-1.2.4zm.1-4.2h-.6v3h.6c.3 0 .5-.1.7-.4.1-.3.2-.7.2-1.1v-.9c0-.5-.1-.9-.2-1.1-.2-.4-.4-.5-.7-.5zm3.8-.8h-2.3v1.1H19V15h-2.4v2H15v-5h4v.8-.5z"/></svg></span><span class="abp-doc-card__info"><span class="abp-doc-card__name">Malawi Poverty Report 2020</span><span class="abp-doc-card__size">1.29 MB</span><span class="abp-doc-card__type-label">PDF</span></span></a></div></div><div class="abp-doc-section-group"><h3 class="abp-doc-section-subtitle">Related reports</h3><div class="abp-doc-cards-grid"><a class="abp-doc-card abp-doc-card--pdf" href="https://nsomalawi.mw/wp-content/uploads/2026/06/M-MPI_Report.pdf" download title="Malawi Multidimensional Poverty Index (MPI) Report"><span class="abp-doc-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM9.8 17H8.3v-5H10c.5 0 .9.1 1.2.4.3.2.5.6.5 1.1s-.2.9-.5 1.2c-.3.2-.7.4-1.3.4H9.8V17zm0-3h.2c.5 0 .7-.3.7-.8s-.2-.8-.7-.8H9.8V14zm5.2 3H13v-5h2c.5 0 .9.1 1.2.3.3.2.6.5.7.9.2.4.2.8.2 1.3v.9c0 .5-.1.9-.2 1.3-.2.4-.4.7-.7.9-.3.3-.7.4-1.2.4zm.1-4.2h-.6v3h.6c.3 0 .5-.1.7-.4.1-.3.2-.7.2-1.1v-.9c0-.5-.1-.9-.2-1.1-.2-.4-.4-.5-.7-.5zm3.8-.8h-2.3v1.1H19V15h-2.4v2H15v-5h4v.8-.5z"/></svg></span><span class="abp-doc-card__info"><span class="abp-doc-card__name">Malawi Multidimensional Poverty Index (MPI) Report</span><span class="abp-doc-card__size">18.73 MB</span><span class="abp-doc-card__type-label">PDF</span></span></a><a class="abp-doc-card abp-doc-card--pdf" href="https://nsomalawi.mw/wp-content/uploads/2026/06/M-MPI_Brochure.pdf" download title="Malawi MPI Brochure"><span class="abp-doc-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM9.8 17H8.3v-5H10c.5 0 .9.1 1.2.4.3.2.5.6.5 1.1s-.2.9-.5 1.2c-.3.2-.7.4-1.3.4H9.8V17zm0-3h.2c.5 0 .7-.3.7-.8s-.2-.8-.7-.8H9.8V14zm5.2 3H13v-5h2c.5 0 .9.1 1.2.3.3.2.6.5.7.9.2.4.2.8.2 1.3v.9c0 .5-.1.9-.2 1.3-.2.4-.4.7-.7.9-.3.3-.7.4-1.2.4zm.1-4.2h-.6v3h.6c.3 0 .5-.1.7-.4.1-.3.2-.7.2-1.1v-.9c0-.5-.1-.9-.2-1.1-.2-.4-.4-.5-.7-.5zm3.8-.8h-2.3v1.1H19V15h-2.4v2H15v-5h4v.8-.5z"/></svg></span><span class="abp-doc-card__info"><span class="abp-doc-card__name">Malawi MPI Brochure</span><span class="abp-doc-card__size">890.85 KB</span><span class="abp-doc-card__type-label">PDF</span></span></a><a class="abp-doc-card abp-doc-card--pdf" href="https://nsomalawi.mw/wp-content/uploads/2026/06/Child_Poverty_Report_2023.pdf" download title="Child Poverty Report 2023"><span class="abp-doc-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM9.8 17H8.3v-5H10c.5 0 .9.1 1.2.4.3.2.5.6.5 1.1s-.2.9-.5 1.2c-.3.2-.7.4-1.3.4H9.8V17zm0-3h.2c.5 0 .7-.3.7-.8s-.2-.8-.7-.8H9.8V14zm5.2 3H13v-5h2c.5 0 .9.1 1.2.3.3.2.6.5.7.9.2.4.2.8.2 1.3v.9c0 .5-.1.9-.2 1.3-.2.4-.4.7-.7.9-.3.3-.7.4-1.2.4zm.1-4.2h-.6v3h.6c.3 0 .5-.1.7-.4.1-.3.2-.7.2-1.1v-.9c0-.5-.1-.9-.2-1.1-.2-.4-.4-.5-.7-.5zm3.8-.8h-2.3v1.1H19V15h-2.4v2H15v-5h4v.8-.5z"/></svg></span><span class="abp-doc-card__info"><span class="abp-doc-card__name">Child Poverty Report 2023</span><span class="abp-doc-card__size">9.11 MB</span><span class="abp-doc-card__type-label">PDF</span></span></a><a class="abp-doc-card abp-doc-card--pdf" href="https://nsomalawi.mw/wp-content/uploads/2026/06/Child_Poverty_Policy_Brief_2023.pdf" download title="Child Poverty Policy Brief 2023"><span class="abp-doc-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 1.5L18.5 9H13V3.5zM9.8 17H8.3v-5H10c.5 0 .9.1 1.2.4.3.2.5.6.5 1.1s-.2.9-.5 1.2c-.3.2-.7.4-1.3.4H9.8V17zm0-3h.2c.5 0 .7-.3.7-.8s-.2-.8-.7-.8H9.8V14zm5.2 3H13v-5h2c.5 0 .9.1 1.2.3.3.2.6.5.7.9.2.4.2.8.2 1.3v.9c0 .5-.1.9-.2 1.3-.2.4-.4.7-.7.9-.3.3-.7.4-1.2.4zm.1-4.2h-.6v3h.6c.3 0 .5-.1.7-.4.1-.3.2-.7.2-1.1v-.9c0-.5-.1-.9-.2-1.1-.2-.4-.4-.5-.7-.5zm3.8-.8h-2.3v1.1H19V15h-2.4v2H15v-5h4v.8-.5z"/></svg></span><span class="abp-doc-card__info"><span class="abp-doc-card__name">Child Poverty Policy Brief 2023</span><span class="abp-doc-card__size">2.49 MB</span><span class="abp-doc-card__type-label">PDF</span></span></a></div></div></div></div></div></div></div><script>
+(function(){
+  var re=/^[\s ​]*(?:(?:Figure|Fig\.|Table|Chart|Map|Graph)\s*\d+|Sources?\s*:|Notes?\s*:)/i;
+  function run(){
+    document.querySelectorAll('.abp-article-content p, .abp-article-content div, .abp-article-content span, .abp-article-content h1, .abp-article-content h2, .abp-article-content h3, .abp-article-content h4, .abp-article-content h5, .abp-article-content h6').forEach(function(el){
+      if(el.classList.contains('abp-article-content')||el.classList.contains('abp-section-box')) return;
+      var t=el.textContent||'';
+      if(t.length>400||!re.test(t)) return;
+      if(/^[\s ​]*(?:Figure|Fig\.|Table|Chart|Map|Graph)\s*\d+\s+[a-z]/.test(t)) return; // "Figure 2 shows…" is body text
+      if(el.querySelector('p,div,img,table')) return;
+      var b=el.closest('p,div,h1,h2,h3,h4,h5,h6')||el;
+      if(b.classList.contains('abp-article-content')) b=el;
+      b.classList.add('abp-caption-line');
+      ['textAlign','textIndent','marginLeft','marginRight','paddingLeft','paddingRight','float'].forEach(function(k){ b.style[k]=''; });
+      b.style.setProperty('text-align','center','important');
+      b.style.setProperty('display','block','important');
+      b.style.setProperty('margin-left','0','important');
+      b.style.setProperty('margin-right','0','important');
+      b.style.setProperty('padding-left','0','important');
+      b.style.setProperty('padding-right','0','important');
+      b.style.setProperty('text-indent','0','important');
+      b.style.setProperty('clear','both','important');
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+</script>
+</main><!-- .site-main -->
+
+<!-- White Footer -->
+<footer class="abp-custom-footer abp-white-footer">
+    <div class="abp-footer-container">
+        
+        <!-- Column 1: Contact Information (STATIC - Always Visible) -->
+        <div class="abp-footer-col abp-footer-contact">
+            <h4>Contact</h4>
+                        <div class="abp-contact-info">
+                <p><strong>Commissioner of Statistics</strong></p>                <p>National Statistical Office</p>                <p>Chimbiya Road, P.O. Box 333</p>
+                <p>Zomba, Malawi.</p>                <p><a href="mailto:enquiries@statistics.gov.mw">enquiries@statistics.gov.mw</a></p>                <p><a href="https://nsomalawi.mw/contact-us/">Contact us &rarr;</a></p>
+            </div>
+        </div>
+        
+        <!-- Column 2+: Footer Menu (FROM MENU BUILDER) -->
+        <!-- Each top-level menu item becomes its own column -->
+        <div class="abp-footer-col abp-footer-menu-col">
+                            <ul id="menu-footer-menu" class="abp-footer-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-footer-column abp-footer-col"><h4 class="abp-footer-heading">Quicklinks</h4>
+<ul class="abp-footer-sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page abp-footer-item"><a href="https://nsomalawi.mw/about-nso/">About Us</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page abp-footer-item"><a href="https://nsomalawi.mw/departments/">Departments</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page abp-footer-item"><a href="https://nsomalawi.mw/job-openings/">Job Opportunity</a></li>
+	<li class="menu-item menu-item-type-post_type_archive menu-item-object-nso_tender abp-footer-item"><a href="https://nsomalawi.mw/bids-and-tenders/">Bids &#038; Tenders</a></li>
+	<li class="menu-item menu-item-type-post_type_archive menu-item-object-nso_sdg abp-footer-item"><a href="https://nsomalawi.mw/sdgs/">SDGs</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-footer-column abp-footer-col"><h4 class="abp-footer-heading">Data Portals</h4>
+<ul class="abp-footer-sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-footer-column abp-footer-col"><h4 class="abp-footer-heading">External Links</h4>
+<ul class="abp-footer-sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://www.rbm.mw/">Reserve Bank of Malawi</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://www.education.gov.mw/">Ministry of Education</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://agriculture.gov.mw/">Ministry of Agriculture</a></li>
+</ul>
+</li>
+</ul>                    </div>
+        
+        <!-- Copyright - Full Width -->
+        <div class="abp-footer-col abp-footer-copyright">
+            <p>
+                &copy; 2026 National Statistical Office. 
+                All rights reserved.            </p>
+        </div>
+    </div>
+</footer>
+
+    <div class="abp-cookie-notice" id="abp-cookie-notice" role="region"
+         aria-labelledby="abp-cookie-notice-title" hidden>
+        <div class="abp-cookie-notice__inner">
+            <div class="abp-cookie-notice__body">
+                <h2 class="abp-cookie-notice__title" id="abp-cookie-notice-title">Cookies on this site</h2>
+                <p class="abp-cookie-notice__text">
+                    This website uses essential cookies to make it work properly. You can accept or decline optional cookies; essential cookies are always on.                                    </p>
+            </div>
+            <div class="abp-cookie-notice__actions">
+                <button type="button" class="abp-cookie-notice__btn abp-cookie-notice__btn--secondary" data-abp-consent-choice="declined">Decline</button>
+                <button type="button" class="abp-cookie-notice__btn abp-cookie-notice__btn--primary" data-abp-consent-choice="accepted">Accept</button>
+            </div>
+        </div>
+    </div>
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/abp-custom-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script id="awsm-job-scripts-js-extra">
+var awsmJobsPublic = {"ajaxurl":"https://nsomalawi.mw/wp-admin/admin-ajax.php","is_tax_archive":"","is_search":"","job_id":"0","wp_max_upload_size":"104857600","deep_linking":{"search":true,"spec":true,"pagination":true},"i18n":{"loading_text":"Loading...","form_error_msg":{"general":"Error in submitting your application. Please try again later!","file_validation":"The file you have selected is too large."}},"vendors":{"selectric":true,"jquery_validation":true}};
+var awsmJobsPublic = {"ajaxurl":"https://nsomalawi.mw/wp-admin/admin-ajax.php","is_tax_archive":"","is_search":"","job_id":"0","wp_max_upload_size":"104857600","deep_linking":{"search":true,"spec":true,"pagination":true},"i18n":{"loading_text":"Loading...","form_error_msg":{"general":"Error in submitting your application. Please try again later!","file_validation":"The file you have selected is too large."}},"vendors":{"selectric":true,"jquery_validation":true}};
+//# sourceURL=awsm-job-scripts-js-extra
+</script>
+<script id="awsm-job-scripts-js" src="https://nsomalawi.mw/wp-content/plugins/wp-job-openings/assets/js/script.min.js?ver=3.5.4"></script>
+<script id="abp-cookie-consent-js-extra">
+var abpCookieConsent = {"cookie":"nso_cookie_consent","secure":"1"};
+//# sourceURL=abp-cookie-consent-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="abp-cookie-consent-js" src="https://nsomalawi.mw/wp-content/themes/abp-custom-theme/assets/js/cookie-consent.js?ver=1795808648"></script>
+<script id="wp-statistics-tracker-js-extra">
+var WP_Statistics_Tracker_Object = {"requestUrl":"https://nsomalawi.mw/wp-json/wp-statistics/v2","ajaxUrl":"https://nsomalawi.mw/wp-admin/admin-ajax.php","hitParams":{"wp_statistics_hit":1,"source_type":"post_type_abp_report","source_id":6168,"search_query":"","signature":"41c0cab9ff5aed0b9ecc103c99684131","endpoint":"hit"},"option":{"dntEnabled":false,"bypassAdBlockers":false,"consentIntegration":{"name":null,"status":[]},"isPreview":false,"userOnline":false,"isWpConsentApiActive":false},"isLegacyEventLoaded":"","customEventNonce":"7d7892e214","onlineParams":{"wp_statistics_hit":1,"source_type":"post_type_abp_report","source_id":6168,"search_query":"","signature":"41c0cab9ff5aed0b9ecc103c99684131","action":"wp_statistics_online_check"},"jsCheckTime":"60000"};
+//# sourceURL=wp-statistics-tracker-js-extra
+</script>
+<script id="wp-statistics-tracker-js" src="https://nsomalawi.mw/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.16.20"></script>
+<script id="abp-search-suggest-js-before">
+window.abpSuggestCfg = {"ajax_url":"https:\/\/nsomalawi.mw\/wp-admin\/admin-ajax.php"};
+//# sourceURL=abp-search-suggest-js-before
+</script>
+<script id="abp-search-suggest-js-after">
+(function () {
+    'use strict';
+    var cfg = window.abpSuggestCfg;
+    var inputs = document.querySelectorAll('input[data-abp-suggest]');
+    if (!cfg || !inputs.length) { return; }
+
+    var cache = {};
+
+    function esc(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+    }
+    function highlight(text, term) {
+        var i = text.toLowerCase().indexOf(term.toLowerCase());
+        if (i < 0) { return esc(text); }
+        return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + term.length)) + '</mark>' + esc(text.slice(i + term.length));
+    }
+
+    function attach(input) {
+        var box = document.createElement('div');
+        box.className = 'abp-suggest';
+        box.setAttribute('role', 'listbox');
+        box.hidden = true;
+        document.body.appendChild(box);
+
+        input.setAttribute('autocomplete', 'off');
+        input.setAttribute('aria-autocomplete', 'list');
+        input.setAttribute('aria-expanded', 'false');
+
+        var anchor = input.closest('.abp-search-inner') || input;
+        var current = [], index = -1, timer = null, ctrl = null;
+
+        function position() {
+            var r = anchor.getBoundingClientRect();
+            box.style.left = Math.max(8, r.left) + 'px';
+            box.style.top = (r.bottom + 4) + 'px';
+            box.style.width = Math.min(Math.max(r.width, 260), window.innerWidth - 16) + 'px';
+        }
+        function close() {
+            box.hidden = true; index = -1;
+            input.setAttribute('aria-expanded', 'false');
+        }
+        function highlightIndex(i) {
+            var nodes = box.children;
+            for (var k = 0; k < nodes.length; k++) { nodes[k].classList.toggle('is-active', k === i); }
+            if (nodes[i]) { nodes[i].scrollIntoView({ block: 'nearest' }); }
+        }
+        function render(items, term) {
+            current = items;
+            if (!items.length) { close(); return; }
+            box.innerHTML = items.map(function (it, i) {
+                return '<div class="abp-suggest-item" role="option" data-i="' + i + '" title="' + (it.url ? 'Open' : 'Search') + '">' +
+                    '<span class="abp-suggest-text">' + highlight(it.text, term) + '</span>' +
+                    '<span class="abp-suggest-meta">' + esc(it.meta || '') + '</span></div>';
+            }).join('');
+            index = -1;
+            position();
+            box.hidden = false;
+            input.setAttribute('aria-expanded', 'true');
+        }
+        function choose(item, newTab) {
+            if (!item) { return; }
+            input.value = item.text;
+            close();
+            // A specific report/bulletin/etc: open it directly instead of the search page
+            if (item.url) {
+                if (newTab) { window.open(item.url, '_blank', 'noopener'); } else { window.location.href = item.url; }
+                return;
+            }
+            // A topic: run a search for it
+            if (input.id === 'abp-pub-search-input') {
+                var btn = document.getElementById('abp-search-button');
+                if (btn) { btn.click(); }
+            } else if (input.form) {
+                if (input.form.requestSubmit) { input.form.requestSubmit(); } else { input.form.submit(); }
+            }
+        }
+        function fetchSuggestions(term) {
+            var key = term.toLowerCase();
+            if (cache[key]) { render(cache[key], term); return; }
+            if (ctrl) { ctrl.abort(); }
+            ctrl = ('AbortController' in window) ? new AbortController() : null;
+            fetch(cfg.ajax_url + '?action=abp_search_suggest&term=' + encodeURIComponent(term), ctrl ? { signal: ctrl.signal } : {})
+                .then(function (r) { return r.json(); })
+                .then(function (res) {
+                    var items = (res && res.success && res.data && res.data.items) || [];
+                    cache[key] = items;
+                    if (input.value.trim().toLowerCase() === key) { render(items, term); }
+                })
+                .catch(function () {});
+        }
+
+        input.addEventListener('input', function () {
+            clearTimeout(timer);
+            var term = input.value.trim();
+            if (term.length < 2) { close(); return; }
+            timer = setTimeout(function () { fetchSuggestions(term); }, 150);
+        });
+        input.addEventListener('focus', function () {
+            var term = input.value.trim();
+            if (term.length >= 2 && cache[term.toLowerCase()]) { render(cache[term.toLowerCase()], term); }
+        });
+        input.addEventListener('keydown', function (e) {
+            if (box.hidden) { return; }
+            if (e.key === 'ArrowDown') {
+                e.preventDefault(); index = (index + 1) % current.length; highlightIndex(index);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault(); index = (index - 1 + current.length) % current.length; highlightIndex(index);
+            } else if (e.key === 'Enter' && index >= 0) {
+                e.preventDefault(); choose(current[index]);
+            } else if (e.key === 'Escape' || e.key === 'Tab') {
+                close();
+            }
+        });
+        input.addEventListener('blur', function () { setTimeout(close, 120); });
+
+        // mousedown (not click) so the input keeps focus and blur doesn't close the list first
+        box.addEventListener('mousedown', function (e) {
+            e.preventDefault();
+            var el = e.target.closest('.abp-suggest-item');
+            if (el) { choose(current[parseInt(el.getAttribute('data-i'), 10)], e.ctrlKey || e.metaKey); }
+        });
+
+        window.addEventListener('resize', function () { if (!box.hidden) { position(); } }, { passive: true });
+        window.addEventListener('scroll', function () { if (!box.hidden) { position(); } }, { passive: true });
+    }
+
+    Array.prototype.forEach.call(inputs, attach);
+})();
+//# sourceURL=abp-search-suggest-js-after
+</script>
+<script id="chart-js-js" src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js?ver=4.4.0"></script>
+<script id="chartjs-plugin-datalabels-js" src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js?ver=2.2.0"></script>
+<script id="abp-tablechart-js" src="https://nsomalawi.mw/wp-content/plugins/article-builder-plugin/includes/abp-tablechart.js?ver=1796043895"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://nsomalawi.mw/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://nsomalawi.mw/wp-includes/js/wp-emoji-loader.min.js
+</script>
+        <script>
+        (function() {
+            'use strict';
+
+            function debounce(func, wait) {
+                wait = wait || 100;
+                var timeout;
+                return function() {
+                    var args = arguments;
+                    var ctx  = this;
+                    clearTimeout(timeout);
+                    timeout = setTimeout(function() { func.apply(ctx, args); }, wait);
+                };
+            }
+
+            function throttle(func, limit) {
+                limit = limit || 50;
+                var inThrottle;
+                return function() {
+                    var args = arguments;
+                    var ctx  = this;
+                    if (!inThrottle) {
+                        func.apply(ctx, args);
+                        inThrottle = true;
+                        setTimeout(function() { inThrottle = false; }, limit);
+                    }
+                };
+            }
+
+            // ── Adjust sticky top to account for WP admin bar / fixed theme header ──
+            function setStickyTop() {
+                var sidebar = document.querySelector('.abp-sidebar');
+                if (!sidebar) return;
+
+                var offset = 0;
+                var adminBar = document.getElementById('wpadminbar');
+                if (adminBar && adminBar.getBoundingClientRect().height > 0) {
+                    offset += adminBar.getBoundingClientRect().height;
+                }
+
+                // Detect fixed/sticky theme header
+                var headerSelectors = [
+                    'header.site-header', '#masthead', '#site-header', '.site-header',
+                    'header[role="banner"]', '.main-header', '#header'
+                ];
+                for (var i = 0; i < headerSelectors.length; i++) {
+                    var el = document.querySelector(headerSelectors[i]);
+                    if (el) {
+                        var cs  = window.getComputedStyle(el);
+                        var pos = cs.position;
+                        if ((pos === 'fixed' || pos === 'sticky') && el.getBoundingClientRect().height > 10) {
+                            offset += el.getBoundingClientRect().height;
+                            break;
+                        }
+                    }
+                }
+
+                sidebar.style.top       = offset + 'px';
+                // Height is intentionally left to CSS (height:auto, max-height:100vh).
+                // Setting it here to calc(100vh - ...) forces the flex row to full
+                // viewport height, creating a white gap on short-content pages.
+            }
+
+            // ── Scroll tracking: highlight active nav link ──
+            function initSidebarNavigation() {
+                var sidebar = document.querySelector('.abp-sidebar');
+                if (!sidebar) return;
+
+                var sections  = [];
+                var navLinks  = sidebar.querySelectorAll('a[href^="#"]');
+
+                navLinks.forEach(function(link) {
+                    var id = link.getAttribute('href');
+                    if (id && id.charAt(0) === '#') {
+                        var el = document.querySelector(id);
+                        if (el) sections.push({ id: id, element: el, link: link });
+                    }
+                });
+
+                function updateActiveLink(activeId) {
+                    navLinks.forEach(function(link) {
+                        link.classList.toggle('active', link.getAttribute('href') === activeId);
+                    });
+                }
+
+                function handleScroll() {
+                    var scrollPos = window.pageYOffset + 80;
+                    var current   = sections.length ? sections[0].id : null;
+
+                    for (var i = 0; i < sections.length; i++) {
+                        if (scrollPos >= sections[i].element.offsetTop - 10) {
+                            current = sections[i].id;
+                        }
+                    }
+                    if (current) updateActiveLink(current);
+                }
+
+                navLinks.forEach(function(link) {
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        var target = document.querySelector(this.getAttribute('href'));
+                        if (!target) return;
+                        var offset = parseFloat(sidebar.style.top) || 0;
+                        window.scrollTo({
+                            top: target.getBoundingClientRect().top + window.pageYOffset - offset - 10,
+                            behavior: 'smooth'
+                        });
+                        updateActiveLink(this.getAttribute('href'));
+                    });
+                });
+
+                window.addEventListener('scroll', throttle(handleScroll, 50), { passive: true });
+                setTimeout(handleScroll, 150);
+
+                // Scroll indicators on sidebar itself
+                function updateScrollIndicator() {
+                    var scrollable = sidebar.scrollHeight > sidebar.clientHeight;
+                    sidebar.classList.toggle('scrollable', scrollable);
+                    sidebar.classList.toggle('at-bottom', sidebar.scrollTop + sidebar.clientHeight >= sidebar.scrollHeight - 10);
+                    sidebar.classList.toggle('at-top',    sidebar.scrollTop === 0);
+                }
+                sidebar.addEventListener('scroll', debounce(updateScrollIndicator, 50), { passive: true });
+                setTimeout(updateScrollIndicator, 200);
+            }
+
+            // ── Init ──
+            function init() {
+                setStickyTop();
+                initSidebarNavigation();
+            }
+
+            window.addEventListener('resize', debounce(setStickyTop, 150), { passive: true });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+            } else {
+                init();
+            }
+
+            // Re-run after all resources load (fonts, images can shift layout)
+            window.addEventListener('load', function() { setTimeout(setStickyTop, 300); });
+
+        })();
+        </script>
+                <script>
+        (function() {
+            'use strict';
+
+            function debounce(func, wait) {
+                wait = wait || 100;
+                var timeout;
+                return function() {
+                    var args = arguments;
+                    var ctx  = this;
+                    clearTimeout(timeout);
+                    timeout = setTimeout(function() { func.apply(ctx, args); }, wait);
+                };
+            }
+
+            function throttle(func, limit) {
+                limit = limit || 50;
+                var inThrottle;
+                return function() {
+                    var args = arguments;
+                    var ctx  = this;
+                    if (!inThrottle) {
+                        func.apply(ctx, args);
+                        inThrottle = true;
+                        setTimeout(function() { inThrottle = false; }, limit);
+                    }
+                };
+            }
+
+            // ── Adjust sticky top to account for WP admin bar / fixed theme header ──
+            function setStickyTop() {
+                var sidebar = document.querySelector('.abp-sidebar');
+                if (!sidebar) return;
+
+                var offset = 0;
+                var adminBar = document.getElementById('wpadminbar');
+                if (adminBar && adminBar.getBoundingClientRect().height > 0) {
+                    offset += adminBar.getBoundingClientRect().height;
+                }
+
+                // Detect fixed/sticky theme header
+                var headerSelectors = [
+                    'header.site-header', '#masthead', '#site-header', '.site-header',
+                    'header[role="banner"]', '.main-header', '#header'
+                ];
+                for (var i = 0; i < headerSelectors.length; i++) {
+                    var el = document.querySelector(headerSelectors[i]);
+                    if (el) {
+                        var cs  = window.getComputedStyle(el);
+                        var pos = cs.position;
+                        if ((pos === 'fixed' || pos === 'sticky') && el.getBoundingClientRect().height > 10) {
+                            offset += el.getBoundingClientRect().height;
+                            break;
+                        }
+                    }
+                }
+
+                sidebar.style.top       = offset + 'px';
+                // Height is intentionally left to CSS (height:auto, max-height:100vh).
+                // Setting it here to calc(100vh - ...) forces the flex row to full
+                // viewport height, creating a white gap on short-content pages.
+            }
+
+            // ── Scroll tracking: highlight active nav link ──
+            function initSidebarNavigation() {
+                var sidebar = document.querySelector('.abp-sidebar');
+                if (!sidebar) return;
+
+                var sections  = [];
+                var navLinks  = sidebar.querySelectorAll('a[href^="#"]');
+
+                navLinks.forEach(function(link) {
+                    var id = link.getAttribute('href');
+                    if (id && id.charAt(0) === '#') {
+                        var el = document.querySelector(id);
+                        if (el) sections.push({ id: id, element: el, link: link });
+                    }
+                });
+
+                function updateActiveLink(activeId) {
+                    navLinks.forEach(function(link) {
+                        link.classList.toggle('active', link.getAttribute('href') === activeId);
+                    });
+                }
+
+                function handleScroll() {
+                    var scrollPos = window.pageYOffset + 80;
+                    var current   = sections.length ? sections[0].id : null;
+
+                    for (var i = 0; i < sections.length; i++) {
+                        if (scrollPos >= sections[i].element.offsetTop - 10) {
+                            current = sections[i].id;
+                        }
+                    }
+                    if (current) updateActiveLink(current);
+                }
+
+                navLinks.forEach(function(link) {
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        var target = document.querySelector(this.getAttribute('href'));
+                        if (!target) return;
+                        var offset = parseFloat(sidebar.style.top) || 0;
+                        window.scrollTo({
+                            top: target.getBoundingClientRect().top + window.pageYOffset - offset - 10,
+                            behavior: 'smooth'
+                        });
+                        updateActiveLink(this.getAttribute('href'));
+                    });
+                });
+
+                window.addEventListener('scroll', throttle(handleScroll, 50), { passive: true });
+                setTimeout(handleScroll, 150);
+
+                // Scroll indicators on sidebar itself
+                function updateScrollIndicator() {
+                    var scrollable = sidebar.scrollHeight > sidebar.clientHeight;
+                    sidebar.classList.toggle('scrollable', scrollable);
+                    sidebar.classList.toggle('at-bottom', sidebar.scrollTop + sidebar.clientHeight >= sidebar.scrollHeight - 10);
+                    sidebar.classList.toggle('at-top',    sidebar.scrollTop === 0);
+                }
+                sidebar.addEventListener('scroll', debounce(updateScrollIndicator, 50), { passive: true });
+                setTimeout(updateScrollIndicator, 200);
+            }
+
+            // ── Init ──
+            function init() {
+                setStickyTop();
+                initSidebarNavigation();
+            }
+
+            window.addEventListener('resize', debounce(setStickyTop, 150), { passive: true });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+            } else {
+                init();
+            }
+
+            // Re-run after all resources load (fonts, images can shift layout)
+            window.addEventListener('load', function() { setTimeout(setStickyTop, 300); });
+
+        })();
+        </script>
+        </body>
+</html>

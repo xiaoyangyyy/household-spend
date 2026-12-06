@@ -1,0 +1,47 @@
+ 
+v 
+LIST OF TABLES 
+Chapter 2 Macro Socioeconomic Context 
+Table 2.1: Summary of Real GDP Growth Rates in EC $ Millions ................................ ......... 7 
+Table 2.2: Sector Employment Shares for Natural Resources Sectors (Percentage) .......... 29 
+Table 2.3: Selected Macro Indicators ................................ ................................ .................. 30 
+ 
+Chapter 3 Methodology 
+Table 3.1: Age and Sex Specific Adult Equivalence Used in 2005/06 ................................ . 36 
+Table 3.2: Example of Computation Headcount Poverty Rates Assuming Poverty Line of XCD 
+1,250 ................................ ................................ ................................ ................................ ... 39 
+Table 3.3: Example of Calculating the Poverty Gap index, Assuming a Poverty Line of XCD 
+1,250 ................................ ................................ ................................ ................................ ... 39 
+Table 3.4: Example of Calculating Squared Poverty Gap (Poverty Severity) Index, Assuming 
+a Poverty Line of XCD 1,250 ................................ ................................ ...............................  40 
+Table 3.5: SLC-HBS 2016 Multi-Dimensional Poverty Index Components and Weights 42 
+Chapter 4 Key Poverty and Inequality Indicators 
+ 
+Table 4.1: Distribution of males and females in the population across selected individual 
+characteristics ................................ ................................ ................................ ..................... 47 
+Table 4.2: Key Poverty Estimates by Geographic Regions................................ .................. 50 
+Table 4.3: Distribution of the population in male - and female -headed households across 
+selected household characteristics................................ ................................ ...................... 51 
+Table 4.4: Distribution of males and females in the poor population across selected individual 
+characteristics ................................ ................................ ................................ ..................... 52 
+Table 4.5: Mean number of household members of different age categories by male - and 
+female-headed households - total, rural and poor households ................................ ............ 53 
+Table 4.6: Poverty Gap Measure by Subnational Regions ................................ .................. 55 
+Table 4.7: Squared Gap Measure by Subnational Regions ................................ ................. 56 
+Table 4.8: Mean and Median Per Capita Consumption Expenditure in EC$, Growth, and the 
+Gini Coefficient................................ ................................ ................................ .................... 57 
+Table 4.9: Poverty Headcount Rates by District 2006 vs 2016 ................................ ............ 59 
+Table 4.10. Household and household head demographics (for surveryed households??) . 61 
+Table 4.11: Censored Versus Raw Headcounts ................................ ................................ .. 70 
+Table 4.12: MPI Raw Headcount Ratio by Dimension, Indicator, and Region ..................... 75 
+Table 4.13: Subgroup Decomposition with k = 31 ................................ ...............................  77 
+Table 4.14: Changes in the probability of being in poverty (percent) ................................ ... 81 
+ 
+Chapter 5 Child Poverty 
+Table 5.1: Child Poverty in Saint Lucia, 2016 and 2006 ................................ ...................... 84 
+Table 5.2: Child Poverty by Age Group ................................ ................................ ............... 84 
+Table 5.3: Child Poverty in Urban and Rural Areas, 2016 ................................ ................... 85 
+Table 5.4: Child Poverty by Sex of Head of Household ................................ ....................... 87 
+Table 5.5: Child Poverty by Number of Children in the Household ................................ ...... 89 
+Table 5.6: Child Poverty and Household Structure ................................ ..............................  90 
+Table 5.7: Household Structure and Sex of Head of Household ................................ .......... 92 

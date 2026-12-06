@@ -1,0 +1,2308 @@
+
+
+===== PAGE 149 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 133 
+ 
+Household consumption needs 33.2 29.0 26.2 19.7 18.3 
+Illness, injury, accident 6.9 6.2 5.0 3.8 5.0 
+Other emergencies (fire, flood) - - - 0.0 0.0 
+Rituals (marriage ceremony, etc.) 1.9 2.3 1.5 2.0 1.5 
+Purchase/improvement of dwelling 9.5 11.7 13.3 16.5 19.3 
+Purchase of consumer durables 9.3 13.0 12.3 13.4 11.9 
+Servicing and existing debts 3.9 6.2 5.1 5.6 7.3 
+Others 1.4 1.4 2.7 3.8 3.5 
+   Note: (*) based on number of households with outstanding debt by purpose of borrowing 
+ 
+In Cambodia, the indebted households have borrowed money from lenders/lending institutions in monthly 
+interest rate on average is 1.5 percent in 2023, and the rate started to decrease steadily since 2016. The 
+monthly interest rate on average differs between geographical domain in the country, 2.0 percent in Phnom 
+Penh, 1.4 percent in the other urban areas and 1.4 percent in the rural areas. (See Table 11 for more details). 
+Table 11. Average monthly interest rate on loan by geographical domain, 2016-2023. In percent. 
+ 
+Domain CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 2.2 1.9 1.5 1.5 1.5 
+Phnom Penh 1.8 1.5 1.7 1.7 2.0 
+Other urban 2.1 1.7 1.5 1.4 1.4 
+Other rural 2.3 1.9 1.5 1.5 1.4 
+ 
+In 2023, the average period (times) of loans until it’s fully paid back is about 33 months for the indebted 
+households in Cambodia. In Phnom Penh, the households have to pay off the debt back within 44 months 
+on average, while the households living in other urban and other rural areas have to pay off their debts 
+within 34 months and 32 months only, respectively. (See Table 12 for more details). 
+Table 12. Average time until debt is fully paid back by geographical domain, 2016-2023. 
+In month. 
+Domain CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 15.9 17.8 23.5 28.4 33.1 
+Phnom Penh 21.3 24.3 27.4 29.5 44.2 
+Other urban 19.9 20.7 27.8 30.8 34.2 
+Other rural 15.3 17.2 21.4 27.2 31.5 
+In Cambodia, the average outstanding loans experienced/not yet solved by the women head of indebted 
+households is frequently lower the men head of indebted households in the last five years (2016-2023). In 
+Phnom Penh, the ratio denoting that the average outstanding loans for women head of indebted households 
+is higher than men in 2019/20 and 2021. In the other urban areas, the ratio of outstanding loan denoting 
+extremely lower for women head of indebted households. In the other rural areas, the corresponding ratio 
+significantly lower for women head of indebted households than men head of indebted households except 
+in 2017, where their outstanding loans not yet solved in all the years (See Table 13 for more details). 
+  
+
+===== PAGE 150 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+134                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 13. Average outstanding loans by sex of household head and geographical domain,  
+                 2016-2023. In thousand riels and ratio. 
+ 
+Domain 
+Values in Thousand Riels 
+CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia        
+Women 5,390 8,935 15,780 18,703 16,861 
+Men 8,040 9,727 18,099 21,854 27,596 
+Both sexes 7,511 9,579 17,739 21,346 25,881 
+Phnom Penh      
+Women 9,611 7,928 46,097 44,772 31,712 
+Men 13,508 19,224 29,436 24,296 65,648 
+Both sexes 12,826 15,290 33,445 28,439 58,689 
+Other urban      
+Women 11,544 10,248 16,935 19,466 20,947 
+Men 12,686 20,918 25,522 28,253 34,542 
+Both sexes 12,465 18,652 24,158 26,660 32,217 
+Other rural      
+Women 4,546 8,847 8,545 13,487 13,086 
+Men 7,296 8,199 14,136 19,175 21,393 
+Both sexes 6,743 8,314 13,338 18,334 20,139 
+                                                             Ratio of average outstanding loans 
+Cambodia        
+Women 0.7 0.9 0.9 0.9 0.6 
+Men      
+Both sexes      
+Phnom Penh      
+Women 0.7 0.4 1.6 1.8 0.5 
+Men      
+Both sexes      
+Other urban      
+Women 0.9 0.5 0.7 0.7 0.6 
+Men      
+Both sexes      
+Other rural      
+Women 0.6 1.1 0.6 0.7 0.6 
+Men      
+Both sexes      
+ 
+  
+
+===== PAGE 151 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 135 
+ 
+Section 10: Household Consumption 
+ 
+10.1 Introduction 
+The data on household consumption in the Cambodia Socio-Economic Survey (CSES) are used for 
+measuring living standards, monitoring and analyzing poverty among Cambodian people, and other related 
+purposes. Consumption data in the CSES are collected using recall questions in the household 
+questionnaire for all consumption during the last seven days.  
+In this report, monthly consumption is calculated based on the recall questions. The consumption concept 
+used in this report differs from the calculation of consumption for poverty estimates where adjustments for 
+price differences, rental values and other factors were done (See section on Definitions and the World Bank 
+report on poverty). The results in this report are based on CSES 2021 and CSES 2023. 
+10.2 Method of consumption 
+Consumption concept 
+The result presented in this report is compiled from recall data. The household questionnaire had two sets 
+of questions, one for food expenditure/consumption and one set for non-food expenditure. The 
+questionnaire is designed to collect data on purchase in cash, consumption of own production, consumption 
+of items received as wages in kind. It also includes gifts, free collection and barter, and in kind expenditure. 
+The food section comprised 64 items covering all food, including alcoholic, tobacco, and food taken away 
+from home, and prepared meals bought outside and eaten at home. The non-food section comprised 40 
+items covering all non-food expenditure except housing. Expenditure on housing is collected in the 
+Housing module. The reference period for food items was the last seven days. For non-food items the 
+reference period varies from last month to last 12 months (see the household questionnaire in Appendix). 
+Housing 
+For “Housing” charges on water, sewage, wastewater disposal, garbage collection and fuel for lighting and 
+cooking are included as well as paid rent. For owner occupied houses the household was asked to estimate 
+the value for rent of a similar house. Expenditure spent on maintenance and minor repairs is also included. 
+All this data is collected in the housing module for the last month. 
+Food consumption 
+Includes all food that the household bought or consumed from own production. Food taken away from i.e. 
+meals at work, school, restaurants etc. and prepared meals bought outside and eaten at home are also 
+included as well as non-alcoholic and alcoholic beverages. 
+Total consumption 
+Total consumption includes food, non-alcoholic and alcoholic beverages, tobacco and non-food. 
+Food share 
+Food share are calculated as the share of total consumption. Food includes all food items, non-alcoholic 
+and alcoholic beverages. 
+
+===== PAGE 152 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+136                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+10.3 Changes in definition coverage of some items in non-food expenditure 
+The definition coverage of the transportation item was expanded its coverage from service expenses on 
+transportation in 2009 to include all transportation related expenditure such as the purchase of vehicles, 
+operation of transport equipment, and other transport-related services. Expenditure on textbooks, school 
+uniforms, and transportation cost to/from school was excluded from Education expense item to Recreation 
+in Cambodia, Clothing and Footwear, and Transportation expense items respectively. Transport cost 
+to/from hospitals, health centers, or clinics had been excluded from Health expense, and included in 
+Transportation item instead. Expenditure on miscellaneous goods was separated to the cost of organizing 
+special occasions such as funeral rituals, wedding and parties, and the cost of attending such occasions, 
+and other expenditures not mentioned elsewhere. 
+10.4 Average monthly consumption 
+In 2023, average monthly consumption in Cambodia was 2,086 thousand Riels per household and 489 
+thousand Riels per capita while in 2021, it was 1,838 thousand Riels per household and 425 thousand Riels 
+per capita. At the national level, average monthly household consumption increased slightly between 2012, 
+2013, 2014 and remarkable increased in 2015, 2016, 2017, 2019/20, but decreased nearly 20% in 2021 due 
+to covid-19 and begin increase of 13.5% in 2023 after covid 19 was disappeared (See Table 1 for more 
+details). 
+ 
+Table 1.  Average monthly household and per capita consumption, 2021 and 2023. In thousand  
+                riels. 
+ 
+Domain 
+  Per household             Per capita 
+  
+2021 
+  
+2023 
+  
+2021 
+  
+2023 
+Cambodia        1,838  2,086 425 489 
+Phnom Penh        2,546          3,097 598 738 
+Other urban        2,038          2,224 470 516 
+Other rural        1,598  1,800 366 419 
+Household and per capita consumption at the national and regional levels have an increasing trend over 10 
+years from 2009 to 2019/20 except a peak drop in 2011 for other urban areas and in 2012 for Phnom Penh. 
+One of the reasons was the administrative changes within these regions. Some villages in rural areas were 
+reclassified to urban areas, and to Phnom Penh. The pattern of consumption from rural areas has been taken 
+to urban areas and to Phnom Penh as well which led to lower consumption in Phnom Penh and other urban 
+areas for those years. The trend of increasing consumption has taken place in recent years, and then in 2021 
+there was a drop down remarkably in all regions due to covid-19 and in 2023 it was increased in all regions, 
+especially in Phnom Penh high increases around 23.4 percent. See Figure 1, Figure 2, and additional tables 
+in Appendix for more details). 
+ 
+ 
+ 
+ 
+
+===== PAGE 153 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 137 
+ 
+Figure 1.  Average monthly consumption per household, 2009 to 2023. In thousand riels. 
+ 
+ 
+Figure 2.  Average monthly consumption per capita, 2009 to 2023. In thousand riels. 
+ 
+ 
+ 
+ 
+ 
+ 
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+3,500
+4,000
+2009 2010 2011 2012 2013 2014 2015 2016 2017 2019/20 2021 2023
+Cambodia Phnom Penh Other urban Other rural
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1,000
+2009 2010 2011 2012 2013 2014 2015 2016 2017 2019/20 2021 2023
+Cambodia Phnom Penh Other urban Other rural
+
+===== PAGE 154 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+138                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+10.5 Consumption compositions 
+In Table 2, average monthly consumption per capita for different items is presented. Almost half of the 
+total consumption was food. In Cambodia overall, the share of consumption on food and non-alcoholic 
+beverage decreased from 46.7 percent in 2021 to 44.8 percent in 2023 of the total consumption expenditure. 
+The consumption on housing (including utilities such as energy, water, rental. etc.), which is the second 
+highest consumption category, a bit decreased from 23.7 to 21.5 percent from 2021 to 2023 respectively 
+for all Cambodia and for Phnom Penh decreased from 36.7 to 30.8 percent and other urban and other rural 
+areas decreased from 24.1 to 21.7 percent and 18.3 to 17.4 percent respectively.  
+There were some changes in the definition of some items in non-food consumption which caused some 
+items to have significantly increased and some items to have decreased their shares of total consumption. 
+Such items are transportation, education, health, recreation and culture, and miscellaneous goods. For 
+detailed information, see the section on consumption concepts. 
+According to these modifications, the consumption expenditure on transportation slightly decreased from 
+8.7 percent in 2021 to 8.3 percent in 2023 while expenditure on health increased from 4.7 percent in 2021 
+to 5.7 percent in 2023. For education, consumption expenditure has increased from 1.4 to 2.1 percent at 
+the national level. In other regions consumption expenditure also increased. One reason can be that there 
+are students regularly attending school and paying much school fees. 
+In Phnom Penh, the food share of the total consumption is lower than other geographical domains over the 
+five years, and decreased from 40.5 to 40.3 percent from 2014 to 2021, but decreased to 39.9 percent in 
+2023. And some of consumption compositions in this region have changed proportion between these two 
+years (See Table 2 for more details).  
+ 
+Table 2. Consumption composition, average monthly value per capita, 2021 and 2023.            
+In thousand riels and percent. 
+ 
+ 
+Consumption composition 
+Value in thousand Riels   % of total 
+  
+2021 
+  
+2023 
+  
+2021 
+  
+2023 
+Cambodia     
+Food and non-alcoholic beverages 199 219 46.7 44.8 
+Alcohol and tobacco 7 9 1.6 1.9 
+Clothing and footwear 12 15 2.8 3.0 
+Housing, water, electricity 101 105 23.7 21.5 
+Furnishing etc 3 3 0.7 0.6 
+Health1 20 28 4.7 5.7 
+Transportation2 37 41 8.7 8.3 
+Communication 11 12 2.6 2.5 
+Recreation and culture 4 6 0.9 1.3 
+Education3 6 10 1.4 2.1 
+Miscellaneous goods4 26 41 6.1 8.3 
+Total 426 489 100 100 
+Phnom Penh     
+Food and non-alcoholic beverages 242 294 40.3 39.9 
+Alcohol and tobacco 3 7 0.5 0.9 
+Clothing and footwear 16 22 2.7 2.9 
+Housing, water, electricity 220 227 36.7 30.8 
+Furnishing etc 3 5 0.5 0.7 
+Health1 16 24 2.7 3.3 
+Transportation2 38 55 6.3 7.4 
+
+===== PAGE 155 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 139 
+ 
+Communication 18 22 3.0 3.0 
+Recreation and culture 4 11 0.7 1.4 
+Education3 17 29 2.8 4.0 
+Miscellaneous goods4 23 42 3.8 5.6 
+Total 600 738 100 100 
+Other urban     
+Food and non-alcoholic beverages 220 232 46.9 45.0 
+Alcohol and tobacco 9 10 1.9 2.0 
+Clothing and footwear 12 15 2.6 2.8 
+Housing, water, electricity 113 112 24.1 21.7 
+Furnishing etc 4 3 0.9 0.6 
+Health1 20 26 4.3 5.0 
+Transportation2 43 48 9.2 9.2 
+Communication 12 12 2.6 2.4 
+Recreation and culture 4 6 0.9 1.2 
+Education3 6 9 1.3 1.8 
+Miscellaneous goods4 26 42 5.5 8.2 
+Total 469 516 100 100 
+Other rural     
+Food and non-alcoholic beverages 180 196 49.2 46.9 
+Alcohol and tobacco 7 10 1.9 2.3 
+Clothing and footwear 11 13 3.0 3.1 
+Housing, water, electricity 67 73 18.3 17.4 
+Furnishing etc 2 2 0.5 0.5 
+Health1 22 30 6.0 7.1 
+Transportation2 35 34 9.6 8.2 
+Communication 9 10 2.5 2.3 
+Recreation and culture 4 6 1.1 1.3 
+Education3 3 6 0.8 1.4 
+Miscellaneous goods4 26 40 7.1 9.5 
+Total 366 419 100 100 
+ 
+Notes: 1,2,3,4: The definition coverage was changed in CSES 2019/20, see the section on consumption concepts 
+ 
+Table 3 shows the population divided in five equally large groups (quintile groups) by per capita 
+consumption. Quintile group 5 (the highest fifth), which is the 20 percent of the population with the highest 
+consumption, stood for about one thirds of the consumption in 2021, and almost half of the total per capita 
+consumption in 2023 for Cambodia. The share of this group has increased in all geographical domains. In 
+all domains the share of consumption by the highest quintile has increased while the share of consumption 
+by the lowest quintile has decreased. This is likely an effect of covid-19 was solved (See Table 3 for more 
+details). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 156 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+140                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 3. Quintile groups by consumption per capita, average values per month, 2021 and 2023.  
+               In thousand riels and percent. 
+ 
+ 
+Consumption composition 
+Value in thousand 
+Riels   % of total 
+  
+2021 
+  
+2023 
+  
+2021 
+  
+2023 
+Cambodia     
+Quintile groups     
+Lowest fifth 191  218 9.0 8.9 
+Second fifth 277  318 13.0 13.0 
+Middle fifth 354  403 16.7 16.5 
+Fourth fifth 463  521 21.8 21.3 
+Highest fifth 841  987 39.6 40.3 
+Phnom Penh     
+Quintile groups     
+Lowest fifth 277  335 9.3 9.1 
+Second fifth 388  483 13.0 13.1 
+Middle fifth 502  612 16.8 16.6 
+Fourth fifth 650  801 21.7 21.7 
+Highest fifth 1,175  1,460 39.3 39.6 
+Other urban     
+Quintile groups     
+Lowest fifth 226  245 9.6 9.5 
+Second fifth 319  352 13.6 13.6 
+Middle fifth 400  433 17.0 16.8 
+Fourth fifth 504  548 21.5 21.2 
+Highest fifth 899  1,004 38.3 38.9 
+Other rural     
+Quintile groups     
+Lowest fifth 174  203 9.5 9.7 
+Second fifth 250  286 13.7 13.7 
+Middle fifth 312  359 17.0 17.1 
+Fourth fifth 401  452 21.9 21.6 
+Highest fifth 693  794 37.9 37.9 
+10.6 Monthly total consumption and food consumption  
+Table 4 shows the total monthly consumption in Cambodia in billion Riels. The table also shows the 
+distribution of total consumption in different geographical domains. In 2023, about 62 percent of all 
+households lived in other rural areas (See additional tables in Appendix), but their share of the total 
+consumption was only 53.5 percent. The 14 percent of Cambodians who lived in Phnom Penh accounted 
+for about 21.2 percent of the total consumption. Consumption of food items in relation to total consumption 
+seems to have increased since last year. (See table 4 for more details).  
+ 
+ 
+ 
+
+===== PAGE 157 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 141 
+ 
+Table 4. Total monthly consumption and food consumption, 2019/20 and 2021. In billion riels and   
+               percent. 
+ 
+ 
+Domain 
+Total monthly household consumption 
+                    Value in billions Riels                     Share in % 
+2021 2023 2021 2023 
+Cambodia        7,113   8,315         100  100 
+Phnom Penh        1,408   1,765           19.8  21.2 
+Other urban        1,873   2,098           26.3  25.2 
+Other rural         3,831   4,451           53.9  53.5 
+Domain 
+Monthly food consumption Food shared of total consumption 
+Value in billions Riels Share in % 
+2021 2023 2021 2023 
+Cambodia        3,392   3,840              47.7  46.2 
+Phnom Penh           568   717              40.3  40.6 
+Other urban           898   973              48.0  46.4 
+Other rural         1,926   2,150              50.3  48.3 
+10.7 Durable goods 
+According to the CSES 2023, the most common durable good owned by households in Cambodia was a 
+cell phone while the least common durable goods was a jeep/van. Most households owned a cell phone in 
+2023 which increased from 95.3 percent in 2021 to 95.5 percent in 2023. The increase in owning cell 
+phones was observed in all geographical domains in Cambodia and was especially high in other rural areas. 
+Compared to 2021, the share of households owning a cell phone slightly increased from 98.6 to 99.4 percent 
+in 2023 in Phnom Penh, as households in Phnom Penh owned a lot of cell phones already. The increased 
+share of cell phone ownership at the national level was thus almost entirely due to the substantial increase 
+in other rural areas. Televisions and motorcycles were the second most common durable goods owned by 
+Cambodian households in 2023. Ownership of televisions decreased from 58.3 percent of households in 
+2021 to 40.1 percent in 2023, while owning a motorcycle increased from 85.6 percent in 2021 to 86.1 
+percent in 2023. Stereo ownership in Phnom Penh has increased considerably. Ownership of Car and PC 
+in Phnom Penh has creased in 2023 (See Table 5 for more details). 
+Table 5. Selected items of durable goods owned by households, 2021 and 2023. In percent. 
+ 
+Items of durable 
+goods 
+  
+                    2021           2023 
+Cambodia Phnom 
+Penh 
+Other 
+urban 
+Other 
+rural Cambodia Phnom 
+Penh 
+Other 
+urban 
+Other 
+rural 
+Radio 12.0 9.3 11.3 12.8 8.8 6.8 9.3 9.0 
+Television 58.3 79.9 63.5 51.4 40.1 66.2 45.1 32.2 
+Video tape recorder/ 1.5 0.8 1.3 1.7 0.8 1.4 0.8 0.6 
+Stereo 2.9 10.8 3.0 1.1 15.3 25.5 16.1 12.7 
+Cell phone 95.3 98.6 95.4 94.6 95.5 99.4 96.8 94.1 
+Satellite dish 7.4 2.5 7.4 8.6 4.0 0.4 3.4 5.1 
+Bicycle 55.6 46.9 55.0 57.8 52.7 39.9 53.9 55.2 
+Motorcycle 85.6 91.8 87.9 83.3 86.1 92.2 88.8 83.6 
+Car 9.5 19.5 12.2 6.2 10.4 24.7 13.2 6.1 
+Jeep/Van 1.1 0.4 1.4 1.2 1.1 0.9 1.5 1.1 
+PC 7.4 23.1 8.4 3.4 7.8 27.0 7.5 3.5 
+*) VHS/DVD is included 
+
+===== PAGE 159 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 143 
+ 
+Section 11: Vulnerability 
+ 
+11.1. Household food consumption 
+To understand household food consumption, each sample household was asked about the frequency of 
+consumption of different food items. (See Table 1 for more details).  
+Rice was the most common cereal, ultimately consumed 7 days a week. Rice consumption is common for 
+all geographical domains in Cambodia. 
+Legumes/Nuts include green gram, bean sprout cashew nut, peanut, lotus nut, gourd seed and other 
+seeds/nuts. Consumption of pulses and legumes was in infrequent. On average, the household consumed 
+such foods less than 1 day a week in all geographic domains. 
+Vegetables include orange, green leafy and other vegetables. On average, orange vegetables are consumed 
+1.1 days a week while green leafy and other vegetables are consumed 3.0 days and 2.3 days per week, 
+respectively. There were no significant differences in consumption of vegetables between geographical 
+domains in Cambodia. Fruit (orange and other fruit) are consumed almost1-2 days a week. (See Table 1 
+for more details). 
+Table 1. Frequency of household food consumption during last seven days by geographical domain, 
+2023. In Days. 
+Food groups Cambodia Phnom Penh Other urban Other rural 
+Cereals and grain 7.0 7.0 7.0 7.0 
+Roots and tubers 0.5 0.6 0.5 0.4 
+Legumes/nuts and pulse 0.6 0.6 0.6 0.6 
+Orange vegetable 1.1 1.0 1.1 1.1 
+Green leafy vegetables 3.0 2.6 3.0 3.1 
+Other vegetable 2.3 1.9 2.4 2.4 
+Orange fruit 0.8 0.7 0.8 0.7 
+Other fruit 2.1 2.0 2.0 2.1 
+Organ meat 0.2 0.3 0.2 0.2 
+Meat and poultry 3.5 4.0 3.5 3.3 
+Fish and aquatic animals 4.4 3.6 4.2 4.6 
+Eggs 2.1 1.8 2.3 2.1 
+Milk and Dairy products 1.7 2.3 1.9 1.5 
+Oil and fat 4.6 4.5 4.6 4.6 
+Sugar/sweet 4.0 5.6 3.7 3.8 
+Condiments 6.8 6.8 6.8 6.7 
+Prahok/Phaork 1.7 1.5 1.6 1.7 
+Insects 0.0 0.1 0.0 0.0 
+ 
+ 
+
+===== PAGE 160 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+144                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Fish, meat (beef, pork and chicken), and eggs are important sources of animal protein. Reported fish and 
+aquatic animals consumption was, on average, mostly 5 days a week while meat and poultry was 3.5 days 
+a week, and egg consumption was 2.1 days per week. The frequency of fish and aquatic animal 
+consumption was similar in other urban and other rural areas but lower in Phnom Penh, while the frequency 
+of meat consumption was higher in Phnom Penh. 
+Consumption of milk and other dairy product was infrequent. Household consumed such foods less than 
+2 days per week on average. The households living in the different geographical domains are quite similar 
+in this regard. 
+Vegetable oil and animal fat are used for cooking. They are consumed on average, 4.6 days per week. 
+There was no significant difference in the consumption of oil and fat reported by households in different 
+geographical domains in Cambodia. 
+ 
+Condiment or seasoning  consumption is frequent, at almost seven days a week in all geographical 
+locations.  
+Consumption of insects is less common. They are mostly not consumed in day per week on average. 
+11.2. Household vulnerability (Coping strategies) 
+To understand household vulnerability and coping behavior when facing a food shortage, households were 
+asked which coping strategies they employed if and when they had such a shortage. Table 2 presents the 
+percentage of households who reported using different food consumption coping strategies during the 
+seven days prior to the survey date. On average, 2.2 percent of households had relied on less preferred or 
+less expensive food. The proportion of households relying on less preferred or less expensive food in 
+Phnom Penh areas was significantly higher than the households living in other rural and other urban areas. 
+Less than 1 percent of households had borrowed food or relied on help from their friends or their relatives.  
+(See Table 2 for more details). 
+ 
+Table 2. Households adopted reduced coping strategies by geographical domain, 2023.  
+In Percent. 
+ 
+Coping strategies Cambodia Phnom Penh Other urban Other rural 
+Relied on less preferred 2.2 3.3 1.6 2.1 
+Borrowed food 0.7 0.8 0.7 0.7 
+Reduced number of Meal 0.3 0.7 0.3 0.3 
+Reduced Portion size 0.3 0.7 0.3 0.3 
+Reduced quantity consumed by adults 0.5 0.5 0.3 0.3 
+ 
+Table 3 presents different livelihood coping strategies employed by households during the 30 days prior to 
+the survey date. Overall, 0.4 percent of households had spent their own savings to purchase food when they 
+faced a food shortage. The households in Phnom Penh are more likely to spend their own savings than the 
+households in other urban and other rural areas. About 0.6 percent of the households had borrowed money 
+or food from other people, and 0.4 percent reduced their essential non-food expenditure. In other rural 
+areas, borrowing money to buy food or borrowing food from other people was more common than it was 
+in Phnom Penh or other urban areas. (See Table 3 for more details). 
+ 
+ 
+ 
+
+===== PAGE 161 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 145 
+ 
+Table 3. Households adopted livelihood coping strategies by geographical domain, 2023. 
+In Percent. 
+ 
+Items Cambodia Phnom Penh Other urban Other 
+rural 
+Sold household goods 0.4 0.3 0.7 0.3 
+Sold productive assets or transport 0.4 0.9 0.6 0.2 
+Reduced essential non-food expenditures 0.4 0.6 0.7 0.3 
+Spent saving 1.0 3.1 1.0 0.5 
+Borrowed money or food  0.6 0.7 1.1 0.5 
+Sold house or land  0.4 0.9 0.6 0.2 
+Withdrew children from school  0.4 0.6 0.5 0.3 
+Illegal income activities  0.3 0.1 0.5 0.2 
+Sent an adult to seek work elsewhere 0.4 0.4 0.6 0.3 
+Begged  0.3 0.1 0.5 0.2 
+ 
+Table 4 presents the percentage of households possessing equity/ID poor cards in the last year. Overall, 
+14.7 percent of the households reported holding equity/ID poor cards. The households in other rural areas 
+were more likely to possess these cards than the households in Phnom Penh and other urban areas. National 
+Social Security Fund and other cards are also high significant (about 24 percent). Besides equity/ID poor 
+cards, some Cambodian households also reported possessing priority access cards (0.5 percent). On 
+average, about 11.7 percent of the households reported they have ever used any other cards to access to 
+health care or social services in the last year. The households in Phnom Penh were less likely to have used 
+the above cards than households in other urban and other rural areas. (See Table 4 for more details).  
+Table 4. Households possessed and used equity/ID poor, priority access and other cards by 
+geographical domain, 2023. In Percent. 
+ 
+Type of Cards Cambodia  Phnom Penh Other urban Other 
+rural 
+Possessed equity/ ID poor cards 14.7  6.2 12.7 17.4 
+Possessed priority access cards 0.5  0.7 0.6 0.5 
+Possessed NSSF 24.1  44 33.2 16.1 
+Other cards 1.3  0.2 1.3 1.6 
+Use of any card 11.7  8.9 11.1 12.6 
+ 
+  
+
+===== PAGE 163 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 147 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Section 12: Annex of Statistical Tables 
+  
+
+===== PAGE 165 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 149 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 1. Additional tables for demographic characteristics 
+  
+
+===== PAGE 166 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+150                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 1.1 Measured or estimated population by residence, 2015-2023.  
+In Thousands and percent. 
+Residence 
+CSES CSES CSES CSES CSES CSES 
+2015 2016 2017 2019/20 2021 2023 
+ Number in thousands 
+Cambodia 15,405  15,626 15,848 15,954 16,592          17,091  
+Urban 3,541  3,670 3,801 6,293 6,518            6,700  
+Rural 11,865  11,956 12,047 9,661 10,074          10,391  
+Urban/Rural 29.8  30.7 31.6 65.1 64.7 64.5 
+ Percent 
+Cambodia             100 100  100           100 100              100 
+Urban   23.5  24.0 39.4 39.4 39.3 39.2 
+Rural 77.0  76.5 76.0 60.6 60.7 60.8 
+ 
+Table 1.2. Measured and estimated population by sex, 2015-2023.  
+In Thousands and percent. 
+Sex CSES CSES CSES CSES CSES CSES 
+2015 2016 2017 2019/20 2021 2023 
+ Number in thousands   
+ Women 7,863  7,959 8,065 8,186 8,499         8,736  
+ Men 7,542  7,668 7,784 7,768 8,093         8,355  
+Both sexes 15,405  15,626 15,848 15,954 16,592      17,091  
+  Percent 
+ Women 51.0  50.9 50.1 51.3 51.2 51.1 
+ Men 49.0  49.1 49.1 48.7 48.8 48.9 
+Both sexes 100 100 100 100 100          100 
+ 
+ 
+ 
+ 
+
+===== PAGE 167 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 151 
+ 
+Table 1.3. Measured and estimated number of households by residence, 2015-2023.  
+In Thousands and percent. 
+Residence 
+CSES CSES CSES CSES CSES CSES 
+2015 2016 2017 2019/20 2021 2023 
+ Number in thousands 
+Cambodia 3,308  3,390 3,438 3,636 3,870 3,986 
+Urban 709  705 715 1,374 1,472 1,513 
+Rural 2,599  2,684  2,723  2,262 2,398 2,473 
+  Percent 
+Cambodia 100 100 100 100 100             100 
+Urban 21.4  20.8 20.8 37.8 39.3 38.0 
+Rural 78.6  79.2 79.2 62.2 60.7 62.0 
+ 
+Table1.4 Households headed by sex of all households by geographical domain, 2023.  
+In Thousands and Percent. 
+Domain 
+Both sexes Women Men Both sexes Women Men 
+Number in thousands Percent 
+Cambodia             3,986           872        3,115  100 21.9 78.1 
+Phnom Penh                570           149           421  100 26.2 73.8 
+Other urban                944           209           734  100 22.2 77.8 
+Rural             2,473           513        1,960  100 20.7 79.3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 168 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+152                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 1. 5. Aged distribution by sex 2023.  In Thousands and Percent. 
+Age group Both sexes Women  Men Both sexes Women  Men 
+Number in thousands Percent 
+Cambodia        17,091          8,736        8,355  100 51.1 48.9 
+0-4          1,549             769           780  100 49.6 50.4 
+5-9          1,587             763           824  100 48.1 51.9 
+9-14          1,725             848           877  100 49.2 50.8 
+15-19          1,495             726           769  100 48.6 51.4 
+20-24          1,378             694           684  100 50.4 49.6 
+25-29          1,330             678           652  100 51.0 49.0 
+30-34          1,412             710           702  100 50.3 49.7 
+35-39          1,393             722           672  100 51.8 48.2 
+40-44          1,242             622           620  100 50.1 49.9 
+45-49             741             388           352  100 52.4 47.6 
+50-54             805             436           369  100 54.2 45.9 
+55-59             703             365           338  100 51.9 48.1 
+60-64             622             348           274  100 56.0 44.0 
+65-69             420             247           173  100 58.9 41.2 
+70-74             318             193           125  100 60.7 39.3 
+75-79             197             118             79  100 59.7 40.3 
+80+ 174 108  65 100 62.4 37.6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 169 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 153 
+ 
+Table1.6 Aged 15 years and above by marital status and geographical domain, 2023.  
+In Thousands. 
+Marital Status Cambodia  Phnom Penh Other 
+Urban Rural 
+Married/Living together 7,623  1,102 1,906 4,616 
+Divorced/Separated 245  32 62 151 
+Widowed 1,054  142 264 648 
+Never Married/Never lived with a 
+partner 3,307 660 884 1,764 
+Total 12,230  1,937 3,115 7,178 
+ 
+ 
+Table 1.7 Aged 15 years and above by marital status sex and geographical domain, 2023. 
+In Thousands and percent. 
+Marital Status 
+Phnom Penh Other Urban Rural 
+Women Men Women  Men Women Men 
+ Number in thousands 
+Married/Living together        537       564         926        980      2,340     2,275  
+Divorced/Separated          23         10           41          21         110          41  
+Widowed        125         18         217          47         528        120  
+Never Married/Never lived with a 
+partner        323       338         395        489         793        971  
+Total     1,007       929      1,578     1,537      3,771     3,407  
+ Percent 
+Married/Living together 53.4  60.7 58.7  63.8 62.1 66.8 
+Divorced/Separated 2.2  1.1 2.6  1.4 2.9 1.2 
+Widowed 12.4  1.9 13.7  3.1 14.0 3.5 
+Never Married/Never lived with a 
+partner       32.0 36.3 25.0  31.8 21.0 28.5 
+Total 100  100 100  100 100 100 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 170 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+154                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table1.8. Share population by ethnicity and geographical domain, 2023. In total. 
+Ethnicity Cambodia  Phnom Penh Other Urban Rural 
+Khmer 16,435,952 2,442,746 4,111,481 9,881,726 
+Cham 364,498 45,888 57,707 260,902 
+Chinese 1,118 608 510 0 
+Vietnamese 40,679 18,562 9,933 12,183 
+Thai 219 0 219 0 
+Lao 433 0 433 0 
+Others local ethnic group 246,145 0            12,446  233,699 
+Not stated 2,418 0 196 2,222 
+Total 17,091,462  2,507,804 4,192,926 10,390,732 
+ 
+Table1.9 Share of Children aged 0-4 years whose birth are registered by background, 2023.  
+In percent and total. 
+Background 
+Characteristic  Certificate Registration Neither Don’t know 
+Total 
+number of 
+children 
+Age             95.7                1.9               2.3                 0.1        1,549,139  
+0 90.4  3.7 5.9 0.0 270,091 
+1 95.7  1.5 2.8 0.0 238,788 
+2 96.2 2.4 1.4 0.0 301,809 
+3 97.2 1.2 1.4 0.3 394,032 
+4 97.6 1.0 1.1 0.3 344,420 
+Sex      
+Women 95.0 2.0 2.7 0.2 768,727 
+ Men 96.3 1.7 2.0 0.1 780,413 
+Residence      
+Urban 97.0 1.5 1.6 0.0 502,283 
+Rural 95.0 2.1 2.7 0.2 1,046,856 
+Domain      
+Cambodia 95.7 1.9 2.3 0.1 1,549,139 
+Phnom Penh 97.2 1.7 1.1 0.0 178,922 
+Other urban 96.8 1.3 1.8 0.0 323,361 
+Rural 95.0 2.1 2.7 0.2 1,046,856 
+Zones      
+Phnom Penh 97.2 1.7 1.1 0.0 178,922 
+Plain 96.3 1.7 1.9 0.2 538,330 
+Tonle sap 95.0 2.5 2.4 0.1 472,510 
+Coast 98.1 1.2 0.7 0.0 101,233 
+Plateau/Mountain 93.6 1.4 4.7 0.3 258,145 
+ 
+ 
+ 
+ 
+
+===== PAGE 171 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 155 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 2. Additional tables for housing 
+  
+
+===== PAGE 172 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+156                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 2.1 Main sources of drinking water by residence (urban and rural areas), 2023. In percent 
+Water sources Cambodia Urban Rural 
+Improved  89.2 93.5 86.5 
+     Piped into dwelling  26.6 50.6 11.8 
+     Piped into compound, yard or plot  5.1 5.4 4.9 
+     Public tap/standpipe 0.5 0.5 0.5 
+     Tubed/piped well or borehole 29.6 13.7 39.2 
+     Protected well 4.0 1.6 5.4 
+     Protected spring 0.0 0.0 0.0 
+     Rainwater collection 5.1 2.5 6.7 
+     Bottled water 18.4 19.2 18.0 
+Unimproved  10.8 6.5 13.5 
+     Unprotected well 1.8 0.6 2.6 
+     Unprotected spring 0.0 0.0 0.0 
+     Tanker-truck 1.6 1.8 1.5 
+     Cart with small tank/drum 0.9 0.6 1.1 
+     Surface water (Pond, river, stream,...) 6.5 3.4 8.3 
+     Other 0.1 0.1 0.1 
+Total 100 100 100 
+Number of households (in thousand) 3,986.5 1,513.5 2,473.0 
+    
+Table 2.2 Toilet facilities by residence (urban and rural areas), 2023. In percent.  
+Type of facilities  Cambodia Urban Rural 
+Improved toilets 90.4 95.7 87.2 
+    Pour flush/flush connected to sewerage 15.7 37.2 2.6 
+    Pour flush/flush connected to septic tank/pit 74.4 58.5 84.1 
+    Pit latrine with slab 0.3 0.1 0.4 
+Unimproved toilets 9.6 4.3 12.8 
+    Pour flush (or flush) to elsewhere 1.9 1.5 2.1 
+    Pit latrine without slab/open pit 0.1 0.0 0.1 
+    Latrine overhanging field/water 0.8 0.2 1.2 
+     None 6.8 2.5 9.4 
+    Other  0.0 0.0 0.0 
+Total 100 100 100 
+Number of households (in thousand) 3,986.5 1,513.5 2,473.0 
+  
+
+===== PAGE 173 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 157 
+ 
+Table 2.3 Hand Washing Facilities by residence (urban and rural areas), 2023. In percent.  
+ Hand Washing Facilities Cambodia Urban Rural 
+Hand Washing Facilities within the premises    
+     Not available 4.1 2.8 4.9 
+     Running water from a piped system or tank 24.7 50.6 8.9 
+     Hand-poured water system 66.5 43.2 80.8 
+     Basin/bucket  4.6 3.4 5.4 
+     Other 0.0 0.0 0.1 
+     Total 100 100 100 
+Hand washing facilities which most frequently used    
+      Next to toilet (less than 3 m) 60.4 76.3 50.5 
+      Next to toilet (more than 3 m) or other place 38.4 23.0 48.0 
+      Not observed due to no permission 0.8 0.6 0.9 
+      Not observed due to other reasons 0.4 0.2 0.6 
+      Total 100 100 100 
+Availability of water at the handwashing facilities    
+     Yes 98.3 98.7 98.0 
+     No 1.8 1.3 2.0 
+     Total percent 100 100 100 
+Availability of soap at the handwashing facilities    
+     Yes 91.7 95.1 89.6 
+     No 8.3 4.9 10.4 
+     Total 100 100 100 
+    
+ 
+Table 2.4 Main sources of lighting by residence (urban and rural areas), 2023. In percent.  
+Sources of lighting Cambodia Urban Rural 
+Publicly-provided electricity/City power 93.0 98.5 89.7 
+Generator 0.2 0.1 0.3 
+Battery 0.8 0.1 1.2 
+Kerosene lamp 0.3 0.2 0.3 
+Candle 0.1 0.0 0.1 
+Solar 5.4 0.9 8.2 
+Biogas 0.0 0.1 0.0 
+None 0.0 0.0 0.1 
+Other 0.2 0.1 0.3 
+Total  100 100 100 
+Number of households (in thousand) 3,986.5 1,513.5 2,473.0 
+ 
+Table 2.5 Main sources of cooking by residence (urban and rural areas), 2023. In percent.  
+Type of fuel Cambodia Urban Rural 
+Firewood   47.8 22.3 63.4 
+Charcoal 5.6 4.3 6.3 
+Liquefied petroleum gas (LPG) 45.8 71.9 29.8 
+Publicly-provided electricity/City power 0.0 0.0 0.1 
+None/don’t cook 0.7 1.5 0.2 
+Other 0.1 0.1 0.1 
+Total  0.1 0.0 0.1 
+Number of households (in thousand) 3,986.5 1,513.5 2,473.0 
+
+===== PAGE 175 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 159 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 3. Additional tables for agriculture  
+  
+
+===== PAGE 176 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+160                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 3.1 Number of households with access to parcel of land by zone, 2023. In thousands and  
+                 percent. 
+ 
+Parcel of land Cambodia Phnom 
+Penh 
+Plain Tonle Sap Coast Plateau/   
+Mountain Number  
+One parcel       1,495           35          610          468          103          278  
+2-5 parcels         680             6          260          223           43          148  
+6 parcels and over             5            0              4             1             0             0  
+Total       2,180           41          874          691          146          427  
+  Percent 
+One parcel 68.6  85.4 69.8 67.7 70.5 65.2 
+2-5 parcels 31.2  14.6 29.7 32.2 29.3 34.8 
+6 parcels and over 0.2  0.0 0.4 0.1 0.2 0.0 
+Total 100  100 100 100 100 100 
+ 
+Table 3.2 Number of household by sex of household head and group of parcels by zone, 2023. 
+                 In thousands and percent 
+ 
+Number of parcels Cambodia Phnom  
+Penh Plain Tonle 
+ Sap Coast Plateau/ 
+Mountain 
+Wom Men Wom Men Wom  Men Wom Men Wom  Men Wom  Men 
+  Number 
+One parcel 304 1,190 6 29 144 467 94 374 18 85 43 236 
+2-5 parcel 82 598 1 5 37 223 23 200 6 37 16 133 
+6 parcels 0 5 0 0 0 4 0 1 0 0 0 0 
+Total 387 1,793 6 34 181 694 117 575 24 122 58 368 
+  Percent 
+One parcel 78.7   55.5 92.2 84.1 79.5 67.3 80.4 65.1 75.6 69.5 72.9 63.9 
+2-5 parcel 21.3   43.3 7.8 15.9 20.5 32.1 19.6 34.8 24.4 30.3 27.1 36.0 
+6 parcels 0.0   1.3 0.0 0.0 0.0 0.6 0.0 0.1 0.0 0.3 0.0 0.1 
+Total 100  100 100 100 100 100 100 100 100 100 100 100 
+ 
+  
+
+===== PAGE 177 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 161 
+ 
+Table 3.3 Area and number of agricultural land by land acquirement and zone, 2023.  
+                 In thousands and percent. 
+ 
+ Land acquirement Cambodia Phnom 
+ Penh Plain Tonle  
+Sap Coast Plateau/ 
+Mountain 
+Thousand hectares 
+Given by the government       
+or local authority          481  1 146 217 34 82 
+Inheritance or gift from relative       1,830  7 515 736 73 499 
+Bought from relatives         123  3 30 48 4 38 
+Bought from non-relatives         789  9 189 324 18 248 
+Cleared land/occupied for free         228  0 21 70 1 135 
+Donated by friend           10  0 2 5 0 3 
+Rented in         329  2 116 171 2 39 
+Other means           32  1 11 10 0 10 
+Total       3,823  24 1,032 1,580 132 1,055 
+    Percent   
+Given by the government       
+or local authority  12.6 4.6 14.2 13.8 25.8 7.7 
+ Inheritance or gift from relatives 47.9 30.6 49.9 46.6 55.5 47.3 
+Bought from relatives 3.2 13.2 2.9 3.0 3.0 3.6 
+Bought from non-relatives 20.6 38.0 18.4 20.5 13.4 23.5 
+Cleared land/occupied for free 6.0 0.1 2.1 4.4 0.9 12.8 
+Donated by friend 0.3 0.0 0.2 0.3 0.2 0.3 
+Rented in 8.6 7.8 11.3 10.8 1.2 3.7 
+Other means 0.9 5.7 1.1 0.6 0.0 1.0 
+Total 100 100 100 100 100 100 
+ 
+ 
+  
+
+===== PAGE 178 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+162                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 3.4 Area and number of agricultural land by type of crop and zone, 2023.  
+                 In thousands and percent. 
+Area land by type of crop Cambodia Phnom Penh Plain Tonle 
+Sap Coast Plateau/ 
+Mountain 
+Thousand hectares 
+Rice       2,342  6 728 1,053 106 449 
+Other crop         569  0 52 231 3 283 
+Fruit and nut trees         470  0 86 148 14 221 
+Rubber           77  0 57 4 0 15 
+Bamboo shoots             1  0 0 0 0 0 
+Bamboo tree             0  0 0 0 0 0 
+Don’t know wich crop           10  1 6 2 1 1 
+None         355  16 103 142 7 87 
+Total       3,823  24 1,032 1,580 132 1,055 
+  Percent 
+Rice 61.3 27.4 70.6 66.6 80.4 42.6 
+Other crop 14.9 0.2 5.0 14.6 2.1 26.8 
+Fruit and nut trees 12.3 0.8 8.3 9.4 10.8 20.9 
+Rubber 2.0 0.0 5.6 0.3 0.0 1.4 
+Bamboo shoots 0.0 0.0 0.0 0.0 0.2 0.0 
+Bamboo tree 0.0 1.4 0.0 0.0 0.0 0.0 
+Don’t know wich crop 0.3 2.2 0.6 0.1 1.0 0.1 
+None 9.3 68.1 10.0 9.0 5.5 8.2 
+Total 100 100 100 100 100 100 
+ 
+ 
+Table 3.5 Rice production by season and zone, 2023. In Thousand Tones. 
+ 
+Production 
+Cambodia Phnom 
+Penh Plain Tonle 
+ Sap Coast Plateau/ 
+Mountain 
+Wet  Dry  Wet  Dry Wet  Dry  Wet  Dry  Wet  Dry  Wet  Dry  
+  Thousand tones 
+Rice 
+production 5,317 2,632 15 1 1,830 1,647 2,401 915 245 17 826 53 
+ 
+  
+
+===== PAGE 179 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 163 
+ 
+Table 3.6 Gross output by main group of crop production and wet season, 2023. In million riels  
+                 and percent 
+ 
+ 
+  
+Main group of crop production 
+Cambodia Phnom 
+Penh Plain Tonle Sap Coast Plateau/   
+Mountain 
+Wet Wet Wet Wet Wet Wet 
+                                                           Million Riels 
+Cereals harvested for grain 5,297,997  15,572 1,779,101 2,408,389 257,554 837,379 
+Tubers and leguminous plants 696,672  0 122,422 168,745 7,913 397,593 
+Industrial temporary crops 144,738  0 16,435 119,553 538 8,211 
+Vegetables 251,361  381 76,107 159,455 3,851 11,567 
+Fruits and nuts 412,853  1,524 173,621 156,970 9,984 70,754 
+Industrial permanent crops 389,117  5,901 293,846 16,435 14,811 58,124 
+None food crop 
+ 
+20 0 20 0 0 0 
+Other crop not classified 
+elsewhere 
+1,333 0 0 1,333  0 
+Total 7,194,089  23,378 2,461,550 3,030,880      294,651 1,383,628 
+ 
+Cereals harvested for grain 73.7 66.7 72.3 79.5 87.4 60.6 
+Tubers and leguminous plants 9.7           0.0   5.0 5.6 2.7 28.7 
+Industrial temporary crops 2.0           0.0   0.7 3.9 0.2 0.6 
+Vegetables 3.5 1.6 3.1 5.3 1.3 0.8 
+Fruits and nuts 5.7 6.5 7.1 5.2 3.4 5.1 
+Industrial permanent crops 5.4 25.2 11.9 0.5 5 4.2 
+None food crop 
+ 
+0.0           0.0   0.0 0.0              
+0.0   
+          0.0                  0.0   
+Other crop not classified 
+elsewhere 
+0.0           0.0   0.0              
+0.   
+0.0           0.0                  0.0   
+Total 100 100 100 100 100 100 
+
+===== PAGE 180 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+164                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 3.7 Gross output by main group of crop production and dry season, 2023. In million riels  
+                 and percent. 
+ 
+ 
+  
+Main group of crop production 
+Cambodia Phnom 
+Penh Plain Tonle Sap Coast Plateau/   
+Mountain 
+Dry Dry Dry Dry Dry Dry 
+                                                           Million Riels 
+Cereals harvested for grain 2,599,083  626 1,573,809 942,928 16,220 65,500 
+Tubers and leguminous plants 1,406,752  0 82,996 605,456 - 718,300 
+Industrial temporary crops 110,904  0 65,551 29,758 6,184 9,411 
+Vegetables 144,462  501 78,518 50,100 9,228 6,114 
+Fruits and nuts 2,122,972  1,031 693,651 439,059 36,178 953,054 
+Industrial permanent crops 489,776  3,709 380,771 28,735 15,057 61,504 
+None food crop 25  0 25 0 0 0 
+Other crop not classified elsewhere 199 0 0 199 0 0 
+Total 6,874,173  5,867 2,875,321 2,096,235 82,866 1,813,883 
+   Percent    
+Cereals harvested for grain 37.8 10.7 54.7 45.0 19.5 3.7 
+Tubers and leguminous plants 20.5 0.0 2.9 28.9 0 39.6 
+Industrial temporary crops 1.6 0.0 2.3 1.4 7.5 0.5 
+Vegetables 2.1 8.5 2.7 2.4 11.1 0.3 
+Fruits and nuts 30.9 17.6 24.1 20.9 43.7 52.5 
+Industrial permanent crops 7.1 63.2 13.2 1.4 18.2 3.4 
+None food crop 0.0  0.0 0.0 0.0 0.0 0.0 
+Other crop not classified elsewhere 0.0 0.0 0.0 0.0 0.0 0.0 
+Total 100 100 100 100 100 100 
+
+===== PAGE 181 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 165 
+ 
+Table 3.8  Net output by main group of crop production and wet season, 2023. In million riels  
+                 and percent. 
+ 
+ 
+Table 3.9 Net output by main group of crop production and dry season. 2023. In million riels and  
+                 percent. 
+Main group of crop production 
+Cambodia Phnom 
+Penh Plain Tonle Sap Coast Plateau/   
+Mountain 
+                                                          Million Riels 
+Cereals harvested for grain 5,277,292  15,384 1,771,860 2,401,954 255,635 832,459 
+Tubers and leguminous plants 696,237  0 122,386 168,564 7,913 397,374 
+Industrial temporary crops 144,452  0 16,374 119,376 532 8,171 
+Vegetables 250,628  377 75,820 159,171 3,803 11,456 
+Fruits and nuts 411,715  1,521 173,104 156,396 9,972 70,723 
+Industrial permanent crops 388,689  5,824 293,632 16,413 14,792 58,027 
+None food crop 19  0 19 0 0 0 
+Other crop not classified elsewhere 1,333  0 0 1,333 0 0 
+Total 7,170,366  23,107 2,453,195 3,023,207 292,647 1,378,211 
+    Percent   
+Cereals harvested for grain 73.7 66.6 72.1 79.5 87.3 60.5 
+Tubers and leguminous plants 9.7 0.0 5.0 5.6 2.7 28.8 
+Industrial temporary crops 2.0 0.0 0.7 3.9 0.2 0.6 
+Vegetables 3.5 1.6 3.1 5.3 1.3 0.8 
+Fruits and nuts 5.7 6.6 7.1 5.2 3.4 5.1 
+Industrial permanent crops 5.4 25.2 12.0 0.5 5.1 4.2 
+None food crop 0.0  0.0 0.0 0.0 0.0 0.0 
+Other crop not classified elsewhere 0.0 0.0 0.0 0.0 0.0 0.0 
+Total 100 100 100 100 100 100 
+Main group of crop production Cambodia 
+Phnom 
+Penh Plain Tonle Sap Coast 
+Plateau/   
+Mountain 
+                                                           Million Riels 
+Cereals harvested for grain 2,595,665 626 1,571,618 941,848 16,174 65,399 
+Tubers and leguminous plants 1,406,287  0 82,971 605,263 0 718,052 
+Industrial temporary crops 110,506  0 65,310 29,637 6,180 9,378 
+Vegetables 143,721  498 78,186 49,843 9,167 6,027 
+Fruits and nuts 2,119,864  1,029 692,585 438,157 36,142 951,951 
+Industrial permanent crops 488,875  3,703 380,301 28,438 15,039 61,394 
+None food crop 24  0 24 0 0 0 
+Other crop not classified elsewhere 199  0 0 199 0 0 
+Total 6,865,141  5,856 2,870,996 2,093,386 82,703 1,812,200 
+    Percent   
+Cereals harvested for grain 37.8 10.7 54.7 45.0 19.6 3.7 
+Tubers and leguminous plants 20.5 0.0 2.9 28.9 0.0 39.6 
+Industrial temporary crops 1.6 0.0                 
+-   
+2.3 1.4 7.5 0.5 
+Vegetables 2.1 8.5 2.7 2.4 11.1 0.3 
+Fruits and nuts 30.9 17.6 24.1 20.9 43.7 52.5 
+Industrial permanent crops 7.1 63.2 13.2 1.4 18.2 3.4 
+None food crop 0.0  0.0 0.0 0.0                 
+0.0.0   
+0.0              
+0.0   
+0.0                
+00000 Other crop not classified elsewhere 0.0 0.0                 
+-   
+0.0                 
+-   
+0.0 0.0              
+0.0   
+0.0   
+Total 100 100 100 100 100 100 
+
+===== PAGE 182 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+166                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+ 
+Table 3.10 Value added by wet season and zone, 2023. In million riels and percent. 
+ 
+Value added Cambodia Phnom Penh Plain Tonle sap Coastal Plateau/ 
+Mountain 
+Million riels 
+Gross output        7,194,299  23,379 2,461,760 3,030,880 294,652 1,383,628 
+Net output         7,170,575  23,107 2,453,404 3,023,207 292,647 1,378,211 
+Post harvest loss             23,723  272 8,355 7,673 2,006 5,417 
+Cost        4,261,431  11,237 1,468,877 1,775,775 179,802 825,740 
+Value added        2,909,145  11,870 984,527 1,247,432 112,845 552,471 
+Total       21,559,173  69,865 7,376,923 9,084,968 881,951 4,145,466 
+  Percent 
+Gross output 33.4 33.5 33.4 33.4 33.4 33.4 
+Net output 33.3 33.1 33.3 33.3 33.2 33.2 
+Post harvest loss  0.1 0.4 0.1 0.1 0.2 0.1 
+Cost 19.7 16.0 19.9 19.5 20.4 20.0 
+Value added 13.5 17 13.3 13.7 12.8 13.3 
+Total 100 100 100 100 100 100 
+ 
+Table 3.11 Value added by dry season and zone, 2023 in million riels and percent 
+Value added Cambodia Phnom 
+Penh Plain Tonle sap Coastal Plateau/ 
+Mountain 
+Million riels 
+Gross output        6,874,320  5,867 2,875,468 2,096,235 82,866 1,813,883 
+Net output         6,865,287  5,856 2,871,143 2,093,386 82,703 1,812,200 
+Post harvest loss               9,033  12 4,324 2,850 164 1,683 
+Cost        2,445,172  3,767 1,277,940 793,299 24,187 345,978 
+Value added        4,420,116  2,088 1,593,203 1,300,086 58,516 1,466,222 
+Total       20,613,928  17,591 8,622,078 6,285,856 248,435 5,439,967 
+  Percent 
+Gross output 33.4 33.3 33.3 33.3 33.3 33.3 
+Net output  33.3 33.3 33.3 33.3 33.3 33.3 
+Post harvest loss 0.0 0.1 0.1 0.0 0.1 0.0 
+Cost 11.9 21.4 14.8 12.7 9.7 6.4 
+Value added 21.4 11.9 18.5 20.7 23.6 27.0 
+Total 100 100 100 100 100 100 
+ 
+  
+
+===== PAGE 183 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 167 
+ 
+Table 3.12 Imputed value of meat product from livestock and poultry in the past 12 months by zone,  
+                   2023. In million riels and percent. 
+ 
+Cambodia Phnom 
+Penh   Plain Tonle 
+Sap Coastal Plateau/ 
+Mountain 
+  Million Riels  
+Cattle          6,826  0 2,881 670 41 3,234 
+Buffaloes          1,779  0 105 1,597 0 77 
+Horses, Ponies               0   0 0 0 0 0 
+Pigs          2,323  0 527 919 318 559 
+Sheep               0   0 0 0 0 0 
+Goats             489  0 0 249 0 240 
+Chickens       255,016  701 96,628 79,767 24,787 53,132 
+Ducks        32,054  0 14,239 10,438 2,646 4,731 
+Quail               71  0 0 0 29 42 
+Other (specify)          2,456  0 1,238 445 545 228 
+Total       301,014  701 115,618 94,085 28,366 62,243 
+    Percent   
+Cattle 2.3 0.0 2.5 0.7 0.1 5.2 
+Buffaloes 0.6 0.0 0.1 1.7 0.0 0.1 
+Horses, Ponies 0.0 0.0 0.0 0.0 0.0 0.0 
+Pigs 0.8 0.0 0.5 1.0 1.1 0.9 
+Sheep 0.0  0.0 0.0 0.0 0.0 0.0 
+Goats 0.2 0.0 0.0 0.3 0.0 0.4 
+Chickens 84.7 100 83.5 84.7 87.5 85.3 
+Ducks 10.6 0.0 12.3 11.1 9.3 7.6 
+Quail 0.0 0.0 0.0 0.0 0.1 0.1 
+Other (specify) 0.8 0.0 1.1 0.5 1.9 0.4 
+Total 100 100 100 100 100 100 
+ 
+ 
+  
+
+===== PAGE 184 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+168                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 3.13 Cost of fish cultivation and fishing by zone, 2023. In million riels and percent. 
+ 
+ Cost items 
+Cambodia Phnom 
+Penh Plain Tonle 
+ Sap Coast Plateau/ 
+Mountain 
+Million Riels 
+Breeding stock for raising fish 34,607 0 9,469 24,773 202 162 
+Feed for raising fish 64,631 0 16,266 47,950 134 282 
+Hired labour 124,770 0 9,800 4,748 110,222 0 
+Ice 25,196 0 2,620 5,900 16,418 259 
+Repair and maintenance of nets and traps 165,097 156 54,369 71,673 19,070 19,828 
+Repair and maintenance of boat 24,955 61 5,969 9,851 8,110 964 
+Boat fuel 222,834 0 41,796 123,180 54,137 3,720 
+Boat rent 2,724 0 486 462 1,764 12 
+Cash rent for tank 266 0 201 63 0 2 
+Transport of fish to market 10,584 0 5,400 3,191 1,374 619 
+Service (technical assistance) received 323 0 202 0 120 0 
+Other cost item 7,945 0 2,597 4,411 398 539 
+Total 683,933 217 149,176 296,203 211,951 26,386 
+  Percent 
+Breeding stock for raising fish 5.1 0.0 6.3 8.4 0.1 0.6 
+Feed for raising fish 9.4 0.0 10.9 16.2 0.1 1.1 
+Hired labour 18.2 0.0 6.6 1.6 52.0 0.0 
+Ice 3.7 0.0 1.8 2.0 7.7 1.0 
+Repair and maintenance of nets and traps 24.1 71.9 36.4 24.2 9.0 75.1 
+Repair and maintenance of boat 3.6 28.1 4.0 3.3 3.9 3.8 
+Boat fuel 32.6 0.0 28.0 41.6 25.5 14.1 
+Boat rent 0.4 0.0 0.3 0.2 0.8 0.0 
+Cash rent for tank 0.0 0.0 0.1 0.0 0.0 0.0 
+Transport of fish to market 1.5 0.0 3.6 1.1 0.6 2.3 
+Service (technical assistance) received 0.0 0.0 0.1 0.0 0.1 0.0 
+Other cost item 1.2 0.0 1.7 1.5 0.2 2.0 
+Total 100 100 100 100 100 100 
+ 
+  
+
+===== PAGE 185 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 169 
+ 
+Table 3.14 Income of fish cultivation and fishing by zone, 2023. In million riels and percent. 
+ 
+Income items  Cambodia Phnom 
+Penh Plain Tonle Sap  Caost
+al 
+Plateau/ 
+Mountain 
+Million Riels 
+Proceeds from sale of fish, shrimp, crab etc 1,644,114  5,390 382,440 665,863 548,305 42,117 
+Consume of fish, shrimp, crab etc.  548,952  3,666 185,723 227,876 33,204 98,484 
+Given away as gift, charity, barter etc. 40,900  128 13,817 16,393 3,049 7,513 
+Used for drying (dried/smoked etc.) 33,369  96 10,046 16,900 2,176 4,151 
+Used for preparation of fish/shrimp sauce 3,354  0 1,829 1,117 9 400 
+Used for animal feed 1,673  0 1,075 552 1 45 
+Used for other purpose 15,032  0 4,159 6,299 311 4,264 
+Total 2,287,396  9,280 599,088 935,000 587,054 156,973 
+  Percent  
+Proceeds from sale of fish, shrimp, crab etc 71.8  58.1 63.8 71.1 93.3 26.9 
+Consume of fish, shrimp, crab etc.  24.0  39.5 31.0 24.4 5.7 62.7 
+Given away as gift, charity, barter etc. 1.8  1.4 2.3 1.8 0.5 4.8 
+Used for drying (dried/smoked etc.) 1.5  1.0 1.7 1.8 0.4 2.6 
+Used for preparation of fish/shrimp sauce 0.1  0.0 0.3 0.1 0.0 0.3 
+Used for animal feed 0.1  0.0 0.2 0.1 0.0 0.0 
+Used for other purpose 0.7  0.0 0.7 0.7 0.1 2.7 
+Total 100  100 100 100 100 100 
+ 
+ 
+ 
+Table 3.15 Cost of forestry and hunting activities by zone, 2023. In million riels and percent. 
+ 
+ 
+Cost items  
+ 
+Cambodia Phnom 
+Penh Plain Tonle 
+Sap Coast Plateau/   
+Mountain 
+Million Riels 
+Transport costs, incl. transport to market  2,420 0 209 392 1,178 641 
+Fuel 44,946 49 8,311 16,455 5,015 15,116 
+Draft animal feed 35 - - 29 - 5 
+Hired labour charges 11,604 - 652 399 8,914 1,639 
+Tools, equipment, including maintenance 49,619 8 15,466 13,921 8,581 11,643 
+Commissions, tips, rents etc. 4,243 1 1,016 2,030 4 1,191 
+Other cost item 759 - 61 123 156 418 
+Total 113,626 57 25,716 33,350 23,850 30,653 
+  Percent 
+Transport costs, incl. transport to market  2.1 0.0 0.8 1.2 4.9 2.1 
+Fuel 39.6 86.0 32.4 49.3 21.0 49.3 
+Draft animal feed 0.0 0.0 0.0 0.1 0.0 0.0 
+Hired labour charges 10.2 0.0 2.5 1.2 37.4 5.3 
+Tools, equipment, including maintenance 43.7 14.0 60.1 41.7 36.0 38.0 
+Commissions, tips, rents etc. 3.7 1.8 4.0 6.1 0.0 3.9 
+Other cost item 0.7 0.0 0.2 0.4 0.7 1.4 
+Total 100 100 100 100 100 100 
+ 
+  
+
+===== PAGE 186 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+170                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 3.16 Income of forestry and hunting activities by zone, 2023. In million Riels and percent. 
+ 
+Income items  Cambodia Phnom 
+Penh Plain Tonle Sap Coastal Plateau/ 
+Mountain 
+Million Riels 
+Sawing logs 57,571  0 1,761 4,873 19,169 31,768 
+Firewood 750,261  1,002 286,588 265,847 48,003 148,822 
+Wood for charcoal 71,437  0 2,900 33,057 2,192 33,289 
+Rattan, bamboo, palm leaves, 
+other fibrous material 
+39,492 0 10,313 13,262 9,764 6,153 
+Palm juice 31,507  0 6,663 12,482 1,669 10,693 
+Root crops, fruits, vegetables 395,867  1,022 154,272 122,738 31,004 86,832 
+Herbs 20,308  0 7,639 5,629 615 6,424 
+Honey 7,485  0 1,111 2,283 437 3,654 
+Wild animals and birds 16,204  0 2,793 6,375 281 6,756 
+Other products 24,119  0 15,271 6,641 37 2,170 
+Total 1,414,251  2,024 489,311 473,186 113,170 336,560 
+  Percent 
+Sawing logs 4.1  0.0 0.4 1.0 16.9 9.4 
+Firewood 53.1  49.5 58.6 56.3 42.4 44.2 
+Wood for charcoal 5.1  0.0 0.6 7.0 1.9 9.9 
+Rattan, bamboo, palm leaves, 
+other fibrous material 
+2.8 0.0 2.1 2.8 8.6 1.8 
+Palm juice 2.2  0.0 1.4 2.6 1.5 3.2 
+Root crops, fruits, vegetables 28.0  50.5 31.4 25.9 27.6 25.9 
+Herbs 1.4  0.0 1.6 1.2 0.5 1.9 
+Honey 0.5  0.0 0.2 0.5 0.4 1.1 
+Wild animals and birds 1.1  0.0 0.6 1.3 0.2 2.0 
+Other products 1.7  0.0 3.1 1.4 0.0 0.6 
+Total 100  100 100 100 100 100 
+ 
+ 
+  
+
+===== PAGE 187 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 171 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 4. Additional tables for education 
+  
+
+===== PAGE 188 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+172                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 4.1 Adult literacy (15 years and above) by geographical domain, 2016, 2017 ,2019/20,2021 
+and 2023. In Percent. 
+Domain 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Cambodia 84.4 82.5 81.9 85.3 85.5 
+Phnom Penh 95.6 94.5 92.9 93.4 94.6 
+Other urban 88.9 88.2 86.7 89.2 89.3 
+Other rural 81.6 79.3 76.8 81.4 81.4 
+      
+Table 4.2 Adult literacy (15 years and above) by sex, 2016, 2017,2019/20,2021 and 2023. In Percent. 
+      
+Sex 2016 2017 2019/2020 2021 2023 
+Women 79.3 78.1 77.1 80.3 81.4 
+Men 90 87.3 87.2 89.5 89.9 
+Both sexes 84.4 82.5 81.9 84.7 85.5 
+  79.3    
+Table 4.3 Persons aged 6-24 years who currently attending school by geographical domain, 2016, 
+2017,2019/20,2021 and 2023 In Percent.  
+Domain 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Cambodia 56.8 57.5 63.1 64.5 64.9 
+Phnom Penh 60.2 60.3 66.1 64.9 68.3 
+Other urban 57.6 62.0 63.1 59.7 62.7 
+Other rural 56.3 56.4 62.4 66.4 65.0 
+      
+Table 4.4 Persons aged 6-24 years who currently attending school by sex, 2016, 2017,2019/20,2021 
+and 2023. In Percent.  
+Sex 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Women 56.7 56.6 63.2 65.3 65.7 
+Men 57.0 58.4 62.9 63.8 64.1 
+Both sexes 56.8 57.5 63.1 64.5 64.9 
+      
+  
+
+===== PAGE 189 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 173 
+ 
+Table 4.5 Net attendance rates in primary school by geographical domain, 2016, 2017, 2019/20,2021 
+and 2023. In Percent. 
+Domain 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Cambodia 89.6 89.6 90.1 89.4 92.1 
+Phnom Penh 94.2 91.3 94.6 88.4 91.2 
+Other urban 86.6 89.7 90.4 86.7 92.7 
+Other rural 89.5 89.3 89.2 90.4 91.9 
+      
+Table 4.6 Net attendance rates in primary school by sex, 2016,2017,2019/20,2021 and 2023  
+In Percent. 
+Sex 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Women 89.1 87.9 90.1 90.3 93.1 
+Men 90.1 91.1 90.1 88.6 91.2 
+Both sexes 89.6 89.6 90.1 89.4 92.1 
+      
+Table 4.7. Net attendance rates in lower secondary school by geographical domains, 2016, 
+2017,2019/20,2021 and 2023. In Percent. 
+Domain 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Cambodia 46.8 43.4 47.5 48.5 51.0 
+Phnom Penh 65.4 55.0 51.8 55.3 60.5 
+Other urban 50.2 57.8 52.3 51.4 53.7 
+Other rural 44.0 40.1 44.9 46.5 48.2 
+      
+Table 4.8 Net attendance rates in lower secondary school by sex, 2016, 2017,2019/20,2021 and 2023. 
+In Percent. 
+Sex 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Women 47.5 49.5 52.0 53.1 53.4 
+Men 46.3 37.7 43.1 44.2 48.8 
+Both sexes 46.8 43.4 47.5 48.5 51.0 
+      
+  
+
+===== PAGE 190 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+174                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 4.9 Net attendance rates in upper secondary school 15-17 years by geographical domains, 
+2016, 2017,2019/20,2021 and 2023. In Percent. 
+Domain 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Cambodia 23.3 28.6 30.9 34.8 37.2 
+Phnom Penh 40.7 52.2 53.9 45.6 52.2 
+Other urban 26.2 38.8 33.5 38.7 40.9 
+Other rural 20.6 23.8 25.1 30.6 32.9 
+      
+Table 4.10 Net attendance rates in upper secondary school 15-17 years by sex, 2016, 
+2017,2019/20,2021 and 2023. In Percent. 
+Sex 
+Cambodia Socio-Economic Survey 
+2016 2017 2019/2020 2021 2023 
+Women 19.3 32.4 35.0 38.4 41.1 
+Men 26.9 25.0 26.8 31.4 33.5 
+Both sexes 23.3 28.6 30.9 34.8 37.2 
+ 
+ 
+  
+
+===== PAGE 191 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 175 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 5. Additional tables for labour force 
+  
+
+===== PAGE 192 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+176                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 5.1 Working age population (15-64 years) by geographical domain, 2013-2023. In Thousands. 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 9,604 10,001 10,113 10,265 10,416 10,316 10,825 11,121 
+Phnom Penh 1,273 1,361 1,461 1,374 1,419 1,684 1,773 1,792 
+Other urban 1,057 1,219 1,195 1,335 1,345 2,632 2,840 2,859 
+Other rural 7,274 7,421 7,455 7,556 7,652 6,000 6,213 6,471 
+ 
+Table5.2. Working age population (15-64 years) by sex,2013-2023. In Thousands. 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 5,006 5,136 5,227 5,287 5,360 5,332 5,562 5,431 
+Men 4,599 4,865 4,886 4,978 5,056 4,984 5,263 5,690 
+Both sexes 9,604 10,001 10,113 10,265 10,416 10,316 10,825 11,121 
+ 
+Table5.3. In the labour force (15-64 years) by geographical domain, 2013-2023. In Thousands. 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 7,974 8,259 8,359 8,624 8,779 9,020 9,062 9,362 
+Phnom Penh 942 1,060 1,142 1,084 1,065 1,355 1,305 1,432 
+Other urban 814 961 933 1077 1086 2304 2,371 2,410 
+Other rural 6,219 6,238 6,283 6,463 6,629 5,361 5,385 5,521 
+ 
+Table5.4. In the labour force (15-64 years) by sex. 2013-2023. In Thousands. 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 3,895 3,981 4,035 4,174 4,291 4,483 4,391 4,521 
+Men 4,079 4,279 4,324 4,450 4,488 4,537 4,671 4,841 
+Both sexes 7,974 8,259 8,359 8,624 8,779 9,020 9,062 9,362 
+ 
+  
+
+===== PAGE 193 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 177 
+ 
+Table 5.5 Not in the labour force (15-64 years) by geographical domain, 2013-2023. In Thousands 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 1,630 1,742 1,754 1,641 1,637 1,296 1,764 1,761 
+Phnom Penh 331 301 319 290 354 329 468 361 
+Other urban 243 258 262 258 259 328 469 450 
+Other rural 1,056 1,183 1,172 1,093 1,023 639 827 951 
+ 
+Table 5.6 Not in the labour force (15-64 years) by sex, 2013-2023. In Thousands. 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 1,110 1,155 1,192 1,113 1,069 849 1,171 911 
+Men 520 587 562 528 568 447 592 850 
+Both sexes 1,630 1,742 1,754 1,641 1,637 1,296 1,764 1,761 
+ 
+Table 5.7 Employed population (15-64 years) by geographical domain, 2013-2023. In Thousands. 
+ 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 7,951 8,245 8,352 8,608 8,766 8,805 8,967 9,297 
+Phnom Penh 942 1,059 1,140 1,080 1,061 1,305 1,290 1,422 
+Other urban 810 958 932 1074 1081 2240 2,342 2,393 
+Other rural 6,199 6,228 6,279 6,454 6,624 5,260 5,335 5,482 
+ 
+ 
+Table 5.8 Employed population (15-64 years) by sex, 2013-2023. In Thousands. 
+ 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 3,882 3,973 4,030 4,167 4,283 4,318 4,339 4,493 
+Men 4,068 4,272 4,323 4,441 4,483 4,487 4,628 4,805 
+Both sexes 7,951 8,245 8,353 8,608 8,766 8,805 8,967 9,297 
+   
+  
+
+===== PAGE 194 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+178                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 5.9 Labour force participation rate (15-64 years) by geographical domain, 2013-2023. In Percent. 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 83 82.6 82.7 84.0 84.3 82.6 82.8 84.2 
+Phnom Penh 74 77.9 78.2 78.9 75.1 80.5 72.7 79.9 
+Other urban 77 78.8 78.1 80.7 80.7 87.5 82.5 84.3 
+Other rural 85.5 84.1 84.3 85.5 86.5 89.4 85.9 85.3 
+ 
+ 
+Table 5.10 Labour force participation rate (15-64 years) by sex, 2013-2023. In percent. 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 77.8 77.5 77.2 78.9 80.1 84.1 78.0 79.5 
+Men 88.7 87.9 88.5 89.4 88.8 91.0 87.9 89.1 
+Both sexes 83 82.6 82.7 84.0 84.3 87.4 82.8 84.2 
+ 
+Table 5.11 Employment rate (15-64 years) by geographical domain, 2013-2023. In percent. 
+ 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 82.8 82.4 82.6 83.9 84.2 85.4 82.8 83.6 
+Phnom Penh 74 77.8 78.0 78.6 74.8 77.5 72.7 79.4 
+Other urban 76.6 78.6 78.0 80.4 80.4 85.1 82.5 83.7 
+Other rural 85.2 83.9 84.2 85.4 86.6 87.7 85.9 84.7 
+ 
+Table5.12. Employment rate (15-64 years) by sex, 2013-2023. In Percent. 
+ 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 77.5 77.4 77.1 78.8 79.9 81.0 78.0 79.0 
+Men 88.5 87.8 88.5 89.2 88.7 90.0 87.9 88.5 
+Both sexes 82.8 82.4 82.6 83.9 84.2 85.4 82.8 83.6 
+ 
+  
+
+===== PAGE 195 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 179 
+ 
+Table 5.13 Unemployment rate (15-64 years) by geographical domain, 2013-2023. In percent. 
+ 
+Domain  
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Cambodia 0.3 0.1 0.1 0.2 0.1 2.4 1.0 0.7 
+Phnom Penh 0.1 0.1 0.1 0.0 0.3 3.7 1.2 0.7 
+Other urban 0.4 0.3 0.1 0.2 0.3 2.8 1.2 0.7 
+Other rural 0.3 0.1 0.1 0.1 0.1 1.9 0.9 0.7 
+ 
+Table 5.14. Unemployment rate (15-64 years) by sex, 2013-2023. In Percent. 
+ 
+Sex 
+CSES CSES CSES CSES CSES CSES CSES CSES 
+2013 2014 2015 2016 2017 2019/20 2021 2023 
+Women 0.3 0.1 0.1 0.1 0.1 3.7 1.2 0.6 
+Men 0.3 0.1 0.0 0.2 0.1 1.1 0.9 0.8 
+Both sexes 0.3 0.1 0.1 0.2 0.1 2.4 1.0 0.7 
+ 
+ 
+  
+
+===== PAGE 197 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 181 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 6. Additional tables for health and disability 
+  
+
+===== PAGE 198 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+182                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+ 
+  
+Table 6.1 Persons (in the non-institutional population) with at least one disability/difficulty,  
+2004 to 2023 Percent. 
+ 
+Type of difficulty CSES 
+2009 
+CSES 
+2010 
+CSES 
+2011 
+CSES 
+2012 
+CSES 
+2013 
+CSES 
+2014 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Seeing 3.9 2.8 2.2 2.2 1.9 1.7 2.8 3.1 2.9 
+Hearing 1.2 1.0 0.8 0.7 0.7 0.7 0.5 0.5 0.5 
+Speaking 0.3 0.3 0.3 0.3 0.3 0.2 0.2 0.1 0.2 
+Moving 1.6 1.6 1.6 1.6 1.5 1.1 0.8 1.1 1.1 
+Feeling or 
+sensing* 0.4 0.3 0.2 0.4 0.3 0.2 0.2 0.1  0.1 
+Psychological 0.4 0.3 0.2 0.2 0.3 0.2 0.2 0.2 0.1 
+Learning 0.1 0.1 0.1 0.1 0 0.1 0.0 0.0 0.0 
+Fits 0.1 0.1 0.1 0 0 0.1 0.0 0.0 0.0 
+ 
+Table 6.2 Health care visits (one or more visits) in the last 30 days by geographical domain,  
+2004 to 2023 Percent. 
+ 
+Domain CSES 
+2010 
+CSES 
+2011 
+CSES 
+2012 
+CSES 
+2013 
+CSES 
+2014 
+CSES 
+2015 
+CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 86.6 89.8 92.2 93.2 90.3 95.5 93.0 95.8 92.4 93.0 95.1 
+Other urban 84.6 84.3 91.7 90.5 86.6 92.2 92.2 95.6 91.8 94.0 93.7 
+Other rural 87.0 91.0 92.3 93.8 91.1 96.2 93.2 95.9 92.7 93.4 95.2 
+ 
+Table 6.3 Illness/injury in the last 30 days by geographical domain, 2004 to 2023 Percent 
+ 
+Domain CSES 
+2009 
+CSES 
+2010 
+CSES 
+2011 
+CSES 
+2012 
+CSES 
+2013 
+CSES 
+2014 
+CSES 
+2015 
+CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 14.4 19.1 15.8 19.5 17.7 14.5 14.5 13.6 14.6 16.0 14.7 19.2 
+Phnom Penh 10.1 16.7 16.2 12.3 11.6 9.4 9.4 5.3 7.3 9.0 6.3 13.8 
+Other urban 13.2 16.5 13.1 16.3 17.3 13.0 13.0 12.9 15.8 16.5 15.0 17.6 
+Other rural 15.1 19.8 16.1 21.0 18.6 15.5 15.5 15.2 15.6 17.5 16.6 21.2 
+
+===== PAGE 199 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 183 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 7. Additional tables for household income 
+  
+
+===== PAGE 200 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+184                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 7.1 Disposable income per household average values per month by geographical domain,          
+                 2016-2023. In Thousand Riels. 
+Domain  CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 1,766 1,947  2,462  2,329 2,666 
+Phnom Penh 2,891 2833 3,714 3,252 4,149 
+Other urban 2,446 2,482 2,914 2,629 2,922 
+Other rural 1,507 1,749 2,000 2,002 2,226 
+ 
+Table 7.2 Disposable income per capita average values per month by geographical domain,                
+                 2016-2023. In Thousand Riels. 
+Domain  CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 415 464 570 540 626 
+Phnom Penh 748 695 903 773 991 
+Other urban 554 602 662 610 681 
+Other rural 347 413 452 455 515 
+ 
+Table 7.3  Disposable income per household median values per month by geographical domain,          
+                 2016-2023. In Thousand Riels. 
+Domain  CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 1,186 1,456 2,103 1,830 1,957 
+Phnom Penh 2,210 2,253 3,287 2,714 3,083 
+Other urban 1,375 1,839 2,524 2,180 2,244 
+Other rural 1,021 1,303 1,720 1,497 1,584 
+ 
+Table 7.4 Disposable income per capita median values per month by geographical domain,                
+                 2016-2023. In Thousand Riels. 
+ 
+Domain  CSES 
+2016 
+CSES 
+2017 
+CSES 
+2019/20 
+CSES 
+2021 
+CSES 
+2023 
+Cambodia 293 355 436 431 469 
+Phnom Penh 559 569 724 648 772 
+Other urban 320 438 513 514 541 
+Other rural 261 323 351 358 387 
+ 
+ 
+
+===== PAGE 201 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+National Institute of Statistics, Ministry of Planning 185 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 8. Additional tables for household consumption 
+  
+
+===== PAGE 202 =====
+Cambodia Socio-Economic Survey 2023 
+ 
+ 
+186                                                                                  National Institute of Statistics, Ministry of Planning  
+ 
+Table 8.1 Average monthly consumption per household by geographical domain, 2016-2023. In  
+                 thousand riels. 
+ 
+Domain 2016 2017 2019/20 2021 2023 
+Cambodia 1,840  1,822  2,278  1,838   2,086  
+Phnom Penh 2,561  2,644  3,825  2,546   3,097  
+Other urban 2,307  2,326  2,534  2,038   2,224  
+Other rural 1,670  1,637  1,819  1,598   1,800  
+ 
+Table 8.2 Average monthly consumption per capital by geographical domain, 2016-2023. 
+                 In thousand riels. 
+ 
+Domain 2016 2017 2019/20 2021 2023 
+Cambodia 456  454  527  425   489  
+Phnom Penh 646  662  926  598   738  
+Other urban 581  574  577  470   516  
+Other rural 410  409  410  366   419  
+ 
+Table 8.3 Monthly total consumption by geographical domain, 2016-2023. In billion riels. 
+ 
+Domain 2016 2017 2019/20 2021 2023 
+Cambodia 6,237 6,264 8,283 7,113  8,315  
+Phnom Penh 985 996 2,033 1,408  1,765  
+Other urban 846 865 2,135 1,873  2,098  
+Other rural 4,406 4,402 4,115 3,831  4,451  
+ 
+Table 8.4 Monthly food consumption by geographical domain, 2016-2023. In billion riels. 
+ 
+Domain 2016 2017 2019/20 2021 2023 
+Cambodia 2,858 2,887 3,590 3,392  3,840  
+Phnom Penh 452 433 793 568  717  
+Other urban 371 368 882 898  973  
+Other rural 2,035 2,086 1,916 1,926  2,150  
+ 
+ 
+ 
+
+===== PAGE 209 =====
+01. B. FOOD, BEVERAGES AND TOBACCO CONSUMPTION DURING THE LAST 7 DAYS
+Please record on the household​ eat and consume foods, drinks, and tobacco as below during the last 7days as following:
+Note:
+a) Record expenditure in cash (perchase), in kind, own production (such own produce, plantation, animal husbandary…), 
+and free collections for only household consumption
+b) Any household´s expenditure for economic and business activity shall not be included in this section
+Unit Quantity
+(3) (4)
+kg
+kg
+kg
+kg
+kg
+piece
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+piece
+can
+…shrimp/lopster10
+16
+17
+18
+Respondent: The household member who knows most about food, beverage, tobacco consumption in the last 7 days INITIAL VISIT
+(8)
+01
+Rice and other rice products
+(5) (6)
+ITEM NUMBER
+Frequency of 
+Consumption in 
+Number of days 
+eaten in past 7 days
+Purchased in cash Own production, 
+wages in kind, gifts, 
+free collections 
+(imputed value)
+Total consumption 
+(column 5 + column 6) Values from 0 (not 
+consumed) to 7
+RIELS RIELS RIELS # of days
+Value of consumption in Riels
+Write '0' if nothing
+FOOD/BVERAGE/TOBACCO ITEMS
+Unit and quantity
+(7)(1) (2)
+…other cereals or flour and other bakery 
+products
+06 …bread
+...Chicken
+...Other meat products
+…chinese noodle/ Khmer noodles
+08
+09
+11
+12
+04
+…eggs and egg-based products
+20 …milk or yoghurt
+19
+…rice, quality 1
+B1A.
+…rice, quality 202
+Fish, seafood and other fish productsB1B.
+...Beef
+...Duck
+...Crabs
+...Other seafood
+...Catfish
+07 ...Mudfish
+...Other inlandfish
+13 …preserved or processed fish/seafood
+Meat and meat products, oil or fats
+...Pork
+B1C.
+14
+15
+03 …rice noodles/ fried noodle
+05
+
+===== PAGE 210 =====
+Unit Quantity
+(3) (4) (8)(5) (6)
+ITEM NUMBER
+Frequency of 
+Consumption in 
+Number of days 
+eaten in past 7 days
+Purchased in cash Own production, 
+wages in kind, gifts, 
+free collections 
+(imputed value)
+Total consumption 
+(column 5 + column 6) Values from 0 (not 
+consumed) to 7
+RIELS RIELS RIELS # of days
+Value of consumption in Riels
+Write '0' if nothing
+FOOD/BVERAGE/TOBACCO ITEMS
+Unit and quantity
+(7)(1) (2)
+kg
+set
+kg
+kg
+kg
+kg
+piece
+kg
+piece
+kg
+kg
+Vegetables, mushrooms, tubers, and ingredience
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+kg
+liter
+kg
+…fish sources/ soy sources/ chilly sources
+24
+25
+B1F.
+40
+41
+43
+46
+47
+29
+36
+…tamarind
+...coconut
+Fruits or fruit productsB1D.
+21 …oils or fats
+... Banana
+23 … mangoes
+… longan (mien)
+…papaya
+26
+27
+22
+…salt
+Soft drinks, beer, wine, cigarettes, coffee…
+38
+…other fresh fruits
+…cabbage/ leaves
+35
+…spring onion/ garlic/ leeks leaves
+B1E.
+…other fresh vegetables
+39
+…prepared and preserved vegetables
+…nuts and edible seeds
+30
+… maize and corn crop
+31 …dried and preserved fruits
+32 …trakun (watercress marsh cabbage)
+34
+37
+…gourd, cucumber, pumpkin,  eggplant
+33
+28
+...tubers (potato, sweet potato, carrot, radish..)
+…mushrooms/ dried mushrooms
+44 …pepper
+45 …monosodium glutamte
+42 …sweets
+… pea, bean/ soybean/ bean sprout
+…sugar​ cane/ palm sugar
+Other ingrediences

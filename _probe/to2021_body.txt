@@ -1,0 +1,766 @@
+
+===== 81 =====
+64
+TONGA 2021 HIES REPORT
+APPENDIX 1: SAMPLING ERRORS
+The tables in this section present the Relative Sampling Errors (RSEs) for the income and expenditure 
+aggregates. It is beyond the scope of this report to present sampling errors at a finer level of 
+disaggregation, however it should be noted that there is an increased degree of error with finer 
+levels of disaggregation, especially where income and expenditure categories have few transactions 
+and the sample is relatively small.
+As a general guide, the below thresholds can be used to help with interpretation of the RSEs and to 
+guide the robustness of each aggregated income and expenditure estimate.
+Data quality thresholds
+Colour code legend  
+RSE of 0.00% to 4.99% Reliable estimate
+RSE of 5.00% to 14.99% Somewhat reliable estimate (use with some caution)
+RSE of 15.00% to 24.99% Somewhat unreliable (use with caution)
+RSE of 25.00% to 100.00% Unreliable estimate (do not use)
+Relative sampling errors for expenditure aggregates
+Table 16 presents the RSEs for the total expenditure aggregates, by COICOP division and Urban–
+Rural disaggregation. According to the data quality thresholds presented above, it can be seen that 
+total RSE is 2.5% (i.e., national HH expenditure estimates are very reliable). Disaggregated by Urban–
+Rural, average annual HH expenditure estimates reach 3.1% in urban areas and 3.2% in rural areas, 
+making the strata disaggregated HH expenditure estimates reliable.
+Looking at the RSEs of HH expenditure by COICOP division, it can be seen that the estimates are 
+reasonably reliable at a national level and tend to get slightly higher when disaggregated by Urban–
+Rural. RSEs of expenditure in commonly consumed items, such as those that fall into the categories 
+of ‘Food and non-alcoholic beverages’, ‘Water, housing, electricity and gas’, ‘Restaurants and Hotels’ 
+are very reliable across Urban–Rural disaggregation. RSEs of expenditure for items that are not 
+consumed by all HHs, such as ‘Health, ‘Recreation and Culture’, and ‘Cash transfers’ are higher and 
+the estimates should therefore be used with caution given the potential for being inaccurate. 
+Tables 17 and 18 present the RSEs for expenditure aggregates by COICOP group and COICOP class 
+and Urban–Rural. It can be seen that national estimates by COICOP group and COICOP class are 
+moderately reliable, although the potential for error greatly increases as expenditure estimates are 
+disaggregated by COICOP (not shown here). Geographical expenditure estimates by COICOP group 
+and class (and hence Sub-class and COICOP) should generally be treated with caution given the RSE 
+increase the more we disaggregate the estimates. 
+Table 16.  Average household expenditure and RSE by COICOP division
+COICOP Division NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Food and non-alcoholic beverages 3,531 1.9% 3,775 3.2% 3,462 2.3%
+Alcoholic beverages, tobacco, narcotics 408 5.9% 565 8.8% 363 7. 6%
+Clothing, footwear 258 2.9% 324 4.6% 240 3.6%
+Housing, water, electricity, gas 1,480 2.4% 1,918 4.1% 1,356 3.0%
+Furnishings, HH aequipment 334 3.0% 404 4.3% 314 3.7%
+===== 82 =====
+65
+TONGA 2021 HIES REPORT
+COICOP Division NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Health 24 14.0% 35 7.9 % 20 20.5%
+Transport 869 3.2% 947 5.5% 847 3.8%
+Communication 296 3.2% 349 4.0% 280 4.0%
+Recreation and culture 174 12.1% 217 22.9% 162 14.3%
+Education 116 5.1% 170 9.7% 101 6.0%
+Restaurants and hotels 1,169 2.9% 1,448 4.7% 1,090 3.5%
+Miscellaneous goods and services 483 2.0% 566 2.8% 459 2.6%
+Non-consumption - Cash transfers 1,426 12.4% 1,437 11.2% 1,422 15.6%
+Non-consumption - Intermediate expenditure 357 7. 2 % 361 11.2% 355 8.7%
+Total HH expenditure 10,567 2.5% 12,155 3.1% 10,117 3.2%
+Table 17.  Average household expenditure and RSE by COICOP group
+COICOP Group NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Food 3,352 1.8% 3,558 3.2% 3,294 2.2%
+Non-alcoholic beverages 178 4.3% 217 5.4% 167 5.5%
+Alcoholic beverages 138 9.4% 235 12.0% 110 13.3%
+Tobacco 151 7.1% 204 10.8% 136 9.1%
+Narcotics 119 5.9% 126 9.9% 118 7.1%
+Clothing 190 3.4% 244 4.9% 174 4.4%
+Footwear 69 2.8% 80 5.3% 65 3.4%
+Actual rentals for Housing 32 24.1% 71 17. 6% 22 43.5%
+Imputed rentals for Housing 959 2.7% 1,225 5.2% 883 3.1%
+Maintenance and repair of the dwelling 63 13.5% 69 18.1% 61 16.9%
+Water supply and miscellaneous services 79 5.3% 144 6.5% 60 7. 6%
+Electricity, gas and other fuels 347 2.5% 409 3.5% 330 3.1%
+Furniture and furnishings, carpets 48 8.8% 56 11.1% 45 11.3%
+Household textiles 22 7.9 % 36 10.8% 18 10.7%
+Household appliances 90 5.4% 100 6.4% 87 6.8%
+Glassware, tableware and HH ustensils 21 4.9% 20 9.4% 21 5.7%
+Tools and equipment for house and garden 10 9.9% 11 13.8% 9 12.4%
+Goods and services for routine HH maintenance 144 2.9% 182 5.3% 133 3.4%
+Medical products, appliances and equipment 12 7. 8 % 20 8.3% 10 11.2%
+Outpatient services 11 26.0% 16 9.4% 10 37. 0 %
+Purchase of vehicles 258 8.9% 286 13.3% 250 11.0%
+Operation of personal transport equipment 476 3.2% 509 5.7% 466 3.7%
+Transport services 135 5.3% 151 9.3% 131 6.4%
+Postal services 15 42.1% 18 47.7 % 14 55.1%
+Telephone and telefax equipment 45 5.1% 52 6.9% 42 6.5%
+Telephone and telefax services 236 2.7% 279 3.9% 224 3.5%
+===== 83 =====
+66
+TONGA 2021 HIES REPORT
+COICOP Group NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Audio-visual, information processing equipment 38 8.3% 46 13.1% 36 10.2%
+Other major durables for recreation, culture 12 30.5% 3 74.4% 15 31.9%
+Other recreational items, equipment, pets 14 16.2% 36 18.8% 7 28.8%
+Recreational and cultural services 77 25.9% 94 52.6% 72 29.7%
+Newspapers, books and stationery 34 2.5% 38 5.1% 33 2.9%
+Pre-primary and primary education 102 5.3% 149 10.4% 89 6.1%
+Education not definable by level 14 7.7 % 21 15.4% 12 8.6%
+Catering services 1,169 2.9% 1,448 4.7% 1,090 3.5%
+Personal care 447 2.0% 506 2.6% 430 2.6%
+Personal effects n.e.c 5 7.7 % 9 14.6% 4 8.4%
+Insurance 6 20.1% 14 27. 5% 4 29.2%
+Other services 25 8.3% 38 13.5% 21 10.4%
+Non-consumption expenditure - Cash donation 924 5.2% 1,025 9.9% 895 6.2%
+Non-consumption expenditure - Tax, fines 30 8.4% 47 18.2% 25 8.5%
+Non-consumption expenditure - Home investment 472 37. 0 % 365 31.5% 502 4 4.1%
+Non-consumption - Intermediate expenditure 357 7. 2 % 361 11.2% 355 8.7%
+Table 18.  Average household expenditure and RSE by COICOP class
+COICOP Class NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Bread and cereals 485 2.1% 576 4.5% 459 2.4%
+Meat 841 2.7% 832 4.6% 843 3.2%
+Fish and sea food 359 4.0% 350 4.4% 362 5.0%
+Milk, cheese and eggs 221 2.6% 271 4.3% 207 3.2%
+Oils and fats 113 2.9% 129 7. 6% 108 2.8%
+Fruit 336 2.6% 405 4.4% 316 3.1%
+Vegetables 595 2.1% 549 3.6% 608 2.5%
+Sugar, jam, honey, chocolate and confectionaries 132 4.2% 161 7.7 % 124 5.0%
+Food products n.e.c. 270 5.2% 284 8.6% 266 6.2%
+Coffee, tea and cocoa 47 3.7% 57 5.7% 44 4.7%
+Mineral water, soft drinks, fruit juice 131 5.2% 160 6.2% 123 6.8%
+Spirits 27 17.4% 27 18.9% 27 21.7%
+Wine 19 16.9% 43 17.4% 12 28.9%
+Beer 92 10.1% 165 13.8% 71 14.2%
+Tobacco 151 7.1% 204 10.8% 136 9.1%
+Yaqona, Kava, Sakau 119 5.9% 126 9.9% 118 7.1%
+Clothing materials 8 8.2% 11 13.0% 7 10.4%
+Garments 170 3.5% 220 4.9% 156 4.5%
+Cleaning, repair and hire of clothing 12 10.0% 13 13.7% 11 12.4%
+===== 84 =====
+67
+TONGA 2021 HIES REPORT
+COICOP Class NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Shoes and other footwear 69 2.8% 80 5.3% 65 3.4%
+Actual rentals paid by tenants 32 24.1% 71 17. 6% 22 43.5%
+Imputed rentals of owner occupiers 959 2.7% 1,225 5.2% 883 3.1%
+Materials for the maintenance, repair of dwelling 0 90.0% 0 90.0% 0 0.0%
+Services for the maintenance, repair of dwelling 63 13.6% 69 18.1% 61 16.9%
+Water supply 79 5.3% 144 6.5% 60 7. 6%
+Electricity 225 2.6% 257 2.8% 215 3.3%
+Gas 13 19.5% 37 19.8% 6 41.6%
+Liquid fuels 110 4.0% 114 6.2% 109 4.8%
+Furniture and furnishings 33 12.0% 37 14.3% 32 15.2%
+Carpets and other floor coverings 14 8.0% 19 16.7% 13 9.0%
+Household textiles 22 7.9 % 36 10.8% 18 10.7%
+Major household appliances (electric or not) 76 6.0% 81 7. 2 % 75 7. 5%
+Small electric household appliance 13 8.4% 18 13.0% 12 10.7%
+Glassware, tableware and household utensils 21 4.9% 20 9.4% 21 5.7%
+Major tools and equipment 4 18.7% 4 24.6% 3 23.7%
+Small tools and miscellaneous accessories 6 8.9% 6 16.3% 6 10.5%
+Non-durable household goods 136 2.7% 162 4.0% 128 3.4%
+Domestic services, household services 8 18.0% 20 29.1% 5 20.0%
+Pharmaceutical products 12 7. 2 % 19 8.4% 10 10.3%
+Therapeutic appliances and equipment 0 46.4% 0 29.2% 0 59.3%
+Medical services 9 33.9% 9 10.5% 8 44.3%
+Paramedical services 3 10.7% 6 13.7% 2 16.3%
+Motor cars 257 9.0% 285 13.3% 248 11.1%
+Motor cycles 0 57 .0% 0 0.0% 1 57 .0%
+Bicycles 1 20.2% 1 30.2% 1 26.0%
+Spare parts, accessories for personal transport equipment 38 5.6% 49 8.8% 35 6.9%
+Fuels, lubricants for personal transport equipment 381 3.2% 359 3.9% 387 3.9%
+Maintenance and repair of personal transport equipment 13 9.0% 27 11.2% 10 13.3%
+Other services in respect of personal transport equipment 23 26.5% 50 47. 8 % 16 25.5%
+Car license 20 2.7% 24 4.2% 19 3.3%
+Passenger transport by road 67 8.1% 89 12.2% 61 10.2%
+Passenger transport by air 44 7.7 % 37 14.6% 46 8.9%
+Passenger transport by sea and inland waterway 25 7.9 % 25 20.3% 25 8.3%
+Postal services 15 42.1% 18 47.7 % 14 55.1%
+Telephone and telefax equipment 45 5.1% 52 6.9% 42 6.5%
+Telephone and telefax services 236 2.7% 279 3.9% 224 3.5%
+Equipment for the reception, recording of sound, picture 20 8.2% 25 13.1% 18 10.2%
+Information processing equipment 18 11.5% 21 16.5% 18 14.3%
+===== 85 =====
+68
+TONGA 2021 HIES REPORT
+COICOP Class NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Major durables for outdoor recreation 1 81.4% 0 0.0% 1 81.4%
+Maintenance and repair of other major durables 11 31.9% 3 74.4% 13 33.4%
+Games, toys and hobbies 0 53.5% 0 55.5% 0 6 8.1%
+Pets and related products 13 16.1% 36 19.0% 7 28.6%
+Recreational and sporting services 19 56.4% 62 7 7. 8 % 7 29.6%
+Cultural services 52 31.6% 21 12.2% 61 34.6%
+Games of chance 6 29.1% 10 29.3% 4 45.0%
+Books 18 3.2% 21 6.7% 17 3.7%
+Newspapers and periodicals 0 23.9% 0 30.7% 0 34.2%
+Stationery and drawing materials 15 2.8% 16 5.0% 15 3.3%
+Pre-primary and primary education 102 5.3% 149 10.4% 89 6.1%
+Education not defined by level 14 7.7 % 21 15.4% 12 8.6%
+Restaurants, cafés and the like 1,044 3.2% 1,310 5.4% 969 3.9%
+Canteens 125 4.5% 138 4.8% 121 5.7%
+Hairdressing salons, personal grooming establishments 15 6.6% 30 6.9% 11 10.4%
+Other appliances, articles and products 431 2.0% 476 2.6% 419 2.5%
+Other personal effects 5 7.7 % 9 14.6% 4 8.4%
+Insurance connected with the dwelling 4 24.8% 8 35.9% 2 34.2%
+Insurance connected with health 1 5 7. 5% 3 64.0% 1 98.0%
+Insurance connected with transport 1 34.0% 2 40.8% 0 61.1%
+Other insurance 1 65.3% 1 64.5% 0 93.1%
+Other services n.e.c. 25 8.3% 38 13.5% 21 10.4%
+Non-consumption expenditure - cash donation 924 5.2% 1,025 9.9% 895 6.2%
+Non-consumption expenditure - tax, fines 30 8.4% 47 18.2% 25 8.5%
+Non-consumption expenditure - home investment 472 37. 0 % 365 31.5% 502 4 4.1%
+Non-consumption - intermediate 357 7. 2 % 361 11.2% 355 8.7%
+Relative sampling errors for income aggregates
+Table 19 presents the RSEs for the total income aggregates, by PACCOI division and Urban–Rural 
+disaggregation. According to the data quality thresholds presented above, it can be seen that total 
+RSE is 3.3% (i.e., national HH income estimates are very reliable). Disaggregated by Urban–Rural, 
+the error potential of average annual HH income estimates reach 3.3% in urban areas and 4.1% in 
+rural areas. This makes the strata disaggregation still very reliable when looking at total HH income 
+estimates.
+Looking at the RSEs of HH income by PACCOI division, it can be seen that the estimates should be 
+used with caution at a national level, ranging from 2.7% to 21.3%, however when disaggregated 
+by Urban–Rural, they become less reliable. RSEs for common income items, such as those that fall 
+into the categories of ‘Imputed rents’ and ‘Employment income’ are reliable across all strata. RSEs of 
+income for items that are not common income sources, such as ‘Property’ and ‘Transfer’, are higher 
+and the estimates should therefore be used with caution given the potential for being inaccurate. 
+===== 86 =====
+69
+TONGA 2021 HIES REPORT
+Tables 20 and 21 present the RSEs for income aggregates by PACCOI group and PACCOI class. It can 
+be seen that national estimates by PACCOI group and PACCOI class should be used with caution. This 
+is all the more the case when income estimates are disaggregated by PACCOI and Urban–Rural areas. 
+Geographical expenditure estimates by PACCOI group and class should generally be treated with 
+caution given the RSE increase the more we disaggregate the estimates.
+Table 19.  Average household income and RSE by PACCOI division
+PACCOI Division NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Employment income 7, 2 02 4.3% 6,879 4.3% 7, 2 93 5.4%
+Property Income 24 21.3% 66 21.3% 12 32.7%
+Transfer Income 190 17. 6% 178 17. 6% 194 21.7%
+Gifts and remittances 3,608 5.3% 3,849 5.3% 3,539 6.7%
+Imputed rent 959 2.7% 1,225 2.7% 883 3.1%
+Intermediate -365 -8.2% -365 -8.2% -365 -10.0%
+Total household income 11,618 3.3% 11,833 3.3% 11,557 4.1%
+Table 20.  Average household income and RSE by PACCOI group
+PACCOI Group NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Employee benefits 3,102 3.4% 4,025 4.3% 2,841 4.5%
+Business income 606 10.3% 851 11.3% 536 14.1%
+Agriculture, fisheries, livestock, handicraft 3,487 7. 5% 1,999 11.4% 3,908 8.5%
+Barter or exchange 7 33.4% 4 64.7% 8 37. 0 %
+Home rental 19 22.9% 49 28.5% 10 37.7 %
+Land lease 6 48.8% 18 64.6% 2 67. 5%
+Social security 43 8.1% 50 24.0% 41 7. 0 %
+Superannuation/Pension 67 24.8% 58 34.2% 69 29.6%
+Grants, Scholarships and other grants 51 54.8% 34 30.0% 56 64.2%
+Insurance claim 0 97.4% 0 0.0% 0 97. 3%
+Other transfer income 30 26.0% 36 36.4% 29 32.8%
+Cash gifts/remittances received 1,878 9.7% 1,638 5.9% 1,946 11.9%
+Cash purchased gifts received 1,730 2.9% 2,211 5.8% 1,594 3.3%
+Imputed rent of owner occupied households 959 2.7% 1,225 5.2% 883 3.1%
+Intermediate expenditure -356 -7. 2 % -361 -11.2% -355 -8.7%
+Professional investment -8 -69.8% -4 -88.6% -10 -76.8%
+===== 87 =====
+70
+TONGA 2021 HIES REPORT
+Table 21.  Average household income and RSE by PACCOI class
+PACCOI Class NATIONAL Urban Rural
+Mean RSE Mean RSE Mean RSE
+Cash income from employers 3,102 3.4% 4,025 4.3% 2,841 4.5%
+Business income profits, dividend 606 10.3% 851 11.3% 536 14.1%
+Cash from agricultural crops 1,328 16.4% 511 31.6% 1,559 17. 8 %
+Subsistence from agricultural crops 420 3.8% 192 8.1% 485 4.2%
+Cash from fisheries 320 19.4% 169 38.3% 363 21.4%
+Subsistence from fisheries 61 13.7% 23 29.4% 71 14.8%
+Cash from livestock & aquaculture 93 18.6% 47 25.0% 106 20.7%
+Subsistence from livestock & aquaculture 63 14.4% 35.2 33.3% 71 15.8%
+Cash from handicrafts 1,201 9.2% 1,022 11.8% 1,252 11.0%
+Subsistence from handicrafts 0 34.9% 0 92.9% 0 36.4%
+Barter, exchange 7 33.4% 4 64.7% 8 37. 0 %
+Home rental 19 22.9% 49 28.5% 10 37.7 %
+Land lease 6 48.8% 18 64.6% 2 67. 5%
+Social security 43 8.1% 50.2 24.0% 41 7. 0 %
+Superannuation/Pension 67 24.8% 58 34.2% 69 29.6%
+Grants, Scholarships and other grants 51 54.8% 34 30.0% 56 64.2%
+Insurance claim 0 97.4% 0 0.0% 0 97. 3%
+Other transfer income 30 26.0% 36 36.4% 29 32.8%
+Cash gifts/remittances received 1,878 9.7% 1,638 5.9% 1,946 11.9%
+Gift received 1,730 2.9% 2,211 5.8% 1,594 3.3%
+Imputed rent of owner-occupied households 959 2.7% 1,225 5.2% 883 3.1%
+Interm. exp - Agriculture -82 -11.5% -32 -18.3% -96 -12.5%
+Interm. exp - Fisheries -22 -21.7% -33 -54.9% -19 -16.9%
+Interm. exp - Livestock -72 -13.5% -58 -21.2% -75 -15.8%
+Interm. exp - Handicraft -161 -9.2% -213 -13.9% -147 -11.6%
+Interm. exp - Non-subsistence business -19.9 -29.0% -25.0 -59.4% -18.5 -33.1%
+Interm. exp - Professional vehicle -8 -69.8% -4 -88.6% -10 -76.8%
+===== 88 =====
+71
+TONGA 2021 HIES REPORT
+APPENDIX 2: POPULATION TABLES
+Table 22.  Reason for never attending school (number of persons aged 3+)
+  Too 
+young
+Too 
+expensive
+Too far 
+away
+No transpor-
+tation 
+available
+Medical 
+reasons Disability Family 
+problems Other Total
+Strata 
+Tongatapu urban 436 135 15 7 0 15 22 21 651
+Tongatapu rural 1,495 53 18 0 18 142 36 107 1,869
+Vava’u 356 22 15 0 7 36 15 29 480
+Ha’apai 122 0 13 0 0 34 2 21 192
+Eua 110 8 10 0 0 3 13 8 152
+Ongo Niua 50 0 0 0 0 7 0 0 57
+Urban-Rural 
+Urban 436 135 15 7 0 15 22 21 651
+Rural 2,134 83 55 0 25 223 65 165 2,750
+Sex 
+Male 1,390 105 55 7 18 168 40 68 1,852
+Female 1,179 113 15 0 7 70 47 118 1,549
+Age group 
+3–14 years 2,569 193 70 7 18 48 38 182 3,126
+15–24 years 0 7 0 0 0 32 25 0 65
+25–59 years 0 18 0 0 0 121 7 0 146
+60+ years 0 0 0 0 7 36 17 4 64
+Disability status 
+With disability 7 0 0 0 7 218 0 0 233
+Without disability 113 49 4 0 18 15 78 56 333
+Aged less than 5 years 2449 169 66 7.4 0 4.3 10 129 2835
+Per capita expenditure quintile 
+Lowest 768 81 9 7 0 22 36 92 1,015
+2 700 37 4 0 0 115 27 29 913
+3 517 45 32 0 25 67 15 26 727
+4 366 37 4 0 0 34 7 14 463
+Highest 218 18 20 0 0 0 3 25 283
+Total 2,569 218 70 7 25 238 88 186 3,401
+===== 89 =====
+72
+TONGA 2021 HIES REPORT
+Table 23.  People with illness who were prevented from undertaking their usual activities (number of persons)
+  Chronic illness, 
+other illness
+Illness 
+prevents 
+activity
+%
+Strata
+Tongatapu urban 8,788 3,913 45%
+Tongatapu rural 13,848 7, 4 4 0 54%
+Vava’u 4,098 2,855 70%
+Ha’apai 1,860 1,152 62%
+Eua 676 319 47%
+Ongo Niua 151 78 52%
+Urban-Rural
+Urban 8,788 3,913 45%
+Rural 20,632 11,845 57%
+Sex
+Male 13,096 7, 0 5 6 54%
+Female 16,324 8,702 53%
+Age group
+0–14 years 6,014 3,087 51%
+15–24 years 3,407 1,819 53%
+25–59 years 13,177 6,766 51%
+60+ years 6,822 4,086 60%
+Disability status
+With disability 2,599 2,019 78%
+Without disability 24,797 12,644 51%
+Aged less than 5 years 2,024 1,096 54%
+Per capita expenditure quintile
+Lowest 3,706 2,335 63%
+2 4,864 2,704 56%
+3 5,872 3,14 4 54%
+4 6,789 3,636 54%
+Highest 8,190 3,940 48%
+Total 29,420 15,758 54%
+===== 102 =====
+85
+TONGA 2021 HIES REPORT
+Table 35.  Average monthly household expenditure by source of expenditure (TOP)
+  Cash Home 
+production
+Gifts 
+received
+Imputed 
+rent Exchange Total
+Strata 
+Tongatapu urban 3,808 110 994 551 2 5,465
+Tongatapu rural 3,374 221 683 427 0 4,706
+Vava’u 2,782 331 807 341 14 4,276
+Ha’apai 2,752 446 835 281 2 4,316
+Eua 1,974 371 401 325 5 3,075
+Ongo Niua 1,552 455 812 220 6 3,045
+Urban-Rural 
+Urban 3,808 110 994 551 2 5,465
+Rural 3,092 273 703 389 3 4,461
+Sex 
+Male 3,315 267 747 413 3 4,746
+Female 3,047 149 822 459 2 4,479
+Age group
+15–24 years 1,323 123 719 176 0 2,340
+25–59 years 3,219 237 777 386 3 4,622
+60+ years 3,349 241 747 501 4 4,842
+Disability status 
+With disability 3,383 270 900 447 0 5,001
+Without disability 3,221 231 739 420 4 4,614
+Per capita expenditure quintile 
+Lowest 1,781 206 470 275 2 2,734
+2 2,610 263 596 339 2 3,809
+3 3,172 249 827 406 5 4,659
+4 3,569 231 884 480 4 5,167
+Highest 5,110 239 1,054 623 3 7, 02 9
+Total 3,248 238 766 425 3 4,679
+===== 103 =====
+86
+TONGA 2021 HIES REPORT
+Table 36.  Average monthly household expenditure by COICOP division (TOP)
+  Food, 
+beverage
+Alcohol, 
+tobacco, 
+kava
+Clothing, 
+footwear
+Housing, 
+utilities
+Furnish-
+ings, assets Health Transport Communication Recreation, 
+culture Education Restaurants, 
+hotels
+Miscella-
+neous Transfers Total
+Strata 
+Tongatapu urban 1,697 254 146 862 182 16 426 157 97 76 651 255 646 5,465
+Tongatapu rural 1,528 157 113 650 135 11 410 132 78 50 540 215 687 4,706
+Vava’u 1,516 177 85 553 165 9 365 114 59 43 439 196 554 4,276
+Ha’apai 1,738 156 125 436 130 4 248 131 97 29 408 179 636 4,316
+Eua 1,326 83 81 479 116 1 233 75 27 27 127 150 350 3,075
+Ongo Niua 1,367 384 45 316 80 0 187 58 9 4 348 111 138 3,045
+Urban-Rural 
+Urban 1,697 254 146 862 182 16 426 157 97 76 651 255 646 5,465
+Rural 1,526 160 106 598 138 9 373 124 72 45 481 202 627 4,461
+Sex 
+Male 1,590 191 115 636 150 11 407 134 76 54 521 218 645 4,746
+Female 1,486 150 113 714 142 9 319 122 79 44 508 203 591 4,479
+Age group 
+15–24 years 901 147 83 290 108 4 84 40 60 74 313 141 95 2,340
+25–59 years 1,568 179 121 615 144 8 399 135 83 56 557 219 538 4,622
+60+ years 1,572 185 103 738 156 15 365 126 66 43 452 206 815 4,842
+Disability status 
+With disability 1,727 201 117 695 175 21 365 147 81 47 547 242 637 5,001
+Without disability 1,531 176 114 647 142 8 389 128 76 53 512 208 630 4,614
+Per capita expenditure quintile 
+Lowest 1,021 84 79 430 89 4 191 98 30 39 330 182 156 2,734
+2 1,448 141 117 538 126 7 293 119 43 43 449 230 256 3,809
+3 1,609 184 123 631 157 8 428 142 73 64 599 221 419 4,659
+4 1,774 219 130 738 159 20 422 131 108 51 600 213 602 5,167
+Highest 1,967 275 122 940 208 13 589 164 132 61 611 223 1,723 7, 02 9
+Total 1,563 181 114 655 148 10 385 131 77 52 518 214 631 4,679
+===== 104 =====
+87
+TONGA 2021 HIES REPORT
+Table 37.  Average annual per capita expenditure, by source of expenditure (TOP)
+  Cash Home 
+production
+Gifts 
+received
+Imputed 
+rent Exchange Total
+Strata 
+Tongatapu urban 8,470 245 2,211 1,225 4 12,155
+Tongatapu rural 7, 45 3 487 1,508 944 1 10,393
+Vava’u 6,626 789 1,921 813 33 10,182
+Ha’apai 6,050 980 1,837 617 5 9,489
+Eua 4,988 937 1,013 820 12 7, 7 70
+Ongo Niua 4,682 1,373 2,449 665 17 9,186
+Urban-Rural 
+Urban 8,470 245 2,211 1,225 4 12,155
+Rural 7, 013 619 1,594 883 8 10,117
+Sex 
+Male 7, 2 3 6 583 1,631 902 7 10,360
+Female 7, 6 74 375 2,070 1,155 5 11,279
+Age group
+15–24 years 5,420 504 2,944 720 0 9,589
+25–59 years 7, 03 8 519 1,699 844 6 10,105
+60+ years 7,9 5 3 572 1,775 1,190 9 11,499
+Disability status 
+With disability 6,719 537 1,788 888 0 9,932
+Without disability 7, 4 8 0 536 1,716 975 8 10,716
+Per capita expenditure quintile 
+Lowest 3,030 351 800 467 3 4,652
+2 4,978 501 1,136 646 3 7, 26 4
+3 6,825 537 1,780 874 10 10,025
+4 9,523 616 2,358 1,280 10 13,787
+Highest 19,477 909 4,016 2,376 13 26,791
+Total 7, 335 536 1,730 959 7 10,566
+===== 105 =====
+88
+TONGA 2021 HIES REPORT
+Table 38.  Average annual per capita expenditure by COICOP division (TOP)
+  Food, 
+beverage
+Alcohol, 
+tobacco, 
+kava
+Clothing, 
+footwear
+Housing, 
+utilities
+Furnish-
+ings, 
+assets
+Health Transport Communica-
+tion
+Recreation, 
+culture Education
+Restau-
+rants, 
+hotels
+Miscella-
+neous Transfers Total
+Strata 
+Tongatapu urban 3,775 565 324 1,918 404 35 947 349 217 170 1,448 567 1,437 12,155
+Tongatapu rural 3,374 347 251 1,435 299 23 904 291 173 110 1,192 475 1,518 10,393
+Vava’u 3,610 421 202 1,317 393 22 869 273 140 102 1,046 466 1,320 10,182
+Ha’apai 3,822 342 274 958 287 8 545 287 212 64 896 393 1,399 9,489
+Eua 3,350 211 204 1,209 293 1 589 190 69 69 321 378 885 7, 7 70
+Ongo Niua 4,123 1,157 136 952 243 0 563 174 26 13 1,050 334 415 9,186
+Urban-Rural 
+Urban 3,775 565 324 1,918 404 35 947 349 217 170 1,448 567 1,437 12,155
+Rural 3,462 363 240 1,356 314 20 847 280 162 101 1,090 459 1,422 10,117
+Sex 
+Male 3,470 417 251 1,388 326 24 888 292 167 118 1,137 475 1,407 10,360
+Female 3,741 377 283 1,797 358 22 804 306 200 110 1,280 510 1,489 11,279
+Age group 
+15–24 years 3,693 602 338 1,188 443 17 344 165 245 305 1,284 577 389 9,589
+25–59 years 3,427 391 265 1,346 314 18 873 295 182 122 1,217 479 1,176 10,105
+60+ years 3,734 439 244 1,752 371 36 868 298 158 102 1,073 489 1,937 11,499
+Disability status 
+With disability 3,429 400 233 1,381 347 41 724 292 161 93 1,086 481 1,264 9,932
+Without disability 3,555 410 264 1,503 330 20 903 296 177 122 1,189 483 1,463 10,716
+Per capita expenditure quintile 
+Lowest 1,738 143 134 732 152 7 325 166 51 67 562 309 265 4,652
+2 2,760 270 223 1,025 240 14 558 227 81 82 856 438 489 7, 26 4
+3 3,462 395 265 1,357 338 18 922 306 157 138 1,289 476 902 10,025
+4 4,733 584 348 1,970 423 53 1,127 350 289 135 1,601 568 1,606 13,787
+Highest 7, 49 6 1,049 465 3,584 793 49 2,246 625 503 233 2,327 851 6,569 26,791
+Total 3,531 408 258 1,480 334 24 869 295 174 116 1,169 483 1,425 10,566
+===== 106 =====
+89
+TONGA 2021 HIES REPORT
+Table 39.  Total annual household expenditure, by COICOP Class (TOP)
+Strata Urban-Rural Sex of HH head Age group of HH head
+Tongata-
+pu urban
+Tongata-
+pu rural Vava’u Ha’apai Eua Ongo 
+Niua Urban Rural Male Female 15–24 
+years
+25–59 
+years
+60+ 
+years
+Food and non-alcoholic beverages 
+Bread and cereals 12,739,066 24,351,341 6,226,767 2,868,595 1, 6 8 7,16 7 703,421 12,739,066 35,837 ,29036,486,822 12,089,534 260,871 32,966,006 15,349,479
+Meat 18,390,264 42,406,216 13,781,064 5,651,802 3,004,813 1,002,869 18,390,264 65,846,763 64,564,754 19,672,273 516,795 55,131,856 28,588,376
+Fish and sea food 7, 7 2 3, 5 4 018,004,217 5,175,628 3,202,239 1,548,811 354,492 7, 7 2 3, 5 4 028,285,388 27, 55 7, 010 8,451,918 111,814 21,340,325 14,556,789
+Milk, cheese and eggs 5,982,777 11,353,210 2,411,042 1,442,628 742,083 235,609 5,982,777 16,184,572 16,385,735 5,781,615 10 7, 5 8 614,322,995 7 ,736,768
+Oils and fats 2,860,463 5,506,365 1,686,472 591,611 4 83,159 17 7, 7 8 32,860,463 8,445,390 8,410,107 2,895,746 53,884 7 ,438,036 3,813,933
+Fruit 8,954,972 16,050,022 4,677 ,572 1,981,864 1,653,491 333,979 8,954,972 24,696,927 25,652,639 7 ,999,260 190,217 21,340,718 12,120,964
+Vegetables 12,125,881 29,550,593 9,244,875 4,206,298 3,713,527 788,089 12,125,881 47, 5 03, 3 8 246,673,310 12,955,953 2 9 7,11238,201,804 21,130,34 8
+Sugar, jam, honey, chocolate 3, 5 6 7, 8 2 9 5,955,132 2,026,588 1,036,364 426,392 2 37, 39 5 3, 5 6 7, 8 2 99,681,871 9,654,176 3,595,524 4 0,159 8,845,729 4,363,811
+Food products n.e.c. 6,276,518 14,122,715 3,283,223 2,081,202 1,088,452 164,808 6,276,518 20,740,401 20,668,813 6,34 8,105 81,043 16,338,928 10,596,948
+Coffee, tea and cocoa 1,256,762 2,382,162 609,980 202,296 212,121 62,390 1,256,762 3,468,949 3,407 ,402 1,318,309 24,376 2,883,610 1, 817, 7 2 5
+Mineral water, soft drinks, fruit 3,540,650 6,541,106 1,624,635 868,998 253,486 309,825 3,540,650 9,598,050 10,011,599 3,127,101 62,839 8,730,412 4,345,449
+Alcoholic beverages, tobacco and narcotics
+Spirits 594,861 1,581,741 35 7, 2 5 6 70,458 55,313 32,639 594,861 2 , 0 9 7, 4 0 72,025,709 666,559 89,330 1,706,121 896,818
+Wine 952,933 766,646 151,351 31,717 19,787   952,933 969,501 1,353,356 569,078 1,395,570 526,864
+Beer 3,655,234 4,034,358 1,189,022 239,055 42,028 12,427 3,655,234 5,516,891 7 ,205,654 1,966,472 42,645 5, 8 37, 5 8 23,291,898
+Tobacco 4,501,021 7,439,743 2,108,977 568,767 325,951 165,211 4,501,021 10,608,648 11,257,619 3,852,051 88,613 9,027 ,389 5,993,668
+Yaqona, Kava, Sakau 2,781,231 4,318,352 2,110,197 1,250,909 489,247 1,016,426 2,781,231 9,185,130 10,534,610 1,431,751 64,213 7,9 9 7, 8 453,904,303
+Clothing and footwear
+Clothing materials 233,935 338,734 116,381 63,453 8,070 197 233,935 526,836 5 6 7,93 0 192,841 4,378 521,768 234,625
+Garments 4,871,514 8,466,460 1,891,910 1,089,685 628,036 111,134 4,871,514 12 ,18 7, 2 2412,929,800 4,128,938 115,633 11,753,667 5,189,437
+Cleaning, repair and hire of clothing 277,927 625,563 199,572 40,588 27, 5 21 167 277,927 893,412 829,767 341,573 5,963 763,455 401,921
+Shoes and other footwear 1,768,285 3,655,951 633,421 536,757 239,827 32,953 1,768,285 5,098,909 5,151,191 1,716,003 34,083 4,540,882 2,292,229
+Housing, water, electricity, gas and other fuels 
+Actual rentals paid by tenants 1,566,507 1,559,280 114,94 4 1,276 7, 2 8 3 1,566,507 1,682,783 2,326,768 922,521 17, 45 4 2,374,088 8 5 7, 747
+===== 107 =====
+90
+TONGA 2021 HIES REPORT
+Strata Urban-Rural Sex of HH head Age group of HH head
+Tongata-
+pu urban
+Tongata-
+pu rural Vava’u Ha’apai Eua Ongo 
+Niua Urban Rural Male Female 15–24 
+years
+25–59 
+years
+60+ 
+years
+Imputed rentals of owner occupiers 27, 0 76 , 5 4149, 3 0 7, 42411,432,461 3,895,815 3, 6 27, 337 704,514 27, 0 76 , 5 416 8 ,9 6 7, 5 4970,038,431 26,005,659 340,593 56,041,377 39,662,120
+Materials for the maintenance and repair 3,562   3,562            3,562            3,562            
+Services for the maintenance and repair 1,525,14 6 3,121,230 1,341,619 118,399 189,940 2,064 1,525,14 6 4,773,252 4,266,194 2,032,204 8,900 4,042,856 2,246,642
+Water supply 3,185,359 3,198,069 1,020,659 207 ,411 252,407 16,115 3,185,359 4,694,661 5,529,715 2,350,305 35,658 4,984,799 2,859,563
+Electricity 5,684,14 8 12,358,080 3,022,508 660,547 768,942   5,684,14 8 16,810,078 16,573,465 5,920,761 102,608 14,035,571 8,356,047
+Gas 819,787 429,969 4,807 3,177 304   819,787 438,257 1,015,241 242,803 761,579 496,464
+Liquid fuels 2,525,967 4,989,573 1,574,242 1,165,153 508,011 279,269 2,525,967 8,516,248 8,052,029 2,990,186 56,543 7, 0 8 5,92 53,899,747
+Furnishings, HH equipment and routine HH maintenance  
+Furniture and furnishings, 820,117 1,859,748 455,475 110,125 88,095 17, 8 92 820,117 2,531,335 2,583,453 767 ,999 30,687 2,059,339 1,261,426
+Carpets and other floor coverings 418,246 644,040 206,024 93,087 54,646 6,432 418,246 1,004,229 1,062,642 359,833 16,305 9 6 7, 5 61 438,609
+Household textiles 795,511 800,100 363,508 92,974 139,614 13,14 8 795,511 1,409,343 1,664,838 540,017 6,112 1,426,113 772,629
+Major HH appliances … 1,793,063 3,451,615 1,473,962 493,372 4 0 7,101 33,512 1,793,063 5,859,562 5,848,839 1,803,786 68,300 4,582,300 3,002,025
+Small electric HH appliance 406,360 630,067 222,969 39,943 17,9 0 6 550 406,360 911,435 991,883 325,913 334 775,363 542,098
+Glassware, tableware and household utensils 439,868 992,138 339,312 154,930 119,263 38,869 439,868 1,644,513 1,638,039 446,342 2,297 1,307 ,089 774,994
+Major tools and equipment 94,493 176,859 82,283 8,933   94,493 268,075 327, 0 49 35,519 229,167 133,401
+Small tools and miscellaneous accessories 140,619 206,722 117, 0 75 110,513 11,807 10,344 140,619 456,462 465,524 131,558 6,033 361,402 229,647
+Non-durable HH goods 3,574,963 6,584,176 2,14 4,865 694,125 45 7, 8 41 136,632 3,574,963 10, 017, 6 3 810,215,079 3,377 ,522 79,329 8,615,860 4 , 8 9 7, 413
+Domestic services and HH services 438,621 254,718 122,426 12,809   438,621 389,953 558,909 269,665 521,191 307 ,383
+Health 
+Pharmaceutical products 429,127 5 27, 47 7 19 7, 313 30,435 1,227   429,127 756,452 891,514 294,064 4,693 648,057 532,829
+Therapeutic appliances and equipment 10,543 32,574 2,020 1,557   10,543 36,151 30,948 15,746 16,749 29,945
+Medical services 205,980 560,024 92,310 6,060 2,049   205,980 660,443 740,838 125,584 2,756 372,378 491,289
+Paramedical services 138,709 95,070 23,846 16,521 1,256   138,709 136,693 2 0 7,17 7 68,225 425 144,231 130,746
+Transport 
+Motor cars 6,304,994 14,100,106 3,967,212 546,739 580,105 202,805 6,304,994 19,396,966 20,656,477 5,045,483 17, 5 2 9, 0338,172,927
+Motor cycles   25,430 21,268   46,698 46,698            46,698            
+===== 108 =====
+91
+TONGA 2021 HIES REPORT
+Strata Urban-Rural Sex of HH head Age group of HH head
+Tongata-
+pu urban
+Tongata-
+pu rural Vava’u Ha’apai Eua Ongo 
+Niua Urban Rural Male Female 15–24 
+years
+25–59 
+years
+60+ 
+years
+Bicycles 20,022 21,930 4,425 15,795 506 686 20,022 43,342 40,734 22,630 45,028 18,336
+Spare parts and accessories for personal 1,090,748 1,799,512 609,314 133,061 140,611 17, 03 6 1,090,748 2,699,534 3, 037, 7 74 752,508 11,572 2,391,165 1, 3 8 7, 5 45
+Fuels and lubricants for personal transport 7 ,936,777 23,977 ,668 4,150,125 1,004,793 876,710 235,373 7 ,936,777 30,244,670 30,075,793 8,105,655 86,685 25,012,626 13,082,136
+Maintenance and repair of personal transport 592,246 582,945 113,576 24,083 33,447   592,246 754,051 1,054,141 292,155 689,550 656,747
+Other services in respect of personal transport 1,099,378 734,932 272,123 181,847 18,922 2,311 1,099,378 1,210,135 2,015,487 294,025 654 1,955,246 353,612
+Car license 533,215 1,092,792 281,935 5 7, 701 55,419 3,123 533,215 1,490,970 1,600,755 423,431 4,632 1,282,500 7 37, 0 5 4
+Passenger transport by road 1,970,861 3,257 ,232 578,298 160,647 723,472 8,962 1,970,861 4,728,612 4,834,035 1,865,437 17, 4 0 7 4,633,783 2,048,283
+Passenger transport by air 817,996 974,013 1,705,969 733,011 82,826 63,368 817,996 3,559,187 3,468,685 908,498 20,491 2,711,926 1,644,766
+Passenger transport by sea 558,353 693,844 515,133 564,043 91,566 62,857 558,353 1,927 ,444 2,100,243 385,554 21,037 1,655,223 809,537
+Communication
+Postal services 398,523 7 8 7,9 93 32,202 239,728   398,523 1,059,923 1,310,720 147, 7 26 1, 0 0 7,9 6 8 450,477
+Telephone and telefax equipment 1,153,4 04 2,483,792 430,811 287 ,405 84,903 29,972 1,153,4 04 3,316,883 3,371,019 1,099,267 10,755 3,086,742 1,372,789
+Telephone and telefax services 6,165,892 11,940,729 3,369,245 1, 2 8 7, 6 4 0755,698 154,158 6,165,892 17, 5 0 7, 47018,026,044 5, 6 47, 318 67 ,207 15,493,178 8,112,978
+Recreation and culture 
+Equipment for the reception, recording 555,015 922,060 368,983 90,153 23,444 1,571 555,015 1,406,212 1,506,769 454,459 9,591 1,367 ,046 584,590
+Information processing equipment 455,720 996,637 249,036 102,505 23,938   455,720 1,372,116 1,508,677 319,159 6,176 1,119,634 702,027
+Major durables for outdoor recreation   8,900 85,074   93,974 93,974            93,974            
+Maintenance and repair of other major 
+durables 60,550 79,032 247, 612 720,356   60,550 1,047 ,000 1,093,770 13,780 529,995 577,555
+Games, toys and hobbies 6,141 12,914 1,701 5,060   6,141 19,675 7, 4 0 4 18,412 4,807 21,009
+Pets and related products 796,578 419,799 115,777 3,327 801   796,578 539,704 963,487 372,795 834,040 502,242
+Recreational and sporting services 1, 37 7, 5 3 6 450,749 70,724 2,284 15,646 2,348 1, 37 7, 5 3 6 541,750 546,240 1,373,046 1,489,967 429,320
+Cultural services 474,414 4,249,487 328,363 125,873 47,911 8,616 474,414 4,760,250 4,196,751 1, 037,913 3,041 3, 70 7, 3 4 01,524,283
+Games of chance 228,808 278,443 23,489 31,052   228,808 332,983 410,182 151,609 92,814 412,541 56,435
+Books 470,810 956,336 281,691 46,529 78,436 3,14 0 470,810 1,366,132 1,439,046 39 7, 8 9 5 2,021 1,371,630 463,290
+Newspapers and periodicals 10,271 9,281 6,251   10,271 15,532 22,110 3,693 14,763 11,041
+===== 109 =====
+92
+TONGA 2021 HIES REPORT
+Strata Urban-Rural Sex of HH head Age group of HH head
+Tongata-
+pu urban
+Tongata-
+pu rural Vava’u Ha’apai Eua Ongo 
+Niua Urban Rural Male Female 15–24 
+years
+25–59 
+years
+60+ 
+years
+Stationery and drawing materials 349,088 650,890 273,182 131,607 108,454 11,693 349,088 1,175,827 1,174,850 350,065 2,223 1,142,681 380,011
+Education 
+Pre-primary and primary education 3,295,981 5,265,466 1,002,364 37 7, 217 284,010 11,312 3,295,981 6,940,369 8,005,948 2,230,402 141,005 7,030,007 3,065,338
+Education not defined by level 453,393 476,533 437, 261 26,746 22,057 2,488 453,393 965,084 1,165,318 253,159 3,324 1,082,301 332,853
+Restaurants and hotels
+Restaurants, cafés 28,950,918 54,256,969 13,832,808 5,378,646 1,154,629 1,051,492 28,950,918 75,674,545 78,546,152 26,079,312 584,416 72,008,437 32,032,610
+Canteens 3,046,411 7,9 75, 415 874,913 280,310 266,193 61,483 3,046,411 9,458,314 9,761,573 2,743,152 22,743 8,774,513 3, 70 7, 4 6 9
+Miscellaneous goods and services 
+Hairdressing salons and personal grooming 661,580 783,058 8 7,9 43 15,605 1,778 587 661,580 888,971 1,143,116 4 0 7, 435 5,343 1,032,757 512,451
+Other appliances, articles and products 10,526,307 22,369,402 6,089,747 2,266,013 1,613,624 350,836 10,526,307 32,689,622 32,862,928 10,353,000 249,680 28,348,027 14,618,222
+Other personal effects 190,506 2 27, 6 5 6 21,022 50,533 4,176 1,048 190,506 304,435 330,304 164,638 840 349,424 144,678
+Insurance connected with the dwelling 186,101 181,346 10,898 1,914   186,101 194,159 292,880 8 7, 3 8 0 19 7,9 67 182,293
+Insurance connected with health 56,372 51,264   56,372 51,264 106,931 705 102,330 5,306
+Insurance connected with transport 45,770 5,340 16,616 2,127   45,770 24,083 60,949 8,904 41,013 28,840
+Other insurance 18,551 36,328   18,551 36,328 54,879            18,551 36,328
+Other services n.e.c. 833,368 1,167 ,533 290,547 146,888 52,753 1,279 833,368 1,659,000 2,021,134 471,234 17,18 3 1,698,597 776,588
+Non-consumption - Cash transfer 
+Non-consumption expenditure - Cash 
+donation 22,652,907 45,466,902 13,304,664 7, 35 0, 55 33,329,694 439,758 22,652,907 69,891,572 69,194,938 23,349,540 140,690 53,810,209 38,593,580
+Non-consumption expenditure - Tax, fines 1,030,131 1,273,874 583,437 81,137 202   1,030,131 1,938,651 2,050,451 918,331 3,698 1,875,098 1,089,986
+Non-consumption expenditure - Home 
+investment 8,075,019 32,545,448 4,676,083 1,403,713 582,184   8,075,019 39,207 ,42838,020,943 9,261,504 39,597 22,391,895 24,850,955
+Non-consumption - Intermediate expenditure 
+Non-consumption - Intermediate 7,986,946 21,171,123 4,079,399 1,509,352 885,009 94,315 7,986,946 27, 7 39,19 72 8 , 70 7, 2477, 018 , 8 9 751,087 23,946,988 11,728,068
+Non-consumption - Investment for business 81,623 712,000 21,797 14,179     81,623 747,9 76 829,599              740,599 89,000
+===== 110 =====
+93
+TONGA 2021 HIES REPORT
+Table 40.  Total annual household expenditure, by COICOP Class (TOP, cont’)
+HH with person with disability HH per capita expenditure quintile TotalWith disability Without disability Lowest 2 3 4 Highest
+Food and non-alcoholic beverages 
+Bread and cereals 9,315,391 39,260,965 7 ,339,300 9,384,452 9,898,433 11,212,618 10,741,554 48,576,356
+Meat 16,135,203 68,101,824 10,792,844 15,759,590 16,898,952 19,471,669 21,313,971 8 4 , 2 37, 027
+Fish and sea food 7,126 , 2 8 3 28,882,645 4,528,584 6,466,183 7 ,868,838 8,308,826 8,836,498 36,008,928
+Milk, cheese and eggs 3,9 7 7, 414 18,189,936 2,797 ,499 3,873,612 4,553,260 5,199,611 5,743,367 2 2 ,16 7, 3 49
+Oils and fats 1,996,743 9,309,110 1,864,218 2,153,424 2,463,338 2,463,073 2,361,800 11,305,853
+Fruit 6,235,361 27, 416 , 5 3 8 4,555,139 6 , 247, 551 7, 0 9 6 , 5 27 7, 2 8 9, 8 8 0 8,462,801 33,651,899
+Vegetables 11,369,801 48,259,463 9,270,128 12,390,544 12,631,884 11,9 0 7, 7 7 9 13,428,928 59,629,263
+Sugar, jam, honey, chocolate 2,270,009 10,979,691 1,580,564 2,322,512 2,803,909 3,536,407 3,006,308 13,249,700
+Food products n.e.c. 3,788,248 23,228,670 1,988,121 4,127 ,578 4,957 ,292 6,401,719 9,542,208 27, 016 ,918
+Coffee, tea and cocoa 896,683 3,829,028 588,208 895,617 9 8 7, 4 0 8 1,092,250 1,162,227 4,725,711
+Mineral water, soft drinks, fruit 2,367 ,364 10,771,336 942,019 1,918,057 2,577 ,830 3,321,322 4,379,472 13,138,700
+Alcoholic beverages, tobacco and narcotics
+Spirits 312,118 2,380,150 194,717 454,496 853,960 583,787 605,309 2,692,268
+Wine 217 ,365 1,705,070 107 ,979 136,225 213,231 675,020 789,979 1,922,434
+Beer 1,616,914 7,555,212 384,545 1,150,518 1,858,998 2,436,216 3,341,848 9,172,126
+Tobacco 2,993,817 12,115,853 1,546,703 2,260,563 2,531,232 3,781,524 4,989,648 15,109,670
+Yaqona, Kava, Sakau 2,490,228 9,476,132 1,570,115 2,398,180 2,849,601 2,424,598 2,723,867 11,966,361
+Clothing and footwear 
+Clothing materials 150,467 610,304 52,380 131,469 226,958 192,025 15 7,939 760,771
+Garments 2,923,518 14,135,219 2,449,637 3,550,539 3,655,959 3,795,818 3,606,785 17, 0 5 8 , 7 37
+Cleaning, repair and hire of clothing 201,023 970,317 90,309 189,520 265,354 326,818 299,338 1,171,339
+Shoes and other footwear 1,179,093 5,688,101 981,802 1,431,099 1,423,546 1,574,858 1,455,889 6 , 8 6 7,19 4
+Housing, water, electricity gas and other fuels 
+Actual rentals paid by tenants 437, 8 8 0 2,811,410 139,241 373,306 822,772 648,663 1,265,307 3,249,290
+===== 111 =====
+94
+TONGA 2021 HIES REPORT
+HH with person with disability HH per capita expenditure quintile TotalWith disability Without disability Lowest 2 3 4 Highest
+Imputed rentals of owner occupiers 16,957 ,372 79,086,718 12,435,330 15,344,816 18,360,466 21,697 ,797 28,205,682 96,044,090
+Materials for the maintenance and repair   3,562 3,562 3,562
+Services for the maintenance and repair 1,465,499 4,832,899 166,018 613,072 802,205 1,955,214 2,761,888 6,298,398
+Water supply 1,352,933 6,527 ,087 1,147, 6 8 8 1,358,733 1,463,838 1,823,228 2,086,533 7, 8 8 0, 02 0
+Electricity 4,044,351 18,449,875 3,652,401 4,122,650 4,744,315 4,696,890 5, 27 7,9 70 22,494,226
+Gas 288,404 969,639 64,970 139,306 185,657 451,550 416,560 1,258,043
+Liquid fuels 1, 8 27, 335 9,214,880 1,878,597 2,389,870 2,135,304 2,106,971 2,531,472 11,042,215
+Furnishings, HH equipment and routine HH maintenance 
+Furniture and furnishings, 570,788 2,780,664 248,793 354,229 582,790 856,227 1,309,413 3,351,451
+Carpets and other floor coverings 354,268 1,068,207 193,663 252,683 308,995 383,121 284,013 1,422,475
+Household textiles 442,341 1,762,513 174,723 375,217 469,047 385,126 800,742 2,204,855
+Major HH appliances 1,449,609 6,203,016 1,029,224 1,234,779 1,785,697 1,465,419 2 ,137, 5 0 7 7 ,652,625
+Small electric HH appliance 270,310 1, 0 47, 4 8 5 133,101 256,296 295,259 338,374 294,765 1, 317, 7 9 5
+Glassware, tableware and HH utensils 426,808 1,657 ,572 298,529 437, 0 7 9 484,906 393,371 470,497 2,084,381
+Major tools and equipment 42,700 319,868 371 19,099 122,659 43,884 176,555 362,568
+Small tools and miscellaneous accessories 114,173 482,909 84,675 78,698 95,711 124,754 213,243 59 7, 0 81
+Non durable HH goods 2 , 76 7, 6 8 4 10,824,918 1,866,726 2,669,766 2,862,554 2,968,496 3,225,059 13,592,601
+Domestic services and HH services 190,597 6 37,9 7 7 4,311 24,726 8 7,127 209,454 502,956 828,574
+Health  
+Pharmaceutical products 292,695 892,884 111,632 191,730 201,593 335,994 344,630 1,185,579
+Therapeutic appliances and equipment 10,892 35,802 5,791 2,539 22,414 12,725 3,225 46,694
+Medical services 390,562 475,860 37, 4 0 0 66,485 105,120 492,855 164,564 866,422
+Paramedical services 8 7, 5 01 18 7,9 01 27, 6 5 2 76,232 47, 8 9 5 50,411 73,212 275,402
+Transport 
+Motor cars 3,131,433 22,570,527 1,193,516 2,382,914 6,422,357 5,085,015 10,618,158 25,701,960
+Motor cycles   46,698 25,430 21,268 46,698

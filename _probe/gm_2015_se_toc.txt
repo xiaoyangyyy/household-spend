@@ -1,0 +1,299 @@
+
+
+===== PAGE 3 =====
+i 
+ 
+TABLE OF CONTENTS 
+ 
+LIST OF TABLES .........................................................................................................................v 
+LIST OF FIGURES ..................................................................................................................... ix 
+LIST OF ANNEXES .................................................................................................................... ix 
+ACRONYMS AND ABBREVIATIONS ......................................................................................x 
+FOREWORD............................................................................................................................... xii 
+ACKNOWLEDGEMENTS ...................................................................................................... xiv 
+EXECUTIVE SUMMARY .........................................................................................................xv 
+CHAPTER 1. INTRODUCTION ............................................................................................1 
+1.1. Introduction ...................................................................................................................... 1 
+1.2. Socio-economic Environment .......................................................................................... 3 
+1.3. Objectives of the Integrated Household Survey (IHS)..................................................... 4 
+1.4. Sampling and Coverage of the Survey ............................................................................. 4 
+ Sampling ................................................................................................................... 4 
+1.4.2 Sample selection and implementation ...................................................................... 5 
+ Sample probabilities and Sampling weights ............................................................. 8 
+ Weights adjustments ................................................................................................. 8 
+ Survey instruments.................................................................................................... 9 
+1.5. Training of survey teams ................................................................................................ 11 
+1.6. Survey Organization ....................................................................................................... 11 
+1.7. Data Collection ............................................................................................................... 11 
+1.8. Data Processing .............................................................................................................. 12 
+CHAPTER 2. DEMOGRAPHIC CHARACTERISTICS ...................................................13 
+2.1. Age-Sex Distribution...................................................................................................... 13 
+2.2. Dependency Ratio .......................................................................................................... 14 
+2.3. Population by Sex........................................................................................................... 15 
+2.4. Household Size ............................................................................................................... 16 
+2.5. Working-age population ................................................................................................. 17 
+ 
+ 
+
+===== PAGE 4 =====
+ii 
+ 
+CHAPTER 3. EDUCATION ..................................................................................................19 
+3.1. Introduction .................................................................................................................... 19 
+3.2. Population Ever Attended School .................................................................................. 19 
+3.3. Highest Level of Education reached .............................................................................. 21 
+3.4. Highest Level of Education by Sex ................................................................................ 22 
+3.5. Reasons for not being currently in school ...................................................................... 24 
+3.6. Enrolment Rate ............................................................................................................... 27 
+3.6.1 Gross Enrolment Rate ............................................................................................. 27 
+3.6.2 Net Enrolment Rate................................................................................................. 29 
+3.7. Literacy Rates ................................................................................................................. 30 
+3.8. Expenditures on Education............................................................................................. 32 
+CHAPTER 4. HEALTH .........................................................................................................35 
+4.1. Introduction .................................................................................................................... 35 
+4.2. Morbidity ........................................................................................................................ 35 
+4.2.1 Morbidity rates ........................................................................................................ 35 
+4.2.2 Morbidity Patterns by Type of Illness/injury .......................................................... 36 
+4.2.3 Population Sick/Injured by Type of Illness and Broad Age-groups ....................... 38 
+4.3. Action taken when sick .................................................................................................. 40 
+4.3.1 Population who consulted a health practitioner (Use) ............................................ 40 
+4.3.2 Population Who Were Sick by Type of Health Practitioner Consulted (Use) ........ 41 
+4.4. Reasons for not seeking medical care ............................................................................ 42 
+4.5. Time Taken to Reach Health Facilities .......................................................................... 43 
+4.6. Maternal and Child Health Care Delivery...................................................................... 45 
+4.7. Assistance during delivery ............................................................................................. 46 
+4.8. Child Immunization........................................................................................................ 47 
+CHAPTER 5. LABOUR .........................................................................................................48 
+5.1. Introduction .................................................................................................................... 48 
+5.2. Working Age Population ................................................................................................ 48 
+5.3. Economic Activity Status ............................................................................................... 49 
+5.4. Employment Status ........................................................................................................ 50 
+5.5. Youth Labour ................................................................................................................. 57 
+
+===== PAGE 5 =====
+iii 
+ 
+5.6. Child Labour .................................................................................................................. 67 
+5.6.1 Population Profile of Children Aged 7-14 Years .................................................... 68 
+5.6.2 Child Labour and Industry ...................................................................................... 68 
+CHAPTER 6. SOCIAL AMENITIES ...................................................................................70 
+6.1. Introduction .................................................................................................................... 70 
+6.2. Tenure of Accommodation............................................................................................. 70 
+6.3. Type of Owner-Occupied Households ........................................................................... 71 
+6.4. Main Source of Cooking Fuel ........................................................................................ 73 
+6.5. Main Source of Lighting Fuel ........................................................................................ 74 
+6.6. Types of material used for housing ................................................................................ 75 
+6.7. Household Solid Waste Disposal ................................................................................... 77 
+CHAPTER 7. WATER AND SANITATION .......................................................................80 
+7.1. Introduction .................................................................................................................... 80 
+7.2. Main Source of Drinking Source ................................................................................... 80 
+7.3. Household Sanitation ..................................................................................................... 82 
+CHAPTER 8. GOVERNANCE .............................................................................................85 
+8.1. Introduction .................................................................................................................... 85 
+8.2. National Council for Civic Education ............................................................................ 85 
+8.3. Alternative Dispute Resolution Secretariat .................................................................... 88 
+CHAPTER 9. ENVIRONMENT ...........................................................................................90 
+9.1. Environmental Messages................................................................................................ 90 
+9.2. Environmental concerns ................................................................................................. 92 
+9.3. Forest destruction ........................................................................................................... 93 
+9.4. Type of disaster that Affected Households .................................................................... 94 
+9.5. Distribution of households by coping mechanism in time of need ................................ 97 
+CHAPTER 10. CRIME AND SECURITY .............................................................................99 
+10.1. Introduction ................................................................................................................ 99 
+10.2. Crime experienced in the last 5 years ......................................................................... 99 
+10.3. Households with a police or neighbourhood watch system ..................................... 101 
+10.4. Households/Communities trust in the police ............................................................ 104 
+ 
+
+===== PAGE 6 =====
+iv 
+ 
+CHAPTER 11. TRANSFERS AND REMITTANCES ........................................................105 
+11.1. Introduction .............................................................................................................. 105 
+11.2. Remittances received by source of transfers ............................................................ 105 
+11.3. Transfers Received by Sender's Local Government Area ........................................ 106 
+11.4. Households that made out transfers .......................................................................... 107 
+CHAPTER 12. CREDIT AND SAVING ..............................................................................109 
+12.1. Introduction .............................................................................................................. 109 
+12.2. Access to credit and reasons for not borrowing ....................................................... 109 
+12.3. Population who had access to credit by source of credit .......................................... 111 
+12.4. Loans received by main purpose .............................................................................. 113 
+12.5. Households With a Savings and/or Osusu account .................................................. 115 
+CHAPTER 13. AGRICULTURE ..........................................................................................116 
+13.1. Introduction .............................................................................................................. 116 
+13.2. Crop Production and Sales ....................................................................................... 116 
+13.3. Livestock Ownership ................................................................................................ 125 
+13.4. Use of Inputs ............................................................................................................. 127 
+REFERENCES ...........................................................................................................................129 
+ANNEX .......................................................................................................................................130 
+ 
+ 
+  
+
+===== PAGE 7 =====
+v 
+ 
+LIST OF TABLES 
+ 
+Table 1.1.1: Poverty surveys Conducted  in The Gambia .............................................................. 2 
+Table 1.4.1: First Stage Sampling Probability of Enumeration Areas by Local Government Area 
+and District, 2015/16 ....................................................................................................................... 6 
+Table 1.4.2: Allocation of Households by Local Government Area and District, 2015/16 ........... 7 
+Table 2.1.1: Distribution of Population by Sex, Broad Age-groups and Area of Residence ....... 13 
+Table 2.3.1: Distribution of Population by Sex and Local Government Area .............................. 15 
+Table 2.4.1: Distribution of Households by Household Composition, Local Government Area 
+and Sex of Household Head .......................................................................................................... 16 
+Table 3.2.1: Distribution of Population (3+ years) who Ever Attended School by Sex and Local 
+Government Area .......................................................................................................................... 20 
+Table 3.3.1: Distribution of Population (3+ years) by Highest Level of Education Completed and 
+Local Government Area ................................................................................................................ 22 
+Table 3.4.1: Distribution of Population (3+ years) by Highest Level of Education, Sex and Local 
+Government Area .......................................................................................................................... 23 
+Table 3.5.1: Distribution of Children (3-18 years) Who Have Ever Attended School by Reason 
+Not Currently Attending School,  Local Government Area, Area of Residence, and Sex ........... 26 
+Table 3.6.1: Gross Enrolment Rate (GER) by Level of Education, Sex and Local Government 
+Area ............................................................................................................................................... 28 
+Table 3.6.2: Net Enrolment rates (NER) by by Level of Education, Sex and Local Government 
+Area ............................................................................................................................................... 30 
+Table 3.7.1: Distribution of Adult (15+ years) Literacy Rates by Sex and Local Government 
+Area ............................................................................................................................................... 31 
+Table 3.7.2: Youth (15-24 years) Literacy Rates by Sex and Local Government Area ............... 32 
+Table 3.8.1: Mean annual Household Education Costs by Key Components (GMD) by Local 
+Government Area and Deciles ...................................................................................................... 33 
+Table 4.2.1: Distribution Morbidity rate by Sex and Local Government Area ............................ 36 
+Table 4.2.2: Distribution of Population Sick/injured by Main Type of Illness and Local 
+Government Area .......................................................................................................................... 37 
+Table 4.2.3: Distribution of the Sick Population by Type of Sickness and Broad Age-Groups .. 39 
+Table 4.3.1: Distribution of Population who Consulted a Health Practitioner (use) by Sex and 
+Local Government Area ................................................................................................................ 40 
+Table 4.3.2: Distribution of Population who were Sick by Type of Health Practitioner Consulted 
+(use) and Local Government Area ................................................................................................ 42 
+Table 4.4.1: Distribution of Population by Main Reason for Not Using Medical Care by Loal 
+Government Area .......................................................................................................................... 43 
+Table 4.5.1: Distribution of Population by Access to Health Facilities and Time Taken to Health 
+Facility by Local Government Area ............................................................................................. 44 
+
+===== PAGE 8 =====
+vi 
+ 
+Table 4.6.1: Distribution of Births for Children (0-59 months) by Place of Delivery and Local 
+Government Area .......................................................................................................................... 45 
+Table 4.7.1: Distribution of Births for Children (0-59 monhts) by Type of Assistance during 
+Delivery and Local Government Area .......................................................................................... 46 
+Table 4.8.1: Distribution of Children (0-59 months) by Type of Immmunization Vaccine and 
+Local Government Area ................................................................................................................ 47 
+Table 5.2.1: Distribution of Working Age Population (15-64 years) by Sex and Local 
+Government Area .......................................................................................................................... 49 
+Table 5.3.1: Distribution of Population (15-64 years) by Activity status, Sex and Local 
+Government Area .......................................................................................................................... 50 
+Table 5.4.1: Distribution of Employed Population (15-64 years) by Sector of Employment and 
+Local Government Area ................................................................................................................ 51 
+Table 5.4.2: Distribution of Employed Population (15-64 years) by Sector of Employment  and 
+Education level.............................................................................................................................. 52 
+Table 5.4.3: Distribution of Population (15-64 years) by Sector of Employmet, Broad Age-
+Groups and Sex ............................................................................................................................. 53 
+Table 5.4.4: Distribution of Population (15-64 years) Employed by Industry of Activity and 
+Local Government Area ................................................................................................................ 55 
+Table 5.4.5: Distribution of Population (15-64 years) Employed by Industry of Activity and 
+Education level.............................................................................................................................. 56 
+Table 5.5.1: Distribution of Youth  (15-35 years) by Sex and Local Government Area .............. 58 
+Table 5.5.2: Distribution of Youth (15-35 years) by Work Status, Sex and Local Government 
+Area ............................................................................................................................................... 59 
+Table 5.5.3: Distribution of Youth (15-35 years) by Economic Activity Status, Sex and Local 
+Government Area .......................................................................................................................... 60 
+Table 5.5.4: Distribution of Economically Active Youth (15-35 years) by Employment Status, 
+Sex and Local Government Area .................................................................................................. 61 
+Table 5.5.5: Distribution of Youth (15-35 years) by Work Status, Sex, Area of Residence and 
+Broad Age Groups ........................................................................................................................ 62 
+Table 5.5.6: Distribution of Working Youth Population (15-35 years) by Sector of Employment 
+and Local Government Area ......................................................................................................... 63 
+Table 5.5.7: Distribution of Working Youth Population (15-35 years) by Sector of Employment 
+and Education Level ..................................................................................................................... 64 
+Table 5.5.8: Distribution of Working Population (15-35 years) by Sector of Employment and 
+Broad Age-groups ......................................................................................................................... 65 
+Table 5.5.9: Distribution of Working Population (15-35 years) by Industry of Activity and Local 
+Government Area .......................................................................................................................... 66 
+Table 5.5.10: Distribution of Working Youth Population (15-35 years) by Education Level and 
+Industry of Activity ....................................................................................................................... 67 
+Table 5.6.1: Number of Children aged 7-14 years by Age-group, Area of Residence and Sex ... 68 
+
+===== PAGE 9 =====
+vii 
+ 
+Table 5.6.2: Distribution of Working Children (7-14 years) by Sex and Type of Industry ......... 69 
+Table 6.2.1: Distribution of Households by Type of House Ownership and Local Government 
+Area ............................................................................................................................................... 70 
+Table 6.3.1: Distribution of Owner-occupied Households by Type of Tenure and Local 
+Government Area .......................................................................................................................... 71 
+Table 6.4.1: Distribution of Households by Non-wood Fuel Use, Main Source of Fuel for 
+Cooking and Local Government Area .......................................................................................... 73 
+Table 6.4.2: Distribution of Households by Location of Cooking Place and Loal Government 
+Area ............................................................................................................................................... 74 
+Table 6.5.1: Distribution of Households by Main Source of Lighting and Local Government 
+Area ............................................................................................................................................... 75 
+Table 6.6.1 : Distribution of Households by Main Material Used for Wall Construction and Local 
+Government Area .......................................................................................................................... 76 
+Table 6.6.2: Distribution of Households by Main Roof Material and Local Government Area .. 76 
+Table 6.6.3: Distribution of Households by Main  Floor Material and Local Government Area 77 
+Table 6.7.1: Distribution of Households by Improved Garbage Disposal, Type of Main Waste 
+Disposal and Local Government Area .......................................................................................... 78 
+Table 7.2.1: Distribution of Households by Improved Water Source, Main Source of Drinking 
+Water and Local Government Area .............................................................................................. 81 
+Table 7.2.2: Distribution of Households by Access to water, Time Taken to Water Supply (One 
+way) and Local Government Area ................................................................................................ 82 
+Table 7.3.1: Distribution of Households by Improved Sanitation, Main Type of Toilet and Local 
+Government Area .......................................................................................................................... 83 
+Table 8.2.1: Distribution of Households by Awareness of the National Council for Civic 
+Education (NCCE) and Local Government Area ......................................................................... 86 
+Table 8.2.2: Distribution of Households by Source of Information on National Council for Civic 
+Education (NCCE) messages and Local Government Area ......................................................... 87 
+Table 8.2.3: Distribution of Households by Awareness of the Office of the Ombudsman and Its 
+Main Functions and Local Government Area ............................................................................... 87 
+Table 8.2.4: Distribution of Households by Main Reason for Lack of Independence of the Office 
+of the Ombudsman and Local Government Area ......................................................................... 88 
+Table 8.3.1: Distribution of Households by Awareness of the Alternative Dispute Resolution 
+Secretariat (ADRS), Its Functions and Local Government Area .................................................. 89 
+Table 8.3.2: Distribution of Households by Perception of the Election Processes and Local 
+Government Area .......................................................................................................................... 89 
+Table 9.1.1: Distribution of Households by Source of Type of Envrionmental Messages 
+Received, Type of Message, Local Government Area and Household Head Characteristics ...... 91 
+Table 9.2.1: Distribution of Households by Belief of the Authorities in Addressing 
+Environmental Concerns, Local Government Area and Household Head Charateristics ............ 93 
+
+===== PAGE 10 =====
+viii 
+ 
+Table 9.4.1: Distribution of Households by Cause of Disaster, Local Government Area and 
+Household Head Characteristics ................................................................................................... 95 
+Table 9.5.1: Distribution of Households by Coping Mechanism in Time of Need and Local 
+Government Area .......................................................................................................................... 98 
+Table 10.2.1: Distribution of Households that Experienced any Crime in the last 5 years by Type 
+and Local Government Area ....................................................................................................... 100 
+Table 10.3.1: Distribution of Households with a Police or Neighbourhood Watch System by 
+Local Government Area .............................................................................................................. 101 
+Table 10.3.2: Distribution of Households by Major Cause of Conflict in Community by Type and 
+Local Government Area .............................................................................................................. 103 
+Table 10.4.1: Distribution of Households by Trust in Police Local Government Area ............. 104 
+Table 11.2.1: Distribution of Households that Received Remittances by Source of Transfers and 
+Local Government Area .............................................................................................................. 106 
+Table 11.3.1: Distribution of Population that Received Transfers by Sender's Residence and 
+Local Government Area .............................................................................................................. 107 
+Table 11.4.1: Distribution of Households that Made Out Transfers and To Whom by Local 
+Government Area ........................................................................................................................ 108 
+Table 12.2.1: Distribution of Households by Access to Credit and Reason for Not Borrowing by 
+Local Government Area .............................................................................................................. 110 
+Table 12.3.1: Distribution of Population who had Access to Credit by Formal-informal Type and 
+Local Government Area .............................................................................................................. 111 
+Table 12.4.1: Distribution of Loans Received by Main Purpose and Local Government Area . 114 
+Table 12.5.1: Distribution of Households With a Savings and/or Osusu account and Local 
+Government Area ........................................................................................................................ 115 
+Table 13.2.1: Mode of acquisition of farmed land parcels by Local Government Area ............ 118 
+Table 13.2.2: Current Primary use of Parcel of Land by Local Government Area .................... 119 
+Table 13.2.3: Reasons for Growing Crops on Fewer Plots Compared to Last Season by Local 
+Government Area ........................................................................................................................ 120 
+Table 13.2.4: Type of Crops Grown for Sale or Subsistence, IHS 2010 and 2015/16 ............... 122 
+Table 13.2.5: Average Sales by Type of Crop (Non-zeros households) .................................... 124 
+Table 13.3.1: Proportion of Households by Type of Livestock Owned by Local Government 
+Area and Sex of Household Head ............................................................................................... 126 
+ 
+  

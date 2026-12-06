@@ -1,0 +1,607 @@
+
+
+===== PAGE 1 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal : RAPPORT FINAL I 
+ 
+  
+
+===== PAGE 2 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL II 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+AGENCE NATIONALE DE LA STATISTIQUE ET DE LA 
+DEMOGRAPHIE 
+ 
+ 
+ 
+ 
+Enquête  Ha rm onisé e  sur le s Conditions de  Vie  de s 
+Ménages  (EHCVM I I ) au Sénégal  
+ 
+RAPPORT FINAL 
+ 
+  
+ 
+                                          
+ 
+Juillet 2024 
+
+
+===== PAGE 3 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL III 
+ 
+Table des matières 
+RESUME VII 
+TABLEAUX RECAPITULATIFS DES PRINCIPAUX INDICATEURS IX 
+LISTE DES TABLEAUX X 
+LISTES DES GRAPHIQUES XIII 
+LISTES DE CARTES XIV 
+LISTES DES ABREVIATIONS XV 
+INTRODUCTION XVI 
+CHAPITRE I : PRESENTATION DE L’ENQUETE 18 
+I.1. APPROCHE METHODOLOGIQUE 18 
+ PLAN DE SONDAGE 18 
+ BASES DE SONDAGE 19 
+ ECHANTILLONNAGE 20 
+ ORGANISATION SUR LE TERRAIN 21 
+ PRESENTATION DES OUTILS DE COLLECTE 22 
+I.1.5.1. Les questionnaires 22 
+I.1.5.2. L’application de collecte 23 
+I.1.5.3. Le manuel de l’enquêteur et l’album photo 23 
+I.2. APUREMENT ET TRAITEMENT DES DONNEES 24 
+I.3. MESURE DE LA PAUVRETE 24 
+ CONCEPTS ET DEFINITIONS 24 
+ INDICATEUR DE BIEN-ETRE 25 
+ SEUIL DE PAUVRETE 26 
+CHAPITRE II : TENDANCES DE LA PAUVRETE ET DES INEGALITES 27 
+II.1. EVOLUTION DES INDICATEURS DE PAUVRETE 27 
+ PAUVRETE GLOBALE 27 
+ EXTREME PAUVRETE 28 
+ EVOLUTION DES INEGALITES 29 
+II.2. DYNAMIQUE DE LA PAUVRETE 29 
+ DYNAMIQUE DE LA PAUVRETE AU NIVEAU NATIONAL 29 
+ DYNAMIQUE DE LA PAUVRETE PAR MILIEU DE RESIDENCE 30 
+CONCLUSION 31 
+CHAPITRE III : PROFIL DE LA PAUVRETE 32 
+III.1. PAUVRETE ET LIEU DE RESIDENCE : NIVEAU ET ANALYSE SPATIALE 32 
+ PAUVRETE ET MILIEU DE RESIDENCE 32 
+ PAUVRETE DANS LES REGIONS 33 
+III.2. PAUVRETE ET CARACTERISTIQUES SOCIODEMOGRAPHIQUES 34 
+ PAUVRETE ET STRUCTURE DE L’AGREGAT DE CONSOMMATION DES MENAGES 34 
+ PAUVRETE ET TAILLE DU MENAGE 35 
+ PAUVRETE SELON LE SEXE ET L’AGE DU CHEF DE MENAGE 36 
+ PAUVRETE ET NIVEAU D’INSTRUCTION DU CHEF DE MENAGE 36 
+ PAUVRETE ET STATUT MATRIMONIAL DU CHEF DE MENAGE 37 
+ PAUVRETE ET SITUATION DANS L’EMPLOI DU CHEF DE MENAGE 38 
+CONCLUSION 40 
+
+===== PAGE 4 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL IV 
+ 
+CHAPITRE IV : PAUVRETE ET EDUCATION 41 
+IV.1. STATISTIQUES DE BASE SUR L’EDUCATION 41 
+ NIVEAU D’ALPHABETISATION 41 
+ SCOLARISATION AU PRIMAIRE ET AU SECONDAIRE 42 
+ APPRECIATION DE L’OFFRE EDUCATIVE AU PRIMAIRE ET AU SECONDAIRE 42 
+IV.2. ANALYSE DES LIENS ENTRE EDUCATION ET PAUVRETE 44 
+ NIVEAU D’ALPHABETISATION ET DE SCOLARISATION SELON LE QUINTILE DE PAUVRETE 44 
+ APPRECIATION DE L’OFFRE EDUCATIVE SELON LE QUINTILE DE BIEN-ETRE 45 
+ DEPERDITION SCOLAIRE SELON LE QUINTILE DE BIEN-ETRE 47 
+ DEPENSES SCOLAIRES ET NIVEAU DE BIEN-ETRE 47 
+IV.3. STRATEGIES DE RESILIENCE DES APPRENANTS FACE A LA COVID-19 49 
+CONCLUSION 50 
+CHAPITRE V : PAUVRETE ET SANTE 51 
+V.1. STATISTIQUES DE BASE SUR LA SANTE 51 
+ ETAT DE SANTE DE LA POPULATION 51 
+ PROBLEME DE SANTE DE LA POPULATION 52 
+ TYPES DE STRUCTURES POUR LES CONSULTATIONS MEDICALES 53 
+ SATISFACTION DE LA QUALITE DES PRESTATIONS 54 
+V.2. ANALYSE DES LIENS ENTRE SANTE ET PAUVRETE 55 
+ ETAT DE SANTE DE LA POPULATION SELON LE QUINTILE DE PAUVRETE 55 
+ PROBLEME DE SANTE DE LA POPULATION SELON LE QUINTILE DE NIVEAU DE VIE 55 
+ TYPES DE STRUCTURES POUR LA CONSULTATION MEDICALE SELON LE QUINTILE DE PAUVRETE 56 
+ SATISFACTION ET RAISON DE NON-CONSULTATION SELON LE QUINTILE DE PAUVRETE 57 
+CONCLUSION 58 
+CHAPITRE VI : PAUVRETE ET EMPLOI 59 
+VI.1. DEFINITION DES CONCEPTS 59 
+VI.2. CARACTERISTIQUES DE LA POPULATION EN AGE DE TRAVAILLER 61 
+ STRUCTURE PAR STRATE ET RATIOS DE DEPENDANCE 61 
+ STRUCTURE PAR SEXE ET PAR MILIEU DE RESIDENCE SELON LE NIVEAU D’ETUDES 62 
+ STRUCTURE PAR QUINTILE DE NIVEAU DE VIE SELON LE NIVEAU D’ETUDES 62 
+VI.3. SITUATION DU MARCHE DU TRAVAIL 63 
+ NIVEAU D’ACTIVITE 63 
+ NIVEAU D’EMPLOI 64 
+VI.4. CARACTERISTIQUES DE L’EMPLOI 65 
+ EMPLOI ET SECTEUR INSTITUTIONNEL 65 
+VI.4.1.1. Profilage selon le milieu de résidence 65 
+VI.4.1.2. Profilage selon les quintiles de niveau de vie 66 
+ STATUT DANS L’EMPLOI 66 
+VI.4.2.1. Profilage selon le milieu de résidence 66 
+VI.4.2.2. Profilage selon les quintiles de niveau de vie 67 
+ EMPLOI SELON LES BRANCHES D’ACTIVITE 67 
+VI.4.3.1. Profilage selon le milieu de résidence 68 
+VI.4.3.2. Profilage selon les quintiles de niveau de vie 68 
+VI.5. ANALYSE DU NIVEAU DE SALAIRE 68 
+VI.6. ANALYSE DES HEURES DE TRAVAIL HEBDOMADAIRES 69 
+ HEURES DE TRAVAIL PAR SEMAINE SELON LE SEXE ET LE STATUT DE PAUVRETE DES ACTIFS OCCUPES. 70 
+ HEURE DE TRAVAIL ET NIVEAU DE BIEN-ETRE 70 
+
+===== PAGE 5 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL V 
+ 
+CONCLUSION 71 
+CHAPITRE VII : PAUVRETE ET CADRE DE VIE 72 
+VII.1. PAUVRETE ET CARACTERISTIQUES DU LOGEMENT 72 
+ TYPE DE LOGEMENT 72 
+ NATURE DES MATERIAUX DU LOGEMENT 73 
+VII.1.2.1. Nature des murs 73 
+VII.1.2.2. Nature du toit 73 
+VII.1.2.3. Type de revêtement du sol 74 
+ STATUT D’OCCUPATION DU LOGEMENT 75 
+VII.1.3.1. Propriétaire avec titre 75 
+VII.1.3.2. Propriétaire sans titre 75 
+VII.1.3.3. Location 76 
+VII.2. PAUVRETE ET ACCES AUX SERVICES DE BASE 77 
+ ACCES A L’ELECTRICITE 77 
+VII.2.1.1. Source d’éclairage 77 
+VII.2.1.2. Niveau d’accès à l’électricité 78 
+VII.2.1.3. Type d’abonnement au réseau électrique 79 
+ ACCES A L’EAU 80 
+VII.2.2.1. Niveau d’accès à l’eau 80 
+VII.2.2.2. Type de source 82 
+ ACCES A L’ASSAINISSEMENT ET AUX SERVICES DE PROPRETE 82 
+VII.2.3.1. Accès aux toilettes 82 
+VII.2.3.2. Evacuation des matières fécales 83 
+VII.2.3.3. Evacuation des eaux usées 84 
+ EVACUATION DES ORDURES MENAGERES 84 
+ ACCES A L’ENERGIE DE CUISSON 85 
+ ACCES AUX TELECOMMUNICATIONS 86 
+VII.2.6.1. Accès des ménages à la téléphonie 86 
+VII.2.6.2. Accès des individus à la téléphonie 86 
+VII.2.6.3. Accès internet 87 
+CONCLUSION 88 
+CHAPITRE VIII : PAUVRETE, INSECURITE ALIMENTAIRE, CHOCS ET RESILIENCE 89 
+VIII.1. INSECURITE ALIMENTAIRE 89 
+ L’ECHELLE DE MESURE DE LA FAIM BASEE SUR LES EXPERIENCES 89 
+ L’EXPERIENCE DE LA FAIM 90 
+ PREVALENCE DE L’INSECURITE ALIMENTAIRE BASEE SUR LES EXPERIENCES 91 
+VIII.1.3.1. Prévalence de l’insécurité alimentaire selon le milieu de résidence 91 
+VIII.1.3.2. Prévalence de l’insécurité alimentaire selon le statut de pauvreté et le niveau de 
+bien-être 92 
+VIII.2. CHOCS ET STRATEGIES D’ADAPTATION 93 
+ PRINCIPAUX CHOCS AFFECTANT LES MENAGES 94 
+VIII.2.1.1. Prévalence des chocs selon le milieu de résidence 94 
+VIII.2.1.2. Prévalence des chocs selon de niveau de vie 94 
+VIII.2.1.3. Prévalence des chocs selon les régions 95 
+ STRATEGIES D’ADAPTATION 96 
+VIII.3. EFFET  DE LA COVID-19 97 
+ INCIDENCE DES CHOCS LIES A LA COVID-19 97 
+
+===== PAGE 6 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL VI 
+ 
+ EFFET DE LA COVID-19 SELON LE QUINTILE DE BIEN-ETRE 98 
+ EFFETS DU COVID-19 SELON LE SEXE 99 
+ IMPACT DE LA COVID-19 SELON LA REGION 99 
+CONCLUSION 101 
+CHAPITRE IX : PAUVRETE SUBJECTIVE 102 
+ APPRECIATION DES MENAGES DE LEUR NIVEAU DE VIE SUR LA BASE DE LEUR REVENU 102 
+ APPRECIATION DES MENAGES DE LEUR NIVEAU DE VIE COMPARE A CELUI DES AUTRES DE LA MEME LOCALITE
+ 103 
+ APPRECIATION DES MENAGES SUR LEUR SITUATION PAR RAPPORT A LA PAUVRETE 103 
+CONCLUSION 104 
+CHAPITRE X : PAUVRETE ET GOUVERNANCE, PAIX ET SECURITE (GPS) 105 
+X.1. DEMOCRATIE ET SON FONCTIONNEMENT 105 
+ DEMOCRATIE ET SES PRINCIPES FONDAMENTAUX 105 
+ SATISFACTION ET SYSTEMES POLITIQUES 107 
+ DISCRIMINATION ET SEXE 108 
+X.2. ETAT DE LA CORRUPTION 110 
+ NIVEAU DE LA CORRUPTION 110 
+ LUTTE CONTRE LA CORRUPTION 111 
+X.3. BONNE GOUVERNANCE 112 
+ PERCEPTION DE LA POPULATION SUR LE POUVOIR DES AUTORITES LOCALES 112 
+ GOUVERNANCE INCLUSIVE 113 
+ PERCEPTION SUR LES POLITIQUES ET BUDGETS 114 
+ PARTICIPATION CITOYENNE A LA VIE POLITIQUE 114 
+X.4. PAIX ET SECURITE 116 
+ SENTIMENT D’INSECURITE 116 
+ AGRESSION 117 
+CONCLUSION 118 
+CHAPITRE XI : CONCLUSION GENERALE 119 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+===== PAGE 7 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL VII 
+ 
+RESUME 
+Le Sénégal a réalisé, avec l’accompagnement de la Commission de l'Union Economique et 
+Monétaire Ouest-Africaine (UEMOA) et de la Banque Mondiale (BM), une seconde édition de  
+l’enquête harmonisée sur les conditions de vie des ménages (EHCVM). L’objectif de l’EHCVM 
+est de renforcer les capacités des Etats membres de l’U nion dans la conception, la mise en 
+œuvre, le traitement et l'analyse des données d’enquêtes pour l'évaluation de la pauvreté. La 
+première enquête du Programme a été réalisée en 2018-2019.  
+Cette deuxième enquête d’envergure nationale a porté sur un échantillon de 7120 ménages et 
+a mobilisé d’importantes ressources financières et matérielles. La collecte s’est tenue en deux 
+vagues et sur les mêmes périodes que la première édition. La première vague s’est déroulée 
+du 06 novembre 2021 au 05 janvier 2022, et la seconde du 22 avril au 22 juillet 2022.  
+Les principaux résultats de cette enquête montrent que le taux de pauvreté monétaire est 
+évalué à 37,5% en 2021/2022 ; soit une légère baisse de 0,3 point de pourcentage par rapport 
+à 2018/2019 (37,8%). Toutefois, en termes d’effectifs, le nombre de personnes vivant dans la 
+pauvreté a augmenté de près de 500 000 personnes entre 2018/2019 et 2021/2022 du fait 
+d’un rythme d’évolution annuelle de la population plus rapide que celui de la baisse de la 
+pauvreté.  
+L’extrême pauvreté a également enregistré une dim inution, passant de 6,8% à 5,6%.  La 
+pauvreté est plus accentuée en milieu rural avec un taux de 53,3% contre 20,0% pour le milieu 
+urbain. Au niveau régional, la pauvreté est plus accentuée dans les régions de Kédougou 
+(65,7%), Sédhiou (64,4%), Tambacounda (62,8%) et Kolda (62,5%). Par contre, elle est moins 
+importante dans les régions de Dakar (9,3%), Thiès (29,9%), Saint-Louis (37,3%) et Diourbel 
+(37,4%).  
+Les personnes vivant dans des ménages dirigés par des hommes sont les plus affectées avec 
+un taux de pauvreté de 42,0 % contre 24,7% parmi les personnes vivant dans des ménages 
+dirigés par des femmes. De plus, 41,0 % des personnes vivant dans des ménages dirigés par 
+des chefs âgés de 50 à 59 ans se trouvent sous le seuil de pauvreté. Il a été relevé que le taux 
+de pauvreté est plus élevé chez les personnes dont le chef de ménage n'a aucun niveau 
+d'instruction (44,9 %). 
+  
+
+===== PAGE 8 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL VIII 
+ 
+L’insécurité alimentaire demeure une réalité au Sénégal en 2022 avec une prévalence de 29,9% 
+pour l’insécurité alimentaire modérée ou sévère et de 3,9% pour celle sévère. Elle affecte plus 
+les personnes les plus pauvres (50,3%) et le milieu rural (37,4%). Au niveau régional, 
+Tambacounda (55,1%), Kolda (50,0%), Kédougou (44,8%), Sédhiou (40,1%) et Matam 
+(44,0%) sont les plus affectées.  
+En ce qui concerne la gouvernance, la paix et la sécurité, en 2021-2022, 48,0% des sénégalais 
+pensent que les droits de l’homme ne sont pas respectés ; 87,3% déclarent que la corruption 
+est un problème majeur. De même, 49,5% des sénégalais ne se sentent pas en sécurité dans 
+leur quartier ou localité après la tombée de la nuit, et 3,7% ont déclaré avoir subi au moins 
+une agression au cours de l'année précédant l'enquête. 
+  
+
+===== PAGE 9 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL IX 
+ 
+TABLEAUX RECAPITULATIFS DES PRINCIPAUX INDICATEURS 
+Indicateurs 
+Valeurs 
+Urbain 
+Rural National Dakar urbain Autres 
+urbains Ensemble 
+Dépenses moyennes de consommation et seuil de pauvreté 
+Dépenses annuelles moyennes de consommation par tête (en FCFA) 868 671 550 578 697 989 402 240 542 706 
+Seuil de pauvreté annuel (en FCFA) 369 666 369 666 369 666 369 666 369 666 
+Seuil de l'extrême pauvreté annuel (en FCFA) 196 233 196 233 196 233 196 233 196 233 
+Pauvreté 
+Taux de pauvreté (%)  8,8  29,7 20,0  53,3  37,5 
+Taux de l'extrême pauvreté (%)  0,2   3,2 1,8  9,0   5,6 
+Profondeur de la pauvreté (%)  1,1  6,8 4,2   15,7   10,2 
+Sévérité de la pauvreté (%)  0,2   2,4 1,4   6,3   4,0 
+Inégalité 
+Indice de Gini (%)  0,33  0,32 0,33  0,27  0,33 
+Santé 
+Taux de morbidité (%)     24,9  19,7  22,1 
+Proportion de personnes en situation de handicap (%)     9,6  7,5  8,5 
+Proportion des malades ayant recouru aux services de santé (%)     56,3  57,7  56,9 
+Logement 
+Proportion de ménages locataires (%) 40,4 14,7   2,0  16,4 
+Taux d’accès à l'eau potable (%)  96,9  93,3   91,8 93,7 
+Taux d’accès à l'électricité (%)  98,5 92,2   66,6 82,3  
+Taux de pénétration du téléphone mobile (% de ménages avec au 
+moins un membre disposant de téléphone portable)  99,6 99,6   99,0 99,3 
+Taux d'accès au téléphone mobile (individus de 12 ans et plus 
+disposant d'un téléphone) (%)  78,9 68,5   58,4 66,4 
+Taux d'utilisation de téléphone portable (%)  79,3 67,2   56,6 64,8 
+Proportion de ménages abonnés au réseau de téléphone fixe (%)  5,8 1,9   0,2 2,2 
+Taux d'accès à internet (%)  71,0  52,8   31,3 46,8 
+Insécurité Alimentaire 
+Prévalence de l’insécurité alimentaire sévère (FIES, FAO) (%) 2,6 3,5   4,9 3,9 
+Prévalence de l'insécurité alimentaire (sévère ou modérée) (FIES, FAO) 
+(%) 20,8 26,9   37,4 29,9 
+Pauvreté Subjective 
+Taux de pauvreté subjective (%) 43,3 53,4  65,9 56,2 
+Gouvernance, Paix et Sécurité 
+Personnes ayant 18 ans ou plus qui pensent que les droits de l'homme 
+sont respectés (%) 53,3 49,4  50,2 50,6 
+Personnes ayant 18 ans ou plus satisfaits du fonctionnement de la 
+démocratie (%) 42,9 41,7  43,7 43,0 
+Personnes ayant 18 ans ou plus qui pensent que la corruption constitue 
+un problème pour le pays (%) 91,2 86,8  85,3 87,3 
+Personnes ayant 18 ans ou plus qui pensent que leur conseil 
+local/communal consulte les citoyens dans la prise de décision (%) 6,1 11,1  14,1 11,2 
+Personnes ayant 18 ans ou plus qui ont déclaré avoir subi au moins une 
+agression au cours de l'année précédant l'enquête (%) 7,0 3,5  1,9 3,7 
+Personnes ayant 18 ans ou plus qui ne se sentent pas en sécurité 
+quand elles marchent seules dans leur quartier/localité après la tombée 
+de la nuit (%) 62,7 42,9  45,1 49,2 
+Source : ANSD, EHCVM II, 2021/2022 
+ 
+ 
+  
+  
+
+===== PAGE 10 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL X 
+ 
+LISTE DES TABLEAUX  
+Tableau I-1 : Répartition du nombre de points de vente visités par zone géographique ....................... 20 
+Tableau I-2 : Répartition de l’échantillon par strate et par région ......................................................... 20 
+Tableau I-3 : Statut des ménages de l’échantillon à l’issue de la collecte de la deuxième édition ........ 21 
+Tableau II-1 : Evolution du taux et des contributions absolues à la pauvreté par strate ....................... 27 
+Tableau II-2 : Evolution de l’effectif des pauvres selon le milieu de résidence ...................................... 28 
+Tableau II-3 : Evolution de l’effectif de l’extrême pauvreté selon le milieu de résidence ...................... 29 
+Tableau II-4 : Evolution de l'indice de Gini .............................................................................................. 29 
+Tableau II-5 : Transition de la pauvreté des ménages du panel ............................................................. 30 
+Tableau II-6 : Transition de la pauvreté des ménages par milieu de résidence ...................................... 30 
+Tableau III-1 : Indicateurs de la pauvreté selon le milieu de résidence .................................................. 33 
+Tableau III-2 : Indicateurs de la pauvreté selon la région ....................................................................... 34 
+Tableau III-3 : Répartition des dépenses de consommation par poste selon le statut de pauvreté du 
+ménage .................................................................................................................................................... 35 
+Tableau III-4 : Pauvreté et taille du ménage ........................................................................................... 35 
+Tableau III-5 : Pauvreté selon l'âge et le sexe du CM .............................................................................. 36 
+Tableau III-6 : Pauvreté selon le niveau d'instruction et le sexe du CM ................................................. 37 
+Tableau III-7 : Pauvreté selon la situation matrimoniale du CM ............................................................. 37 
+Tableau III-8 : Pauvreté suivant le statut d’occupation du CM ............................................................... 38 
+Tableau III-9 : Pauvreté suivant le secteur institutionnel et le statut du CM ......................................... 39 
+Tableau III-10 : Pauvreté suivant la branche du CM ............................................................................... 40 
+Tableau IV-1: Taux d'alphabétisation par milieu de résidence et selon le sexe ..................................... 41 
+Tableau IV-2: Taux de scolarisation (primaire et secondaire) par milieu de résidence et par sexe ....... 42 
+Tableau IV-3: Niveau de satisfaction et problèmes vis-à-vis du système éducatif ................................. 43 
+Tableau IV-4 : Taux d’alphabétisation selon le quintile de bien-être et selon le sexe ............................ 44 
+Tableau IV-5 : Niveau de scolarisation selon le quintile de bien-être ..................................................... 45 
+Tableau IV-6: Niveau de satisfaction et problèmes vis-à-vis du système éducatif selon le quintile de bien-
+être .......................................................................................................................................................... 46 
+Tableau IV-7 : Résultat obtenu par les élèves au cours de l'année scolaire 2019/2020 ......................... 47 
+Tableau IV-8: Dépenses moyenne d'éducation des ménages ................................................................. 48 
+Tableau IV-9: Modalités d’apprentissage utilisées durant la Covid -19 selon le sect eur d’enseignement 
+et par milieu de résidence ....................................................................................................................... 49 
+Tableau V-1: Taux de morbidité déclaré, prévalence du handicap et proportion de personnes recourant 
+aux soins .................................................................................................................................................. 52 
+Tableau V-2: Répartition des malades par type de problème de santé selon le milieu de résidence et le 
+sexe.......................................................................................................................................................... 52 
+Tableau V-3 : Répartition de la population par types de structures de santé fréquentés...................... 53 
+Tableau V-4 : Satisfaction et raison de non-consultation de la population par milieu de résidence et sexe
+ ................................................................................................................................................................. 54 
+Tableau V-5 : Morbidité, handicap et recours à un service de santé de la population selon le quintile de 
+niveau de vie ........................................................................................................................................... 55 
+Tableau V-6 : Répartition des malades par type de problème de santé selon le quintile de pauvreté .. 56 
+Tableau V-7 : Service consulté à la suite d’une maladie/blessure selon le quintile de niveau de vie .... 57 
+Tableau V-8 : Répartition des malades par niveau de satisfaction et raison de non-consultation ........ 57 
+Tableau VI-1:Répartition de la population en âge de travailler et ratios de dépendance par milieu de 
+résidence ................................................................................................................................................. 61 
+Tableau VI-2 : Répartition de la population en âge de travailler par sexe et par milieu de résidence selon 
+le niveau d’études ................................................................................................................................... 62 
+
+===== PAGE 11 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL XI 
+ 
+Tableau VI-3: Répartition de la population en âge de travailler par quintile de bien-être selon le niveau 
+d’étude .................................................................................................................................................... 62 
+Tableau VI -4: Répartition de la population en emploi par secteur institutionnel selon le milieu de 
+résidence (%) ........................................................................................................................................... 66 
+Tableau VI-5: Répartition (%) de la population en emploi par secteur institutionnel selon le niveau de 
+bien-être .................................................................................................................................................. 66 
+Tableau VI-6: Répartition des emplois selon le statut dans l’emploi, par milieu de résidence (%) ........ 67 
+Tableau VI-7 : Répartition (%) des emplois par statut dans l’emploi, selon le niveau de bien-être ....... 67 
+Tableau VI-8: Répartition (%) des emplois par branche d’activité, selon le milieu de résidence ........... 68 
+Tableau VI-9: Répartition (%) des emplois par branche d’activité selon le niveau de bien-être ............ 68 
+Tableau VI-10: Salaire mensuel selon quintile de niveau de vie et le statut de pauvreté (en FCFA) ...... 69 
+Tableau VI-11: Heures de travail par semaine des actifs occupés selon le statut de pauvreté et le sexe
+ ................................................................................................................................................................. 70 
+Tableau VI-12: Heures travaillées par semaine selon le sexe et le niveau de bien-être ......................... 70 
+Tableau VII-1 : Répartition des ménages par type de logement selon le milieu de résidence et niveau de 
+bien-être. ................................................................................................................................................. 73 
+Tableau VII-2: Principaux matériaux de construction du logement selon le milieu de résidence et le 
+niveau de bien-être ................................................................................................................................. 74 
+Tableau VII-3 : répartition des ménages selon d’occupation par zone et par niveau de bien-être ........ 75 
+Tableau VII-4 : Disposition d’acte administrative du logement par milieu de résidence (en %) ............ 76 
+Tableau VII-5 : Répartition des ménages en location selon personnes en charge du loyer ................... 77 
+Tableau VII-6 : Principale source d'éclairage des ménages selon les quintiles de pauvreté (%) ............ 78 
+Tableau VII-7 : type d'abonnement des ménages selon les quintiles de pauvreté ................................ 80 
+Tableau VII-8 : Accès à l'eau potable des ménages selon les quintiles de pauvreté .............................. 80 
+Tableau VII-9 : Sources d'accès à l'eau de boisson des ménages selon les quintiles de pauvreté ......... 82 
+Tableau VII-10 : Pourcentage de ménages ayant accès aux types de sanitaires selon les quintiles de  
+pauvreté .................................................................................................................................................. 83 
+Tableau VII-11 : Indicateurs d'accès à l'assainissement selon la région ................................................. 83 
+Tableau VII -12 : Mode d'évacuation des excréments selon le milieu de résidence et le quintile de 
+pauvreté .................................................................................................................................................. 84 
+Tableau VII-13: Mode d'évacuation des eaux usées selon le quintile de pauvreté ................................ 84 
+Tableau VII-14: Mode d'évacuation des ordures selon le quintile de pauvreté ..................................... 85 
+Tableau VII-15: Indicateurs d'accès à l'énergie de cuisson ..................................................................... 85 
+Tableau VII-16: Indicateurs d'accès et utilisation de la téléphonie par milieu de réside nce, statut de 
+pauvreté et quintile ................................................................................................................................. 86 
+Tableau VIII-1 : L’expérience de la faim .................................................................................................. 91 
+Tableau VIII-2 : Principaux chocs subis selon le milieu de résidence ...................................................... 96 
+Tableau VIII-3 : Principaux chocs subis selon niveau de bien-être ......................................................... 96 
+Tableau VIII-4 : Stratégie d’adaptation selon le milieu de résidence ...................................................... 97 
+Tableau VIII-5 : Stratégie d’adaptation selon le statut de pauvreté et niveau de vie ............................. 97 
+Tableau VIII-6 : Effet de la COVID-19 sur la population .......................................................................... 98 
+Tableau VIII-7 : Impacts de la pandémie de COVID-19 suivant le niveau de la vie des ménages ........... 98 
+Tableau VIII-8 : Effet de la pandémie suivant le sexe.............................................................................. 99 
+Tableau VIII-9 : Impacts de la pandémie de COVID-19 par région ........................................................ 100 
+Tableau IX-1 : Appréciation du niveau de vie du ménage selon le niveau de bien-être ....................... 102 
+Tableau IX-2 : Appréciation du niveau de vie des ménages comparativement aux voisins selon le milieu 
+de résidence et le niveau de bien-être.................................................................................................. 103 
+Tableau X-1 : Perception de la population sur le respect des droits de l’homme (%). ......................... 106 
+Tableau X-2: Respect des principes fondamentaux des droits de l’homme selon le milieu de résidence 
+(%).......................................................................................................................................................... 107 
+
+===== PAGE 12 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL XII 
+ 
+Tableau X -3: Degré de satisfaction du fonctionnement de la démocratie suivant les caractéristiques 
+socio-économiques (%) ......................................................................................................................... 108 
+Tableau X-4 : Perception et vécu des principales sources de discrimination par niveau de bien-être 109 
+Tableau X-5: Egalité entre hommes et femmes par milieu de résidence, sexe, niveau d’instruction et 
+niveau de vie. ........................................................................................................................................ 110 
+Tableau X-6: Perception de la corruption comme un problème majeur par milieu de résidence, sexe, 
+niveau d’instruction et niveau de vie. ................................................................................................... 110 
+Tableau X-7 : Connaissances de l’existence de structures, de l’efficacité et des dispositifs d’information 
+de lutte contre la corruption ................................................................................................................. 112 
+Tableau X-8 : Perception de la population sur le pouvoir des autorités locales ................................... 113 
+Tableau X-9 : Perception de la population sur la gouvernance inclusive (%) ....................................... 113 
+Tableau X-10: Perception de la population sur les politiques et budgets (%) ...................................... 114 
+Tableau X-11: Sentiment d'insécurité dans son quartier ou la localité après la tombée de la nuit ..... 116 
+Tableau X-12 : Incidence et déclaration des agressions ....................................................................... 117 
+ 
+  
+
+===== PAGE 13 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL XIII 
+ 
+LISTES DES GRAPHIQUES 
+Figure III-1 : Incidence de la pauvreté selon le statut matrimonial et le sexe du CM ............................. 38 
+Figure VI-1 : Niveau d’utilisation de la main-d’œuvre selon le milieu de résidence et le statut de pauvreté
+ ................................................................................................................................................................. 63 
+Figure VI-2 : Niveau d’utilisation de la main-d’œuvre selon les régions ................................................. 64 
+Figure VI-3 : Taux d’emploi de la main-d’œuvre selon le milieu de résidence et le statut de pauvreté 64 
+Figure VI-4 : Taux d’emploi de la main-d’œuvre selon les régions ......................................................... 65 
+Figure VI-5: Salaire moyen mensuel selon le sexe (F CFA) ...................................................................... 69 
+Figure VII-1 : Accès à l’électricité selon le milieu de résidence et le quintile de bien-être (en %) ......... 78 
+Figure VII-2 : Taux d'accès à internet par milieu de résidence et le quintile (en %) ............................... 87 
+Figure VIII-1: Prévalence de l’insécurité alimentaire selon le milieu de résidence ................................ 92 
+Figure VIII-2 : Prévalence de l’insécurité alimentaire selon le niveau de vie .......................................... 92 
+Figure VIII-3 : Prévalence de l’insécurité alimentaire basée sur la FIES selon par région (%) ................. 93 
+Figure VIII-4 : Prévalence des chocs subis selon le milieu de résidence ................................................. 94 
+Figure VIII-5  : Prévalence des chocs subis selon le statut de pauvreté et le  niveau de vie................... 95 
+Figure VIII-6 : Prévalence des chocs subis par les ménages selon la région ........................................... 95 
+Figure IX-1 : Point de vue des ménages sur leur situation par rapport à la pauvreté selon le milieu de 
+résidence et le niveau de bien-être ...................................................................................................... 104 
+Figure X-1 : Appréciation des différents systèmes politiques (%) ......................................................... 108 
+Figure X-2 : Participation citoyenne à la vie politique (%) .................................................................... 115 
+Figure X-3 : Prise en compte des préoccupations des citoyens par la classe politique (%) .................. 115 
+ 
+  
+
+===== PAGE 14 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL XIV 
+ 
+LISTES DE CARTES 
+Carte VII-1: Accès l’électricité par région (%) .......................................................................................... 79 
+Carte VII-2: Accès à l’eau potable par région (%) .................................................................................... 81 
+Carte VII-3: Taux d’accès à l’internet par région (%) ............................................................................... 88 
+ 
+  
+
+===== PAGE 15 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL XV 
+ 
+LISTES DES ABREVIATIONS 
+UEMOA Union Economique et Monétaire Ouest-Africaine 
+BM Banque Mondiale 
+EHCVM Enquête Harmonisée sur les Conditions de Vie des Ménages 
+ANSD Agence Nationale de la Statistique et de la Démographie 
+NSU Unités Non Standards 
+DR District de Recensement 
+RGPHAE Recensement Général de la Population et de l'Habitat, de l'Agriculture 
+et de l'Élevage 
+CM Chef de Ménage 
+p0 Incidence de la pauvreté 
+p1 Profondeur de la pauvreté 
+p2 Sévérité de la pauvreté 
+C0 Contribution 
+BTP Bâtiment et Travaux Publics 
+ODD Objectifs de Développement Durable 
+PSE Plan Sénégal Emergent 
+PAQUET-EF Programme d’Amélioration de la Qualité, de l’Équité et de la 
+Transparence - Education et Formation 
+Zref Seuil de pauvreté 
+CSU Couverture Sanitaire Universelle 
+CIST Conférence Internationale des Statisticiens du Travail 
+SCN Système de Comptabilité Nationale 
+TIC Technologie de l’Information et de la Communication 
+FIES Insécurité alimentaire basée sur les expériences 
+GPS Gouvernance Paix et Sécurité 
+FCFA Franc de la Communauté Financière Africaine 
+ 
+ 
+ 
+ 
+ 
+  
+
+===== PAGE 16 =====
+ 
+ 
+Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM II) au Sénégal  : RAPPORT FINAL XVI 
+ 
+INTRODUCTION 
+Situé à l'extrême ouest du continent africain, le Sénégal se distingue par sa position 
+géographique stratégique entre 12°5 et 16°5 de latitude nord et 11°5 et 17°5 de longitude 
+ouest. Le pays est bordé par la Mauritanie au nord, le Mali à l'est, la Guinée et la Guinée-Bissau 
+au sud, et l'océan Atlantique à l'ouest, offrant ainsi environ 720 kilomètres de côtes.  
+Le Sénégal s'étend sur 196 712 kilomètres carrés et présente un relief principalement plat. Le 
+pays est traversé par quatre fleuves majeurs – le Sénégal, la Gambie, la Casamance et le 
+Saloum – qui, avec leurs affluents et le lac de Guiers, forment un réseau h ydrographique 
+favorable au développement agricole et économique. 
+Au niveau administratif , l’adoption de l’Acte III de la décentralisation a entrainé une 
+communalisation intégrale par l’érection des communautés rurales et des communes 
+d’arrondissement en co mmunes. Le territoire national comprend ainsi 14 régions, 4 6 
+départements, 117 arrondissements et 558 communes. 
+Estimée à plus de 17 millions d'habitants en 2021, la population sénégalaise est marquée par 
+une forte prédominance des enfants et des jeunes (0- 35 ans) qui représentent 76,6% de la 
+population1. Cette population est inégalement répartie, avec une forte concentration dans la 
+région de Dakar qui abrite près du quart de la population nationale sur une petite portion du 
+territoire évaluée à 0,3%2 de la superficie nationale. 
+Le niveau de fécondité, me suré par l’Indice Synthétique de Fécondité (ISF), a suivi une 
+tendance baissière, passant de 5,3 enfants par femme en 2005 à 4,7 en 2019. De même au 
+cours de cette période, l’évolution de la mortalité des enfants montre que, quel le que soit la 
+composante de la mortalité, les niveaux ont nettement fléchi.  
+Sur le plan économique, le taux de croissance annuel du PIB s’est situé en moyenne à 6,6%, 
+au cours de la période 2014-2018, contre 3,0% entre 2009 et 2013. Les indicateurs sociaux se 
+sont améliorés, notamment, avec la réduction du taux de pauvreté monétaire estimé à 37,8% 
+en 2018/2019 contre 42,8% en 2011 ; soit une baisse de 5,0 points de pourcentage3. L’année 
+2021 a été marquée  par la reprise de l’activi té économique malgré les défis posés par la 
+pandémie de Covid-19. En effet, le niveau du PIB réel est ressorti en hausse, avec un taux de 
+croissance de 6,5% en 2021 contre 1,3% en 20204. 
+Cependant, la pandémie de Covid -19, qui a débuté à la fin de l'année 2019, a eu des 
+répercussions sur l’économie et la société sénégalaise. Les mesures de distanciation physique 
+et de restriction des déplacements adoptées dans l’optique  de ralentir la prop agation de la 
+pandémie, ont eu en effet un impact négatif sur les conditions de vie des ménages et  plus 
+particulièrement pour les pauvres. 
+                                           
+1 Projections démographiques, ANSD 
+2 Situation Economique et Sociale (SES), chapitre : Etat et Structure de la population, 2017-2018, ANSD. 
+3 Plan d’Actions Prioritaires 2019-2023, 2018, MEFP. 
+4 Comptes nationaux semi-définitifs de 2022 et définitifs de 2021, ANSD 

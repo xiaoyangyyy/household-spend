@@ -1,0 +1,2833 @@
+
+        <style id="abp-full-width-css">
+        /* Force full width on publications and news pages */
+        html,
+        body,
+        body.abp-full-width-page,
+        body.abp-full-width-page #page,
+        body.abp-full-width-page .site,
+        body.abp-full-width-page .site-content,
+        body.abp-full-width-page .site-main,
+        body.abp-full-width-page #primary,
+        body.abp-full-width-page #main,
+        body.abp-full-width-page .entry-content,
+        body.abp-full-width-page .hentry {
+            max-width: 100% !important;
+            width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            overflow-x: hidden !important;
+        }
+
+        body.abp-full-width-page #primary.content-area,
+        body.abp-full-width-page #main.site-main,
+        #primary.content-area:has(.unified-dashboard),
+        #main.site-main:has(.unified-dashboard),
+        #primary:has(.unified-dashboard),
+        #main:has(.unified-dashboard),
+        .entry-content:has(.unified-dashboard),
+        .hentry:has(.unified-dashboard) {
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+        }
+        
+        .abp-custom-page-container {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        .abp-unified-search {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: #f5f5f5;
+        }
+        
+        .abp-unified-search-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .abp-search-layout {
+            display: flex;
+            gap: 40px;
+            width: 100%;
+        }
+        
+        .abp-search-sidebar {
+            width: 280px;
+            flex-shrink: 0;
+        }
+        
+        .abp-search-results-area {
+            flex: 1;
+            min-width: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .abp-search-layout {
+                flex-direction: column;
+            }
+            .abp-search-sidebar {
+                width: 100%;
+            }
+            .abp-unified-search-container {
+                padding: 20px 15px;
+            }
+        }
+        </style>
+        <!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Edge-specific header fix -->
+    <style>
+        /* Force header to top edge - Edge fix */
+        .abp-custom-header.abp-white-header {
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            z-index: 9999 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            -webkit-transform: translateZ(0) !important;
+            transform: translateZ(0) !important;
+            -webkit-backface-visibility: hidden !important;
+            backface-visibility: hidden !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: none !important;
+        }
+        
+        /* Push content down by the real header height (--abp-header-h is measured by the
+           script right after the header; 124px/64px/60px are only no-JS fallbacks) */
+        body {
+            padding-top: var(--abp-header-h, 124px) !important;
+            margin: 0 !important;
+        }
+        
+        /* Remove any top margin on html/body */
+        html {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        /* Admin bar override - Edge fix */
+        .admin-bar .abp-custom-header.abp-white-header {
+            top: 0 !important;
+        }
+        
+        /* WordPress admin bar fix for Edge */
+        .admin-bar #wpadminbar {
+            position: fixed !important;
+            top: 0 !important;
+            z-index: 99999 !important;
+        }
+        
+        @media (max-width: 991px) {
+            body {
+                padding-top: var(--abp-header-h, 64px) !important;
+            }
+        }
+        
+        @media (max-width: 782px) {
+            .admin-bar .abp-custom-header.abp-white-header {
+                top: 0 !important;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding-top: var(--abp-header-h, 60px) !important;
+            }
+        }
+    </style>
+    
+    <title>All Publications</title>
+<meta name='robots' content='max-image-preview:large' />
+
+<!-- Search & sharing (theme inc/seo.php) -->
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="National Statistical Office of Malawi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="National Statistical Office of Malawi">
+<meta property="og:image" content="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png">
+<meta property="og:image:width" content="150">
+<meta property="og:image:height" content="155">
+<meta property="og:image:alt" content="National Statistical Office of Malawi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="National Statistical Office of Malawi">
+<meta name="twitter:image" content="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png">
+<!-- / Search & sharing -->
+
+<script data-api-url="https://nsomalawi.mw/wp-json/wordpress-popular-posts" data-debug="0" data-lang="0" data-post-id="0" data-sampling-rate="100" data-sampling="0" data-token="c851593638" id="wpp-js" src="https://nsomalawi.mw/wp-content/plugins/wordpress-popular-posts/assets/js/wpp.min.js?ver=7.3.5"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://nsomalawi.mw/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://nsomalawi.mw/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://nsomalawi.mw/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5' media='all' />
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="wp-job-openings-blocks-style-inline-css">
+.wp-block-create-block-wjo-block{background-color:#21759b;border:1px dotted red;color:#fff;padding:2px}.awsm-b-row{display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;display:flexbox;-webkit-flex-flow:row wrap;margin:0 -15px;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-ms-flex-flow:row wrap;flex-flow:row wrap}.awsm-b-row,.awsm-b-row *,.awsm-b-row :after,.awsm-b-row :before{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-b-grid-item{display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;float:left;padding:0 15px!important;width:33.333%;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-flex-direction:column}.awsm-b-grid-col-4 .awsm-b-grid-item{width:25%}.awsm-b-grid-col-2 .awsm-b-grid-item{width:50%}.awsm-b-grid-col .awsm-b-grid-item{width:100%}.awsm-b-job-hide{display:none!important}.awsm-job-show{display:block!important}.awsm-b-job-item{background:#fff;font-size:14px;padding:20px}a.awsm-b-job-item{text-decoration:none!important}.awsm-b-grid-item .awsm-b-job-item{border:1px solid #dddfe3;border-radius:2px;-webkit-box-shadow:0 1px 4px 0 rgba(0,0,0,.05);box-shadow:0 1px 4px 0 rgba(0,0,0,.05);display:-webkit-box;display:-ms-flexbox;display:-webkit-flex;display:flex;margin-bottom:30px;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-flex-direction:column;-webkit-box-flex:1;-ms-flex-positive:1;flex-grow:1;-webkit-flex-grow:1;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-b-grid-item .awsm-b-job-item:focus,.awsm-b-grid-item .awsm-b-job-item:hover{-webkit-box-shadow:0 3px 15px -5px rgba(0,0,0,.2);box-shadow:0 3px 15px -5px rgba(0,0,0,.2)}.awsm-b-grid-item .awsm-job-featured-image{margin-bottom:14px}.awsm-b-job-item h2.awsm-b-job-post-title{font-size:18px;margin:0 0 15px;text-align:left}.awsm-b-job-item h2.awsm-b-job-post-title a{font-size:18px}.awsm-b-grid-item .awsm-job-info{margin-bottom:10px;min-height:83px}.awsm-b-grid-item .awsm-job-info p{margin:0 0 8px}.awsm-b-job-wrap:after{clear:both;content:"";display:table}.awsm-b-filter-wrap,.awsm-b-filter-wrap *{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-b-filter-wrap{margin:0 -10px 20px}.awsm-b-filter-wrap form{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap}.awsm-b-filter-wrap .awsm-b-filter-items{display:none}.awsm-b-filter-wrap.awsm-b-full-width-search-filter-wrap .awsm-b-filter-item-search,.awsm-b-filter-wrap.awsm-b-full-width-search-filter-wrap .awsm-b-filter-items,.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-items{width:100%}.awsm-b-filter-toggle{border:1px solid #ccc;border-radius:4px;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-flow:wrap;-ms-flex-flow:wrap;flex-flow:wrap;margin:0 10px 10px;outline:none!important;padding:12px;width:46px}.awsm-b-filter-toggle.awsm-on{background:#ccc}.awsm-b-filter-toggle svg{height:20px;width:20px}.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-toggle{width:100%;-webkit-box-align:center;-webkit-align-items:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;-ms-flex-pack:justify;justify-content:space-between;text-decoration:none}.awsm-b-filter-wrap.awsm-b-no-search-filter-wrap .awsm-b-filter-toggle svg{height:22px;width:22px}@media(min-width:768px){.awsm-b-filter-wrap .awsm-b-filter-items{display:-webkit-box!important;display:-webkit-flex!important;display:-ms-flexbox!important;display:flex!important;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;width:calc(100% - 250px)}.awsm-b-filter-toggle{display:none}.awsm-b-filter-item-search{width:250px}}.awsm-b-filter-wrap .awsm-b-filter-item{padding:0 10px 10px}.awsm-b-filter-item-search{padding:0 10px 10px;position:relative}@media(max-width:768px){.awsm-b-filter-wrap .awsm-b-filter-items{width:100%}.awsm-b-filter-item-search{width:calc(100% - 66px)}.awsm-b-filter-wrap .awsm-b-filter-item .awsm-selectric-wrapper{min-width:100%}}.awsm-b-filter-wrap .awsm-b-filter-item .awsm-b-job-form-control{min-height:48px;padding-right:58px}.awsm-b-filter-item-search .awsm-b-job-form-control{min-height:48px;padding-right:48px}.awsm-b-filter-item-search-in{position:relative}.awsm-b-filter-item-search .awsm-b-job-search-icon-wrapper{color:#ccc;cursor:pointer;font-size:16px;height:100%;line-height:48px;position:absolute;right:0;text-align:center;top:0;width:48px}.awsm-b-jobs-none-container{padding:25px}.awsm-b-jobs-none-container p{margin:0;padding:5px}.awsm-b-row .awsm-b-jobs-pagination{padding:0 15px;width:100%}.awsm-b-jobs-pagination{float:left;width:100%}.awsm-b-load-more-main a.awsm-b-load-more,.awsm-load-more-classic a.page-numbers{background:#fff;border:1px solid #dddfe3;-webkit-box-shadow:0 1px 4px 0 rgba(0,0,0,.05);box-shadow:0 1px 4px 0 rgba(0,0,0,.05);display:block;margin:0!important;outline:none!important;padding:20px;text-align:center;text-decoration:none!important;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-load-more-classic a.page-numbers,.awsm-load-more-classic span.page-numbers{font-size:90%;padding:5px 10px}.awsm-load-more-classic{text-align:center}.awsm-b-load-more-main a.awsm-load-more:focus,.awsm-b-load-more-main a.awsm-load-more:hover,.awsm-load-more-classic a.page-numbers:focus,.awsm-load-more-classic a.page-numbers:hover{-webkit-box-shadow:0 3px 15px -5px rgba(0,0,0,.2);box-shadow:0 3px 15px -5px rgba(0,0,0,.2)}.awsm-b-jobs-pagination.awsm-load-more-classic ul{list-style:none;margin:0;padding:0}.awsm-b-jobs-pagination.awsm-load-more-classic ul li{display:inline-block}.awsm-b-lists{border:1px solid #ededed}.awsm-b-list-item{width:100%}.awsm-b-list-item h2.awsm-job-b-post-title{margin-bottom:0}.awsm-b-list-item .awsm-job-featured-image{float:left;margin-right:10px}.awsm-b-list-item .awsm-job-featured-image img{height:50px;width:50px}.awsm-b-list-item .awsm-b-job-item{border-bottom:1px solid rgba(0,0,0,.13)}.awsm-b-list-item .awsm-b-job-item:after{clear:both;content:"";display:table}.awsm-b-list-left-col{float:left;width:50%}.awsm-b-list-right-col{float:left;text-align:right;width:50%}.awsm-b-list-item .awsm-job-specification-wrapper{display:inline-block;vertical-align:middle}.awsm-b-list-item .awsm-job-specification-item{display:inline-block;margin:0 15px 0 0;vertical-align:middle}a.awsm-b-job-item .awsm-job-specification-item{color:#4c4c4c}.awsm-b-list-item .awsm-job-more-container{display:inline-block;vertical-align:middle}.awsm-job-more-container .awsm-job-more span:before{content:"→"}.awsm-b-lists .awsm-b-jobs-pagination{margin-top:30px}.awsm-job-specification-item>[class^=awsm-job-icon-]{margin-right:6px}.awsm-job-specification-term:after{content:", "}.awsm-job-specification-term:last-child:after{content:""}.awsm-job-single-wrap,.awsm-job-single-wrap *,.awsm-job-single-wrap :after,.awsm-job-single-wrap :before{-webkit-box-sizing:border-box;box-sizing:border-box}.awsm-job-single-wrap{margin-bottom:1.3em}.awsm-job-single-wrap:after{clear:both;content:"";display:table}.awsm-job-content{padding-bottom:32px}.awsm-job-single-wrap.awsm-col-2 .awsm-job-content{float:left;padding-right:15px;width:55%}.awsm-job-single-wrap.awsm-col-2 .awsm-job-form{float:left;padding-left:15px;width:45%}.awsm-job-head,.awsm_job_spec_above_content{margin-bottom:20px}.awsm-job-head h1{margin:0 0 20px}.awsm-job-list-info span{margin-right:10px}.awsm-job-single-wrap .awsm-job-expiration-label{font-weight:700}.awsm-job-form-inner{background:#fff;border:1px solid #dddfe3;padding:35px}.awsm-job-form-inner h2{margin:0 0 30px}.awsm-job-form-group{margin-bottom:20px}.awsm-job-form-group input[type=checkbox],.awsm-job-form-group input[type=radio]{margin-right:5px}.awsm-job-form-group label{display:block;margin-bottom:10px}.awsm-job-form-options-container label,.awsm-job-inline-group label{display:inline;font-weight:400}.awsm-b-job-form-control{display:block;width:100%}.awsm-job-form-options-container span{display:inline-block;margin-bottom:10px;margin-left:10px}.awsm-job-submit{background:#0195ff;border:1px solid #0195ff;color:#fff;padding:10px 30px}.awsm-job-submit:focus,.awsm-job-submit:hover{background:rgba(0,0,0,0);color:#0195ff}.awsm-job-form-error{color:#db4c4c;font-weight:500}.awsm-b-job-form-control.awsm-job-form-error,.awsm-b-job-form-control.awsm-job-form-error:focus{border:1px solid #db4c4c}.awsm-error-message,.awsm-success-message{padding:12px 25px}.awsm-error-message p:empty,.awsm-success-message p:empty{display:none}.awsm-error-message p,.awsm-success-message p{margin:0!important;padding:0!important}.awsm-success-message{border:1px solid #1ea508}.awsm-error-message{border:1px solid #db4c4c}ul.awsm-error-message li{line-height:1.8em;margin-left:1.2em}.awsm-expired-message{padding:25px}.awsm-expired-message p{margin:1em 0}.awsm-job-container{margin:0 auto;max-width:1170px;padding:50px 0;width:100%}.awsm-jobs-loading{position:relative}.awsm-b-job-listings:after{content:"";height:100%;left:0;opacity:0;position:absolute;top:0;-webkit-transition:all .3s ease;transition:all .3s ease;visibility:hidden;width:100%}.awsm-b-job-listings.awsm-jobs-loading:after{opacity:1;visibility:visible}.awsm-b-sr-only{height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;clip:rect(0,0,0,0);border:0}@media(max-width:1024px){.awsm-b-grid-col-4 .awsm-b-grid-item{width:33.333%}}@media(max-width:992px){.awsm-job-single-wrap.awsm-col-2 .awsm-job-content{padding-right:0;width:100%}.awsm-job-single-wrap.awsm-col-2 .awsm-job-form{padding-left:0;width:100%}}@media(max-width:768px){.awsm-b-grid-col-3 .awsm-b-grid-item,.awsm-b-grid-col-4 .awsm-b-grid-item,.awsm-b-grid-item{width:50%}.awsm-b-list-left-col{padding-bottom:10px;width:100%}.awsm-b-list-right-col{text-align:left;width:100%}}@media(max-width:648px){.awsm-b-grid-col-2 .awsm-b-grid-item,.awsm-b-grid-col-3 .awsm-b-grid-item,.awsm-b-grid-col-4 .awsm-b-grid-item,.awsm-b-grid-item{width:100%}.awsm-b-list-item .awsm-job-specification-wrapper{display:block;float:none;padding-bottom:5px}.awsm-b-list-item .awsm-job-more-container{display:block;float:none}}.awsm-job-form-plugin-style .awsm-b-job-form-control{border:1px solid #ccc;border-radius:4px;color:#060606;display:block;font:inherit;line-height:1;min-height:46px;padding:8px 15px;-webkit-transition:all .3s ease;transition:all .3s ease;width:100%}.awsm-job-form-plugin-style .awsm-b-job-form-control:focus{border-color:#060606;-webkit-box-shadow:none;box-shadow:none;outline:none}.awsm-job-form-plugin-style .awsm-b-job-form-control.awsm-job-form-error{border-color:#db4c4c}.awsm-job-form-plugin-style textarea.awsm-b-job-form-control{min-height:80px}.awsm-job-form-plugin-style .awsm-application-submit-btn,.awsm-job-form-plugin-style .awsm-jobs-primary-button{background:#060606;border-radius:45px;color:#fff;padding:16px 32px;-webkit-transition:all .3s ease;transition:all .3s ease}.awsm-job-form-plugin-style .awsm-application-submit-btn:focus,.awsm-job-form-plugin-style .awsm-application-submit-btn:hover,.awsm-job-form-plugin-style .awsm-jobs-primary-button:focus,.awsm-job-form-plugin-style .awsm-jobs-primary-button:hover{background:#060606;color:#fff;outline:none}.awsm-job-form-plugin-style .awsm-jobs-primary-button{cursor:pointer}.awsm-job-form-plugin-style .awsm-jobs-primary-button:disabled{opacity:.5;pointer-events:none}.awsm-job-form-plugin-style .awsm-selectric{border-color:#ccc;border-radius:4px;-webkit-box-shadow:none;box-shadow:none}.awsm-job-form-plugin-style .awsm-selectric-open .awsm-selectric{border-color:#060606}.awsm-job-form-plugin-style .awsm-selectric .label{margin-left:15px}.awsm-jobs-is-block-theme .site-branding{padding:0 2.1rem}.awsm-jobs-is-block-theme .site-content{padding:0 2.1rem 3rem}.awsm-jobs-is-block-theme .site-title{margin-bottom:0}.awsm-b-job-wrap,.awsm-b-job-wrap *{-webkit-box-sizing:border-box;box-sizing:border-box}
+
+/*# sourceURL=https://nsomalawi.mw/wp-content/plugins/wp-job-openings/blocks/build/style-index.css */
+</style>
+<link rel='stylesheet' id='awsm-jobs-general-css' href='https://nsomalawi.mw/wp-content/plugins/wp-job-openings/assets/css/general.min.css?ver=3.5.4' media='all' />
+<link rel='stylesheet' id='awsm-jobs-style-css' href='https://nsomalawi.mw/wp-content/plugins/wp-job-openings/assets/css/style.min.css?ver=3.5.4' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+:where(.wp-block-latest-posts.is-layout-flex){gap: 1.25em;}:where(.wp-block-latest-posts.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<style id="abp-unified-search-inline-css">
+/* Fix: Ensure search page fills content area and footer appears */
+        .abp-unified-search { 
+            width: 100% !important; 
+            max-width: 100% !important; 
+            margin: 0 !important; 
+            padding: 0 !important; 
+            font-family: var(--nso-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif); 
+            background: #ffffff;
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            clear: both;
+            display: block;
+        }
+        
+        .abp-unified-search-container { 
+            max-width: 1400px; 
+            margin: 0 auto; 
+            padding: 20px 20px 40px; 
+            width: 100%; 
+            box-sizing: border-box; 
+            position: relative;
+            z-index: 1;
+        }
+        
+        .abp-search-page .site-content,
+        .abp-search-page .entry-content,
+        .abp-search-page .hentry,
+        .abp-search-page article {
+            padding-bottom: 0 !important;
+            margin-bottom: 0 !important;
+        }
+        
+        .abp-search-page .site-main,
+        .abp-search-page #primary,
+        .abp-search-page #main {
+            padding-bottom: 0 !important;
+            margin-bottom: 0 !important;
+        }
+        
+        .abp-search-page footer,
+        .abp-search-page .site-footer,
+        .abp-search-page #footer,
+        .abp-search-page #colophon {
+            clear: both;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .abp-search-page .entry-content > *:last-child {
+            margin-bottom: 0 !important;
+        }
+        
+        .abp-search-page .entry-content,
+        .abp-search-page .post-content,
+        .abp-search-page .page-content {
+            min-height: 0 !important;
+        }
+        
+        .abp-search-page .type-page,
+        .abp-search-page .post {
+            padding-bottom: 0 !important;
+            margin-bottom: 0 !important;
+        }
+        
+        .abp-unified-search.has-header-offset {
+            padding-top: 80px !important;
+        }
+        
+        @media (max-width: 991px) {
+            .abp-unified-search.has-header-offset {
+                padding-top: 65px !important;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .abp-unified-search.has-header-offset {
+                padding-top: 60px !important;
+            }
+        }
+        
+        /* Existing styles continue... */
+        .abp-search-header { 
+            text-align: center; 
+            margin-bottom: 25px; 
+        }
+        
+        .abp-search-header h1 { 
+            font-size: 2.2rem; 
+            font-weight: 700; 
+            color: #1a1a1a; 
+            margin-bottom: 15px; 
+        }
+        
+        .abp-unified-search .abp-search-bar{ 
+            display: flex; 
+            max-width: 600px; 
+            margin: 0 auto; 
+            gap: 12px; 
+        }
+        
+        .abp-unified-search .abp-search-input{ 
+            flex: 1; 
+            padding: 12px 18px; 
+            font-size: 16px; 
+            border: 2px solid var(--nso-border, #e0e0e0); 
+            border-radius: 12px; 
+            background: white; 
+        }
+        
+        .abp-unified-search .abp-search-input:focus{ 
+            outline: none; 
+            border-color: var(--nso-teal, #26a69a); 
+            box-shadow: 0 0 0 3px rgba(38,166,154,0.1); 
+        }
+        
+        .abp-unified-search .abp-search-button{ 
+            display: flex; 
+            align-items: center; 
+            gap: 8px; 
+            padding: 12px 24px; 
+            background: var(--nso-teal, #26a69a); 
+            color: white; 
+            border: none; 
+            border-radius: 12px; 
+            font-size: 16px; 
+            font-weight: 600; 
+            cursor: pointer; 
+            white-space: nowrap;
+        }
+        
+        .abp-unified-search .abp-search-button:hover{ 
+            background: var(--nso-teal-dark, #00897b); 
+        }
+        
+        .abp-filter-toggle {
+            display: none;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        
+        .abp-filter-toggle-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 16px;
+            background: var(--nso-teal, #26a69a);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        
+        .abp-filter-toggle-btn:hover {
+            background: var(--nso-teal-dark, #00897b);
+        }
+        
+        .abp-filter-toggle-btn .toggle-icon {
+            font-size: 18px;
+            display: inline-flex;
+            transition: transform 0.2s;
+        }
+        
+        .abp-filter-toggle-btn.active .toggle-icon {
+            transform: rotate(180deg);
+        }
+        
+        .abp-filter-badge {
+            background: rgba(255,255,255,0.3);
+            border-radius: 20px;
+            padding: 2px 8px;
+            font-size: 11px;
+            margin-left: 8px;
+        }
+        
+        .abp-search-layout {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+        
+        .abp-search-sidebar {
+            width: 280px;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .abp-search-sidebar-inner {
+            background: #fff;
+            border: 1px solid var(--nso-border, #e0e0e0);
+            border-radius: 12px;
+            padding: 5px 0;
+            max-height: calc(100vh - 150px);
+            overflow-y: auto;
+        }
+        
+        .abp-search-results-area {
+            flex: 1;
+            min-width: 0;
+            padding-top: 0 !important;
+            margin-top: 0 !important;
+        }
+        
+        .abp-search-stats { 
+            padding: 0 0 12px 0; 
+            font-size: 14px; 
+            color: #666; 
+            border-bottom: 1px solid var(--nso-border, #e0e0e0); 
+            margin-bottom: 16px; 
+        }
+        
+        .abp-results-list { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 16px; 
+            min-height: 300px; 
+        }
+        
+        .abp-result-card { 
+            padding: 18px 20px; 
+            border: 1px solid var(--nso-border, #e0e0e0); 
+            border-radius: 10px; 
+            background: #fff; 
+            cursor: pointer; 
+            transition: all 0.2s; 
+        }
+        
+        .abp-result-card:hover { 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08); 
+            transform: translateY(-2px); 
+            border-color: var(--nso-teal, #26a69a); 
+        }
+        
+        .abp-result-header { 
+            display: flex; 
+            align-items: center; 
+            gap: 10px; 
+            margin-bottom: 8px; 
+            flex-wrap: wrap; 
+        }
+        
+        /* Look comes from the shared .nso-type-pill (theme-style.css), same as the home page. */
+        .abp-result-type-badge { 
+            display: inline-flex; 
+            align-items: center; 
+        }
+        
+        .abp-result-title { 
+            font-size: 17px; 
+            font-weight: 600; 
+            color: #1a1a1a; 
+            margin-bottom: 6px; 
+        }
+        
+        .abp-result-title a { 
+            color: var(--nso-link, #1a56a0); 
+            text-decoration: none; 
+        }
+        
+        .abp-result-title a:hover { 
+            color: var(--nso-teal, #26a69a); 
+        }
+        
+        .abp-result-themes { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 5px; 
+            margin-bottom: 8px; 
+        }
+        
+        .abp-result-theme { 
+            padding: 2px 10px; 
+            background: #f9f9f9; 
+            border-radius: 4px; 
+            font-size: 11px; 
+            color: #0073aa; 
+        }
+        
+        .abp-result-excerpt { 
+            font-size: 13px; 
+            line-height: 1.5; 
+            color: #555; 
+            margin-bottom: 10px; 
+        }
+        
+        .abp-result-meta { 
+            display: flex; 
+            gap: 16px; 
+            font-size: 12px; 
+            color: #999; 
+        }
+        
+        .abp-pagination { 
+            display: flex; 
+            justify-content: center; 
+            gap: 6px; 
+            margin-top: 30px; 
+            padding-top: 16px; 
+            border-top: 1px solid var(--nso-border, #e0e0e0); 
+            flex-wrap: wrap; 
+        }
+        
+        .abp-page-btn { 
+            padding: 6px 12px; 
+            border: 1px solid var(--nso-border, #e0e0e0); 
+            background: white; 
+            border-radius: 6px; 
+            cursor: pointer; 
+            font-size: 13px;
+        }
+        
+        .abp-page-btn:hover { 
+            border-color: var(--nso-teal, #26a69a); 
+            color: var(--nso-teal, #26a69a); 
+        }
+        
+        .abp-page-btn.active { 
+            background: var(--nso-teal, #26a69a); 
+            border-color: var(--nso-teal, #26a69a); 
+            color: white; 
+        }
+        
+        .abp-page-btn.disabled { 
+            opacity: 0.5; 
+            cursor: not-allowed; 
+        }
+        
+        .abp-page-dots { 
+            padding: 6px 4px; 
+            color: #999; 
+        }
+        
+        .abp-filter-section { border-bottom: 1px solid #f0f0f0; }
+        .abp-filter-section:last-child { border-bottom: none; }
+        .abp-section-header { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; cursor: pointer; background: #ffffff; }
+        .abp-section-header:hover { background: #f9f9f9; }
+        .abp-section-header h3 { font-size: 12px; font-weight: 700; text-transform: uppercase; margin: 0; display: flex; align-items: center; gap: 6px; }
+        .abp-section-header h3 .section-icon { font-size: 15px; display: inline-flex; color: var(--nso-teal, #26a69a); }
+        .abp-section-toggle { font-size: 14px; color: #999; display: inline-flex; transition: transform 0.2s; }
+        .abp-filter-section.collapsed .abp-section-toggle { transform: rotate(-90deg); }
+        .abp-filter-section.collapsed .abp-filter-group { display: none; }
+        .abp-filter-group { padding: 6px 10px 10px 14px; max-height: 300px; overflow-y: auto; }
+        .abp-filter-label { display: flex; align-items: center; gap: 8px; padding: 4px 0; cursor: pointer; font-size: 12px; border-radius: 4px; }
+        .abp-filter-label:hover { color: var(--nso-teal, #26a69a); background: #f5f5f5; padding-left: 4px; }
+        .abp-filter-label input { width: 13px; height: 13px; margin: 0; flex-shrink: 0; }
+        .abp-filter-name { flex: 1; }
+        .abp-unified-search .abp-filter-label, .abp-unified-search .abp-filter-label .abp-filter-name { color: var(--nso-link, #1a56a0) !important; }
+        .abp-unified-search .abp-filter-label:hover, .abp-unified-search .abp-filter-label:hover .abp-filter-name { color: var(--nso-teal, #26a69a) !important; }
+        .abp-filter-count { color: #999; font-size: 10px; margin-left: 4px; }
+        .abp-filter-name-parent { font-size: 10px; color: #999; margin-left: 6px; }
+        
+        .abp-active-filters { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 5px; 
+            margin: 10px 12px; 
+            padding-bottom: 10px; 
+            border-bottom: 1px solid var(--nso-border, #e0e0e0); 
+        }
+        
+        .abp-active-filter { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 5px; 
+            padding: 2px 8px; 
+            background: #e8f5e9; 
+            border-radius: 16px; 
+            font-size: 11px; 
+            color: #2e7d32; 
+        }
+        
+        .abp-active-filter-remove { 
+            cursor: pointer; 
+            font-size: 12px; 
+            font-weight: bold; 
+            color: #2e7d32; 
+            opacity: 0.7; 
+            margin-left: 3px; 
+        }
+        
+        .abp-active-filter-remove:hover { opacity: 1; }
+        
+        .abp-subtype-theme-group { border-bottom: 1px solid #f0f0f0; }
+        .abp-subtype-theme-group:last-of-type { border-bottom: none; }
+        .abp-subtype-theme-toggle {
+            display: flex; align-items: center; gap: 5px; width: 100%;
+            background: none; border: none; padding: 6px 4px; cursor: pointer;
+            text-align: left; font-size: 11px; font-weight: 700; color: #444;
+            text-transform: uppercase; letter-spacing: .03em;
+        }
+        .abp-subtype-theme-toggle:hover { color: var(--nso-teal, #26a69a); }
+        .abp-subtype-theme-name { flex: 1; }
+        .abp-subtype-theme-count { color: #aaa; font-weight: 400; font-size: 10px; }
+        .abp-subtype-chevron { font-size: 9px; color: #bbb; transition: transform 0.18s; flex-shrink: 0; }
+        .abp-subtype-theme-items { display: none; padding-left: 8px; }
+        .abp-subtype-theme-group.expanded .abp-subtype-theme-items { display: block; }
+        .abp-subtype-theme-group.expanded .abp-subtype-chevron { transform: rotate(90deg); }
+        .abp-subtype-theme-group.expanded .abp-subtype-theme-toggle { color: var(--nso-teal, #26a69a); }
+        .abp-filter-label--sub { padding-left: 4px; }
+        .abp-subtype-unthemed-divider {
+            font-size: 10px; font-weight: 700; color: #bbb;
+            text-transform: uppercase; letter-spacing: .04em;
+            padding: 8px 4px 4px; border-top: 1px solid #f0f0f0; margin-top: 4px;
+        }
+
+        .abp-filter-section-highlighted .abp-section-header {
+            background: #e8f5e9 !important;
+            border-left: 3px solid var(--nso-teal, #26a69a);
+        }
+        .abp-filter-section-highlighted .abp-section-header h3 {
+            color: var(--nso-teal-dark, #00897b);
+        }
+        .abp-filter-section-highlighted {
+            border-bottom: 1px solid #c8e6c9;
+        }
+        
+        .abp-match-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            padding: 1px 7px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            opacity: .85;
+        }
+        .abp-match-badge--title {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+        .abp-match-badge--type {
+            background: #fff3e0;
+            color: #e65100;
+        }
+        .abp-title-highlight {
+            background: #fff59d;
+            border-radius: 2px;
+            padding: 0 1px;
+        }
+        .abp-result-card--title-match {
+            border-left: 3px solid var(--nso-teal, #26a69a);
+        }
+        .abp-result-card--type-match {
+            border-left: 3px solid #ff9800;
+        }
+
+        .abp-results-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 12px;
+            min-height: 36px;
+        }
+
+        .abp-results-toolbar .abp-search-stats {
+            margin-bottom: 0;
+        }
+
+        #abp-subscribe-btn-placeholder:empty {
+            display: none;
+        }
+
+        .abp-loading {
+            text-align: center;
+            padding: 40px 20px;
+            color: #999;
+            font-size: 16px;
+        }
+        
+        .abp-no-results {
+            text-align: center;
+            padding: 40px 20px;
+            color: #999;
+            font-size: 16px;
+        }
+        
+        @media (max-width: 768px) {
+            .abp-filter-toggle {
+                display: block !important;
+            }
+            
+            .abp-search-layout {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .abp-search-sidebar {
+                width: 100%;
+                display: none !important;
+                position: static !important;
+                top: auto !important;
+            }
+            
+            .abp-search-sidebar.visible {
+                display: block !important;
+                margin-bottom: 15px;
+            }
+            
+            .abp-search-sidebar-inner {
+                max-height: 400px;
+                overflow-y: auto;
+            }
+            
+            .abp-unified-search .abp-search-bar{
+                flex-direction: column;
+            }
+            
+            .abp-search-header h1 {
+                font-size: 1.6rem;
+            }
+            
+            .abp-unified-search-container {
+                padding: 15px 12px 30px;
+            }
+            
+            .abp-search-results-area {
+                padding-top: 0 !important;
+                margin-top: 0 !important;
+            }
+            
+            .abp-result-card {
+                padding: 14px 16px;
+            }
+            
+            .abp-result-title {
+                font-size: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .abp-unified-search-container {
+                padding: 10px 10px 20px;
+            }
+            
+            .abp-search-header h1 {
+                font-size: 1.3rem;
+                margin-bottom: 10px;
+            }
+            
+            .abp-unified-search .abp-search-input{
+                padding: 10px 14px;
+                font-size: 14px;
+            }
+            
+            .abp-unified-search .abp-search-button{
+                padding: 10px 16px;
+                font-size: 14px;
+            }
+            
+            .abp-result-card {
+                padding: 12px 14px;
+            }
+            
+            .abp-result-title {
+                font-size: 14px;
+            }
+            
+            .abp-result-excerpt {
+                font-size: 12px;
+            }
+        }
+        
+        .abp-content-type-banner {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px 16px;
+            margin-bottom: 18px;
+            background: #f8f9fa;
+            border: 1px solid #e8e8e8;
+            border-left: 4px solid #ccc;
+            border-radius: 8px;
+        }
+        .abp-ctb-icon {
+            font-size: 22px;
+            line-height: 1.4;
+            flex-shrink: 0;
+            display: inline-flex;
+            color: var(--nso-teal, #26a69a);
+        }
+        .abp-ctb-desc {
+            font-size: 13px;
+            line-height: 1.55;
+            color: #555;
+            margin: 0;
+        }
+        @media (max-width: 600px) {
+            .abp-content-type-banner { gap: 8px; padding: 10px 12px; }
+            .abp-ctb-icon { font-size: 18px; }
+        }
+
+        .abp-breadcrumb--search {
+            width: 100%;
+            background: #f5f5f5;
+            border-bottom: 1px solid var(--nso-border, #e0e0e0);
+            padding: 8px 20px;
+            box-sizing: border-box;
+            margin-bottom: 0;
+        }
+
+        .abp-breadcrumb--search .abp-breadcrumb__list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            font-size: 0.8125rem;
+            line-height: 1.4;
+        }
+        .abp-breadcrumb--search .abp-breadcrumb__item {
+            display: flex;
+            align-items: center;
+        }
+        .abp-breadcrumb--search .abp-breadcrumb__link {
+            color: var(--nso-teal-dark, #00897b);
+            text-decoration: none;
+            white-space: nowrap;
+            transition: color 0.15s;
+        }
+        .abp-breadcrumb--search .abp-breadcrumb__link:hover,
+        .abp-breadcrumb--search .abp-breadcrumb__link:focus {
+            color: #5c6bc0;
+            text-decoration: underline;
+        }
+        .abp-breadcrumb--search .abp-breadcrumb__sep {
+            margin: 0 6px;
+            color: #aaa;
+            font-size: 0.75rem;
+            user-select: none;
+        }
+        .abp-breadcrumb--search .abp-breadcrumb__current {
+            color: #666;
+            white-space: nowrap;
+        }
+        .abp-breadcrumb--search .abp-breadcrumb__item--current .abp-breadcrumb__sep {
+            display: none;
+        }
+        @media (max-width: 600px) {
+            .abp-breadcrumb--search {
+                padding: 7px 12px;
+            }
+            .abp-breadcrumb--search .abp-breadcrumb__list {
+                font-size: 0.75rem;
+            }
+        }
+/*# sourceURL=abp-unified-search-inline-css */
+</style>
+<link rel='stylesheet' id='abp-dashboard-frontend-style-css' href='https://nsomalawi.mw/wp-content/plugins/article-builder-plugin/dashboard/assets/css/dashboard-frontend.css?ver=1796022518' media='all' />
+<link rel='stylesheet' id='abp-subscription-css' href='https://nsomalawi.mw/wp-content/plugins/article-builder-plugin/includes/subscription/abp-subscription.css?ver=1795805985' media='all' />
+<link rel='stylesheet' id='wordpress-popular-posts-css-css' href='https://nsomalawi.mw/wp-content/plugins/wordpress-popular-posts/assets/css/wpp.css?ver=7.3.5' media='all' />
+<link rel='stylesheet' id='abp-cookie-consent-css' href='https://nsomalawi.mw/wp-content/themes/abp-custom-theme/assets/css/cookie-consent.css?ver=1795808364' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://nsomalawi.mw/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0' media='all' />
+<link rel='stylesheet' id='abp-custom-theme-style-css' href='https://nsomalawi.mw/wp-content/themes/abp-custom-theme/assets/css/theme-style.css?ver=1796023324' media='all' />
+<style id="abp-search-suggest-inline-css">
+.abp-suggest{position:fixed;z-index:100000;background:#fff;border:1px solid #e0e0e0;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.14);overflow-x:hidden;overflow-y:auto;max-height:60vh;font-family:inherit;box-sizing:border-box}
+.abp-suggest[hidden]{display:none}
+.abp-suggest-item{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 14px;cursor:pointer;font-size:14px;line-height:1.35;color:#1a1a1a}
+.abp-suggest-item+.abp-suggest-item{border-top:1px solid #f1f1f1}
+.abp-suggest-item:hover,.abp-suggest-item.is-active{background:#eef8f7}
+.abp-suggest-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.abp-suggest-text mark{background:none;color:#1a7f75;font-weight:700}
+.abp-suggest-meta{flex-shrink:0;font-size:11px;color:#888;white-space:nowrap}
+/*# sourceURL=abp-search-suggest-inline-css */
+</style>
+<script id="jquery-core-js" src="https://nsomalawi.mw/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://nsomalawi.mw/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://nsomalawi.mw/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://nsomalawi.mw/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+            <style id="wpp-loading-animation-styles">@-webkit-keyframes bgslide{from{background-position-x:0}to{background-position-x:-200%}}@keyframes bgslide{from{background-position-x:0}to{background-position-x:-200%}}.wpp-widget-block-placeholder,.wpp-shortcode-placeholder{margin:0 auto;width:60px;height:3px;background:#dd3737;background:linear-gradient(90deg,#dd3737 0%,#571313 10%,#dd3737 100%);background-size:200% auto;border-radius:3px;-webkit-animation:bgslide 1s infinite linear;animation:bgslide 1s infinite linear}</style>
+            <!-- Analytics by WP Statistics - https://wp-statistics.com -->
+<meta name="generator" content="Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" sizes="32x32" />
+<link rel="icon" href="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" />
+<meta name="msapplication-TileImage" content="https://nsomalawi.mw/wp-content/uploads/2025/04/logomw.png" />
+<style id="wp-custom-css">
+/* ==========================================================================
+   HEADER MALAWI FLAG LINE
+   ========================================================================== */
+header::after, .elementor-location-header::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 5px; /* Adjust thickness here */
+    background: linear-gradient(to right, #000000 33.33%, #D21034 33.33%, #D21034 66.66%, #007A33 66.66%);
+}
+
+/* ==========================================================================
+   HEADER-ONLY DROPDOWN SUBMENU FIX (LEVEL 2 & 3)
+   ========================================================================== */
+
+/* 1. Target deep list containers ONLY inside the header navigation */
+header nav ul li ul, 
+header .menu-item-has-children ul,
+header ul.dropdown-menu,
+header ul.sub-menu,
+.elementor-location-header nav ul li ul, 
+.elementor-location-header .menu-item-has-children ul,
+.elementor-location-header ul.dropdown-menu,
+.elementor-location-header ul.sub-menu {
+    background-color: #ffffff !important;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 4px !important;
+    padding: 8px 0 !important;
+    min-width: 230px !important;
+}
+
+/* 2. Style header text links clearly */
+header nav ul li ul li a,
+header .menu-item-has-children ul li a,
+header ul.dropdown-menu a,
+header ul.sub-menu a,
+.elementor-location-header nav ul li ul li a,
+.elementor-location-header .menu-item-has-children ul li a,
+.elementor-location-header ul.dropdown-menu a,
+.elementor-location-header ul.sub-menu a {
+    color: #222222 !important; 
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    padding: 10px 20px !important;
+    display: block !important;
+    text-transform: none !important;
+    background: transparent !important;
+    transition: background 0.2s, color 0.2s !important;
+}
+
+/* 3. Header Link Hover Properties */
+header nav ul li ul li a:hover,
+header .menu-item-has-children ul li a:hover,
+header ul.dropdown-menu a:hover,
+header ul.sub-menu a:hover,
+.elementor-location-header nav ul li ul li a:hover,
+.elementor-location-header .menu-item-has-children ul li a:hover,
+.elementor-location-header ul.dropdown-menu a:hover,
+.elementor-location-header ul.sub-menu a:hover {
+    background-color: #f7f7f7 !important;
+    color: #007A33 !important; 
+}
+
+/* 4. Nesting Level 3 Positioning (Header only) */
+header nav ul li ul li, 
+header .menu-item-has-children ul li,
+.elementor-location-header nav ul li ul li, 
+.elementor-location-header .menu-item-has-children ul li {
+    position: relative !important;
+}
+
+header nav ul li ul li ul,
+header .menu-item-has-children ul ul,
+header ul.dropdown-menu ul,
+header ul.sub-menu ul,
+.elementor-location-header nav ul li ul li ul,
+.elementor-location-header .menu-item-has-children ul ul,
+.elementor-location-header ul.dropdown-menu ul,
+.elementor-location-header ul.sub-menu ul {
+    position: absolute !important;
+    top: 0 !important;
+    left: 100% !important; 
+    margin-top: -8px !important; 
+    display: none !important;
+}
+
+/* Trigger display toggles smoothly on hover blocks */
+header nav ul li ul li:hover > ul,
+header .menu-item-has-children ul li:hover > ul,
+header ul.dropdown-menu li:hover > ul,
+header ul.sub-menu li:hover > ul,
+.elementor-location-header nav ul li ul li:hover > ul,
+.elementor-location-header .menu-item-has-children ul li:hover > ul,
+.elementor-location-header ul.dropdown-menu li:hover > ul,
+.elementor-location-header ul.sub-menu li:hover > ul {
+    display: block !important;
+}
+/* ==========================================================================
+   TRUE FAINT MALAWI FLAG GRADIENT BACKGROUND
+   ========================================================================== */
+footer, .elementor-location-footer, #colophon {
+    /* Clear out any solid background colors hiding underneath */
+    background-color: transparent !important; 
+    
+    /* Stronger layer blending with crisp flag colors at 6% opacity */
+    background-image: linear-gradient(
+        to right, 
+        rgba(0, 0, 0, 0.2) 0%,        /* Faint Black */
+        rgba(210, 16, 52, 0.2) 33.33%, /* Faint Red begins */
+        rgba(210, 16, 52, 0.2) 66.66%, /* Faint Red ends */
+        rgba(0, 122, 51, 0.2) 100%     /* Faint Green */
+    ) !important;
+    
+    padding-top: 40px !important;
+    padding-bottom: 30px !important;
+}
+</style>
+</head>
+<body class="wp-custom-logo wp-theme-abp-custom-theme eio-default abp-full-width-page abp-search-page">
+
+<!-- White Custom Header -->
+<header class="abp-custom-header abp-white-header" id="abp-main-header">
+    <div class="abp-header-container">
+
+        <!-- ── Row 1: Logo + Search + Social ── -->
+        <div class="abp-topbar abp-topbar-row1">
+
+            <!-- Logo -->
+            <div class="abp-header-logo">
+                                    <a href="https://nsomalawi.mw/" class="custom-logo-link" rel="home"><img width="622" height="74" src="https://nsomalawi.mw/wp-content/uploads/2025/04/nso1.png" class="custom-logo" alt="National Statistical Office of Malawi" decoding="async" srcset="https://nsomalawi.mw/wp-content/uploads/2025/04/nso1.png 622w, https://nsomalawi.mw/wp-content/uploads/2025/04/nso1-300x36.png 300w" sizes="(max-width: 622px) 100vw, 622px" /></a>                            </div>
+
+            <!-- Inline search form (always visible, desktop) -->
+            <div class="abp-inline-search">
+                <form class="abp-search-form abp-search-form-inline" role="search" action="https://nsomalawi.mw/publications/" method="get">
+                    <div class="abp-search-inner">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                        </svg>
+                        <input type="search" class="abp-search-input" data-abp-suggest="1" name="search" placeholder="Search…" autocomplete="off" aria-label="Search">
+                    </div>
+                    <button type="submit" class="abp-search-submit">
+                    </button>
+                </form>
+            </div>
+
+            <!-- Social icons (desktop) -->
+            <div class="abp-social-links">
+                                                                                                        <a href="https://www.facebook.com/nsomalawi" target="_blank" rel="noopener noreferrer" class="abp-social-btn abp-facebook" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>                            </a>
+                                                                                                <a href="https://www.youtube.com/@NSO-MW" target="_blank" rel="noopener noreferrer" class="abp-social-btn abp-youtube" aria-label="YouTube">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 461.001 461.001" fill="currentColor"><path d="M365.257,67.393H95.744C42.866,67.393,0,110.259,0,163.137v134.728c0,52.878,42.866,95.744,95.744,95.744h269.513c52.878,0,95.744-42.866,95.744-95.744V163.137C461.001,110.259,418.135,67.393,365.257,67.393z M300.506,237.056l-126.06,60.123c-3.359,1.602-7.239-0.847-7.239-4.568V168.607c0-3.774,3.982-6.22,7.348-4.514l126.06,63.881C304.363,229.873,304.298,235.248,300.506,237.056z"/></svg>                            </a>
+                                                                        </div>
+
+            <!-- Mobile: search icon toggle -->
+            <button class="abp-mobile-search-btn" id="abp-search-toggle-mobile" aria-label="Open search" aria-expanded="false">
+                <svg class="abp-icon-search" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                </svg>
+                <svg class="abp-icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+                    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <!-- Hamburger (mobile only) -->
+            <button class="abp-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div><!-- /.abp-topbar-row1 -->
+
+        <!-- ── Row 2: Primary Navigation (desktop) ── -->
+        <div class="abp-navbar-row2">
+            <nav class="abp-header-nav abp-desktop-nav" id="abp-main-nav">
+                <ul id="menu-nso-menu" class="abp-nav-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Agriculture and Environment</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-census-of-agriculture&#038;theme=agriculture-and-environment">National Census of Agriculture</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tobacco-workers-survey&#038;theme=agriculture-and-environment">Tobacco Workers Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=welfare-monitoring-survey&#038;theme=agriculture-and-environment">Welfare Monitoring Survey</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-census-of-agriculture&#038;theme=agriculture-and-environment">National Census of Agriculture</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tobacco-workers-survey&#038;theme=agriculture-and-environment">Tobacco Workers Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=welfare-monitoring-survey&#038;theme=agriculture-and-environment">Welfare Monitoring Survey</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item abp-mega-parent"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false" data-mega="true">Economic Statistics</a><div class="abp-mega-panel" role="region" aria-label="Submenu"><div class="abp-mega-inner abp-mega-cols-3"><div class="abp-mega-col abp-mega-type-abp_report_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Reports</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index&#038;theme=economy">Consumer Price Index (CPI)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci&#038;theme=economy">Construction Cost Index(CCI)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index&#038;theme=economy">Producer Price Index(PPI)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance&#038;theme=economy">Trade Statistics</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts&#038;theme=economy">National Accounts</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report&#038;theme=economy">Tourism Statistics Report</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production&#038;theme=economy">index of industrial production</a></li></ul></div><div class="abp-mega-col abp-mega-type-abp_survey_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Census &amp; Surveys</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities&#038;theme=economy">Census of Economic Actitvities</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey&#038;theme=economy">Annual Economic Survey</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs&#038;theme=economy">Integrated Household Survey (IHS)</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report&#038;theme=economy">Poverty Report</a></li></ul></div><div class="abp-mega-col abp-mega-type-abp_data_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-database" aria-hidden="true"></i> Data</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_data_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></li></ul></div></div></div><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Reports</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index&#038;theme=economy">Consumer Price Index (CPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci&#038;theme=economy">Construction Cost Index(CCI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index&#038;theme=economy">Producer Price Index(PPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance&#038;theme=economy">Trade Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts&#038;theme=economy">National Accounts</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report&#038;theme=economy">Tourism Statistics Report</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production&#038;theme=economy">index of industrial production</a><div class="abp-mobile-section-head"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Census &amp; Surveys</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities&#038;theme=economy">Census of Economic Actitvities</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey&#038;theme=economy">Annual Economic Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs&#038;theme=economy">Integrated Household Survey (IHS)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report&#038;theme=economy">Poverty Report</a><div class="abp-mobile-section-head"><i class="fa-solid fa-database" aria-hidden="true"></i> Data</div><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></div>
+<ul class="abp-sub-menu abp-dropdown abp-mega-mobile-list">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index&#038;theme=economy">Consumer Price Index (CPI)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci&#038;theme=economy">Construction Cost Index(CCI)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index&#038;theme=economy">Producer Price Index(PPI)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities&#038;theme=economy">Census of Economic Actitvities</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance&#038;theme=economy">Trade Statistics</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts&#038;theme=economy">National Accounts</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey&#038;theme=economy">Annual Economic Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs&#038;theme=economy">Integrated Household Survey (IHS)</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_data_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report&#038;theme=economy">Poverty Report</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report&#038;theme=economy">Tourism Statistics Report</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production&#038;theme=economy">index of industrial production</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Population</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census&#038;theme=population">Census Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=population-projections&#038;theme=population">Population Projections</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=constituency-reports&#038;theme=population">Districts and Constituency Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=thematic-reports&#038;theme=population">Thematic Reports</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census&#038;theme=population">Census Reports</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=population-projections&#038;theme=population">Population Projections</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=constituency-reports&#038;theme=population">Districts and Constituency Reports</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=thematic-reports&#038;theme=population">Thematic Reports</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Social Statistics</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=gender&#038;theme=social-statistics">Gender Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-demographic-and-health-survey&#038;theme=social-statistics">Malawi Demographic and Health Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-labour-force-survey&#038;theme=social-statistics">Malawi Labour Force Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=micronutrient-survey&#038;theme=social-statistics">Micronutrient Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-child-labour-survey&#038;theme=social-statistics">National Child Labour Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=multiple-indicator-cluster-survey&#038;theme=social-statistics">Multiple Indicator Cluster Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-mdg-endline-survey&#038;theme=social-statistics">Malawi MDG Endline Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=justice&#038;theme=social-statistics">Justice</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=gender&#038;theme=social-statistics">Gender Statistics</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-demographic-and-health-survey&#038;theme=social-statistics">Malawi Demographic and Health Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-labour-force-survey&#038;theme=social-statistics">Malawi Labour Force Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=micronutrient-survey&#038;theme=social-statistics">Micronutrient Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-child-labour-survey&#038;theme=social-statistics">National Child Labour Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=multiple-indicator-cluster-survey&#038;theme=social-statistics">Multiple Indicator Cluster Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-mdg-endline-survey&#038;theme=social-statistics">Malawi MDG Endline Survey</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_report_type abp-menu-item abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=justice&#038;theme=social-statistics">Justice</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item abp-mega-parent"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false" data-mega="true">National Statistical System</a><div class="abp-mega-panel" role="region" aria-label="Submenu"><div class="abp-mega-inner abp-mega-cols-2"><div class="abp-mega-col abp-mega-type-abp_publication_type"><span class="abp-mega-col-heading"><i class="fa-solid fa-book" aria-hidden="true"></i> Publications</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures&#038;theme=nss">Malawi in figures</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin&#038;theme=nss">Monthly Bulletin</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin&#038;theme=nss">Quarterly Bulletin</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book&#038;theme=nss">Year Book</a></li></ul></div><div class="abp-mega-col abp-mega-type-abp_planning"><span class="abp-mega-col-heading"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> NSS Guiding Documents</span><ul class="abp-mega-list"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1&#038;theme=nss">National  Statistics Act</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1&#038;theme=nss">NSS Standards Framework  Guidelines</a></li><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-mega-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></li></ul></div></div></div><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-book" aria-hidden="true"></i> Publications</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures&#038;theme=nss">Malawi in figures</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin&#038;theme=nss">Monthly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin&#038;theme=nss">Quarterly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book&#038;theme=nss">Year Book</a><div class="abp-mobile-section-head"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> NSS Guiding Documents</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1&#038;theme=nss">National  Statistics Act</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1&#038;theme=nss">NSS Standards Framework  Guidelines</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></div>
+<ul class="abp-sub-menu abp-dropdown abp-mega-mobile-list">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1&#038;theme=nss">National  Statistics Act</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1&#038;theme=nss">NSS Standards Framework  Guidelines</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures&#038;theme=nss">Malawi in figures</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin&#038;theme=nss">Monthly Bulletin</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_bulletin_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin&#038;theme=nss">Quarterly Bulletin</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_publication_type abp-submenu-item"><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book&#038;theme=nss">Year Book</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-haspopup="true" aria-expanded="false">Data Portals</a><div class="abp-mega-mobile-list"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive(MNADA)</a></div>
+<ul class="abp-sub-menu abp-dropdown">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-menu-item abp-submenu-item"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive(MNADA)</a></li>
+</ul>
+</li>
+</ul>            </nav>
+        </div><!-- /.abp-navbar-row2 -->
+
+        <!-- ── Search bar (slides in on mobile) ── -->
+        <div class="abp-search-bar" id="abp-search-bar" inert>
+            <form class="abp-search-form" role="search" action="https://nsomalawi.mw/publications/" method="get">
+                <div class="abp-search-inner">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/>
+                    </svg>
+                    <input type="search" id="abp-header-search-input" class="abp-search-input" data-abp-suggest="1" name="search" placeholder="Search reports, publications, datasets…" autocomplete="off" aria-label="Search">
+                    <button type="submit" class="abp-search-submit">Search</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- ── Mobile nav drawer ── -->
+        <div class="abp-mobile-drawer" id="abp-mobile-drawer" inert>
+            <nav class="abp-header-nav abp-mobile-nav">
+                <ul id="menu-nso-menu-1" class="abp-nav-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Agriculture and Environment</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-census-of-agriculture">National Census of Agriculture</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tobacco-workers-survey">Tobacco Workers Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=welfare-monitoring-survey">Welfare Monitoring Survey</a></div></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Economic Statistics</a><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Reports</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=consumer-price-index">Consumer Price Index (CPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=cci">Construction Cost Index(CCI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=producer-price-index">Producer Price Index(PPI)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=trade-balance">Trade Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-accounts">National Accounts</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=tourism-report">Tourism Statistics Report</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=index-of-industrial-production">index of industrial production</a><div class="abp-mobile-section-head"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Census &amp; Surveys</div><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census-of-economic-activities">Census of Economic Actitvities</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=annual-economic-survey">Annual Economic Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=integrated-household-survey-ihs">Integrated Household Survey (IHS)</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=poverty-report">Poverty Report</a><div class="abp-mobile-section-head"><i class="fa-solid fa-database" aria-hidden="true"></i> Data</div><a href="https://nsomalawi.mw/publications/?content_type=data&#038;subtype=consumer-price-data">Consumer Price Timeseries</a></div></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Population</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=census">Census Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=population-projections">Population Projections</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=constituency-reports">Districts and Constituency Reports</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=thematic-reports">Thematic Reports</a></div></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-abp_theme menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Social Statistics</a><div class="abp-mega-mobile-list"><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=gender">Gender Statistics</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-demographic-and-health-survey">Malawi Demographic and Health Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-labour-force-survey">Malawi Labour Force Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=micronutrient-survey">Micronutrient Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=national-child-labour-survey">National Child Labour Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=multiple-indicator-cluster-survey">Multiple Indicator Cluster Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=malawi-mdg-endline-survey">Malawi MDG Endline Survey</a><a href="https://nsomalawi.mw/publications/?content_type=report&#038;subtype=justice">Justice</a></div></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">National Statistical System</a><div class="abp-mega-mobile-list"><div class="abp-mobile-section-head"><i class="fa-solid fa-book" aria-hidden="true"></i> Publications</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=malawi-in-figures">Malawi in figures</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=monthly-bulletin">Monthly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=bulletin&#038;subtype=quarterly-bulletin">Quarterly Bulletin</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=year-book">Year Book</a><div class="abp-mobile-section-head"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> NSS Guiding Documents</div><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=national-statistics-act&#038;planning=1">National  Statistics Act</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=policy-brief&#038;planning=1">NSS Standards Framework  Guidelines</a><a href="https://nsomalawi.mw/publications/?content_type=publication&#038;subtype=nso-strategic-plan&#038;planning=1">NSO Strategic Plan</a></div></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-menu-item"><a href="" data-dropdown="true" aria-expanded="false">Data Portals</a><div class="abp-mega-mobile-list"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive(MNADA)</a></div></li>
+</ul>            </nav>
+            <!-- Social handles inside drawer -->
+            <div class="abp-drawer-social">
+                                                                                        <a href="https://www.facebook.com/nsomalawi" target="_blank" rel="noopener noreferrer" class="abp-drawer-social-btn abp-facebook" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>                                Facebook                            </a>
+                                                                                                <a href="https://www.youtube.com/@NSO-MW" target="_blank" rel="noopener noreferrer" class="abp-drawer-social-btn abp-youtube" aria-label="YouTube">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" viewBox="0 0 461.001 461.001" fill="currentColor"><path d="M365.257,67.393H95.744C42.866,67.393,0,110.259,0,163.137v134.728c0,52.878,42.866,95.744,95.744,95.744h269.513c52.878,0,95.744-42.866,95.744-95.744V163.137C461.001,110.259,418.135,67.393,365.257,67.393z M300.506,237.056l-126.06,60.123c-3.359,1.602-7.239-0.847-7.239-4.568V168.607c0-3.774,3.982-6.22,7.348-4.514l126.06,63.881C304.363,229.873,304.298,235.248,300.506,237.056z"/></svg>                                YouTube                            </a>
+                                                                        </div>
+        </div>
+
+    </div><!-- /.abp-header-container -->
+</header>
+
+<script>
+/* Publish the real header height as --abp-header-h so body padding, the mobile drawer
+   and the plugin's scroll offsets all follow the header instead of hard-coded pixels.
+   The slide-down search bar is excluded: it sits inside the header and would otherwise
+   push the whole page down every time it opens. */
+(function () {
+    // Diagnostic: anything printed before <!DOCTYPE> (PHP notice, BOM, stray whitespace/text)
+    // puts the browser in quirks mode, which changes form margins and other layout details.
+    if (document.compatMode !== 'CSS1Compat') {
+        console.warn('[ABP] Page is rendering in quirks mode: something is output before <!DOCTYPE html>. Check View Source for text above the doctype.');
+    }
+    // Real visible page width (excludes any scrollbar, unlike 100vw)
+    function syncVw() {
+        document.documentElement.style.setProperty('--abp-vw', document.documentElement.clientWidth + 'px');
+    }
+    syncVw();
+    window.addEventListener('resize', syncVw);
+    window.addEventListener('load', syncVw);
+
+    var header = document.getElementById('abp-main-header');
+    if (!header) { return; }
+    var bar  = document.getElementById('abp-search-bar');
+    var root = document.documentElement;
+    var last = 0;
+
+    function sync() {
+        var h = header.getBoundingClientRect().height;
+        if (bar) { h -= bar.getBoundingClientRect().height; }
+        h = Math.round(h);
+        if (h > 0 && h !== last) {
+            last = h;
+            root.style.setProperty('--abp-header-h', h + 'px');
+        }
+    }
+
+    sync();
+    if (window.ResizeObserver) {
+        var ro = new ResizeObserver(sync);
+        ro.observe(header);
+        if (bar) { ro.observe(bar); }
+    } else {
+        window.addEventListener('resize', sync);
+    }
+    window.addEventListener('load', sync);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(sync); }
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    var toggle     = document.querySelector('.abp-nav-toggle');
+    var drawer     = document.getElementById('abp-mobile-drawer');
+    var searchBar  = document.getElementById('abp-search-bar');
+    var searchInput = document.getElementById('abp-header-search-input');
+    var searchBtns = document.querySelectorAll('#abp-search-toggle, #abp-search-toggle-mobile');
+
+    /* ================================================================
+       MEGA MENU — JS-driven open/close
+       Why JS and not CSS :hover?
+       The panel is position:fixed, which takes it out of the <li> DOM
+       subtree.  As soon as the mouse enters the panel the browser sees
+       it has left the <li>, so :hover fires "off" and the panel closes.
+       Solution: track mouseenter/mouseleave on BOTH the <li> AND the
+       panel, sharing a single close-delay timer so the transition from
+       one to the other is seamless.
+    ================================================================ */
+
+    var megaParents    = document.querySelectorAll('.abp-mega-parent');
+    var dropdownParents = document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li > a[data-dropdown]');
+    var closeTimers    = new WeakMap();   // one timer per <li>
+    var CLOSE_DELAY    = 120;             // ms grace period for mouse travel
+
+    function openMega(li) {
+        // Cancel any pending close for this item
+        clearTimeout(closeTimers.get(li));
+
+        // Close every OTHER open mega first
+        megaParents.forEach(function(other) {
+            if (other !== li) closeMegaImmediate(other);
+        });
+
+        li.classList.add('abp-mega-open');
+        var link = li.querySelector(':scope > a[data-dropdown]');
+        if (link) link.setAttribute('aria-expanded', 'true');
+    }
+
+    function scheduleMegaClose(li) {
+        clearTimeout(closeTimers.get(li));
+        closeTimers.set(li, setTimeout(function() {
+            closeMegaImmediate(li);
+        }, CLOSE_DELAY));
+    }
+
+    function closeMegaImmediate(li) {
+        clearTimeout(closeTimers.get(li));
+        li.classList.remove('abp-mega-open');
+        var link = li.querySelector(':scope > a[data-dropdown]');
+        if (link) link.setAttribute('aria-expanded', 'false');
+    }
+
+    megaParents.forEach(function(li) {
+        var panel = li.querySelector(':scope > .abp-mega-panel');
+        var link  = li.querySelector(':scope > a[data-dropdown]');
+
+        // Click the parent link — toggle open/closed
+        if (link) {
+            link.addEventListener('click', function(e) {
+                if (window.matchMedia('(max-width: 991px)').matches) return;
+                e.preventDefault();
+                e.stopPropagation();
+                if (li.classList.contains('abp-mega-open')) {
+                    closeMegaImmediate(li);
+                } else {
+                    openMega(li);
+                    checkFlip(li, panel);
+                }
+            });
+        }
+
+        // Mouse enters the <li> — open
+        li.addEventListener('mouseenter', function() {
+            if (window.matchMedia('(max-width: 991px)').matches) return;
+            openMega(li);
+            checkFlip(li, panel);
+        });
+
+        // Mouse leaves the <li> — schedule close
+        li.addEventListener('mouseleave', function() {
+            if (window.matchMedia('(max-width: 991px)').matches) return;
+            scheduleMegaClose(li);
+        });
+
+        if (panel) {
+            // Mouse enters the panel — cancel close
+            panel.addEventListener('mouseenter', function() {
+                clearTimeout(closeTimers.get(li));
+            });
+
+            // Mouse leaves the panel — schedule close
+            panel.addEventListener('mouseleave', function() {
+                scheduleMegaClose(li);
+            });
+        }
+    });
+
+    function checkFlip(li, panel) {
+        if (!panel) return;
+        li.classList.remove('abp-mega-flip');
+        var rect = panel.getBoundingClientRect();
+        if (rect.right > window.innerWidth - 16) {
+            li.classList.add('abp-mega-flip');
+        }
+    }
+
+    // Click anywhere outside the header closes any open mega or dropdown
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.abp-custom-header')) {
+            megaParents.forEach(function(li) { closeMegaImmediate(li); });
+            // Also close any open standard dropdowns
+            document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li.abp-dropdown-open').forEach(function(li) {
+                li.classList.remove('abp-dropdown-open');
+                var a = li.querySelector(':scope > a');
+                if (a) a.setAttribute('aria-expanded', 'false');
+            });
+        }
+    });
+
+    /* ── Non-mega dropdown parents: click to toggle, never navigate ── */
+    dropdownParents.forEach(function(link) {
+        var li = link.closest('li');
+        // Skip mega parents — already handled above
+        if (li.classList.contains('abp-mega-parent')) return;
+
+        link.addEventListener('click', function(e) {
+            if (window.matchMedia('(max-width: 991px)').matches) return;
+            e.preventDefault();
+            e.stopPropagation();
+            var isOpen = li.classList.contains('abp-dropdown-open');
+            // Close all other open dropdowns and megas
+            document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li.abp-dropdown-open').forEach(function(other) {
+                if (other !== li) {
+                    other.classList.remove('abp-dropdown-open');
+                    var a = other.querySelector(':scope > a');
+                    if (a) a.setAttribute('aria-expanded', 'false');
+                }
+            });
+            megaParents.forEach(function(other) { closeMegaImmediate(other); });
+            if (isOpen) {
+                li.classList.remove('abp-dropdown-open');
+                link.setAttribute('aria-expanded', 'false');
+            } else {
+                li.classList.add('abp-dropdown-open');
+                link.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+
+    // Escape key closes mega and standard dropdowns
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            megaParents.forEach(function(li) { closeMegaImmediate(li); });
+            document.querySelectorAll('.abp-desktop-nav .abp-nav-menu > li.abp-dropdown-open').forEach(function(li) {
+                li.classList.remove('abp-dropdown-open');
+                var a = li.querySelector(':scope > a');
+                if (a) a.setAttribute('aria-expanded', 'false');
+            });
+        }
+    });
+
+    /* ── Search helpers ── */
+    function openSearch() {
+        searchBar.classList.add('abp-search-open');
+        searchBar.removeAttribute('inert');
+        searchBtns.forEach(function(btn) {
+            btn.setAttribute('aria-expanded', 'true');
+            btn.querySelector('.abp-icon-search').style.display = 'none';
+            btn.querySelector('.abp-icon-close').style.display  = 'block';
+        });
+        setTimeout(function() { if (searchInput) searchInput.focus(); }, 280);
+    }
+
+    function closeSearch() {
+        if (searchInput === document.activeElement) searchBtns[0].focus();
+        searchBar.classList.remove('abp-search-open');
+        searchBar.setAttribute('inert', '');
+        searchBtns.forEach(function(btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.querySelector('.abp-icon-search').style.display = 'block';
+            btn.querySelector('.abp-icon-close').style.display  = 'none';
+        });
+    }
+
+    searchBtns.forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            searchBar.classList.contains('abp-search-open') ? closeSearch() : openSearch();
+        });
+    });
+
+    if (searchInput) {
+        searchInput.addEventListener('keypress', function(e) {
+            if (e.which === 13) {
+                e.preventDefault();
+                var query = this.value.trim();
+                if (query) {
+                    window.location.href = 'https://nsomalawi.mw/publications/?search=' + encodeURIComponent(query);
+                }
+            }
+        });
+    }
+
+    /* ── Drawer helpers ── */
+    function openDrawer() {
+        drawer.style.display = 'block';        // make visible before animating
+        requestAnimationFrame(function() {
+            drawer.classList.add('abp-drawer-open');
+        });
+        drawer.removeAttribute('inert');
+        toggle.classList.add('abp-toggle-active');
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+        if (drawer.contains(document.activeElement)) toggle.focus();
+        drawer.classList.remove('abp-drawer-open');
+        toggle.classList.remove('abp-toggle-active');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        drawer.setAttribute('inert', '');
+        // Collapse any open submenus
+        drawer.querySelectorAll('.abp-sub-open').forEach(function(li) {
+            li.classList.remove('abp-sub-open');
+        });
+    }
+
+    if (toggle && drawer) {
+        toggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            drawer.classList.contains('abp-drawer-open') ? closeDrawer() : openDrawer();
+        });
+
+        document.addEventListener('click', function(e) {
+            if (drawer.classList.contains('abp-drawer-open') &&
+                !e.target.closest('.abp-custom-header')) {
+                closeDrawer();
+            }
+            if (searchBar && searchBar.classList.contains('abp-search-open') &&
+                !e.target.closest('.abp-custom-header')) {
+                closeSearch();
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                if (drawer.classList.contains('abp-drawer-open')) closeDrawer();
+                if (searchBar && searchBar.classList.contains('abp-search-open')) closeSearch();
+            }
+        });
+    }
+
+    /* ── Mobile submenu accordion toggle ── */
+    document.querySelectorAll('.abp-mobile-nav .abp-nav-menu > li > a').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            if (!window.matchMedia('(max-width: 991px)').matches) return;
+            var li = this.closest('li');
+            var childList = li.querySelector('.abp-mega-mobile-list');
+            // No child list — let the link navigate normally
+            if (!childList) return;
+            // Has children — always toggle, never navigate
+            e.preventDefault();
+            e.stopPropagation();
+            var isOpen = li.classList.contains('abp-sub-open');
+            // Close all siblings first
+            li.parentElement.querySelectorAll('.abp-sub-open').forEach(function(sib) {
+                if (sib !== li) {
+                    sib.classList.remove('abp-sub-open');
+                    var sibLink = sib.querySelector(':scope > a');
+                    if (sibLink) sibLink.setAttribute('aria-expanded', 'false');
+                }
+            });
+            // Toggle current
+            if (!isOpen) {
+                li.classList.add('abp-sub-open');
+                this.setAttribute('aria-expanded', 'true');
+            } else {
+                li.classList.remove('abp-sub-open');
+                this.setAttribute('aria-expanded', 'false');
+            }
+        });
+    });
+
+    // Close drawer on window resize to desktop
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 991 && drawer.classList.contains('abp-drawer-open')) {
+            closeDrawer();
+        }
+    });
+
+    // Edge-specific fix: ensure header stays at top
+    function fixHeaderEdge() {
+        var header = document.getElementById('abp-main-header');
+        if (header) {
+            header.style.top = '0px';
+            header.style.position = 'fixed';
+        }
+    }
+    fixHeaderEdge();
+    window.addEventListener('scroll', fixHeaderEdge);
+    window.addEventListener('resize', fixHeaderEdge);
+
+});
+</script>
+
+<main class="site-main">
+<h1 class="screen-reader-text">Publications</h1><div class="abp-custom-page-container" style="width:100%;max-width:100%;margin:0;padding:0;">        <div class="abp-unified-search" 
+             data-per-page="20"
+             data-url-content-type="report"
+             data-url-subtype="integrated-household-survey-ihs"
+             data-active-types="report">
+
+                        <nav class="abp-breadcrumb abp-breadcrumb--search" aria-label="Breadcrumb">
+                <ol class="abp-breadcrumb__list" itemscope itemtype="https://schema.org/BreadcrumbList">
+                                        <li class="abp-breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a class="abp-breadcrumb__link" href="https://nsomalawi.mw/" itemprop="item">
+                            <span itemprop="name">Home</span>
+                        </a>
+                        <meta itemprop="position" content="1">
+                        <span class="abp-breadcrumb__sep" aria-hidden="true">/</span>
+                    </li>
+                                        <li class="abp-breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <a class="abp-breadcrumb__link" href="https://nsomalawi.mw/publications/" itemprop="item">
+                            <span itemprop="name">Publications</span>
+                        </a>
+                        <meta itemprop="position" content="2">
+                        <span class="abp-breadcrumb__sep" aria-hidden="true">/</span>
+                    </li>
+                                        <li class="abp-breadcrumb__item abp-breadcrumb__item--current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                        <span class="abp-breadcrumb__current" itemprop="name" aria-current="page">Reports</span>
+                        <meta itemprop="position" content="3">
+                    </li>
+                </ol>
+            </nav>
+
+            <div class="abp-unified-search-container">
+                <div class="abp-search-header">
+                    <div class="abp-search-bar">
+                        <input type="text" id="abp-pub-search-input" class="abp-search-input" 
+                               name="search" data-abp-suggest="1" autocomplete="off" 
+                               placeholder="Search statistical reports..."
+                               value="">
+                        <button id="abp-search-button" class="abp-search-button"><svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Search</button>
+                    </div>
+                </div>
+
+                <div class="abp-search-layout">
+                                        <aside class="abp-search-sidebar">
+                        <div class="abp-search-sidebar-inner">
+                            <div class="abp-active-filters" id="abp-active-filters"></div>
+                            
+                                                        
+                            <!-- ── STATISTICAL THEMES SECTION (Only on main page) ── -->
+                                                        
+                            <!-- Statistical Reports Section -->
+                                                        <div class="abp-filter-section collapsed abp-section-highlighted" data-section-id="report_types">
+                                <div class="abp-section-header">
+                                    <h3><span class="section-icon"><svg class="abp-icon abp-icon--report" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v18h18"/><path d="M8 17v-5"/><path d="M13 17V8"/><path d="M18 17v-9"/></svg></span> Statistical Reports <span class="abp-filter-count">(124)</span></h3>
+                                    <span class="abp-section-toggle"><svg class="abp-icon abp-icon--chevron-down" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+                                </div>
+                                        <div class="abp-filter-group abp-filter-group--themed" data-filter-type="report_subtype">
+                    <div class="abp-subtype-theme-group">
+                <button type="button" class="abp-subtype-theme-toggle" aria-expanded="false">
+                    <span class="abp-subtype-theme-name">Agriculture and Environment</span>
+                    <span class="abp-subtype-theme-count">(10)</span>
+                    <span class="abp-subtype-chevron"><svg class="abp-icon abp-icon--chevron-right" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></span>
+                </button>
+                <div class="abp-subtype-theme-items">
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="national-census-of-agriculture">
+                        <span class="abp-filter-name">National Census of Agriculture <span class="abp-filter-count">(2)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="tobacco-workers-survey">
+                        <span class="abp-filter-name">Tobacco Workers Survey <span class="abp-filter-count">(1)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="welfare-monitoring-survey">
+                        <span class="abp-filter-name">Welfare Monitoring Survey <span class="abp-filter-count">(7)</span></span>
+                    </label>
+                                </div>
+            </div>
+                        <div class="abp-subtype-theme-group expanded">
+                <button type="button" class="abp-subtype-theme-toggle" aria-expanded="true">
+                    <span class="abp-subtype-theme-name">Economic Statistics</span>
+                    <span class="abp-subtype-theme-count">(76)</span>
+                    <span class="abp-subtype-chevron"><svg class="abp-icon abp-icon--chevron-right" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></span>
+                </button>
+                <div class="abp-subtype-theme-items">
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="annual-economic-survey">
+                        <span class="abp-filter-name">Annual Economic Survey <span class="abp-filter-count">(9)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="census-of-economic-activities">
+                        <span class="abp-filter-name">Census of Economic Actitvities <span class="abp-filter-count">(1)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="cci">
+                        <span class="abp-filter-name">construction cost index <span class="abp-filter-count">(3)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="consumer-price-index">
+                        <span class="abp-filter-name">Consumer Price Index <span class="abp-filter-count">(20)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="index-of-industrial-production">
+                        <span class="abp-filter-name">index of industrial production <span class="abp-filter-count">(7)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="integrated-household-survey-ihs" checked='checked'>
+                        <span class="abp-filter-name">Integrated Household Survey (IHS) <span class="abp-filter-count">(6)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="national-accounts">
+                        <span class="abp-filter-name">National Accounts <span class="abp-filter-count">(5)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="poverty-report">
+                        <span class="abp-filter-name">Poverty Report <span class="abp-filter-count">(3)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="private-capital-stocks-survey">
+                        <span class="abp-filter-name">PRIVATE CAPITAL STOCKS SURVEY <span class="abp-filter-count">(2)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="producer-price-index">
+                        <span class="abp-filter-name">Producer Price Index <span class="abp-filter-count">(7)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="tourism-report">
+                        <span class="abp-filter-name">Tourism Report <span class="abp-filter-count">(6)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="trade-balance">
+                        <span class="abp-filter-name">Trade Balance <span class="abp-filter-count">(7)</span></span>
+                    </label>
+                                </div>
+            </div>
+                        <div class="abp-subtype-theme-group">
+                <button type="button" class="abp-subtype-theme-toggle" aria-expanded="false">
+                    <span class="abp-subtype-theme-name">Population</span>
+                    <span class="abp-subtype-theme-count">(7)</span>
+                    <span class="abp-subtype-chevron"><svg class="abp-icon abp-icon--chevron-right" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></span>
+                </button>
+                <div class="abp-subtype-theme-items">
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="census">
+                        <span class="abp-filter-name">census <span class="abp-filter-count">(3)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="constituency-reports">
+                        <span class="abp-filter-name">Constituency Reports <span class="abp-filter-count">(1)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="population-projections">
+                        <span class="abp-filter-name">Population Projections <span class="abp-filter-count">(2)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="thematic-reports">
+                        <span class="abp-filter-name">Thematic Reports <span class="abp-filter-count">(1)</span></span>
+                    </label>
+                                </div>
+            </div>
+                        <div class="abp-subtype-theme-group">
+                <button type="button" class="abp-subtype-theme-toggle" aria-expanded="false">
+                    <span class="abp-subtype-theme-name">Social Statistics</span>
+                    <span class="abp-subtype-theme-count">(28)</span>
+                    <span class="abp-subtype-chevron"><svg class="abp-icon abp-icon--chevron-right" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></span>
+                </button>
+                <div class="abp-subtype-theme-items">
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="education">
+                        <span class="abp-filter-name">education <span class="abp-filter-count">(2)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="gender">
+                        <span class="abp-filter-name">gender <span class="abp-filter-count">(3)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="justice">
+                        <span class="abp-filter-name">Justice <span class="abp-filter-count">(1)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="malawi-demographic-and-health-survey">
+                        <span class="abp-filter-name">Malawi Demographic and Health Survey <span class="abp-filter-count">(10)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="malawi-labour-force-survey">
+                        <span class="abp-filter-name">Malawi Labour Force Survey <span class="abp-filter-count">(3)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="malawi-mdg-endline-survey">
+                        <span class="abp-filter-name">Malawi MDG Endline Survey <span class="abp-filter-count">(1)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="micronutrient-survey">
+                        <span class="abp-filter-name">Micronutrient Survey <span class="abp-filter-count">(2)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="multiple-indicator-cluster-survey">
+                        <span class="abp-filter-name">Multiple Indicator Cluster Survey <span class="abp-filter-count">(4)</span></span>
+                    </label>
+                                    <label class="abp-filter-label abp-filter-label--sub">
+                        <input type="checkbox" value="national-child-labour-survey">
+                        <span class="abp-filter-name">National Child Labour Survey <span class="abp-filter-count">(2)</span></span>
+                    </label>
+                                </div>
+            </div>
+            <div class="abp-subtype-unthemed-divider">Other</div>                <label class="abp-filter-label">
+                    <input type="checkbox" value="cost-of-a-healthy-diet">
+                    <span class="abp-filter-name">Cost of a Healthy Diet <span class="abp-filter-count">(4)</span></span>
+                </label>
+                            <label class="abp-filter-label">
+                    <input type="checkbox" value="cost-insurance-and-freight-margin-survey">
+                    <span class="abp-filter-name">Cost, Insurance and Freight Margin Survey <span class="abp-filter-count">(1)</span></span>
+                </label>
+                            <label class="abp-filter-label">
+                    <input type="checkbox" value="national-evaluation-platform">
+                    <span class="abp-filter-name">National Evaluation Platform <span class="abp-filter-count">(1)</span></span>
+                </label>
+                            <label class="abp-filter-label">
+                    <input type="checkbox" value="verbal-and-social-autopsy-study">
+                    <span class="abp-filter-name">Verbal and Social Autopsy Study <span class="abp-filter-count">(1)</span></span>
+                </label>
+                            <label class="abp-filter-label">
+                    <input type="checkbox" value="vital-statistics">
+                    <span class="abp-filter-name">Vital Statistics <span class="abp-filter-count">(1)</span></span>
+                </label>
+                    </div>                            </div>
+                            
+                            <!-- Bulletins Section -->
+                            
+                            <!-- Publications Section -->
+                            
+                            <!-- Datasets Section -->
+                            
+                            <!-- News Articles Section -->
+                            
+                            
+                            <!-- Year Section -->
+                                                                                    <div class="abp-filter-section collapsed" data-section-id="year">
+                                <div class="abp-section-header">
+                                    <h3><span class="section-icon"><svg class="abp-cal-icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Year</h3>
+                                    <span class="abp-section-toggle"><svg class="abp-icon abp-icon--chevron-down" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>
+                                </div>
+                                <div class="abp-filter-group" data-filter-type="year">
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2026">
+                                            <span class="abp-filter-name">2026</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2025">
+                                            <span class="abp-filter-name">2025</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2024">
+                                            <span class="abp-filter-name">2024</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2023">
+                                            <span class="abp-filter-name">2023</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2022">
+                                            <span class="abp-filter-name">2022</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2021">
+                                            <span class="abp-filter-name">2021</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2020">
+                                            <span class="abp-filter-name">2020</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2019">
+                                            <span class="abp-filter-name">2019</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2018">
+                                            <span class="abp-filter-name">2018</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2017">
+                                            <span class="abp-filter-name">2017</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2016">
+                                            <span class="abp-filter-name">2016</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2015">
+                                            <span class="abp-filter-name">2015</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2014">
+                                            <span class="abp-filter-name">2014</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2013">
+                                            <span class="abp-filter-name">2013</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2012">
+                                            <span class="abp-filter-name">2012</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2011">
+                                            <span class="abp-filter-name">2011</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2010">
+                                            <span class="abp-filter-name">2010</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2009">
+                                            <span class="abp-filter-name">2009</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2008">
+                                            <span class="abp-filter-name">2008</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2007">
+                                            <span class="abp-filter-name">2007</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2006">
+                                            <span class="abp-filter-name">2006</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2005">
+                                            <span class="abp-filter-name">2005</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2004">
+                                            <span class="abp-filter-name">2004</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2003">
+                                            <span class="abp-filter-name">2003</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="2002">
+                                            <span class="abp-filter-name">2002</span>
+                                        </label>
+                                                                            <label class="abp-filter-label">
+                                            <input type="checkbox" value="1998">
+                                            <span class="abp-filter-name">1998</span>
+                                        </label>
+                                                                    </div>
+                            </div>
+                                                    </div>
+                    </aside>
+                    
+                    <main class="abp-search-results-area">
+                        <div class="abp-results-toolbar" id="abp-results-toolbar">
+                            <div class="abp-search-stats" id="abp-search-stats"></div>
+                            <div class="abp-subscribe-btn-wrap" id="abp-subscribe-btn-placeholder"></div>
+                        </div>
+
+                                                                        <div class="abp-content-type-banner">
+                            <div class="abp-ctb-icon"><svg class="abp-icon abp-icon--report" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v18h18"/><path d="M8 17v-5"/><path d="M13 17V8"/><path d="M18 17v-9"/></svg></div>
+                            <p class="abp-ctb-desc">The Integrated Household Survey (IHS) is a comprehensive national survey that assesses household living conditions, poverty levels, income, expenditure, and socio-economic welfare to guide national development policies.</p>
+                        </div>
+                                                                        <div class="abp-results-list" id="abp-results-list">
+                            <div class="abp-loading">Loading publications…</div>
+                        </div>
+                        <div class="abp-pagination" id="abp-pagination"></div>
+                    </main>
+                </div>
+            </div>
+        </div>
+        </main><!-- .site-main -->
+
+<!-- White Footer -->
+<footer class="abp-custom-footer abp-white-footer">
+    <div class="abp-footer-container">
+        
+        <!-- Column 1: Contact Information (STATIC - Always Visible) -->
+        <div class="abp-footer-col abp-footer-contact">
+            <h4>Contact</h4>
+                        <div class="abp-contact-info">
+                <p><strong>Commissioner of Statistics</strong></p>                <p>National Statistical Office</p>                <p>Chimbiya Road, P.O. Box 333</p>
+                <p>Zomba, Malawi.</p>                <p><a href="mailto:enquiries@statistics.gov.mw">enquiries@statistics.gov.mw</a></p>                <p><a href="https://nsomalawi.mw/contact-us/">Contact us &rarr;</a></p>
+            </div>
+        </div>
+        
+        <!-- Column 2+: Footer Menu (FROM MENU BUILDER) -->
+        <!-- Each top-level menu item becomes its own column -->
+        <div class="abp-footer-col abp-footer-menu-col">
+                            <ul id="menu-footer-menu" class="abp-footer-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-footer-column abp-footer-col"><h4 class="abp-footer-heading">Quicklinks</h4>
+<ul class="abp-footer-sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page abp-footer-item"><a href="https://nsomalawi.mw/about-nso/">About Us</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page abp-footer-item"><a href="https://nsomalawi.mw/departments/">Departments</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page abp-footer-item"><a href="https://nsomalawi.mw/job-openings/">Job Opportunity</a></li>
+	<li class="menu-item menu-item-type-post_type_archive menu-item-object-nso_tender abp-footer-item"><a href="https://nsomalawi.mw/bids-and-tenders/">Bids &#038; Tenders</a></li>
+	<li class="menu-item menu-item-type-post_type_archive menu-item-object-nso_sdg abp-footer-item"><a href="https://nsomalawi.mw/sdgs/">SDGs</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-footer-column abp-footer-col"><h4 class="abp-footer-heading">Data Portals</h4>
+<ul class="abp-footer-sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://demo2.gov.mw/mnada/index.php/home">Malawi National Data Archive</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children abp-footer-column abp-footer-col"><h4 class="abp-footer-heading">External Links</h4>
+<ul class="abp-footer-sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://www.rbm.mw/">Reserve Bank of Malawi</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://www.education.gov.mw/">Ministry of Education</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom abp-footer-item"><a href="https://agriculture.gov.mw/">Ministry of Agriculture</a></li>
+</ul>
+</li>
+</ul>                    </div>
+        
+        <!-- Copyright - Full Width -->
+        <div class="abp-footer-col abp-footer-copyright">
+            <p>
+                &copy; 2026 National Statistical Office. 
+                All rights reserved.            </p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html></div></main></div><script id="awsm-job-scripts-js-extra">
+var awsmJobsPublic = {"ajaxurl":"https://nsomalawi.mw/wp-admin/admin-ajax.php","is_tax_archive":"","is_search":"","job_id":"0","wp_max_upload_size":"104857600","deep_linking":{"search":true,"spec":true,"pagination":true},"i18n":{"loading_text":"Loading...","form_error_msg":{"general":"Error in submitting your application. Please try again later!","file_validation":"The file you have selected is too large."}},"vendors":{"selectric":true,"jquery_validation":true}};
+var awsmJobsPublic = {"ajaxurl":"https://nsomalawi.mw/wp-admin/admin-ajax.php","is_tax_archive":"","is_search":"","job_id":"0","wp_max_upload_size":"104857600","deep_linking":{"search":true,"spec":true,"pagination":true},"i18n":{"loading_text":"Loading...","form_error_msg":{"general":"Error in submitting your application. Please try again later!","file_validation":"The file you have selected is too large."}},"vendors":{"selectric":true,"jquery_validation":true}};
+//# sourceURL=awsm-job-scripts-js-extra
+</script>
+<script id="awsm-job-scripts-js" src="https://nsomalawi.mw/wp-content/plugins/wp-job-openings/assets/js/script.min.js?ver=3.5.4"></script>
+<script id="abp-unified-search-js-extra">
+var abpUnifiedSearch = {"ajax_url":"https://nsomalawi.mw/wp-admin/admin-ajax.php","nonce":"f2e163d47e"};
+//# sourceURL=abp-unified-search-js-extra
+</script>
+<script id="abp-unified-search-js-after">
+(function($) {
+            'use strict';
+            
+            var searchContainer = document.querySelector('.abp-unified-search');
+            var activeTypesStr = searchContainer ? searchContainer.dataset.activeTypes : '';
+            var activeTypes = activeTypesStr ? activeTypesStr.split(',') : [];
+            
+            var urlParams = new URLSearchParams(window.location.search);
+            var urlContentType = urlParams.get("content_type") || "";
+            var urlSubtype = urlParams.get("subtype") || "";
+            var urlSearch = urlParams.get("search") || "";
+            var urlTheme = urlParams.get("theme") || "";
+            
+            var hasContentTypeFilter = !!urlContentType;
+            var hasSubtypeFilter = !!urlSubtype;
+            var hasThemeFilter = !!urlTheme;
+            
+            var currentFilters = { 
+                post_type: [], 
+                theme: [], 
+                report_subtype: [],
+                bulletin_subtype: [],
+                publication_subtype: [],
+                data_subtype: [],
+                news_subtype: [],
+                year: [] 
+            };
+            var currentPage = 1;
+            var perPage = 20;
+            var isSearching = false;
+            var isMobile = window.innerWidth <= 768;
+            var searchDebounceTimer = null;
+            var currentXHR = null;
+            var totalResults = 0;
+            var totalPages = 0;
+            
+            var contentTypeToFilterKey = {
+                "report": "report_subtype",
+                "bulletin": "bulletin_subtype",
+                "publication": "publication_subtype",
+                "data": "data_subtype",
+                "news": "news_subtype"
+            };
+            
+            function getSearchHeaderOffset() {
+                var totalOffset = 0;
+                
+                var bodyStyle = window.getComputedStyle(document.body);
+                var bodyPaddingTop = parseFloat(bodyStyle.paddingTop) || 0;
+                
+                if (bodyPaddingTop > 10) {
+                    totalOffset = bodyPaddingTop;
+                } else {
+                    if (window.innerWidth <= 600) {
+                        totalOffset = 60;
+                    } else if (window.innerWidth <= 991) {
+                        totalOffset = 65;
+                    } else {
+                        totalOffset = 80;
+                    }
+                }
+                
+                var adminBar = document.getElementById('wpadminbar');
+                if (adminBar) {
+                    var rect = adminBar.getBoundingClientRect();
+                    if (rect.height > 0) {
+                        totalOffset = Math.max(totalOffset, rect.height + 10);
+                    }
+                }
+                
+                return totalOffset + 5;
+            }
+            
+            function updateSearchHeaderOffset() {
+                var searchContainer = document.querySelector('.abp-unified-search');
+                if (!searchContainer) return;
+                
+                var headerOffset = getSearchHeaderOffset();
+                searchContainer.style.setProperty('padding-top', headerOffset + 'px', 'important');
+                searchContainer.classList.add('has-header-offset');
+                
+                return headerOffset;
+            }
+            
+            function debounce(func, wait) {
+                var timeout;
+                return function() {
+                    var context = this;
+                    var args = arguments;
+                    clearTimeout(timeout);
+                    timeout = setTimeout(function() {
+                        func.apply(context, args);
+                    }, wait);
+                };
+            }
+            
+            function initSearchHeaderOffset() {
+                var offset = updateSearchHeaderOffset();
+                
+                var debouncedResize = debounce(updateSearchHeaderOffset, 150);
+                window.addEventListener('resize', debouncedResize);
+                window.addEventListener('orientationchange', function() {
+                    setTimeout(updateSearchHeaderOffset, 300);
+                });
+                
+                window.addEventListener('scroll', debounce(updateSearchHeaderOffset, 100), { passive: true });
+                
+                window.addEventListener('load', function() {
+                    setTimeout(function() {
+                        updateSearchHeaderOffset();
+                    }, 300);
+                });
+                
+                if (window.MutationObserver) {
+                    var observer = new MutationObserver(debounce(function() {
+                        updateSearchHeaderOffset();
+                    }, 300));
+                    observer.observe(document.body, {
+                        childList: true,
+                        subtree: true,
+                        attributes: true,
+                        attributeFilter: ['class', 'style']
+                    });
+                }
+                
+                setTimeout(updateSearchHeaderOffset, 500);
+                setTimeout(updateSearchHeaderOffset, 1000);
+                setTimeout(updateSearchHeaderOffset, 2000);
+                
+                return offset;
+            }
+            
+            function collapseAllSections() {
+                $('.abp-filter-section').addClass('collapsed');
+            }
+            
+            function expandSectionsWithActiveFilters() {
+                $('.abp-filter-section').each(function() {
+                    var $section = $(this);
+                    var hasChecked = $section.find('input:checked').length > 0;
+                    if (hasChecked) {
+                        $section.removeClass('collapsed');
+                    }
+                });
+                
+                if (hasThemeFilter && !hasContentTypeFilter) {
+                    $('.abp-filter-section[data-section-id="themes"]').removeClass('collapsed');
+                }
+                
+                if (urlContentType && urlSubtype) {
+                    var sectionMap = {
+                        'report': 'report_types',
+                        'bulletin': 'bulletin_types',
+                        'publication': 'publication_types',
+                        'data': 'data_types',
+                        'news': 'news_types'
+                    };
+                    if (sectionMap[urlContentType]) {
+                        var sectionId = sectionMap[urlContentType];
+                        $('.abp-filter-section[data-section-id="' + sectionId + '"]').removeClass('collapsed');
+                    }
+                }
+            }
+            
+            function initMobileFilterToggle() {
+                if ($('.abp-filter-toggle').length === 0) {
+                    $('.abp-search-header').after(
+                        '<div class="abp-filter-toggle">' +
+                            '<button class="abp-filter-toggle-btn" id="abp-filter-toggle-btn">' +
+                                '<span><svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Show Filters</span>' +
+                                '<span class="toggle-icon"><svg class="abp-icon abp-icon--chevron-down" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span>' +
+                            '</button>' +
+                        '</div>'
+                    );
+                }
+                
+                var $toggleBtn = $('#abp-filter-toggle-btn');
+                var $sidebar = $('.abp-search-sidebar');
+                
+                function updateFilterBadge() {
+                    var activeCount = $('.abp-active-filter').length;
+                    if (activeCount > 0) {
+                        $toggleBtn.find('span:first-child').html('<svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Show Filters <span class="abp-filter-badge">' + activeCount + '</span>');
+                    } else {
+                        $toggleBtn.find('span:first-child').html('<svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Show Filters');
+                    }
+                }
+                
+                $toggleBtn.off('click').on('click', function() {
+                    $sidebar.toggleClass('visible');
+                    $(this).toggleClass('active');
+                    
+                    if ($(this).hasClass('active')) {
+                        $(this).find('span:first-child').html('<svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Hide Filters');
+                        $sidebar.css('display', 'block');
+                    } else {
+                        var count = $('.abp-active-filter').length;
+                        if (count > 0) {
+                            $(this).find('span:first-child').html('<svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Show Filters <span class="abp-filter-badge">' + count + '</span>');
+                        } else {
+                            $(this).find('span:first-child').html('<svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Show Filters');
+                        }
+                        $sidebar.css('display', '');
+                    }
+                });
+                
+                $(document).on('filterChanged', function() {
+                    updateFilterBadge();
+                });
+                
+                updateFilterBadge();
+            }
+            
+            function updateFiltersFromCheckboxes() {
+                currentFilters = { 
+                    post_type: [], 
+                    theme: [], 
+                    report_subtype: [],
+                    bulletin_subtype: [],
+                    publication_subtype: [],
+                    data_subtype: [],
+                    news_subtype: [],
+                    year: [] 
+                };
+                
+                $(".abp-filter-group[data-filter-type=\"theme\"] input:checked").each(function() {
+                    currentFilters.theme.push($(this).val());
+                });
+                
+                $(".abp-filter-group[data-filter-type=\"report_subtype\"] input:checked").each(function() {
+                    currentFilters.report_subtype.push($(this).val());
+                });
+                
+                $(".abp-filter-group[data-filter-type=\"bulletin_subtype\"] input:checked").each(function() {
+                    currentFilters.bulletin_subtype.push($(this).val());
+                });
+                
+                $(".abp-filter-group[data-filter-type=\"publication_subtype\"] input:checked").each(function() {
+                    currentFilters.publication_subtype.push($(this).val());
+                });
+                
+                $(".abp-filter-group[data-filter-type=\"data_subtype\"] input:checked").each(function() {
+                    currentFilters.data_subtype.push($(this).val());
+                });
+                
+                $(".abp-filter-group[data-filter-type=\"news_subtype\"] input:checked").each(function() {
+                    currentFilters.news_subtype.push($(this).val());
+                });
+                
+                $(".abp-filter-group[data-filter-type=\"year\"] input:checked").each(function() {
+                    currentFilters.year.push($(this).val());
+                });
+                
+                updateActiveFiltersDisplay();
+                $(document).trigger('filterChanged');
+            }
+            
+            function setInitialFilters() {
+                var hasFilters = false;
+                
+                if (urlTheme && !hasContentTypeFilter) {
+                    $(".abp-filter-group[data-filter-type=\"theme\"] input[value=\"" + urlTheme + "\"]").prop("checked", true);
+                    hasFilters = true;
+                }
+                
+                if (urlSubtype && urlContentType && contentTypeToFilterKey[urlContentType]) {
+                    var filterKey = contentTypeToFilterKey[urlContentType];
+                    $(".abp-filter-group[data-filter-type=\"" + filterKey + "\"] input[value=\"" + urlSubtype + "\"]").prop("checked", true);
+                    hasFilters = true;
+                }
+                
+                if (hasFilters) {
+                    updateFiltersFromCheckboxes();
+                }
+                
+                return hasFilters;
+            }
+            
+            function updateActiveFiltersDisplay() {
+                var container = $("#abp-active-filters");
+                if (!container.length) return;
+                container.empty();
+                
+                function addFilter(displayName, filterType, value) {
+                    container.append('<div class="abp-active-filter" data-filter-type="' + filterType + '" data-filter-value="' + value + '">' + displayName + '<span class="abp-active-filter-remove">×</span></div>');
+                }
+                
+                $.each(currentFilters.theme, function(i, value) {
+                    var $checkbox = $(".abp-filter-group[data-filter-type=\"theme\"] input[value=\"" + value + "\"]");
+                    if ($checkbox.length) {
+                        var labelText = $checkbox.closest('.abp-filter-label').find('.abp-filter-name').clone().children().remove().end().text().trim();
+                        addFilter("Theme: " + labelText, "theme", value);
+                    }
+                });
+                
+                $.each(currentFilters.report_subtype, function(i, value) {
+                    var $checkbox = $(".abp-filter-group[data-filter-type=\"report_subtype\"] input[value=\"" + value + "\"]");
+                    if ($checkbox.length) {
+                        var labelText = $checkbox.closest('.abp-filter-label').find('.abp-filter-name').clone().children().remove().end().text().trim();
+                        addFilter("Report: " + labelText, "report_subtype", value);
+                    }
+                });
+                
+                $.each(currentFilters.bulletin_subtype, function(i, value) {
+                    var $checkbox = $(".abp-filter-group[data-filter-type=\"bulletin_subtype\"] input[value=\"" + value + "\"]");
+                    if ($checkbox.length) {
+                        var labelText = $checkbox.closest('.abp-filter-label').find('.abp-filter-name').clone().children().remove().end().text().trim();
+                        addFilter("Bulletin: " + labelText, "bulletin_subtype", value);
+                    }
+                });
+                
+                $.each(currentFilters.publication_subtype, function(i, value) {
+                    var $checkbox = $(".abp-filter-group[data-filter-type=\"publication_subtype\"] input[value=\"" + value + "\"]");
+                    if ($checkbox.length) {
+                        var labelText = $checkbox.closest('.abp-filter-label').find('.abp-filter-name').clone().children().remove().end().text().trim();
+                        addFilter("Publication: " + labelText, "publication_subtype", value);
+                    }
+                });
+                
+                $.each(currentFilters.data_subtype, function(i, value) {
+                    var $checkbox = $(".abp-filter-group[data-filter-type=\"data_subtype\"] input[value=\"" + value + "\"]");
+                    if ($checkbox.length) {
+                        var labelText = $checkbox.closest('.abp-filter-label').find('.abp-filter-name').clone().children().remove().end().text().trim();
+                        addFilter("Data: " + labelText, "data_subtype", value);
+                    }
+                });
+                
+                $.each(currentFilters.news_subtype, function(i, value) {
+                    var $checkbox = $(".abp-filter-group[data-filter-type=\"news_subtype\"] input[value=\"" + value + "\"]");
+                    if ($checkbox.length) {
+                        var labelText = $checkbox.closest('.abp-filter-label').find('.abp-filter-name').clone().children().remove().end().text().trim();
+                        addFilter("News: " + labelText, "news_subtype", value);
+                    }
+                });
+                
+                $.each(currentFilters.year, function(i, value) {
+                    addFilter("Year: " + value, "year", value);
+                });
+                
+                $(".abp-active-filter-remove").off("click").on("click", function() {
+                    var filterType = $(this).parent().data("filter-type");
+                    var filterValue = $(this).parent().data("filter-value");
+                    $(".abp-filter-group[data-filter-type=\"" + filterType + "\"] input[value=\"" + filterValue + "\"]").prop("checked", false);
+                    updateFiltersFromCheckboxes();
+                    performSearch( true );
+                });
+            }
+            
+            var responseCache = {};
+
+            function handleSearchResponse(response) {
+                if (response.success) {
+                    totalResults = response.data.total || 0;
+                    totalPages = response.data.total_pages || 0;
+                    displayResults(response.data);
+                    displayPagination(response.data);
+                    updateStats(response.data);
+
+                    window.abpUnifiedSearchState = {
+                        getFilters: function() {
+                            var types = [];
+                            var activeTypesAttr = searchContainer ? searchContainer.dataset.activeTypes : '';
+                            if (activeTypesAttr) {
+                                types = activeTypesAttr.split(',').filter(Boolean);
+                            }
+                            var checkedTypes = [];
+                            $.each(['report','bulletin','publication','data','news'], function(_, key) {
+                                var fKey = key + '_subtype';
+                                if (currentFilters[fKey] && currentFilters[fKey].length > 0) {
+                                    checkedTypes.push(key);
+                                }
+                            });
+                            return {
+                                content_types : checkedTypes.length ? checkedTypes : types,
+                                themes        : currentFilters.theme  || [],
+                                years         : currentFilters.year   || [],
+                            };
+                        }
+                    };
+                    $(document).trigger('abp:results_rendered');
+
+                    if (window.innerWidth <= 768 && $('#abp-filter-toggle-btn').hasClass('active')) {
+                        $('#abp-filter-toggle-btn').trigger('click');
+                    }
+                } else {
+                    $("#abp-results-list").html('<div class="abp-no-results">No results found. Try adjusting your search terms or filters.</div>');
+                    $("#abp-pagination").empty();
+                }
+            }
+
+            function performSearch( immediate ) {
+                if ( currentXHR ) {
+                    currentXHR.abort();
+                    currentXHR = null;
+                }
+                clearTimeout( searchDebounceTimer );
+                
+                function doSearch() {
+                    isSearching = true;
+                    
+                    updateFiltersFromCheckboxes();
+                    
+                    var searchTerm = $("#abp-pub-search-input").val();
+                    if ( searchTerm === "" && urlSearch ) { searchTerm = urlSearch; $("#abp-pub-search-input").val( searchTerm ); }
+                    
+                    var currentUrl = new URL(window.location.href);
+                    if (searchTerm) {
+                        currentUrl.searchParams.set('search', searchTerm);
+                    } else {
+                        currentUrl.searchParams.delete('search');
+                    }
+                    window.history.replaceState({}, '', currentUrl);
+                    
+                    var activeTypesAttr = searchContainer ? searchContainer.dataset.activeTypes : '';
+                    var activeTypesForAjax = activeTypesAttr ? activeTypesAttr.split(',') : [];
+                    
+                    // Identical request already answered this page-view? Render instantly, no round trip.
+                    var cacheKey = JSON.stringify([searchTerm, currentFilters, currentPage, perPage, activeTypesForAjax.join(',')]);
+                    if (responseCache[cacheKey]) {
+                        handleSearchResponse(responseCache[cacheKey]);
+                        isSearching = false;
+                        return;
+                    }
+
+                    $("#abp-results-list").html('<div class="abp-loading">Searching…</div>');
+                    
+                    currentXHR = $.ajax({
+                        url: abpUnifiedSearch.ajax_url,
+                        type: "POST",
+                        data: {
+                            action: "abp_unified_search",
+                            nonce: abpUnifiedSearch.nonce,
+                            search_term: searchTerm,
+                            filters: JSON.stringify(currentFilters),
+                            page: currentPage,
+                            per_page: perPage,
+                            active_types: activeTypesForAjax.join(',')
+                        },
+                        success: function(response) {
+                            if (response && response.success) {
+                                if (Object.keys(responseCache).length > 50) { responseCache = {}; }
+                                responseCache[cacheKey] = response;
+                            }
+                            handleSearchResponse(response);
+                        },
+                        error: function( jqXHR, status ) {
+                            if ( status !== 'abort' ) {
+                                $("#abp-results-list").html('<div class="abp-no-results">Search error. Please try again.</div>');
+                                $("#abp-pagination").empty();
+                            }
+                        },
+                        complete: function() {
+                            isSearching = false;
+                            currentXHR = null;
+                        }
+                    });
+                }
+                
+                if ( immediate ) {
+                    doSearch();
+                } else {
+                    searchDebounceTimer = setTimeout( doSearch, 300 );
+                }
+            }
+            
+            function highlightTerm(safeHtml, needle) {
+                if (!needle || !safeHtml) return safeHtml;
+                var escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                var re = new RegExp('(' + escaped + ')', 'gi');
+                return safeHtml.replace(re, '<mark class="abp-title-highlight">$1</mark>');
+            }
+
+            function displayResults(data) {
+                var results = data.results;
+                if (!results || results.length === 0) {
+                    $("#abp-results-list").html('<div class="abp-no-results">No results found. Try adjusting your search terms or filters.</div>');
+                    return;
+                }
+
+                var searchTerm = ($("#abp-pub-search-input").val() || "").trim();
+
+                var html = "";
+                $.each(results, function(i, result) {
+                    var cardClass = 'abp-result-card';
+                    if (result.match_type === 'title_exact' || result.match_type === 'title_partial') {
+                        cardClass += ' abp-result-card--title-match';
+                    } else if (result.match_type === 'type_keyword') {
+                        cardClass += ' abp-result-card--type-match';
+                    }
+
+                    var titleHtml = escapeHtml(result.title);
+                    if (searchTerm) {
+                        titleHtml = highlightTerm(titleHtml, escapeHtml(searchTerm));
+                    }
+
+                    html += '<div class="' + cardClass + '" data-id="' + result.id + '">' +
+                        '<div class="abp-result-header">' +
+                            '<span class="abp-result-type-badge nso-type-pill">' + escapeHtml(result.type) + '</span>' +
+                        '</div>' +
+                        '<h3 class="abp-result-title"><a href="' + result.permalink + '">' + titleHtml + '</a></h3>' +
+                        (result.themes && result.themes.length
+                            ? '<div class="abp-result-themes">' +
+                                result.themes.map(function(t) {
+                                    var th = escapeHtml(t);
+                                    return '<span class="abp-result-theme">' + (searchTerm ? highlightTerm(th, escapeHtml(searchTerm)) : th) + '</span>';
+                                }).join('') +
+                              '</div>'
+                            : '') +
+                        (result.excerpt ? '<div class="abp-result-excerpt">' + escapeHtml(result.excerpt) + '</div>' : '') +
+                        '<div class="abp-result-meta"><svg class="abp-cal-icon" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-0.125em"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> ' + (result.date || "No date") + '</div>' +
+                        '</div>';
+                });
+
+                $("#abp-results-list").html(html);
+
+                $(".abp-result-card").off("click").on("click", function(e) {
+                    if (!$(e.target).is("a")) {
+                        window.location.href = $(this).find(".abp-result-title a").attr("href");
+                    }
+                });
+            }
+            
+            function displayPagination(data) {
+                var totalPages = data.total_pages;
+                var currentPage = data.current_page || 1;
+                
+                if (totalPages <= 1) {
+                    $("#abp-pagination").empty();
+                    return;
+                }
+                
+                var html = '';
+                
+                if (currentPage > 1) {
+                    html += '<button class="abp-page-btn" data-page="' + (currentPage - 1) + '">‹ Previous</button>';
+                } else {
+                    html += '<span class="abp-page-btn disabled">‹ Previous</span>';
+                }
+                
+                var startPage = Math.max(1, currentPage - 2);
+                var endPage = Math.min(totalPages, currentPage + 2);
+                
+                if (startPage > 1) {
+                    html += '<button class="abp-page-btn" data-page="1">1</button>';
+                    if (startPage > 2) {
+                        html += '<span class="abp-page-dots">…</span>';
+                    }
+                }
+                
+                for (var i = startPage; i <= endPage; i++) {
+                    if (i === currentPage) {
+                        html += '<span class="abp-page-btn active">' + i + '</span>';
+                    } else {
+                        html += '<button class="abp-page-btn" data-page="' + i + '">' + i + '</button>';
+                    }
+                }
+                
+                if (endPage < totalPages) {
+                    if (endPage < totalPages - 1) {
+                        html += '<span class="abp-page-dots">…</span>';
+                    }
+                    html += '<button class="abp-page-btn" data-page="' + totalPages + '">' + totalPages + '</button>';
+                }
+                
+                if (currentPage < totalPages) {
+                    html += '<button class="abp-page-btn" data-page="' + (currentPage + 1) + '">Next ›</button>';
+                } else {
+                    html += '<span class="abp-page-btn disabled">Next ›</span>';
+                }
+                
+                $("#abp-pagination").html(html);
+            }
+            
+            function updateStats(data) {
+                var start = (data.current_page - 1) * perPage + 1;
+                var end = Math.min(start + perPage - 1, data.total);
+                $("#abp-search-stats").html("Showing " + start + " - " + end + " of " + data.total + " results");
+            }
+            
+            function escapeHtml(text) {
+                if (!text) return "";
+                var div = document.createElement("div");
+                div.textContent = text;
+                return div.innerHTML;
+            }
+            
+            function initSearch() {
+                initSearchHeaderOffset();
+                initMobileFilterToggle();
+                collapseAllSections();
+                setInitialFilters();
+                expandSectionsWithActiveFilters();
+                
+                $(".abp-filter-group input[type=\"checkbox\"]").on("change", function() {
+                    updateFiltersFromCheckboxes();
+                    performSearch( true );
+                    
+                    var $section = $(this).closest('.abp-filter-section');
+                    if ($(this).is(':checked')) {
+                        $section.removeClass('collapsed');
+                    } else {
+                        var hasOtherChecked = $section.find('input:checked').length > 0;
+                        if (!hasOtherChecked) {
+                            $section.addClass('collapsed');
+                        }
+                    }
+                });
+                
+                $(".abp-section-header").on("click", function() {
+                    var $section = $(this).closest(".abp-filter-section");
+                    $section.toggleClass("collapsed");
+                });
+
+                $(document).on("click", ".abp-subtype-theme-toggle", function(e) {
+                    e.stopPropagation();
+                    var $group = $(this).closest(".abp-subtype-theme-group");
+                    var expanding = !$group.hasClass("expanded");
+                    $group.toggleClass("expanded", expanding);
+                    $(this).attr("aria-expanded", expanding ? "true" : "false");
+                });
+
+                function autoExpandCheckedGroups() {
+                    $(".abp-subtype-theme-group").each(function() {
+                        if ($(this).find("input:checked").length > 0) {
+                            $(this).addClass("expanded");
+                            $(this).find(".abp-subtype-theme-toggle").attr("aria-expanded", "true");
+                        }
+                    });
+                }
+                autoExpandCheckedGroups();
+                setTimeout(autoExpandCheckedGroups, 300);
+                
+                $("#abp-search-button").on("click", function() {
+                    currentPage = 1;
+                    performSearch( true );
+                });
+                
+                $("#abp-pub-search-input").on("keypress", function(e) {
+                    if (e.which === 13) {
+                        currentPage = 1;
+                        performSearch( true );
+                    }
+                });
+                
+                $("#abp-pub-search-input").on("input", function() {
+                    currentPage = 1;
+                    performSearch( false );
+                });
+                
+                $(document).on('click', '.abp-page-btn:not(.disabled)', function() {
+                    var page = parseInt($(this).data('page'), 10);
+                    if (page && page !== currentPage && !isSearching) {
+                        currentPage = page;
+                        performSearch( true );
+                        $('html, body').animate({
+                            scrollTop: $('.abp-search-results-area').offset().top - 80
+                        }, 300);
+                    }
+                });
+                
+                $(window).on('resize', function() {
+                    var wasMobile = isMobile;
+                    isMobile = window.innerWidth <= 768;
+                    
+                    if (wasMobile !== isMobile && !isMobile) {
+                        $('.abp-search-sidebar').show().removeClass('visible');
+                        $('#abp-filter-toggle-btn').removeClass('active');
+                        $('#abp-filter-toggle-btn').find('span:first-child').html('<svg class="abp-icon abp-icon--search" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> Show Filters');
+                    } else if (wasMobile !== isMobile && isMobile) {
+                        $('.abp-search-sidebar').hide();
+                    }
+                });
+                
+                setTimeout(function() {
+                    currentPage = 1;
+                    performSearch( true );
+                }, 200);
+            }
+            
+            initSearch();
+            
+        })(jQuery);
+//# sourceURL=abp-unified-search-js-after
+</script>
+<script id="abp-subscription-js-extra">
+var abpSubscription = {"ajax_url":"https://nsomalawi.mw/wp-admin/admin-ajax.php","nonce":"deda0ce66f","site_name":"National Statistical Office of Malawi","i18n":{"subscribe_title":"Subscribe to Updates","subscribe_desc":"Get notified when new content matching your current filters is published.","email_placeholder":"Your email address","frequency_label":"Notification frequency","freq_immediate":"Immediately","freq_daily":"Daily digest","freq_weekly":"Weekly digest","btn_subscribe":"Subscribe","btn_cancel":"Cancel","success_msg":"Almost there! Check your inbox for a confirmation email.","error_generic":"Something went wrong. Please try again.","error_email":"Please enter a valid email address.","already_subscribed":"This email is already subscribed with these filters.","email_label":"Email","types_label":"Content types to subscribe to","themes_label":"Statistical themes (optional)","years_label":"Years (optional)"}};
+//# sourceURL=abp-subscription-js-extra
+</script>
+<script id="abp-subscription-js" src="https://nsomalawi.mw/wp-content/plugins/article-builder-plugin/includes/subscription/abp-subscription.js?ver=1796022651"></script>
+<script id="abp-cookie-consent-js-extra">
+var abpCookieConsent = {"cookie":"nso_cookie_consent","secure":"1"};
+//# sourceURL=abp-cookie-consent-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="abp-cookie-consent-js" src="https://nsomalawi.mw/wp-content/themes/abp-custom-theme/assets/js/cookie-consent.js?ver=1795808648"></script>
+<script id="wp-statistics-tracker-js-extra">
+var WP_Statistics_Tracker_Object = {"requestUrl":"https://nsomalawi.mw/wp-json/wp-statistics/v2","ajaxUrl":"https://nsomalawi.mw/wp-admin/admin-ajax.php","hitParams":{"wp_statistics_hit":1,"source_type":"unknown","source_id":0,"search_query":"","signature":"20ea62fedc168abad12f336f20dd74c3","endpoint":"hit"},"option":{"dntEnabled":false,"bypassAdBlockers":false,"consentIntegration":{"name":null,"status":[]},"isPreview":false,"userOnline":false,"isWpConsentApiActive":false},"isLegacyEventLoaded":"","customEventNonce":"7d7892e214","onlineParams":{"wp_statistics_hit":1,"source_type":"unknown","source_id":0,"search_query":"","signature":"20ea62fedc168abad12f336f20dd74c3","action":"wp_statistics_online_check"},"jsCheckTime":"60000"};
+//# sourceURL=wp-statistics-tracker-js-extra
+</script>
+<script id="wp-statistics-tracker-js" src="https://nsomalawi.mw/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.16.20"></script>
+<script id="abp-search-suggest-js-before">
+window.abpSuggestCfg = {"ajax_url":"https:\/\/nsomalawi.mw\/wp-admin\/admin-ajax.php"};
+//# sourceURL=abp-search-suggest-js-before
+</script>
+<script id="abp-search-suggest-js-after">
+(function () {
+    'use strict';
+    var cfg = window.abpSuggestCfg;
+    var inputs = document.querySelectorAll('input[data-abp-suggest]');
+    if (!cfg || !inputs.length) { return; }
+
+    var cache = {};
+
+    function esc(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+    }
+    function highlight(text, term) {
+        var i = text.toLowerCase().indexOf(term.toLowerCase());
+        if (i < 0) { return esc(text); }
+        return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + term.length)) + '</mark>' + esc(text.slice(i + term.length));
+    }
+
+    function attach(input) {
+        var box = document.createElement('div');
+        box.className = 'abp-suggest';
+        box.setAttribute('role', 'listbox');
+        box.hidden = true;
+        document.body.appendChild(box);
+
+        input.setAttribute('autocomplete', 'off');
+        input.setAttribute('aria-autocomplete', 'list');
+        input.setAttribute('aria-expanded', 'false');
+
+        var anchor = input.closest('.abp-search-inner') || input;
+        var current = [], index = -1, timer = null, ctrl = null;
+
+        function position() {
+            var r = anchor.getBoundingClientRect();
+            box.style.left = Math.max(8, r.left) + 'px';
+            box.style.top = (r.bottom + 4) + 'px';
+            box.style.width = Math.min(Math.max(r.width, 260), window.innerWidth - 16) + 'px';
+        }
+        function close() {
+            box.hidden = true; index = -1;
+            input.setAttribute('aria-expanded', 'false');
+        }
+        function highlightIndex(i) {
+            var nodes = box.children;
+            for (var k = 0; k < nodes.length; k++) { nodes[k].classList.toggle('is-active', k === i); }
+            if (nodes[i]) { nodes[i].scrollIntoView({ block: 'nearest' }); }
+        }
+        function render(items, term) {
+            current = items;
+            if (!items.length) { close(); return; }
+            box.innerHTML = items.map(function (it, i) {
+                return '<div class="abp-suggest-item" role="option" data-i="' + i + '" title="' + (it.url ? 'Open' : 'Search') + '">' +
+                    '<span class="abp-suggest-text">' + highlight(it.text, term) + '</span>' +
+                    '<span class="abp-suggest-meta">' + esc(it.meta || '') + '</span></div>';
+            }).join('');
+            index = -1;
+            position();
+            box.hidden = false;
+            input.setAttribute('aria-expanded', 'true');
+        }
+        function choose(item, newTab) {
+            if (!item) { return; }
+            input.value = item.text;
+            close();
+            // A specific report/bulletin/etc: open it directly instead of the search page
+            if (item.url) {
+                if (newTab) { window.open(item.url, '_blank', 'noopener'); } else { window.location.href = item.url; }
+                return;
+            }
+            // A topic: run a search for it
+            if (input.id === 'abp-pub-search-input') {
+                var btn = document.getElementById('abp-search-button');
+                if (btn) { btn.click(); }
+            } else if (input.form) {
+                if (input.form.requestSubmit) { input.form.requestSubmit(); } else { input.form.submit(); }
+            }
+        }
+        function fetchSuggestions(term) {
+            var key = term.toLowerCase();
+            if (cache[key]) { render(cache[key], term); return; }
+            if (ctrl) { ctrl.abort(); }
+            ctrl = ('AbortController' in window) ? new AbortController() : null;
+            fetch(cfg.ajax_url + '?action=abp_search_suggest&term=' + encodeURIComponent(term), ctrl ? { signal: ctrl.signal } : {})
+                .then(function (r) { return r.json(); })
+                .then(function (res) {
+                    var items = (res && res.success && res.data && res.data.items) || [];
+                    cache[key] = items;
+                    if (input.value.trim().toLowerCase() === key) { render(items, term); }
+                })
+                .catch(function () {});
+        }
+
+        input.addEventListener('input', function () {
+            clearTimeout(timer);
+            var term = input.value.trim();
+            if (term.length < 2) { close(); return; }
+            timer = setTimeout(function () { fetchSuggestions(term); }, 150);
+        });
+        input.addEventListener('focus', function () {
+            var term = input.value.trim();
+            if (term.length >= 2 && cache[term.toLowerCase()]) { render(cache[term.toLowerCase()], term); }
+        });
+        input.addEventListener('keydown', function (e) {
+            if (box.hidden) { return; }
+            if (e.key === 'ArrowDown') {
+                e.preventDefault(); index = (index + 1) % current.length; highlightIndex(index);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault(); index = (index - 1 + current.length) % current.length; highlightIndex(index);
+            } else if (e.key === 'Enter' && index >= 0) {
+                e.preventDefault(); choose(current[index]);
+            } else if (e.key === 'Escape' || e.key === 'Tab') {
+                close();
+            }
+        });
+        input.addEventListener('blur', function () { setTimeout(close, 120); });
+
+        // mousedown (not click) so the input keeps focus and blur doesn't close the list first
+        box.addEventListener('mousedown', function (e) {
+            e.preventDefault();
+            var el = e.target.closest('.abp-suggest-item');
+            if (el) { choose(current[parseInt(el.getAttribute('data-i'), 10)], e.ctrlKey || e.metaKey); }
+        });
+
+        window.addEventListener('resize', function () { if (!box.hidden) { position(); } }, { passive: true });
+        window.addEventListener('scroll', function () { if (!box.hidden) { position(); } }, { passive: true });
+    }
+
+    Array.prototype.forEach.call(inputs, attach);
+})();
+//# sourceURL=abp-search-suggest-js-after
+</script>
+</body></html>

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "AnketaZaKoristeweVreme",
+  "type": "l",
+  "text": "Анкета за користење на времето"
+ },
+ {
+  "id": "AnketaZaPotrosuvackaDomakinstva",
+  "type": "l",
+  "text": "Анкета за потрошувачка на домаќинствата"
+ },
+ {
+  "id": "LaekenIndikatorSiromastija",
+  "type": "l",
+  "text": "Лаекенски индикатори за сиромаштија"
+ },
+ {
+  "id": "PrihodiIUsloviZaZiveenje",
+  "type": "l",
+  "text": "Приходи и услови за живеење"
+ },
+ {
+  "id": "ZivStandardArhiva",
+  "type": "l",
+  "text": "Животен стандард - Архивирани податоци"
+ },
+ {
+  "id": "DetPod",
+  "type": "l",
+  "text": "Табели во соопштение"
+ }
+]

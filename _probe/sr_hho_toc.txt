@@ -1,0 +1,2752 @@
+
+===== 1 =====
+ 
+ 
+  
+Huishoudens/ 
+Households  
+in Paramaribo & Wanica 
+2017 - 2019 
+ 
+        Suriname in Cijfers no 368/2023-06                             September 2023 
+       Algemeen Bureau voor de Statistiek                                       Prijs: Srd 150,= 
+          
+  ALGEMEEN BUREAU  
+voor de 
+STATISTIEK 
+===== 2 =====
+ 2
+ 
+  
+===== 3 =====
+ 3
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+  
+  ALGEMEEN BUREAU  
+voor de 
+STATISTIEK 
+Huishoudens/ 
+Households  
+in Paramaribo & Wanica 
+2017 - 2019 
+ 
+         Suriname in Cijfers no 368/2023-06                     September 2023 
+        Algemeen Bureau voor de Statistiek                                        Prijs: Srd 150,= 
+          
+===== 4 =====
+ 4
+  
+===== 5 =====
+ 5
+  
+
+===== 6 =====
+ 6
+ 
+ 
+  
+  
+
+===== 7 =====
+ 7
+ 
+ 
+ 
+ 
+ 
+ Blz/Page  
+Voorwoord 
+Inhoudsopgave  
+Verklaringen der symbolen  
+Lijst van afkortingen  
+ 
+Inleiding 
+ 
+De onderzoeksresultaten 
+ 
+Data hoogte punten 
+ 
+Werkloosheidscijfers 
+ 
+Tabellen: 
+ 
+Sociale en Demografische data 
+ 
+Werkgelegenheids statistieken 
+ 
+Statistieken van woonverblijven en 
+huishoudens 
+ 
+ 
+Grafieken 
+ 
+Bijlagen 
+ 
+1A   Enkele conceptuele vraagstukken   
+en definities 
+  
+1B    Arbeidsmarkt en arbeidskracht 
+data 
+ 
+1C   Definities 
+ 
+1D   Steekproefopzet 
+ 
+2 Dataverzamelingsmethode en 
+respons verloop 
+ 
+3 Onderzoeksvariabelen 
+ 
+4 Responspercentages 
+ 
+5  Voorbeeld vragenlijst 
+ Preface 
+Content  
+Explanation of Symbols 
+List of Abbreviations 
+ 
+Introduction 
+ 
+The survey results 
+ 
+Data highlights 
+ 
+Unemployment Rates                                         
+ 
+Tables: 
+ 
+Social and Demographic data 
+ 
+Employment statistics 
+ 
+Statistics regarding dwellings and 
+households 
+ 
+ 
+Graphs 
+ 
+Annexes 
+ 
+1A   Some conceptual issues and 
+definitions          
+ 
+1B    Labour Market and Labour Force data        
+ 
+ 
+1C    Definitions                                                         
+ 
+1D   Sample design                                                   
+ 
+2  Data collection method and  response  
+progress 
+ 
+3 Survey variables 
+ 
+4 Response percentages 
+ 
+ 5      Sample questionnaire 
+5 
+7 
+8 
+8 
+ 
+9 
+ 
+10 
+ 
+10 
+ 
+11 
+ 
+13 
+ 
+15 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+209 
+ 
+217 
+ 
+218 
+ 
+ 
+220 
+ 
+ 
+222 
+ 
+229 
+ 
+233 
+ 
+235 
+ 
+236 
+ 
+237 
+ 
+===== 8 =====
+ 8
+ 
+ 
+ 
+Verklaring der symbolen 
+ 
+- = nul 
+.   = gegevens ontbreken 
+0 = minder dan de helft van de gebruikte 
+eenheid 
+*= Voorlopige cijfers 
+# = Gereviseerde cijfers 
+Explanation of symbols 
+ 
+- = Nil 
+.  = Data not available 
+0 = Less than half of the unit used 
+ 
+*= Provisional figures 
+# = Revised figures 
+Lijst van afkortingen 
+ 
+ABS = Algemeen Bureau voor de Statistiek 
+ 
+Onderwijs 
+ 
+KLO    = Kleuter Onderwijs 
+GLO    = Gewoon Lager Onderwijs 
+MULO = Meer Uitgebreid Lager Onderwijs 
+LBGO = Lager Beroeepsgericht Onderwijs 
+VWO  = Voortbereidend Wetenschappelijk 
+Onderwijs 
+List of Abbreviations 
+ 
+GBS = General Bureau of Statistics 
+ 
+Education 
+ 
+KLO     = Pre Primary School 
+GLO     = Primary School 
+MULO  = Junior Secondary General School 
+LBGO  =  Junior Secondary Vocational School 
+VWO    = Pre – University Education 
+Algemene notities: 
+ 
+1) De data die in deze publicatie 
+gepresenteerd wordt, heeft betrekking op 
+niet-collectieve huishoudens, ook wel 
+niet-institutionele of prive huishoudens 
+genoemd. Voor het gemak is er in de 
+tabelkoppen een verkorte term gebruikt: 
+huishoudens of te wel 
+gezinshuishoudens.  
+ 
+2) De cijfers tussen de verschillende 
+tabellen vertonen in sommige gevallen 
+kleine inconsistenties welke het gevolg  
+zijn van afronding. 
+General notes:  
+ 
+1) The data presented in this publication 
+relates to non-collective households, also 
+referred to as non-institutional or private 
+households. For convenience, a 
+shortened term has been used in the table 
+headings: households or households. 
+ 
+ 
+ 
+2) Figures in the sev eral tables show in  
+some cases minor inconsistencies due to  
+rounding. 
+ 
+===== 9 =====
+ 9
+Inleiding 
+ 
+De afdeling Huishoudonderzoeken verzamelt en verwerkt 
+sociaal economische data van gezinshuishoudens om de 
+publicatie “Huishoudens in Suriname” te kunnen 
+samenstellen. 
+Het huishoudonderzoek (HHO) van het Algemeen Bureau 
+voor de Statistiek wordt vanaf 1986 op reguliere basis 
+uitgevoerd en heeft een continu karakter. Het HHO heeft twee 
+doelstellingen: 
+1. Het meten van het aanbod en de benutting van   
+    arbeid (meten en verzamelen van arbeidsstatistieken) 
+2. Het verzamelen van basis demografische statistieken van 
+   de huishoudens. 
+ 
+In de vragenlijst zijn vragen over werkgelegenheid en andere 
+sociaal-economische kenmerken van de huishoudens 
+opgenomen.  
+Per kwartaal vindt er een interviewronde plaats waarbij er 
+steeds andere huishoudens getrokken worden. Na verwerking 
+van de kwartaalcijfers, zijn na goedkeuring de jaarcijfers 
+beschikbaar. 
+ 
+Per April 2018 worden de Huishoudonderzoeken middels 
+tablets afgenomen (Computer Assisted Personal Interviewing-
+CAPI).  
+Voorheen werd de dataverzameling alleen uitgevoerd middels 
+het gebruik van papieren vragenlijsten. 
+ 
+Geheimhouding van de gegevens van individuele huishoudens 
+en personen is wettelijk vastgelegd ( SB 2002, no 97 ) en 
+wordt gegarandeerd door het ABS dat zich aan de 
+Fundamental Principles of Official Statistics van de 
+Verenigde Naties houdt. 
+Het conceptueel model dat als grondslag dient voor het 
+verzamelen van de arbeidsstatistieken, is het internationaal 
+gangbare “Labour Force Model”, aangenomen door de 
+Internationale Conferentie van Arbeidsstatistici (ICLS). 
+In deze publicatie “Huishoudens in Suriname” is data over de 
+distrikten Paramaribo enWanica, over de jaren 2017-2019 
+gepresenteerd.  
+De gegevens worden per jaar gepresenteerd en onderverdeeld 
+naar de volgende onderwerpen: 
+ 
+- Sociale en demografische gegevens 
+- Werkgelegenheidsstatistieken (arbeidsstatistieken) 
+- Statistieken over woonverblijven en huishoudens 
+ 
+Het geheel wordt afgesloten met een paar relevante grafieken 
+en de HHO-metadata zijn opgenomen in de bijlagen. 
+ 
+ 
+Introduction 
+ 
+The Household Surveys section collects and processes 
+socio economic data on households and uses this data to 
+prepare the publication “Households in Suriname”. 
+ 
+Household surveys (HHO) have been conducted on a 
+regular basis by the General Bureau of Statistics since 
+1986 and are continuous. They serve two purposes: 
+ 
+ 
+1. Measuring supply and use of labour statistics  
+   (measure and collect labour statistics)  
+2. Collect basic demographic statistics on households. 
+ 
+ 
+The questionnaire includes questions on Employment and 
+other Socioeconomic characteristics of households.  
+ 
+Every quarter there is a new round of interviews, each 
+time focusing on different households. The quarterly 
+figures are processed and, after approval, the annual 
+figures are made available. 
+ 
+Since April 2018, tablets have been used for the 
+datacollection during the household surveys (Computer-
+Assisted Personal Interviewing – CAPI). 
+Previously, data collection was only done with the use of  
+paper questionnaires. 
+The confidentiality of the data on individual households 
+and persons is a legal requirement (2002 Bulletin of Acts 
+and Decrees, no. 97 ) and is guaranteed by GBS through 
+its compliance with the Fundamental Principles of Official 
+Statistics of the United Nations. 
+ 
+The conceptual model underlying the collection of labour 
+statistics is the internationally accepted Labour Force 
+Model, adopted by the International Conference of Labour 
+Statisticians (ICLS). 
+In this "Households in Suriname" publication, data 
+regarding the districts of Paramaribo and Wanica is 
+presented. Data coverage is for the years 2017-2019.  
+ 
+The data is presented per year and for the following 
+subjects: 
+ 
+- Social and Demographic Data 
+- Employment statistics (Labour statistics) 
+- Statistics on dwellings and households 
+ 
+At the end a few relevant graphs are presented and the HHO 
+metadata is included in the appendices. 
+ 
+ 
+===== 10 =====
+ 10 
+Onderzoeksresultaten 
+ 
+Door het niet optimaal kunnen beschikken over 
+subsidie (resulterend in te kort aan transportmiddelen) 
+en de onstabiele sociaal-economische situatie  in het 
+land is het streefaantal respons huishoudens per 
+onderzoeksronde soms niet gerealiseerd. Het 
+verschijnsel "niet thuis" omvat een verontrustende 
+proportie in de non-respons ratio. Het verzamelen van 
+de gegevens bij de huishoudens, verloopt over het 
+algemeen zeer vlot, echter, weigeren de respondenten 
+vaak hun inkomsten op te geven. 
+ 
+ 
+Data hoogtepunten 
+ 
+Tabellen en Grafieken. 
+ 
+De tabellen zijn per onderzoeksronde gepresenteerd, 
+onderscheiden naar geslacht (mannen, vrouwen) en 
+beide sexen samen (1) . Deze tabellen bevatten op basis 
+van de steekproeven geschatte populatie aantallen. In 
+de kop van elke tabel is de doelgroep (de groep van 
+personen waarop de tabel betrekking heeft) aangege-
+ven. Bovendien is er geen onderscheid gemaakt tussen 
+het district Paramaribo en het district Wanica. Beide 
+districten samen vormen hier het geografisch gebied 
+van het onderzoek dat als "overwegend stedelijk" wordt 
+aangemerkt. Ook vanwege de omvang van de gereali-
+seerde steekproeven per onderzoeksronde is een 
+opdeling naar Paramaribo resp. Wanica niet zinvol. Bij 
+overname van deze tabellen dient de lezer daar steeds 
+rekening mee te houden; landelijke cijfers over deze 
+materie zijn van de zijde van het Algemeen Bureau 
+voor de Statistiek niet voorhanden behalve die van de 
+Algemene Volkstellingen. Daarnaast is het beschikbaar 
+maken van cijfers op het niveau van kleinere 
+geografische eenheden (bv. ressorten) voorlopig niet in 
+de planning opgenomen aangezien daarvoor een veel 
+grotere steekproef nodig is. 
+ 
+Grafieken. 
+Grafieken hebben boven tabellen het voordeel dat zij de 
+lezer een snelle indruk geven van o.a.  
+de structuur (samenstelling) van de doelgroepen 
+in een onderzoekspopulatie of van de ontwikkeling van 
+ 
+ 
+Noot 1 : De cijfers tussen de verschillende tabellen vertonen in sommige gevallen kleine 
+inconsistenties welke het gevolg  zijn van afronding. 
+ 
+Survey results 
+ 
+Due to the inadequate transfers  to the NSO (so-
+calles subsidy) (resulting in lack of transportation) 
+and the unstable socio-economic situation in de 
+country, the target response per surveyround is 
+sometimes not realized. The phenomenon "not 
+found at home" comprises an alarming proportion 
+in the non- response rate. In general, the data 
+collection in the households proceeds very 
+smoothly; however, the respondents often refuse to 
+provide information about their incomes.  
+ 
+ 
+Data highlights. 
+ 
+Tables and Graphs 
+ 
+The tables are presented per survey round 
+distinguished by sex (male, female) and total (1). 
+These tables contain estimated population numbers 
+based on the sample figures. On top of every table 
+the target group (the group of persons to which the 
+tables are referring) is stated.  
+Moreover, there is no distinction made between the 
+districts Paramaribo and Wanica.  
+Both districts together constitute the geographical 
+area of the survey (domain of study) and regarded 
+as "predominantly urban". Also due to the size of 
+the realized samples per survey round a division in 
+Paramaribo resp. Wanica is not meaningful.  
+By copying these tables the user has to take this into 
+consideration; data of the whole country about these 
+matters are, from the side of the statistical office, not 
+available, besides those of the General population 
+Census. Next to it, the availability of data on the 
+level of smaller geographical units e.g. “resorts” is 
+not included in the planning for the time being, 
+because this would need a much larger sample.  
+ 
+ 
+Graphs. 
+Graphs have the advantage over tables that they 
+give the reader a quick impression of inter alia 
+the structure of the focal groups in a  population or 
+the development of a 
+ 
+ 
+Note 1:Figures in the several tables show in  some cases minor inconsistencies due to  
+rounding. 
+===== 11 =====
+ 11 
+een onderzocht verschijnsel bv. "werkloosheid" over 
+een zeker tijdsbestek.  
+De grafieken waarover het in deze publicatie 
+grotendeels gaat, presenteren de ontwikkeling van het 
+arbeidsaanbod dat benut is (werkzamen) en het niet 
+benutte arbeidsaanbod (werklozen) in 2015 - 2018.  
+ 
+ 
+Werkloosheidscijfers 
+ 
+Aan de hand van de beschikbare cijfers kunnen diverse 
+verhoudingscijfers berekend worden. De belangrijkste 
+daarvan is het "werkloosheidscijfer", dat de verhouding 
+aangeeft tussen dat deel van de Labour Force 
+(arbeidspotentieel) dat zich "tevergeefs" aanbiedt op de 
+arbeidsmarkt (werkloos is) en het (totale) 
+arbeidsaanbod d.w.z. werkzamen + werklozen. 
+Deze reeks van werkloosheidscijfers wordt 
+gepresenteerd in tabel A, terwijl de ruime versie in tabel 
+B te zien is. 
+ 
+Tabel A.  Het werkloosheidscijfer per jaar in de 
+districten Paramaribo en Wanica, periode 
+2015 – 2019 (ILO-definitie) 
+ 
+Jaar Werkloosheidscijfer 
+2015 7 
+2016 10 
+2017 7 
+2018 9 
+2019 11 
+ 
+Tabel B. Het werkloosheidscijfer per jaar in de 
+districten Paramaribo en Wanica, periode 
+2015 – 2019 (ruime definitie) 
+ 
+Jaar Werkloosheidscijfer 
+2015 11 
+2016 15 
+2017 11 
+2018 16 
+2019 16 
+ 
+De werkloosheidscijfers geven de ontwikkeling over 
+2015 t/m 2019. We zien dat het strikte percentage het 
+hoogst is voor 2019. Het ruime percentage is het hoogst 
+voor de jaren 2018 en 2019. 
+ 
+ 
+studied phenomenon e.g. “unemployment” over a 
+certain time period.  
+The majority of the graphs in this publication, 
+express the development of labour supply that has 
+been utilized (employed) and the not utilized labour 
+supply (unemployed) for 2015 - 2018.  
+ 
+ 
+Unemployment rates. 
+ 
+On the basis of the available data, several rates can 
+be calculated. The most important one is the 
+"unemployment rate", that indicates the relation 
+between that part of the Labour Force that "vainly" 
+offers themselves to the labour market (is 
+unemployed) and the total labour supply i.e. 
+employed + unemployed. 
+These unemployment rates are presented in the 
+following table A, while Table B contains de data 
+according to the relaxed definition. 
+ 
+Table A. The unemployment rates in the districts 
+Paramaribo and Wanica over 2015 - 
+2019. (ILO-definition) 
+ 
+Year Unemployment Rate 
+2015 7 
+2016 10 
+2017 7 
+2018 9 
+2019 11 
+ 
+Table B.    The unemployment rates in the districts 
+                   Paramaribo and Wanica over 2015 –  
+                   2019 (relaxed-definition) 
+ 
+Year Unemployment Rate 
+2015 11 
+2016 15 
+2017 11 
+2018 16 
+2019 16 
+ 
+The unemployment rates give the development of 
+2015 till 2019. We see that the strict percentage is 
+the highest for 2019. The relaxed percentage is 
+highest for 2018 and 2019. 
+ 
+ 
+ 
+===== 12 =====
+ 12 
+ 
+ 
+ 
+ 
+  
+
+===== 99 =====
+ 99 
+ 
+  
+ 
+ISIC rev 3 ISIC rev 4 
+A - Landbouw, jacht&bosbouw/Agriculture, hunting, forestry 
+B - Visserij/Fishing 
+A - Landbouw, jacht, bosbouw & visserij/  
+      Agriculture, forestry & fishing 
+C - Mijnbouw/Mining and quarrying B -Mijnbouw/Mining and quarrying 
+D - Industrie&Fabricage/Manufacturing C - Industrie&Fabricage/Manufacturing 
+E - Electriciteit, Gas & Water/  
+      Electricity, gas & water supply 
+D - Electriciteit, gas, stoom en gekoelde lucht/  
+       Electricity, gas, steam and air conditioning supply 
+E - Watervoorziening: riolering, afvalbeheer en sanering/ Water supply;  
+      sewerage, waste management and remediation activities 
+F - Constructie/Construction F - Constructie/Construction 
+G - Groot- & Kleinhandel en markten (Handel) / 
+       Wholesale & retail (Trade) 
+G - Groot- & Kleinhandel en markten (Handel)/   
+       Wholesale & retail (Trade) 
+H - Hotels & restaurants I - Accomodatie & voedings diensten en gerelateerde  
+     zaken/Accommodation & food service activities 
+I - Transport, Opslag & Communicatie/ 
+     Transport, storage & communications 
+H - Transport &opslag / Transportation & storage 
+J -   Informatie & communicatie/ Information & communication 
+J - Banken, Verzekerings- en andere financiële  
+     instellingen/Financial intermediation 
+K - Verzekerings- en andere  financiële instellingen/ 
+       Financial and insurance activities 
+K - Woon- en commerciele diensten en hieraan gerelateerde  
+      diensten/ Real estate, renting and business activities 
+L - Woon- en commerciele diensten en hieraan gerelateerde  
+diensten/Real estate activities 
+M - Proffesionele, wetenschappelijke en technische activiteiten/  
+       Professional, scientific and technical activities 
+N - Administratieve en ondersteunende diensten/ Administrative and  
+       support service activities 
+L - Overheid (excl onderwijs en gezondheidszorg)/  
+      Public administration and defence; compulsory social 
+       security 
+O - Overheid (excl onderwijs en gezondheidszorg)/ 
+       Public administration and defence; compulsory social security 
+M - Onderwijs/ducation P - Onderwijs/Education 
+N - Gezondheidszorg en sociale activiteiten/ 
+      Health and social work 
+Q - Gezondheidszorg en sociale activiteiten/ 
+      Human health and social work activities 
+O - Overige sociale, persoonlijke en gemeenschapsdiensten/ 
+       Other community, social and personal service activities 
+R - Kunst, entertainment en recreatie/ 
+      Arts, entertainment and recreation 
+S - Overige diensten/Other service activities 
+P - Prive huishoudens met vaste krachten/ Private households   
+     with employed persons 
+T - Prive huishoudens met vaste krachten/ 
+      Activities of households as employers 
+Q - Extra-territorial organizations and bodies U - Activities of extraterritorial organizations and bodies 
+X- Onbekend/Unknown X- Onbekend/Unknown 
+  
+Sectorgroepen volgens  ISIC REV 3 / Sectorgroups 
+according to ISIC REV 3: 
+ 
+Primaire sector: A, B en C / Primary Sector: A, B and C 
+ 
+Secundaire sector: D, E en F /  
+Secundary sector: D, E and F 
+ 
+Tertiaire sector & Overheid: G, H, I, J, K, L, M, N, O, P en Q/ 
+Tertiary sector & Government: G, H, I, J, K, L, M, N, O, P and 
+Q 
+Sectorgroepen volgens  ISIC REV 4 / Sectorgroups according to 
+ISIC REV 4: 
+ 
+Primaire sector: A en B / Primary Sector: A and B  
+ 
+Secundaire sector: C, D, E en F /  
+Secundary sector: C, D, E and F 
+ 
+Tertiaire sector & Overheid: G, H, I, J, K, L, M, N, O, P, Q, R, S, T en 
+U/ Tertiary sector & Government: G, H, I, J, K, L, M, N, O, P,Q, R, S, 
+T and U 
+===== 100 =====
+ 100 
+ 
+  
+
+===== 211 =====
+ 211 
+Grafiek 1: Procentuele verdeling van de bevolking in de gezinshuishoudens naar geslacht en hoogste formele 
+opleiding genoten, 2017-2019 
+ 
+Graph 1: Percent distribution of the population in  the households in the districts of Paramaribo and Wanica by sex, 
+and highest formal education attained, 2017-2019 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+===== 212 =====
+ 212 
+ 
+Grafiek 2 : Procentuele verdeling van de arbeidspotentiële bevolking in de gezinshuishoudens in de districten 
+Paramaribo en Wanica naar activiteitenstatus en leeftijdsgroep, 2017-2019. 
+ 
+Graph 2: Percent distribution of the Working Age Population in the districts of Paramaribo and  Wanica by activity 
+status and age group, 2017-2019 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== 213 =====
+ 213 
+ 
+Grafiek 3: De bevolking in de gezinshuishoudens in de distrikten Paramaribo en Wanica naar subgroepen: 
+werkzaam, werkloos, ontmoedigd per geslacht (procentuele verdeling) , 2017-2019 
+ 
+Graph 3: The population in the households of Paramaribo and Wanica by subgroups: Employed, Unemployed, 
+Discouragedd worker per sex, (Percent distribution), 2017-2019 
+ 
+ 
+ 
+ 
+ 
+  
+
+===== 214 =====
+ 214 
+Grafiek 4:  De werkzame bevolking van Paramaribo en Wanica naar geslacht en industriële sectorgroep 
+(procentuele verdeling) , 2017-2019 
+ 
+Graph 4: The employed  population of Paramaribo and Wanica by sex and industrial sectorgroup (Percent 
+distribution), 2017-2019 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== 215 =====
+ 215 
+Grafiek 5: De procentuele verdeling van status in hoofdactiviteit, 2017-2019 
+Graph 5: The percent distribution of status in main activity, 2017-2019 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== 216 =====
+ 216 
+ 
+Grafiek 6:  Huishoudens in Paramaribo en Wanica naar gebruikstitel van het woonverblijf, 2015 -2018 
+ 
+Graph 6: Households in Paramaribo and Wanica by property right of the dwelling, 2015 - 2018 
+ 
+ 
+ 
+  
+
+===== 217 =====
+ 217 
+ 
+ 
+ 
+Bijlagen/ 
+Annexes  
+===== 218 =====
+ 218 
+1A. Enkele conceptuele vraagstukken  
+en definities.  
+ 
+De begrippen huishouden, gezin en lid van het 
+Huishouden. 
+ 
+Huishoudonderzoekingen zijn surveys waarin 
+normaliter huishoudens de steekproeftrekkings- 
+elementen zijn, terwijl meestal personen de 
+onderzoekseenheden zijn.  
+Een onderzoekseenheid is datgene (het object) waarvan 
+kenmerken onderzocht (gemeten) worden. De 
+huishoudens worden steekproeftechnisch dan gezien 
+als clusters van personen.  
+ 
+Voor de duidelijkheid bij de onderzoeksopzet en bij 
+analyse van de onderzoeksresultaten is het 
+noodzakelijk weet te hebben van de concepten 
+"huishouden", "gezin", "hoofd van het huishouden", 
+"gezinshoofd", "lid van het huishouden" en de relatie 
+tussen deze. 
+ 
+Het begrip huishouden. 
+ 
+Het begrip huishouden beschrijft een economische 
+eenheid (groep).De definitie van een huishouden in dit 
+onderzoek is conform de internationale definitie; "een 
+persoon of groep van personen, die individueel of als 
+groep voorzieningen getroffen heeft om zichzelf te 
+voorzien van voedsel en andere noodzakelijkheden om 
+in leven te blijven" (1). 
+ 
+Huishoudens hebben een bijzonder kenmerk waardoor 
+ze op een relatief eenvoudige manier van elkaar te 
+onderscheiden zijn, wat in een onderzoek van essentieel 
+belang is. Dit kenmerk is "de gezamenlijke voorziening 
+die getroffen is voor het wonen"; doorgaans bewoont 
+een huishouden apart een bepaalde wooneenheid.  
+Een bijzondere situatie ontstaat bij de huishoudens 
+(personen) die verblijven in z.g. collectieve 
+woonverblijven. Deze zijn niet in dit steekproef-
+onderzoek van huishoudens betrokken. 
+ 
+ 
+ 
+Ref.(1): Principles and recommendations for population and housing 
+censuses, pag.38. Statistical papers series M no.67. U.N., New York 2017 
+(Revisie 3). 
+ 
+1A. Some conceptual issues and definitions. 
+ 
+ 
+The concepts of household, family and member 
+of the household. 
+ 
+Household surveys are surveys in which usually 
+households are the ultimate Sampling units, while 
+mostly the survey units are persons. 
+A survey unit is the object of which characteristics 
+are studied/measured. Technically, the households 
+are considered clusters of persons. 
+ 
+ 
+ 
+For the sake of clarity in the survey design and 
+analysis of the results, it is necessary to have an 
+accurate comprehension of the concepts 
+"household", "family", "head of the household", 
+"head of the family" and the relation between these 
+concepts. 
+ 
+The concept of Household 
+ 
+The concept of household describes an economic 
+unit. The definition of a household in this survey is 
+conformably to the international definition, "a 
+person or persons who have made arrangements, 
+individually or in group, for providing themselves 
+with food or other essentials for living"(1). 
+ 
+ 
+Households have a particular characteristic, which 
+makes it relatively easy to distinguish them from 
+each other, which is essential in surveys. This 
+characteristic is "the collective provision that is 
+made for living"; generally a household separately 
+occupies a certain housing unit.  
+A particular situation exists for households 
+(persons), who live in so-called collective housing 
+units. These households were not involved in this 
+sample survey.  
+ 
+ 
+ 
+ 
+Ref.(1):Principles and recommendations for population and housing 
+censuses, pag. 38. Statistical papers series M no.67. U.N., New York 
+2017 (Revision 3) 
+ 
+===== 219 =====
+ 219 
+Aan de bevolking in collectieve huishoudens wordt in 
+voorkomende gevallen, een aangepaste vragenlijst 
+gepresenteerd die de gewenste data voor dit deel van de 
+bevolking moet opleveren. 
+ 
+In het algemeen worden twee typen huishoudens 
+onderscheiden: 
+ 
+1. Eén-persoonshuishouden 
+2. Meer-persoonshuishouden 
+ 
+ 
+Het begrip gezin. 
+ 
+Bij het begrip gezin bepalen bloedverwantschaps- en 
+huwelijksrelatie de groepsgrenzen. Uitgegaan wordt 
+van twee typen gezinnen m.n. 
+ 
+ 
+1. het kerngezin bestaande uit een samenwonend, 
+getrouwd (of in concubinaat levend) paar zonder 
+kinderen, of een samenwonend paar met één (of 
+meer) nooit getrouwde kinderen, of een vader of 
+een moeder samenwonend met één (of meer) nooit 
+getrouwd(e kind(eren). 
+ 
+2. het grootgezin bestaande uit een kerngezin 
+samenwonend met één (of meer) getrouwd(e) 
+kind(eren) en zijn (hun) gezin(nen) of andere 
+gezinnen (personen) met wie bloedverwantschap 
+bestaat (2). 
+ 
+De relatie "huishouden en gezin". 
+ 
+Hoewel huishouden, hoofdzakelijk gebaseerd is op 
+economische kenmerken, valt dit begrip in de praktijk 
+meestal samen met het sociaal-cultureel begrip gezin, 
+dat voor demografische en sociaal-culturele analyses 
+zinvol is.  
+ 
+In bepaalde gevallen is het van belang, nauwkeurig de 
+familie- en huwelijksrelaties in een huishouden in kaart 
+te brengen. Meestal gaat het om een projectie van het 
+begrip gezin op het begrip huishouden wat het volgende 
+beeld geeft: 
+ 
+ 
+ 
+Ref.(2): idem ref.(1) 
+ 
+To the population in collective households in 
+common cases, a separate questionnaire will be 
+presented, which will have to yield the required data 
+for this part of the population. 
+ 
+In general two types of households are 
+distinguished: 
+ 
+1. One-person household 
+2.  Multi-person household 
+ 
+ 
+The concept of Family 
+ 
+Relationship through blood and marital relation 
+determine the boundaries for the concept of 
+"family". Broadly, two types of family, are 
+distinguished, namely: 
+ 
+1.   The family nucleus consisting of persons living 
+in   the same     household (a) married,(or living 
+in concubinage) without children; (b) living 
+together with one or more never married 
+children;  (c) a father or mother living with one 
+(or more) never married child(ren). 
+ 
+2. The extended family consisting of a family 
+nucleus living in the same household with one 
+(or more) married child(ren) and his (their) 
+family(ies) or other (blood) related families or 
+persons (2). 
+ 
+The relation "household and family". 
+ 
+Although the concept of household is mainly based 
+on economic characteristics, in practice this concept 
+coincides with the social-cultural concept of 
+"family", which is meaningful for demographic and 
+social-cultural analyses. 
+ 
+In certain cases it is important to portray the family- 
+and marital situations in a household accurately. 
+Mapping the concept of family to the concept 
+household yields the following: 
+ 
+ 
+ 
+ 
+ 
+Ref.(2): see ref.(1) 
+ 
+===== 220 =====
+ 220 
+Meerpersoonshuishoudens: 
+1. Kerngezinshuishouden; bestaat uit een aantal 
+personen dat in een woonverblijf woont en een 
+kerngezin vormt. 
+ 
+2.  Meerpersoonshuishouden; bestaat uit een aantal 
+personen dat in een woonverblijf woont en dat een 
+groot gezin vormen. 
+ 
+3.  Samengesteld huishouden; bestaat uit een aantal    
+personen tussen wie geen bloedverwantschaps-of 
+huwelijksrelatie bestaat of een huishouden           dat 
+bestaat uit een kerngezin en andere bloedverwanten 
+en/of personen en waarmee geen                       
+bloedverwantschaprelatie bestaat (3). 
+ 
+1B. Arbeidsmarkt en arbeidskracht data 
+ 
+De “Labour Force”. 
+ 
+In het “Labour Force Model” (LFM) staat de 
+arbeidsmarkt centraal. Getracht wordt om het 
+arbeidsaanbod op deze markt te meten, door na te gaan 
+wie zijn/haar arbeidskracht "aanbiedt". 
+Het is gebruikelijk om de bevolking eerst op basis van 
+een leeftijdscriterium op te splitsen in een economisch 
+actieve en  niet economisch actieve leeftijdsgroep voor 
+het meten van economische activiteit.  
+ 
+ 
+Immers, bij analyse is het gangbaar en nauwkeuriger de 
+"economisch actieve bevolking" te relateren aan de 
+economisch actieve leeftijdsgroep", in plaats van aan de 
+gehele bevolking (4). Het aangeven van een ondergrens 
+is gebruikelijker dan het aangeven van zowel onder- als 
+bovengrens. 
+ 
+ 
+Het arbeidsaanbod, de economisch actieve bevolking, 
+het arbeidspotentieel of in het Engels "the labour force" 
+genoemd (5) is de groep waar het eigenlijk om gaat in 
+de analyse van de arbeidsmarkt. Deze groep bestaat uit 
+degenen die zich aanbieden op de arbeidsmarkt voor 
+het verrichten van economische activiteiten. 
+ 
+Ref.(3): Principles and recommendations for population and housing censuses, pag.132. 
+Statistical papers series M no.67. U.N., New York 2008 (Revisie 2) 
+Ref.(4), (5): Zie het rapport van de negentiende resolutie van de ICLS conferentiein Geneve, 
+2013, paginas 4-7. 
+ 
+ 
+Multi-persons households: 
+1.  Nuclear households consisting of a single 
+family nucleus and living in the same housing 
+unit. 
+ 
+2.  Extended household consisting of persons 
+living in a housing unit and who constitute an 
+extended family. 
+ 
+3.  Composite household consisting of persons 
+who are not related in any way or a household 
+consisting of a family nucleus and other related- 
+and/or unrelated persons (3). 
+ 
+ 
+ 
+1B. Labour market and Labour force data. 
+ 
+The Labour Force. 
+ 
+The Labour Force Model proceeds from the 
+existence of a labour market. Attempts are made to 
+measure the availability on the labour market, by 
+tracing who supplies his/her manpower to the labour 
+market. First, it is customary to classify the 
+population, based on an age criterion, into an 
+economically active- and  not economically active 
+population age group to measure economic activity.  
+ 
+For purposes of analysis it is accepted and more 
+accurate to relate the economically active 
+population to the economically active age group 
+instead of to the whole population (4). Specifying a 
+minimum age limit is more customary than 
+specifying both a minimum and maximum age 
+limit. 
+ 
+The labour supply, the economically active 
+population, the labour potential or the labour force 
+(5), is the group we are interested in for analyzing 
+the labour market. This group consists of those, who 
+offer themselves on the labour market to perform 
+economic activities. 
+ 
+ 
+Ref.(3): Principles and recommendations for population and housing censuses, pag. 132. 
+Statistical papers series M no.67. U.N., New York 2008 (Revision 2) 
+Ref.(4), (5): See the report of the resolution of the nineteenth Conference of the ICLS in 
+Geneva, 2013. Pages 4-7 
+ 
+ 
+===== 221 =====
+ 221 
+De internationale standaarden hanteren de term " 
+economisch actieve populatie" als een algemene term 
+en men identificeert, in het bijzonder, twee bruikbare 
+metingen van de economisch actieve populatie zonder 
+andere mogelijkheden uit te sluiten: de "gewoonlijk 
+actieve populatie" gemeten in relatie tot een lange 
+referentie periode zoals een kwartaal, jaar; en de 
+"huidig actieve populatie" gemeten in relatie tot een 
+korte referentie periode zoals een week of een dag. Een 
+equivalent voor de laatste is "labour force".  
+ 
+Bij de opzet van de continue Huishoudonderzoeken in 
+1986, was het in eerste instantie de bedoeling om het 
+“Labour Force Model” te hanteren. Door de relatief 
+slechte respons op de specifieke vraag voor het meten 
+van de "huidige economische activiteit" van de 
+respondent, is er toen in 1992 overgegaan tot het begrip 
+van de "gewoonlijk actieve populatie". 
+ 
+ 
+Economische activiteit. 
+ 
+In het "Labour Force Model" speelt het begrip 
+economische activiteit een centrale rol.  
+Deze conceptuele benadering zou eigenlijk de 
+"economische activiteiten benadering" genoemd 
+moeten worden.  
+Het begrip economische activiteit is theoretisch 
+ontwikkeld in het kader van het VN-systeem van 
+Nationale Rekeningen (SNA). Bij de definiëring van 
+het begrip "economische activiteit", verwijst de ICLS 
+(International Conference of Labour Statisticians) 
+resolutie over het arbeidsaanbod (6) naar het SNA.  
+ 
+Volgens het SNA zijn economische activiteiten: 
+ 
+a. in hoofdzaak alle activiteiten die resulteren in de 
+productie van goederen en diensten voor verkoop 
+op de economische markt en  
+ 
+b.  daarnaast niet-marktgerichte activiteiten van 
+publieke overheid- en niet - winst - gerichte 
+particuliere organisaties in de sfeer van 
+dienstverlening (7) en 
+ 
+ 
+Ref. (6): Zie het rapport van de negentiende resolutie van de ICLS conferentiein Geneve, 2013, 
+paginas 4-7. 
+Ref.(7): Zie System of National Accounts 2008, pagina 2 (New York 2009). 
+ 
+ 
+The international standards use the term 
+"economically active population" as a generic term 
+and identify, in particular, two useful measures of 
+the economically active population without 
+excluding other possibilities: the " usually active 
+population" measured in relation to a long reference 
+period such as a , year; and the "currently active 
+population" measured in relation to a short reference 
+period such as one week or one day. An equivalent 
+term for the latter is "labour force".  
+ 
+At first, at the design of the continuous Household 
+Surveys it was the intention to use the Labour Force 
+Model. Due to the relatively bad response on the 
+specific question for the measurement of the 
+"currently economic activity" of the respondent, the 
+concept of the "usually active population" was  
+chosen as of 1992. 
+ 
+ 
+Economic activity. 
+ 
+The concept "economic activity" plays a crucial role 
+in the Labour Force Model. 
+In fact, this conceptual approach should be called 
+"the economic activity approach".  
+ 
+The concept economic activity is theoretically 
+designed for the UN System of National Accounts 
+(SNA). At the definition of the concept of economic 
+activity, the ICLS resolution pertaining to labour 
+supply (6) refers to the SNA.  
+ 
+ 
+According to the SNA, economic activities are: 
+ 
+a. mainly all activities that result in the production 
+of goods and services for sale on the economic 
+market and 
+ 
+b. non-market activities of public governmental- 
+and non-profit private organizations in the 
+context of rendering services (7) and 
+ 
+ 
+ 
+Ref. (6): See the report of the resolution of the nineteenth Conference of the ICLS in 
+Geneva, 2013. Pages 4-7 
+Ref.(7): See System of National Accounts 2008, page 2 (New York 2009)  
+ 
+ 
+===== 222 =====
+ 222 
+c. activiteiten in de z.g. "subsistence sector". 
+Uitgangspunt is hier dat tot economische 
+activiteiten worden gerekend de 
+"niet-marktgerichte" productie van goederen en 
+diensten die identiek zijn aan soortgelijke 
+"bestaande" goederen en diensten die op de 
+economische markt verkocht worden; in elk geval 
+betreft het de primaire productie in deze 
+"substantiële sfeer", ongeacht of deze bestemd is 
+voor verkoop op de economische markt of leidt tot 
+vorming van kapitaal (8). 
+ 
+Voor een summiere uiteenzetting van alle relevante 
+begrippen wordt de lezer verwezen naar de 
+hiernavolgende definities. 
+ 
+1C. DEFINITIES 
+ 
+DEFINITIES GERELATEERD AAN 
+HUISHOUDENS EN GEZINNEN 
+ 
+LEEFTIJD 
+Het aantal volledig geleefde zonnejaren van de 
+respondent, gerekend van de exacte geboortedatum tot 
+de referentie datum. (a) 
+ 
+HUISHOUDEN 
+Een persoon of groep van personen, die individueel of 
+als groep voorzieningen getroffen heeft om zichzelf te 
+voorzien van voedsel en andere noodzakelijkheden om 
+in leven te blijven (2). 
+ 
+GEZIN 
+Een groep personen die een huishouden vormen of deel 
+uitmaken van een huishouden en verbonden zijn door 
+bloedverwantschap- en/of huwelijksrelaties en/of 
+adoptie (3). 
+ 
+ 
+ 
+ 
+ 
+ 
+Noot a: 
+Indien de exacte geboortedatum niet bekend is, mag men deze variabele vaststellen op basis van 
+een geschatte waarde. 
+Ref.(2) en (3): Principles and recommendations for population and housing censuses, pag.38. 
+Statistical papers series M no.67. U.N., New York 2017 (Revisie 3)..  
+ 
+Ref. (8): Zie System of National Accounts 2008, (New York 2009).. 
+ 
+ 
+c.  activities in the so called "subsistence sector".  
+Starting point  here is that as economic activities 
+are counted, the non-market production of 
+goods and services, which are identical to 
+similar existing goods and services, which are 
+sold on the economic market; it concerns in all 
+cases the primary production in this substantial 
+context, irrespective if this is intended for sale 
+on the economic market or leads to the 
+formation of capital (8). 
+ 
+ 
+For a brief discussion of all relevant concepts we 
+refer the reader to the following definitions. 
+ 
+ 
+1C. DEFINITIONS 
+ 
+DEFINITIONS W.R.T. HOUSEHOLDS AND 
+FAMILIES 
+ 
+AGE 
+Age is given in completed solar years i.e. the 
+number of completed solar years, between the exact 
+date of birth and the date of reference.(a) 
+ 
+HOUSEHOLD 
+A person or group of persons, who have made 
+arrangements, individually or as a group, for 
+providing themselves with food or other essentials 
+for living (2). 
+ 
+FAMILY 
+The family within a household is defined as those 
+members of the household who are related, to a 
+specified degree, through blood, marriage or 
+adoption (3). 
+ 
+ 
+ 
+ 
+ 
+ 
+Note a: 
+If the exact date of birth is unknown, this variable can be established based on an estimated 
+value. 
+Ref. (2) and (3): Principles and recommendations for population and housing censuses, 
+pag.38. Statistical papers series M no.67. U.N., New York 2017 (Revision 3). 
+ 
+Ref. (8): See System of National Accounts 2008, (New York 2009). 
+ 
+ 
+===== 223 =====
+ 223 
+HOOFD VAN HET HUISHOUDEN* 
+Het hoofd van het huishouden is de persoon die door de 
+andere leden van het huishouden erkend wordt als 
+degene die in het huishouden de bevoegdheid en de 
+verantwoordelijkheid heeft in laatste instantie over 
+huishoudelijke aangelegenheden te beslissen. In de 
+meeste gevallen is deze persoon ook de belangrijkste 
+inkomensverwerver van het huishouden. 
+ 
+GEZINSHOOFD 
+Het hoofd van het gezin is de persoon die door de 
+andere leden van het gezin erkend wordt als degene die 
+in laatste instantie de bevoegdheid en de 
+verantwoordelijkheid heeft om in huishoudelijke 
+aangelegenheden van het gezin maar in het bijzonder 
+over de familie aangelegenheden van het gezin te 
+beslissen. 
+ 
+DEFINITIES GERELATEERD AAN 
+DEMOGRAFISCHE EN SOCIO- CULTURELE 
+CONCEPTEN.  
+ 
+ETNISCHE GROEP 
+Een groep van personen die, hoofdzakelijk op basis van 
+een gemeenschappelijke sociaal-culturele identiteit, het 
+gevoel heeft een aparte groep in de samenleving te zijn, 
+zich richt op het voortbestaan als groep en als gevolg 
+van het voorgaande zich bewust onderscheidt van de 
+anderen in de samenleving. Naast dit fundamenteel 
+kenmerk van "etnische groepen", kunnen etnische 
+groepen ook andere gemeenschappelijke kenmerken 
+hebben zoals taal, religie, traditie, ras, nationaliteit, 
+stam e.d. Dit kenmerk wordt in de internationale 
+aanbevelingen ten aanzien van volkstellingen vanaf 
+1980, aangemerkt als "a useful topic" en niet als een 
+noodzakelijk onderwerp in een volkstelling.  
+De definitie van dit begrip wordt aangepast aan de 
+nationale condities waarin dit begrip gebruikt wordt. 
+ 
+ 
+MOEDERTAAL 
+De moedertaal van een persoon is de taal waarin hij/zij 
+heeft leren praten. 
+ 
+ 
+__________________________________________ 
+*) Bij de verwerking is er iets missgegaan waardoor “Relatie tot 
+hoofd van het huishouden” niet getabelleerd kan worden 
+ 
+GEWOONLIJK GESPROKEN TAAL IN HET HUISHOUDEN 
+HEAD OF HOUSEHOLD* 
+The head  of the household is the person, who is 
+acknowledged as such by the other members and 
+usually the person who has the primary authority 
+and responsibility for household affairs and in the 
+majority of cases, is its chief economic support. 
+ 
+ 
+ 
+HEAD OF THE FAMILY 
+The head of the family is the person, who is 
+acknowledged as such by the other members of the 
+family and usually the person who has the primary 
+authority and responsibility for household affairs of 
+the family. 
+ 
+ 
+ 
+DEFINITIONS W.R.T. DEMOGRAPHIC 
+AND SOCIO-CULTURAL  CONCEPTS 
+ 
+ 
+ETHNIC GROUP 
+A group of persons, in particular based on a 
+communal social- cultural identity, who have the 
+feeling to be a separate group in the community, 
+aiming/adapting themselves to survive as a group 
+and as result of foregoing they distinct themselves 
+wittingly from others in the community. Next to this 
+fundamental characteristic of Ethnic group, Ethnic 
+groups can also have other communal 
+characteristics as language, religion, tradition, race, 
+Nationality, tribe etc. 
+This characteristic is noted in the international 
+recommendations with regard to censuses as of 
+1980, as a useful topic not as a necessary subject in 
+the census.  
+The definition of this comprehension is adapted to 
+the national conditions in which this comprehension 
+is used.  
+ 
+MOTHER TONGUE 
+The mother tongue for persons is the language in 
+which he/she has learnt to speak. 
+ 
+ 
+________________________________________ 
+*) Something went wrong during processing of the data. 
+Because of this, “relation to head of the Household” cannot be 
+tabulated.  
+===== 224 =====
+ 224 
+De taal die doorgaans het meest gesproken wordt door 
+de verschillende leden van het huishouden in de 
+onderlinge communicatie. 
+GELOOFSOVERTUIGING 
+De religieuze overtuiging van de respondent, ongeacht 
+de religieuze organisatie waarbij hij/zij is aangesloten.  
+ 
+ 
+LIDMAATSCHAP VAN EEN RELIGIEUZE ORGANISATIE 
+De religieuze organisatie waartoe de respondent 
+zichzelf rekent. 
+ 
+GENOTEN ONDERWIJS 
+Het hoogste onderwijstype in het formeel 
+onderwijssysteem en het hoogste leerjaar van dat type 
+onderwijs dat genoten is door de respondent. 
+ 
+ALFABEET / ANALFABEET 
+Een alfabeet is iemand die in staat is een eenvoudige 
+mededeling over zijn/haar alledaags leven zowel te 
+lezen als te schrijven (in welke taal dan ook). 
+ 
+Een analfabeet is iemand die niet in staat is een 
+eenvoudige mededeling over zijn/haar alledaags leven 
+te lezen of te schrijven(in welke taal dan ook). 
+ 
+ 
+KIND/VROUW RATIO 
+De kind/vrouw ratio is een demografische maat voor de 
+vruchtbaarheid, die het aantal levende kinderen in de 
+leeftijdsgroep nul tot en met vier jaar per vrouw (of per 
+1000 vrouwen) in de vruchtbare leeftijdsgroep, 
+aangeeft. 
+ 
+DEFINITIES GERELATEERD AAN 
+ARBEIDSMARKT EN ARBEIDSKRACHT  
+ 
+DE ECONOMISCH ACTIEVE LEEFTIJDSGROEP / 
+ARBEIDSPOTENTIELE LEEFTIJDSGROEP 
+Personen die gegeven hun leeftijd, beschikbaar geacht 
+moeten worden voor economische activiteiten; dat zijn 
+personen van vijftien jaar en ouder maar jonger dan 
+vijfenzestig jaar. 
+ 
+DE ECONOMISCH ACTIEVEN / HET ARBEIDSAANBOD 
+/ARBEIDSPOTENTIEEL (LABOUR FORCE) 
+Personen die een activiteit ontplooien waarvoor zij in 
+geld of in natura een beloning ontvangen in de vorm 
+van loon/salaris, winst of producten verkregen uit eigen 
+USUAL LANGUAGE SPOKEN IN THE HOUSEHOLD  
+The language currently spoken or most often 
+spoken by the several members of the household in 
+the internal communication. 
+RELIGION 
+The religious believe of the respondent, regardless 
+of the religious organization to which he/she is 
+connected. 
+ 
+MEMBERSHIP OF A RELIGIOUS ORGANIZATION 
+The religious organization with which he/she 
+affiliates. 
+ 
+EDUCATIONAL ATTAINMENT 
+The highest educational type in the formal 
+educational system and the highest level of that type 
+that is attained. 
+ 
+LITERATE / ILLITERATE 
+A person is literate, who can, with understanding, 
+both read and write a simple statement on his/her 
+everyday life (in any language). 
+ 
+A person is illiterate, who cannot, with 
+understanding, both read and write a simple 
+statement on his/her everyday life( in any 
+language). 
+ 
+CHILD/WOMAN RATIO 
+The child/woman ratio is a demographic measure of 
+fertility, which indicates the number of children in 
+the age group 0-4 years of age per woman (or per 
+1000 women) of childbearing age.  
+ 
+ 
+DEFINITIONS W.R.T. LABOUR-MARKET 
+AND LABOUR FORCE DATA 
+ 
+THE ECONOMICALLY ACTIVE AGE GROUP / 
+LABOUR POTENTIAL AGE GROUP/ WORKING AGE 
+All persons who, given their age, must be 
+considered available for economic activities; these 
+are persons of 15 years and older, but younger than 
+65 years. 
+ 
+THE ECONOMICALLY ACTIVE /THE LABOUR 
+SUPPLY/LABOUR POTENTIAL (LABOUR FORCE) 
+All persons developing an activity for which they 
+receive a remuneration in the form of wage/salary, 
+===== 225 =====
+ 225 
+arbeid of die proberen tot een dergelijke activiteit te 
+komen in dienst van een ander of door zelfstandig een 
+dergelijke activiteit te ontplooien.(b) 
+ 
+DE NIET-ECONOMISCH ACTIEVEN 
+Personen die geen economische activiteit ontplooien  
+en ook niet proberen om in dienst van een ander of voor 
+eigen rekening tot een dergelijke activiteit te komen. 
+In arbeidsmarktanalyse wordt doorgaans slechts 
+rekening gehouden met de niet-economisch actieven in 
+de economisch actieve leeftijdsgroep. 
+ 
+ 
+DE WERKZAMEN 
+Personen die in de referentieperiode (3 maanden) van 
+het onderzoek een activiteit ontplooiden waarvoor zij in 
+geld of in natura, een beloning ontvingen in de vorm 
+van loon/salaris, winst of producten verkregen uit eigen 
+arbeid. 
+ 
+VOLTIJDS WERKZAMEN 
+Personen die gedurende het grootste deel van de 
+referentieperiode van het onderzoek een activiteit 
+ontplooiden waarvoor zij in geld of in natura, een 
+beloning ontvingen in de vorm van loon/salaris, winst 
+of producten verkregen uit eigen arbeid en op deze 
+manier per week minstens twintig uren actief waren. 
+ 
+DEELTIJDS WERKZAMEN 
+Personen die gedurende het grootste deel van de 
+referentieperiode van het onderzoek een activiteit 
+ontplooiden waarvoor zij in geld of in natura, een 
+beloning ontvingen in de vorm van loon/salaris, winst 
+of producten verkregen uit eigen productie en op deze 
+manier minder dan twintig uren per week actief waren. 
+ 
+VOLTIJDSE EQUIVALENT (VTE) 
+Voltijdse equivalent (VTE) maakt het mogelijk om de 
+werktijden van deeltijdse werkers te standaardiseren 
+ten opzichte van degenen die fulltime werken. Het 
+gestandaardiseerde cijfer is 1,0, wat verwijst naar een 
+fulltime werknemer met meer dan 20 gewerkte uren 
+per week. 0.5 verwijst naar een werknemer die 
+deeltijds werkt, dus minder dan 20 gewerkte uren per 
+week 
+ 
+   
+ 
+ 
+profit or products from own labour in cash or kind 
+or who try to develop/create such an activity by 
+working for another or on own account. (b) 
+ 
+THE NOT ECONOMICALLY ACTIVE 
+All persons who do not develop/create any 
+economic activity and do not also try to work for 
+another or on own account to come to such an 
+activity.  
+Generally in labour market analysis only the not-
+economically-active in the economically active age 
+group is taking into consideration. 
+ 
+THE EMPLOYED 
+All persons who, during the reference period (3 
+months) performed an activity for wage or salary, in 
+cash or in kind, profit or product or gained from own 
+account working. 
+ 
+ 
+THE FULL-TIME EMPLOYED 
+All persons who, during the majority of the 
+reference period (3 months), performed an activity 
+for wage or salary, in cash or in kind, profit or 
+productions gained from own account working and 
+were, in this way, active for at least twenty hours per 
+week. 
+ 
+THE PART-TIME EMPLOYED 
+All persons who, during the majority of the 
+reference period (3 months), performed an activity 
+for wage or salary, in cash or in kind, profit or 
+production gained from own account working and 
+were, in this way, active for less than twenty hours 
+per week.  
+ 
+FULL-TIME EQUIVALENT (FTE) 
+Full-time equivalent (FTE) makes it possible to 
+standardize the working hours of part-time workers 
+in relation to those who work full-time. The 
+standardized figure is 1.0, which refers to a full-time 
+employee with more than 20 hours worked per 
+week. 0.5 refers to an employee who works half 
+full-time, so fewer than 20 hours worked per week 
+ 
+ 
+ 
+ 
+ 
+===== 226 =====
+ 226 
+WERKLOZEN ( ICLS DEFINITIE ) 
+Personen in de economisch actieve leeftijdsgroep, die 
+in de referentie periode van het onderzoek niet 
+werkzaam waren en in deze periode actief geprobeerd 
+hebben om in dienst van een ander of zelfstandig tot 
+economische activiteit te komen.  
+ 
+WERKLOZEN IN RUIME ZIN 
+ 
+Om aan de in Suriname bestaande behoefte aan een 
+ruimere definitie van werkloosheid te voldoen, heeft het 
+ABS het begrip "WERKLOZEN IN RUIME ZIN", 
+aangenomen.  
+Het hanteren van dit begrip voorkomt verwarring met 
+de internationaal gangbare definitie van werkloosheid 
+(ICLS definitie). 
+ 
+Werklozen in ruime zin zijn: 
+1.  de werklozen zoals gedefinieerd door de ICLS  
+2.  personen die vallen onder de categorie "niet-actief 
+werkzoekenden" 
+3.  personen "beschikbaar maar niet werk zoekend" 
+(zie definitie van deze categorie hieronder) 
+ 
+Deze groep komt dus tot stand door deze drie 
+categorieën te sommeren. 
+ 
+NIET-ACTIEF WERK ZOEKENDEN (DISCOURAGED 
+WORKERS 1) 
+Personen in de economisch actieve leeftijdsgroep, die 
+niet werkzaam waren en te kennen gegeven hebben 
+werk zoekend te zijn, maar die in de referentieperiode 
+van het onderzoek, geen concrete pogingen gedaan 
+hebben om in dienst van een ander of zelfstandig 
+economisch actief te worden. 
+ 
+BESCHIKBAAR MAAR NIET WERK ZOEKEND 
+(DISCOURAGED WORKERS 2) 
+Personen die voor de referentie periode van het 
+onderzoek, als "niet-economisch actief" zijn 
+geclassificeerd omdat zij de vraag of zij werk zoekend 
+waren negatief hebben beantwoord, maar van wie 
+verwacht kan worden dat zij, uitgaande van de heer-
+sende normen, werk zoekend zouden moeten zijn, 
+hoofdzakelijk omdat zij beschikbaar zijn voor werk. 
+Concreet zijn dit personen die niet werkzaam zijn, en 
+niet- werk zoekend zijn, hoewel zij geen huisvrouw, of 
+student zijn, niet arbeidsongeschikt zijn en ook geen 
+inkomen genieten. 
+THE UNEMPLOYED (ICLS DEFINITION) 
+All persons in the economically active age group 
+who, during the reference period (3 months), were 
+not employed and in this period actively seeking 
+work for pay or profit or tried to come to economic 
+activity on own account. 
+  
+THE UNEMPLOYED UNDER RELAXATION OF THE 
+STANDARD DEFINITION 
+To meet the existing needs of a broader definition 
+of unemployment in Suriname, the GBS has 
+adopted the concept "unemployed under relaxation 
+of the standard definition".  
+The use of this concept avoids confusions with the 
+internationally accepted definition of 
+unemployment. 
+ 
+Unemployed, under the relaxed definition, are: 
+1.  the unemployed as defined by the ICLS 
+2.  persons which fall under the category   
+      “not actively seeking”  
+3.  persons available but not seeking work (see                    
+definition below) 
+ 
+This group is achieved by aggregating these three 
+categories.  
+ 
+DISCOURAGED WORKERS 1 
+ 
+All persons in the economically active age group, 
+without jobs who sought work but during the 
+reference period (3 months) did not make concrete 
+attempts to engage in a job or to be economically 
+active on own account. 
+ 
+ 
+AVAILABLE BUT NOT SEEKING (DISCOURAGED 
+WORKERS 2) 
+All persons who, during the reference period (3 
+months), were not classified as economically active 
+because they were not seeking work, but who are 
+expected to be seeking work based on the prevailing 
+norms, particularly because they are available for 
+work. 
+Specifically, these are persons who are not 
+employed and are not seeking work, although they 
+are no homemaker, student, not unfit for work and 
+do not receive income. 
+ 
+===== 227 =====
+ 227 
+ONDERNEMER 
+Een ondernemer is een werkzame persoon die zijn of 
+haar economische onderneming exploiteert of een vak 
+of professie beoefent en die ten behoeve hiervan een of 
+meerdere werknemers huurt. 
+KLEINE ZELFSTANDIGE 
+Een kleine zelfstandige is een werkzame persoon die 
+zijn of haar eigen economische onderneming 
+exploiteert of zelfstandig een vak of professie uitoefent 
+en geen werknemers inhuurt. 
+ 
+WERKNEMER 
+Een werknemer is een werkzame persoon die werkt in 
+dienst van de overheid of een particuliere ondernemer 
+en een beloning ontvangt in de vorm van loon, salaris, 
+commissies, tips, stukloon of in natura. 
+ 
+ 
+ONBETAALDE GEZINSWERKER 
+Een onbetaalde gezinswerker is een werkzame persoon 
+die minstens veertien uren per week zonder betaling 
+werkt in een economische onderneming die 
+geëxploiteerd wordt door een familielid van het 
+huishouden waar hij/zij deel van uitmaakt. 
+ 
+LID VAN EEN PRODUCTIE COÖPERATIE 
+Een lid van een productiecoöperatie is een persoon die 
+actief lid is van een productiecoöperatie ongeacht de 
+economische sector of bedrijfstak van deze 
+productiecoöperatie.  
+In een productiecoöperatie zijn de productiemiddelen 
+gemeenschappelijk bezit van de leden. 
+ 
+GEZINSVERZORGERS 
+Personen ongeacht hun sexe, die in de referentieperiode 
+van het onderzoek "niet-economisch actief" waren en 
+die als voornaamste dagelijkse activiteit de zorg voor 
+hun huishouden en de kinderen in het huishouden, 
+hadden. 
+ 
+STUDENTEN/SCHOLIEREN 
+Personen die in de referentieperiode "niet-economisch-
+actief" waren en als voornaamste activiteit hadden het 
+volgen van onderwijs aan een regulier particulier of 
+openbaar onderwijsinstituut, ongeacht het nivo van het 
+onderwijs. 
+ 
+ 
+ 
+ 
+ 
+ENTREPRENEUR 
+An entrepreneur is an employed person who 
+operates his/her own economic enterprise or 
+engages independently in a profession or trade and 
+hires one or more employees. 
+OWN-ACCOUNT WORKER 
+An own account worker is a person who operates 
+his/her own economic enterprise or engages 
+independently in a profession or trade and hires no 
+employees. 
+ 
+EMPLOYEE 
+An employee is a person who works for a public or 
+private employer and receives remuneration in the 
+form of wages, salaries, commissions, tips, piece 
+rate or payment in kind. 
+ 
+ 
+UNPAID FAMILY WORKER 
+An unpaid family worker is a person who works at 
+least fourteen hours a week without pay in an 
+economic enterprise operated by a related person 
+living in the same household. 
+ 
+ 
+ 
+MEMBER OF A PRODUCERS' COOPERATIVE 
+A member of a producers' cooperative is a person 
+who is an active member of a producers' 
+cooperative, regardless of the industry in which it is 
+established. 
+In a producers' cooperative the production means 
+are common property of the members. 
+ 
+HOMEMAKERS 
+Persons of either sex who, during the reference 
+period, were not economically active and who had, 
+as main daily activity, the care of their household 
+and the children in the household. 
+ 
+ 
+STUDENTS/PUPILS 
+Persons who, during the reference period, were not 
+economically active and who had, as main activity, 
+the attendance of a regular, private or public 
+educational institute, at any level of education. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== 228 =====
+ 228 
+ 
+BEREKENINGEN/ FORMULES: 
+ 
+     totaal economisch actieven 
+Participatie ratio=  ------------------------------------x 100 
+totaal i/d economisch actieve 
+leeftijdsgroep 
+ 
+      werklozen 
+Werkloosheidscijfer = -------------------------------x 100 
+(Strict)                    werklozen + werkzamen      
+ 
+      werklozen+ontmoedigden 
+Werkloosheidscijfer = -------------------------------x 100 
+ (Ruim)   werkzamen+werklozen+ontmoedigden 
+   
+ 
+CALCULATIONS/ FORMULAS: 
+ 
+               Total Labour Force 
+Participation rate = -------------------------------x 100 
+     total in the economically 
+      active age group      
+ 
+                                     number ofunemployed 
+Unemployment rate =---------------------------x 100 
+(Strict)                  unemployed + employed 
+ 
+                                number of unemployed 
+Unemployment rate = --------------------------x 100 
+(Relaxed)     employed+unemployed+discouraged 
+    
+===== 229 =====
+ 229 
+1D. Steekproefopzet 
+ 
+Steekproefeenheid en steekproefkader 
+  
+De onderzoekseenheid in dit onderzoek is een in-
+dividuele persoon wonend in een gezinshuishouden in 
+het district Paramaribo of Wanica, ongeacht de leeftijd, 
+om de mate van kinderarbeid ook te kunnen meten. In 
+deze publicatie is echter de aandacht voornamelijk 
+gericht op de leeftijdsgroep 15 tot en met 64 jaar ( 15 ≤ 
+x ≤ 64 ).  
+ 
+Voor 2015 is het steekproefkader voor de districten 
+Paramaribo en Wanica, afkomstig uit de 7de algemene 
+Volks- en Woningtelling ( 2004 ) en is gebaseerd op 
+590 telblokken. Ten behoeve van het Continu 
+Huishoudonderzoek zijn er per kwartaal 10 telblokken 
+getrokken. Het steekproefkader wordt regelmatig 
+bijgewerkt op basis van informatie uit het veld. 
+ 
+ 
+Vanaf 2016 is het steekproefkader voor de districten 
+Paramaribo en Wanica, afkomstig uit de 8ste Algemene 
+Volks- en Woningtelling (2012) en is gebaseerd op 680 
+telblokken, waarvan per kwartaal 60 individuele 
+telblokken worden getrokken. Het steekproefkader 
+wordt regelmatig bijgewerkt op basis van informatie uit 
+het veld.  
+ 
+De z.g. collectieve huishoudens (hotel-, klooster-, inter-
+naatbewoners e.d.) zijn niet in dit bestand 
+vertegenwoordigd. Personen die in dit type huishouden 
+wonen, vallen bijgevolg buiten dit onderzoek. 
+ 
+Steekproefmethode en steekproefomvang 
+ 
+Steekproefmethode 2015 
+ 
+Met betrekking tot de steekproefmethode kan worden 
+aangegeven dat er in feite sprake is van area sampling, 
+waarbij aselect (zonder teruglegging ) 10 telblokken 
+worden getrokken. 
+ 
+Allereerst zijn alle ressorten in Paramaribo en Wanica 
+in 10 strata ingedeeld. Paramaribo en Wanica tellen in 
+totaal 19 ressorten. Om hieruit per kwartaal aselect een 
+steekproef te kunnen trekken, zijn de ressorten eerst 
+gehergroepeerd in 10 strata of ressortgroepen. De 
+hergroepering is gebaseerd op populatieomvang en 
+1D. Sample Design 
+ 
+Sampling unit and sampling frame 
+ 
+The survey unit in this survey is an individual living 
+in a household, irrespective his/her age, living in the 
+district of Paramaribo or Wanica so as to enable 
+measurement of the extend of child labour. 
+However, in this publication attention is particularly 
+focused on the age group 15 to 64 years( 15 ≤ x ≤ 
+64 ).  
+ 
+For 2015, the sampling frame for the districts 
+Paramaribo and Wanica, was based on the 
+7thpopulation and Housing Census (2004), and 
+consisted of 590 enumeration blocks. For the 
+Continues Household Survey, a sample of 10 
+enumeration blocks is selected each Quarter. The 
+sampling frame is updated regularly based on the 
+information from out of the field. 
+ 
+As of 2016 the sampling frame for the districts 
+Paramaribo and Wanica, is based on the 
+8thPopulation and Housing Census (2012) and 
+consists of 680 enumeration blocks, of which 60 
+individual enumeration blocks are selected per 
+Quarter. The sampling frame is updated regularly 
+based on the information from out of the field. 
+ 
+The so-called collective living units (hotels, 
+boarding schools, hospitals etc.) are not represented 
+in this list. As a result, persons living in these types 
+of households are not included in this survey 
+ 
+Sampling method and sample size 
+ 
+Sampling method 2015 
+ 
+With regard to the sampling method, it can be noted 
+that this is in fact area sampling, whereby 10 
+enumeration blocks are selected at random(without 
+replacement ). 
+ 
+Paramaribo and Wanica have 19 ‘ressorten’ in total. 
+To select 10 enumeration blocks at random each , 
+the ‘ressorten’ are first regrouped into 10 strata or 
+‘ressorten’ groups. The regrouping is based on 
+population size and  
+===== 230 =====
+ 230 
+geografische locatie en is gebeurd in overleg met de 
+Cartografie Unit. 
+ 
+De verhouding van het aantal strata in Paramaribo en 
+Wanica in de steekproef is 7:3. Deze verhouding is 
+terug te vinden in de verhouding telblokken in 
+Paramaribo vs Wanica nl. 73.1:26.9 en in de 
+verhouding van het aantal woonverblijven ( definitieve 
+resultaten VT – 7, EDP ) in Paramaribo vs Wanica 
+71:29. 
+ 
+Na een bepaalde nummering van de ressortgroepen     ( 
+de strata ), wordt via gegenereerde aselecte getallen   ( 
+in feite dus “Pseudo random nummers” ) steeds 1 
+telblok per ressortgroep getrokken ( 7 in Paramaribo en 
+3 in Wanica ) om op het vereiste totaal van 1o 
+telblokken komen. 
+ 
+ 
+Steekproef aanpassing (geldend vanaf 2016) 
+ 
+Tijdens de verwerking van de HHO data tbv de 
+publicatie: “ Huishoudens in Suriname ( PARWAN) 
+2009- 2014”, zijn er enkele ( steekproeftechnische ) 
+zaken aan het licht gekomen, waarbij het besluit is 
+genomen om de steekproefmethode te wijzigen. 
+Hiermee wordt beoogd de kwaliteit van de verzamelde 
+data te verhogen/ verbeteren. De nieuwe 
+steekproefmethode is per april 2016 ingevoerd. 
+ 
+De wijziging was aangekondigd in de publicatie van 
+juli 2015. 
+ 
+Per kwartaal worden 60 pointeradressen uit 60 
+individuele telblokken getrokken ( telblokken uit 
+Paramaribo en Wanica ). De 60 pointeradressen zijn de 
+beginfase van de steekproef en zullen uiteindelijk 
+resulteren in 60 clusters met elk 25 bewoonde adressen 
+( b ), wat per kwartaal een totale steekproef oplevert van 
+1500 adressen. 
+Om de gehele steekproef vast te stellen wordt er 
+voorafgaand aan de dataverzameling, een listing 
+uitgevoerd van de 1500 adressen. 
+ 
+ 
+ 
+Noot b: 
+Onder bewoond adres wordt verstaan een adres waar ( een ) huishouden ( s ) woonachtig is        ( 
+zijn ) 
+ 
+ 
+geographical location and is done in collabouration 
+with the Cartography unit. 
+ 
+ 
+The ratio of the number of strata in Paramaribo and 
+Wanica in the sample is 7: 3. This ratio coincides 
+with the ratio of enumeration blocks in Paramaribo 
+vs. Wanica, namely 73.1: 26.9 and with the ratio of 
+the number of dwellings ( Final results Census 7 , 
+EDP) in Paramaribo vs. Wanica 71:29. 
+ 
+ 
+After the ‘ ressorten’ groups (  the strata ) were 
+numbered in a certain way, one ( 1 ) enumeration 
+block is selected per ‘ ressorten’ group, through 
+generated random numbers ( in fact pseudo random 
+numbers’), to get the necessary number of 10 
+enumeration blocks ( 7 in Paramribo and 3 in 
+Wanica ) 
+ 
+Sample adjustment (as of 2016) 
+ 
+During the processing of the HHO data for the 
+publication: "Households in Suriname (Parwan) 
+2009- 2014," some (sample technical) issues came 
+to light. This is why it was decided to change the 
+sampling method. This is done to increase / 
+improve the quality of the collected data. The new 
+sampling method was introduced as of April 2016. 
+ 
+The adjustment was announced in the publication 
+of July 2015. 
+ 
+Each Quarter, 60 pointer addresses are drawn from 
+60 individual enumeration blocks (enumeration 
+blocks from Paramaribo and Wanica). The 60 
+pointer addresses are the starting point of the 
+sample and will ultimately result in 60 clusters, 
+each consisting of  25-occupied addresses (b), 
+yielding a total sample of 1500 addresses per 
+Quarter. In order to determine the entire sample, a 
+listing of the 1500 addresses is made prior to the 
+data collection. 
+ 
+ 
+ 
+Note b: 
+Under inhabited Address means an address where (a) household (s) lives (are). 
+ 
+ 
+===== 231 =====
+ 231 
+Steekproefomvang 
+ 
+De steekproefomvang wordt bepaald door 
+overwegingen van steekproeftechnische aard en 
+overwegingen van niet steekproeftechnische aard. 
+ 
+Tot de steekproeftechnische overwegingen behoren: 
+- de gewenste nauwkeurigheid  van de 
+schattingen van de belangrijkste variabelen. 
+- De betrouwbaarheid waarmee men uitspraken 
+wil doen ( 95 % en 99 % zijn gangbaar ) 
+- Sub- populaties waarover men uitspraken wil 
+doen. 
+- Verwachte non- respons waarmee het 
+onderzoek geconfronteerd zal worden. 
+ 
+Tot de niet- steekproeftechnische overwegingen 
+behoren: 
+- Onderzoekscapaciteit 
+- Logistieke kwesties 
+- Organisatorische kwesties (inclusief 
+beschikbaarheid van adequaat personeel ) 
+- Beschikbare financiële middelen 
+- Beschikbare tijd voor het onderzoek 
+- Gewenste periode voor het onderzoek 
+ 
+Als met steekproeftechnische overwegingen 
+betreffende jeugdwerkloosheid ( i.e. 15 – 24 jarigen ) 
+rekening wordt gehouden, zou per kwartaal een 
+steekproef van circa  4800 huishoudens ( 32 tot 48 
+telblokken ) nodig zijn. Indien we slechts in totale 
+werkloosheid geïnteresseerd zijn, dan volstaan slechts 
+circa 1500 huishoudens ( 10 telblokken oude stijl of  
+ 60 telblokken nieuwe stijl) per kwartaal. 
+ 
+Rekeninghoudend met niet – steekproeftechnische 
+factoren is uiteindelijk gekozen voor circa 1500 
+adressen, terwijl de werkgelegenheidsstatistieken 
+normaliter op jaarbasis worden gepresenteerd, 
+waardoor inderdaad tussen de 4000 en 6000 
+huishoudens zijn afgewerkt. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sample  size 
+ 
+The sample size is determined by technical and non- 
+technical sampling considerations. 
+ 
+ 
+The technical sampling considerations are : 
+- The precision of the estimates for the most 
+important variables, 
+- The reliability of the results ( 95 % and 99 
+% are usual), 
+- Sub- populations for which we want to 
+report, 
+- Expected non- response, with which the 
+survey will be confronted. 
+ 
+The non- technical sampling considerations are: 
+ 
+- Research capacity, 
+- Logistical matters, 
+- Organizational matters(inclusive of 
+availability of qualified personnel), 
+- Availability of finances, 
+- Available time for the survey 
+- Desired research period. 
+ 
+Considering the  technical sampling considerations 
+regarding Youth Unemployment ( i.e. 15-24 years), 
+each  a sample of  circa 4800 households ( 32 to 48 
+enumeration blocks) would be required. If we are 
+only interested in total unemployment, a sample of 
+only 1500 households ( 10 enumeration blocks old 
+style or 60 enumeration blocks new style) per  
+Quarter would be sufficient. 
+ 
+Taking into account the non – technical sampling 
+considerations, the choice was made  for a sample 
+of  1500 addresses, while the employment statistics 
+usually are presented on an annual basis, resulting 
+indeed in visits of between 4000 and 6000 
+households. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== 232 =====
+ 232 
+In de schattingsmethode worden de steekproefcijfers 
+opgeblazen d.m.v. een eenvoudige formule, nl: 
+ 
+C = (N/r) x w x c 
+ 
+C = geschatte populatiecijfers in de cel 
+N = geschat aantal gezinshuishouden in de populatie 
+ 
+n = aantal responshuishoudens 
+w = een gewicht gebaseerd op de trekkingskans van de 
+huishoudens en een correctie voor non- respons 
+c = de steekproefwaarde in een cel 
+N wordt geschat door de afdeling 
+Bevolkingsstatistieken. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In the estimation method the sample results are 
+expanded by means of a simple formula, namely: 
+ 
+C = ( N/r) x w x c  
+    
+C = estimated population figure in the table 
+N=estimated total number of households in the 
+population 
+r = number of response households 
+w =  is a weight based on the probability of selection 
+of households and a correction for non- response, 
+c = the number of responding households in the cell. 
+N is estimated by the Section of Population 
+Statistics. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== 233 =====
+ 233 
+2 Dataverzamelingsmethode en responsverloop 
+ 
+De data voor dit onderzoek werden verzameld door 
+middel van gestandaardiseerde mondelinge enquêtes.  
+Een gestandaardiseerde vragenlijst is voor de enquêteur 
+de basis voor het vraaggesprek.  
+ 
+Zoals al in het vorig hoofdstuk is uiteengezet, worden 
+de data per huishouden verzameld. In principe is er een 
+respondent voor het gehele huishouden 
+(proxy-respondent), maar indien nodig en voor zover 
+het mogelijk is worden de betrokkenen persoonlijk 
+geïnterviewd. Deze methode is gekozen vanwege de 
+enorme werklast die zou ontstaan indien elke persoon 
+in de economisch actieve leeftijdsgroep apart 
+geïnterviewd zou moeten worden! 
+ 
+De vraagstelling in dit onderzoek is volgens het 
+"retrospectief model" d.w.z. dat de vragen betrekking 
+hebben op de toestand van een onderzoeksvariabele in 
+een reeds "verstreken" periode ten op zichte van het 
+meetmoment (het moment van de ondervraging). De 
+referentie periode valt dus hier niet samen met de 
+meetperiode per onderzoeksronde. 
+ 
+In bijlage 3 is het respons percentage van de periode 1e 
+kwartaal 2005 tot en met 4e kwartaal 2018 opgenomen. 
+ 
+Een graadmeter voor de kwaliteit van onderzoek is de 
+responsratio. Deze maatstaf geeft de onderzoeker en de 
+gebruikers van statistieken een houvast voor de risico’s 
+die men kan oplopen bij het "blindelings" hanteren van 
+resultaten van statistisch onderzoek. Een goede  
+maatstaf is zij echter niet, vooral als aangetoond kan 
+worden dat de "uitval" niet-systematisch is en de 
+respons een redelijke spreiding over de verschillende 
+relevante sociale en economische (sub-)groepen in het 
+(geografisch-)onderzoeksgebied vertoond.  
+2 Data collection method and response progress 
+ 
+Data for this survey are collected through face to 
+face interviews using a standardized questionnaire 
+as basis for the interview.  
+ 
+ 
+As explained earlier in the previous chapter, data are 
+collected per household. There is in principle one 
+respondent (proxy-respondent) for the entire 
+household. This method is chosen due to the huge 
+workload, that would exist if every person in the 
+economic active  age group should have to be 
+interviewed.  
+ 
+ 
+ 
+The questioning in this survey is according to the 
+"retrospective model" i.e. questions are related to 
+the situation of a survey variable in past period with 
+regard to the moment of measurement (interview). 
+The reference period does not coincide with the 
+period of measurement per survey round. 
+ 
+ 
+In appendix 3 the response percentage for 1 st 
+Quarter 2005 up to 4th Quarter 2018 is provided. 
+ 
+ 
+One yardstick for the survey quality is the response 
+ratio. This standard provides the researcher and the 
+users of statistics some indication of the risks by 
+blindly using results of statistical surveys. However, 
+it is not a sufficient standard, especially, if it can be 
+proved that the "drop out" is not systematic and the 
+obtained response is a reasonably distributed over 
+the different relevant social and economic 
+(sub)groups in the (geographical) domain of study.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+===== 234 =====
+ 234 
+Het aantal werkzamen, werklozen en “ discouragedd workers” en het werkloosheidspercentage 
+in strikte en ruime zin, 1995 – 2018 ( Paramaribo en Wanica) 
+ 
+Number of employed, unemployed persons and dicourage workers and unemployment rate 
+according to strict and relaxed defenition, 1995 – 2018 ( Paramaribo and Wanica ) 
+ 
+ 
+ 
+ 
+ 
+Jaar /  
+Year 
+ 
+ 
+Werkzamen/ 
+employed 
+ 
+ 
+Werklozen / 
+Unemployed 
+ 
+ 
+Ontmoedigden/ 
+Discouragedd 
+workers 
+Striktwekloosheids- 
+percentage / 
+Unemployment 
+rate, strict 
+defenition 
+Ruim 
+werkloosheids- 
+percentage / 
+Unemployment 
+rate, relaxed 
+defenition 
+( a ) ( b ) ( c ) (b/ (a+b) x100) ((b+c)/ (a+b+c) 
+x 100) 
+1995 
+1996 
+1997 
+1998 
+1999 
+2000 
+2001 
+2002 
+2003 
+2004 
+2005 
+2006 
+2007 
+2008 
+2009 
+2010 
+2011 
+2012 
+2013 
+2014 
+2015 
+2016 
+2017 
+2018 
+2019 
+82,240 
+87,134 
+84,267 
+88,106 
+92,747 
+95,374 
+97,872 
+105,129 
+111,547 
+112,158 
+117,379 
+119,249 
+123,796 
+126,674 
+132,346 
+135,139 
+135,820 
+135,853 
+140,895 
+145,036 
+136,447 
+133,663 
+138,078 
+137,059 
+143,096 
+7,559 
+10,699 
+9,196 
+10,475 
+12,647 
+15,226 
+15,575 
+11,239 
+7,817 
+10,262 
+14,632 
+16,695 
+14,806 
+13,082 
+12,629 
+10,413 
+11,084 
+11,973 
+9,960 
+8,374 
+10,621 
+14,369 
+11,189 
+14,277 
+17,519 
+8,108 
+9,257 
+7,555 
+6,605 
+5,801 
+. 
+. 
+. 
+. 
+3,904 
+6,903 
+6,838 
+6,304 
+5,713 
+7,146 
+6,700 
+4,560 
+3,195 
+5,456 
+6,476 
+6,616 
+8,584 
+6,293 
+11,655 
+3,891 
+8 
+11 
+10 
+11 
+12 
+14 
+14 
+10 
+7 
+8 
+11 
+12 
+11 
+9 
+9 
+7 
+8 
+8 
+7 
+5 
+7 
+10 
+7 
+9 
+11 
+16 
+19 
+17 
+16 
+17 
+. 
+. 
+. 
+. 
+11 
+16 
+17 
+15 
+13 
+13 
+11 
+10 
+10 
+10 
+9 
+11 
+15 
+11 
+16 
+16 
+ 
+ 
+Bron    : Algemeen Bureau voor de Statistiek 
+Source :  General Bureau of Statistics 
+  
+===== 235 =====
+ 235 
+3. Lijst van geselecteerde getabelleerde variabelen/ List of selected variables in the tables 
+ 
+Demografische en Socio- 
+culturele Variabelen 
+Demographic and Socio- 
+cultural variables 
+Doelgroep Target group 
+Leeftijd 
+Nationaliteit 
+Geslacht 
+Etnisch- culturele groep 
+Religie 
+Het aantal leden in het 
+huishouden 
+De gewoonlijk gesproken 
+taal in het huishouden 
+Vruchtbaarheid van de 
+vrouw (aantal levend 
+geboren kinderen) 
+ 
+Age 
+Nationality 
+Sex 
+Ethno- cultural group 
+Religion 
+Number of members in the 
+household 
+The usually spoken language in 
+the household 
+Fertility amongst women 
+(number of children ever born) 
+( Gezins) huishoudens 
+Alle personen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Vrouwen vanaf 12 jaar 
+Private households 
+All persons 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Women 12 years 
+and older 
+Arbeidskracht variabelen Labour force Variables Doelgroep Target group 
+De economische 
+activiteiten status 
+Het type economische 
+activiteit van het bedrijf 
+waar men werkzaam is 
+Het beroep ( type werk) 
+De status in economische 
+activiteit 
+Rede voor het niet werk 
+zoekend zijn 
+Dagelijkse niet 
+economische activiteit 
+Arbeidsgeschiktheid 
+ 
+The economic Activity status 
+ 
+The type of economic activity 
+of the enterprise of the 
+employed 
+Occupation ( type of work) 
+Status in economic activity 
+ 
+reason for not seeking work 
+ 
+Daily not economic activity 
+ 
+Fitness for work 
+Allewerkzamen in het 
+huishouden 15+  
+ 
+(tabellen in de 
+publicatie zijn 
+gebasseerd op de 
+leeftijdsklasse 15-
+64jaar) 
+All Employed 
+persons 15+ 
+ 
+(tables in the 
+publication are 
+based on the age 
+group 15-64 yrs) 
+Onderwijsvariabelen Education Variables Doelgroep Target group 
+Hoogst genoten opleiding 
+Thans volgens onderwijs 
+Educational attainment 
+Education currently attending 
+Alle personen in het 
+huishouden 6 jaar en 
+ouder  
+All persons in the 
+household 6 years 
+and older  
+Woonverblijven en 
+Huishoudens  
+Dwellings and Households Doelgroep Target group 
+Huishoudomvang en Type 
+Gebruikstitel woonverblijf 
+Constructie materiaal WV 
+Type electriciteits- 
+voorzieining 
+Type watervoorziening 
+Toegang tot computer en 
+internet 
+Household size and Type 
+Usage title  
+Construction material DW 
+Type of electricity supply 
+ 
+Type of water supply 
+Access to computer and internet 
+Alle huishoudens All households 
+ 
+ 
+ 
+===== 236 =====
+ 236 
+4. Respons percentage van Huishoudonderzoeken/  
+4. Response percentages of Household Surveys, 2005 – 2020 
+ 
+Referentiejaar/ 
+Reference Year 
+Resp.% per jaar/ 
+Response rate per year 
+Opmerkingen/  
+Remarks 
+2005 73.9  
+2006 78.2 MICS onderzoek / Survey 
+2007 65.9  
+2008 75.7 Huishoud- en Budget Onderzoek/ 
+Household and Budget Survey 
+2009 63.6  
+2010 53.9  
+2011 62.5  
+2012 56.8 Census 
+2013 57.7 Huishoud- en Budget Onderzoek/ 
+Household and Budget Survey 2014 59.9 
+2015 60.0  
+2016 61.0  
+2017 57.1  
+2018 44.9  
+2019 46.4  
+ 

@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do INE</title>
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+
+<style>
+    .highlight-section
+        {
+ 		   background-color: #f8f9fa;
+		    padding: 20px;
+		    border-radius: 8px;
+		    border: 2px solid #005b94;
+		    margin-top: 30px;
+		    margin-bottom: 30px;
+		    width: 80%;
+		    max-width: 1200px; /* Define uma largura mÃ¡xima */
+		    margin-left: auto;
+		    margin-right: auto;
+                    text-align: justify;
+	}
+
+
+        .highlight-section h3
+        {
+            font-size: 22px; /* TÃ­tulo maior */
+            color: #005b94; /* Azul institucional */
+            margin-bottom: 20px;
+        }
+        .highlight-section .index-list a {
+            font-size: 16px; /* Links maiores */
+            color: #005b94; /* Azul institucional */
+        }
+        .highlight-section .index-list a:hover {
+            text-decoration: underline;
+        }
+
+    .text-content p {
+    text-align: justify;
+    padding-right: 25px;  /* Adiciona 10px de padding apenas Ã  esquerda */
+}
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+</style>
+
+
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/bootstrap.min.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/bootstrap-datetimepicker.min.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/bootstrap-social.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/font-awesome.css">
+
+  <link href='https://fonts.googleapis.com/css?family=Roboto&amp;display=swap' rel='stylesheet'>
+        <style>
+           body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 14px;
+                 }
+        </style>
+
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/personal.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/menu_topo.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/mainstyles.css">
+
+      <!-- Alinhamento do rodape: desktop com espacos iguais entre colunas; < 992px tudo centrado. -->
+      <style>
+        @media (min-width: 992px) {
+          #footer .rodape-col-esq { text-align: right; }
+          #footer .rodape-col-esq > ul,
+          #footer .rodape-col-dir > ul { display: inline-block; text-align: left; }
+        }
+        @media (max-width: 991px) {
+          #footer .rodape-col { text-align: center; }
+          #footer .list-unstyled { margin-bottom: 24px; }
+          #footer .rodape-centro .list-inline > li { padding-left: 2px; padding-right: 2px; }
+          .rodape-selos img { margin: 0 auto; }
+          .rodape-copyright { float: none !important; text-align: center; }
+        }
+        /* Ligacoes por baixo do conteudo: imagens centradas (substitui o antigo align="center") */
+        .inst-ligacoes img { margin: 0 auto; }
+      </style>
+
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+      <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+      <script src="/scripts/portal_2017/_v7/js/bootstrap-datetimepicker.js"></script>
+      <script src="/scripts/portal_2017/_v7/js/locales/bootstrap-datetimepicker.pt.js"></script>
+      <script src="/scripts/portal_2017/_v7/js/canvasjs.min.js"></script>
+      <script src="/scripts/portal_2017/_v7/js/myscript.js"></script>
+
+<!-- Slider Vertical (amazingcarousel + 2.Âº jQuery) retirado: so a homepage usa carrossel. -->
+
+
+<!-- cookies: consentimento partilhado por todo o portal. Sem defer/async: tem de correr antes do Matomo -->
+     <script src="/scripts/Cookies/ine-consent.js?v=20261030"></script>
+<!-- fim cookies -->
+
+      <!--START_EDIT_AREA_head-->
+	<link rel="STYLESHEET" href="xcache/_css/css_html349595735_any.css" type="text/css">
+                <!-- <link rel="STYLESHEET" href="xcache/_css/css_html349717057_any.css" type="text/css"> -->
+
+	<!-- <link rel="STYLESHEET" href="xcache/_css/css_html13792010_any.css" type="text/css"> -->
+	<link rel="STYLESHEET" href="xcache/_css/css_html357603606_any.css" type="text/css">
+
+<script>        
+             document.title = "Statistics Portugal - Search ";
+		
+</script>
+
+<!--END_EDIT_AREA_head-->
+   </head>
+   <body>
+      <!-- O destino #conteudo-principal fica no corpo do modelo (<main id="conteudo-principal">).
+           Nao usar #specific_content: varias paginas ja tem esse id no conteudo. -->
+      <a href="#conteudo-principal" class="skip-link">Skip to main content</a>
+      <header>
+	<h1 class="visually-hidden">Official Portal - Statistics Portugal</h1>
+      <section class="topo">
+         <div class="container">
+            <div class="row">
+               <div class="col-sm-4" id="logotipo">
+               <a href="/xportal/xmain?xpid=INE&xpgid=ine_main"><img class="img-responsive"  alt="Official Portal - Statistics Portugal" src="https://www.ine.pt/img/n_logotipo.gif"></a>
+               </div>
+               <!-- logotipo -->
+               <div class="col-sm-8">
+                 <nav class="navbar navbar-default" aria-label="Main menu">
+  <div class="container-fluid">
+    <!-- Brand and toggle get grouped for better mobile display -->
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-controls="bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+    </div>
+
+    <!-- Collect the nav links, forms, and other content for toggling -->
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+
+        <!-- Estatisticas-->
+	<li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" title="Menu: Statistics">Statistics<span class="caret"></span></a>
+          <ul class="dropdown-menu multi-column columns-3"><li>
+                                 <div class="row">
+                                    <div class="col-sm-6">
+                                       <ul class="multi-column-dropdown">
+					  <li class="dropdown-header" title="Statistics: Population and Society">Population and Society</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1110" title="Population and Society: Living conditions and citizenship">&nbsp;&nbsp;Living conditions and citizenship</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1111" title="Population and Society: Culture sports and recreation">&nbsp;&nbsp;Culture sports and recreation</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1112" title="Population and Society: Education, training and learning">&nbsp;&nbsp;Education, training and learning</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1113" title="Population and Society: Justice">&nbsp;&nbsp;Justice</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1114" title="Population and Society: Labour market">&nbsp;&nbsp;Labour market</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1115" title="Population and Society: Population">&nbsp;&nbsp;Population</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1116" title="Population and Society: Social protection">&nbsp;&nbsp;Social protection</a></li>
+                                         <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1117" title="Population and Society: Health">&nbsp;&nbsp;Health</a></li>
+                                          <li class="dropdown-header" title="Statistics: Territory and Environment">Territory and Environment</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema_a&tema_cod=1210" title="Territory and Environment: Environment">&nbsp;&nbsp;Environment</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema_t&tema_cod=1211" title="Territory and Environment: Territory">&nbsp;&nbsp;Territory</a></li>
+                                          <li class="dropdown-header" title="Statistics: Economy and Finances">Economy and Finances</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1310" title="Economy and Finances: General government">&nbsp;&nbsp;General government</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema_c&tema_cod=1311" title="Economy and Finances: Short-term trends" >&nbsp;&nbsp;Short-term trends</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1312" title="Economy and Finances: National and regional accounts">&nbsp;&nbsp;National and regional accounts</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1313" title="Economy and Finances: Enterprises">&nbsp;&nbsp;Enterprises</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1314" title="Economy and Finances: Prices">&nbsp;&nbsp;Prices</a></li>
+                                       </ul>
+				    </div>
+					<div class="col-sm-6">
+                                       <ul class="multi-column-dropdown">
+                                          <li class="dropdown-header" title="Statistics:International trade">International trade</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1410" title="Statistics: International trade">&nbsp;&nbsp;International trade</a></li>
+                                          <li class="dropdown-header" title="Statistics:Agriculture, forestry and fishing">Agriculture, forestry and fishing</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema_b&tema_cod=1510" title="Statistics:Agriculture, forestry and fishing">&nbsp;&nbsp;Agriculture, forestry and fishing</a></li>
+                                          <li class="dropdown-header" title="Statistics:Industry, energy and construction">Industry, energy and construction</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1610" title="Industry, energy and construction: Construction and housing">&nbsp;&nbsp;Construction and housing</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1611" title="Industry, energy and construction: Industry and energy">&nbsp;&nbsp;Industry and energy</a></li>
+                                          <li class="dropdown-header" title="Statistics:Servi&ccedil;os">Services</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1710" title="Services: Domestic trade">&nbsp;&nbsp;Domestic trade</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1711" title="Services: Services to enterprises">&nbsp;&nbsp;Services to enterprises</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1712" title="Services: Transport and communication">&nbsp;&nbsp;Transport and communication</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1713" title="Services: Tourism">&nbsp;&nbsp;Tourism</a></li>
+                                          <li class="dropdown-header" title="Statistics: Research and development">Research and development</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_tema&tema_cod=1810" title="Statistics: Research and development">&nbsp;&nbsp;Research and development</a></li>
+                                       </ul>
+                                    </div>
+								</div>
+			</li></ul>
+        </li>
+	<!-- TERRITORIO -->
+		<li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" title="Menu: Territory">Territory<span class="caret"></span></a>
+          <ul class="dropdown-menu multi-column columns-3"><li>
+                                 <div class="row">
+                                    <div class="col-sm-12">
+                                       <ul class="multi-column-dropdown">
+					                     <li><a title="Territory: Statistic's Portugal Territorial Information Infrastructure (TII)" href="https://iit.ine.pt" ><strong>Statistic's Portugal Territorial Information Infrastructure (TII)</strong></a></li>
+                                         <li><a href="https://ce-sig.ine.pt/" title="Territory: CE-SIG"> &nbsp;&nbsp;&nbsp;&nbsp;CE-SIG - Map of Facilities and Services</a></li>
+                                         <li><a href="https://iit.ine.pt/Search" title="Territory: GeoPortal">&nbsp;&nbsp;&nbsp;&nbsp;GeoPortal IIT</a></li>
+                                         <li><a href="https://www.ine.pt/scripts/siou_2023.html" title="Territory: SIOU">&nbsp;&nbsp;&nbsp;&nbsp;SIOU (Works licensed and completed)</a></li>
+                                         <li><a href="https://geoc2021.ine.pt/" title="Territory: Geo Censos">&nbsp;&nbsp;&nbsp;&nbsp;GeoCensos</a></li>
+                                         <li><a href="https://geohab.ine.pt/index.html?locale=Pt-pt" title="Territory: Geohab">&nbsp;&nbsp;&nbsp;&nbsp;Geohab (House prices for the cities)</a></li>
+                                         <li><a href="https://geoescolas.ine.pt/" title="Territory: Geoschools">&nbsp;&nbsp;&nbsp;&nbsp;Geoschools</a></li>
+										</ul>
+									</div>
+
+								</div>
+			</li></ul>
+        </li>
+     <!-- PRODUTOS-->
+	  <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Products<span class="caret"></span></a>
+           <ul class="dropdown-menu multi-column columns-3"><li>
+                                 <div class="row">
+                                    <div class="col-sm-5">
+                                       <ul class="multi-column-dropdown">
+					                    <li class="dropdown-header" title="Products: Statistical Data">Statistical Data</li>
+                                         <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_base_dados&contexto=bd&selTab=tab2" title="Statistical Data: Database">&nbsp;&nbsp;Database</a></li>
+                                         <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_destaques" title="Statistical Data: Press Releases">&nbsp;&nbsp;Press Releases</a></li>
+                                         <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_publicacoes" title="Statistical Data: Publications">&nbsp;&nbsp;Publications</a></li>
+                                         <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_estudos" title="Statistical Data: Studies">&nbsp;&nbsp;Studies</a></li>
+  					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_statslab" title="Statistical Data: STATSLAB">&nbsp;&nbsp;STATSLAB</a></li>
+                                         <!--<li><a href="/xportal/xmain?xpid=INE&xpgid=ine_qa_resumo" title="Statistical Data: Quadros de apuramento">&nbsp;&nbsp;Censos: Quadros de apuramento</a></li> -->
+					                     <li><a href="https://mapas.ine.pt" title="Statistical Data: Geopackage - Censos">&nbsp;&nbsp;Geopackage - Censos</a></li>
+			          	                 <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_pufs&menuBOUI=13707095&contexto=up&selTab=tab5&xlang=pt" title="Statistical Data: Microdata">&nbsp;&nbsp;Microdata</a></li>
+                                         <li><a href="https://biblioteca.ine.pt/" title="Statistical Data: Library">&nbsp;&nbsp;Library</a></li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_infografias" title="Statistical Data: Infographics">&nbsp;&nbsp;Infographics</a></li>
+					                     <li><a href="https://www.ine.pt/scripts/hvd/en/home.html" title="Statistical Data: High-Value Data Sets (HVD)">&nbsp;&nbsp;High-Value Data Sets (HVD)</a></li>
+
+
+					                    <li class="dropdown-header" title="Products: Metadata">Metadata</li>
+					                     <li><a href="http://smi.ine.pt/" title="Metadata: Metadata System">Metadata System</a></li>
+
+					                    <li class="dropdown-header" title="Products: Interactive Applications">Interactive Applications</li>
+<li><a title="Interactive Applications: Short Term Indicators" target="_blank" rel="noopener" href="https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_ind_conjuntura">&nbsp;&nbsp;Short Term Indicators<span class="sr-only"> (opens in a new window)</span></a></li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ipc" title="Interactive Applications: CPI - Values Update">&nbsp;&nbsp;CPI - Values Update</a></li>
+                                        <!-- <li><a href="https://www.ine.pt/scripts/ind_conj/ind_conj.html" title="Interactive Applications: Indicadores de Conjuntura" target="_Blank" rel="noopener" aria-label="Abre numa nova janela">&nbsp;&nbsp;Indicadores de Conjuntura</a></li>
+                                         <li><a href="https://www.ine.pt/scripts/ec/eco_cir.html" title="Interactive Applications: Economia Circular">&nbsp;&nbsp;Economia Circular</a></li>
+                                         <li><a href="https://www.ine.pt/scripts/siou_2023.html" title="Interactive Applications: Estat&iacute;sticas da Constru&ccedil;&atilde;o - Obras Licenciadas e Conclu&iacute;das">&nbsp;&nbsp;Estat&iacute;sticas da Constru&ccedil;&atilde;o - Obras Licenciadas e Conclu&iacute;das</a></li>
+                                         <li><a href="https://www.ine.pt/scripts/metro.html" title="Interactive Applications: Transporte por Metropolitano">&nbsp;&nbsp;Transporte por Metropolitano</a></li>
+                                         <li><a href="https://www.ine.pt/scripts/transp_aero.html" title="Interactive Applications: Transporte A&eacute;reo">&nbsp;&nbsp;Transporte A&eacute;reo</a></li> -->
+                                         <li><a href="https://geogrid.ine.pt" title="Interactive Applications: CensosGRID 2011">&nbsp;&nbsp;CensosGRID 2011</a></li>
+					                    <!-- <li><a href="https://censos.ine.pt/xportal/xmain?xpid=CENSOS21&xpgid=censos21_dados_finais&xlang=pt" title="Interactive Applications: Plataforma de Divulga&ccedil;&atilde;o CENSOS 2021">&nbsp;&nbsp;Plataforma de Divulga&ccedil;&atilde;o CENSOS 2021</a></li>
+					                     <li><a href="https://www.ine.pt/scripts/db_ra_2019.html" title="Interactive Applications: Plataforma de Divulga&ccedil;&atilde;o RA2019">&nbsp;&nbsp;Plataforma de Divulga&ccedil;&atilde;o RA 2019</a></li> -->
+					                     <li><a href="https://www.ine.pt/scripts/90_anos/index.html" title="Interactive Applications: What has changed in Portugal 1935-2025">&nbsp;&nbsp;What has changed in Portugal 1935-2025</a></li>
+                                       </ul>
+                                    </div>
+                                    <div class="col-sm-7">
+                                       <ul class="multi-column-dropdown">
+
+					                    <li class="dropdown-header" title="Products: Thematic Folders">Thematic Folders</li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_cnacionais" title="Thematic Folders: National Accounts">&nbsp;&nbsp;National Accounts</a></li>
+                                         <li><a target="_blank" rel="noopener" href="https://censos.ine.pt" title="Thematic Folders: CENSOS 2021">&nbsp;&nbsp;CENSOS 2021<span class="sr-only"> (opens in a new window)</span></a></li>
+                                         <li><a target="_blank" rel="noopener" href="https://ra2019.ine.pt" title="Thematic Folders: RA 2019">&nbsp;&nbsp;RA 2019<span class="sr-only"> (opens in a new window)</span></a></li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_perfterrindic" title="Thematic Folders: Territory">&nbsp;&nbsp;Territory</a></li>
+   					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_doc_municipios" title="Thematic Folders: Municipalities">&nbsp;&nbsp;Municipalities</a></li>
+					                     <li><a href="https://genero.ine.pt" title="Thematic Folders: Gender">&nbsp;&nbsp;Gender</a></li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_indbemestar" title="Thematic Folders: The Well-Being Index">&nbsp;&nbsp;The Well-Being Index</a></li>
+		  			                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_see_ieeuropeia"  title="Thematic Folders: European Statistical System">&nbsp;&nbsp;European Statistical System</a></li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_indeuropa2020" title="Thematic Folders: Indicators Europe 2020">&nbsp;&nbsp;Indicators Europe 2020</a></li>
+					                     <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_perfpt2020" title="Thematic Folders: Portugal 2020 Indicator System">&nbsp;&nbsp;Portugal 2020 Indicator System</a></li>
+                                         <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_perfsdg" title="Thematic Folders: Sustainable Development Goals">&nbsp;&nbsp;Sustainable Development Goals</a></li>
+                                        <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_covid_dossier" title="Thematic Folders: Special Statistics Portugal COVID-19">&nbsp;&nbsp;Special Statistics Portugal COVID-19</a></li>
+					                     <li class="dropdown-header" title="Products: Interactive Publications">Interactive Publications</li>
+					                     <li><a href="https://fototeca.ine.pt/" title="Interactive Publications: Photo Library">&nbsp;&nbsp;Photo Library (PT version)</a></li>
+                                         <li><a href="https://www.youtube.com/channel/UCDNaM16x_CTjzs_Hg0qrzLw" title="Interactive Publications: Videos&nbsp;[Youtube]">&nbsp;&nbsp;Videos&nbsp;[Youtube]</a></li>
+
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </li></ul>
+        </li>
+
+	  <!-- -->
+
+		                       <li><a href="http://webinq.ine.pt/home.aspx" title="Webinq : INE surveys on the Web">WebInq</a></li>
+                               <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_contactos&ine_smenu.boui=13711615&INST=56501" title="Contacts"><span class="fa fa-phone-square" style="font-size:23px" aria-hidden="true"></span><span class="sr-only">Contacts</span></a></li>
+		                       <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_calendarios" title="Calendar"><span class="glyphicon glyphicon-calendar" style="font-size:20px" aria-hidden="true"></span><span class="sr-only">Calendar</span></a></li>
+		                       <li><a href="/xportal/xmain?xpid=INE&xpgid=ics_feeds&xlang=PT" title="RSS"><span class="fa fa-rss-square" style="font-size:23px" aria-hidden="true"></span><span class="sr-only">RSS</span></a></li>
+                               <li><a href="/xportal/xmain?xpid=INE&xpgid=ine_autenticacao_login" title="Menu: Users Area"><span class="glyphicon glyphicon-user" aria-hidden="true" style="font-size:20px"></span><span class="sr-only">Users Area</span></a></li>
+                               <li><a href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_accao=PESQUISAR&amp;frm_show_page_num=1&amp;frm_modo_pesquisa=PESQUISA_SIMPLES&amp;frm_modo_texto=MODO_TEXTO_ALL&amp;frm_texto=despesas%20das%20familias&amp;xlang=pt" lang="pt-PT" hreflang="pt-PT" title="Language">PT</a></li>
+
+	 </ul>
+
+<!-- ???? -->
+<!-- Inicio pesquisa-->
+
+
+
+
+
+
+    <div id='dpesquisa' class="input-group">
+
+      
+      <form id='frm_PesquisaSimples'
+            name='frm_PesquisaSimples'
+            action='/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa'
+            method='get'
+            onsubmit='return valida_pesquisa_simples(this);'
+            class='navbar-form navbar-right'
+            >
+
+       <div class="form-group">
+        <div class="input-group">
+
+
+         
+         <input type='hidden'  name='xpid'              value='INE' >
+         
+         <!-- <input type='hidden'  name='xpgid'             value='ine_pesquisa' > -->
+         <input type='hidden'  name='xpgid'             value='ine_pesquisa' >
+
+         <input type='hidden'  name='frm_accao'         value='PESQUISAR' >
+
+         
+         <input type='hidden'  name='frm_show_page_num' value='1' >
+
+         <input type='hidden'  name='frm_modo_pesquisa' value='PESQUISA_SIMPLES' >
+
+         
+         <input type='hidden'  name='frm_modo_texto' value='MODO_TEXTO_ALL' >
+
+         
+         
+         <label for='frm_texto_simples' class='sr-only'>Search</label>
+         <input type='text' id='frm_texto_simples' name='frm_texto' 
+                value='despesas das familias'
+                maxlength='2000'
+                accesskey='1'
+                class='form-control input-sm'
+                placeholder='Search'
+                title='Word(s) to find' >
+
+         <div class="input-group-btn">
+
+           
+          <button type="submit" id="frm_imgPesquisar1" name="frm_imgPesquisar" 
+                    class="btn btn-default btn-sm"
+                    title='Submit the search'>
+            <span class="glyphicon glyphicon-search custom-glyph-color"></span>
+          </button>				
+
+          
+          <a id="apesquisa" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_modo_pesquisa=PESQUISA_AVANCADA'
+              class="btn btn-default btn-sm" 
+              role="button"
+              title='Advanced search'>
+            <span class="glyphicon glyphicon-plus"></span>
+          </a>
+
+         </div>  
+
+        </div>  
+       </div>  
+
+      </form>
+      
+
+    </div>  
+
+
+    
+  
+  <script type='text/javascript'>
+    <!--  
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    function valida_pesquisa_simples( par_form ) {
+        
+      ret_val = true ;
+
+      if ( par_form.frm_texto.value == null ) {
+        ret_val = false ;
+      } else {
+
+        
+        
+        aux_regexp = "^\\s*$" ;
+        if ( par_form.frm_texto.value.search(aux_regexp) != -1 ) {
+          
+          ret_val = false ;
+        } 
+
+      } 
+
+        
+        
+      return ret_val ;
+
+    } 
+
+
+    
+    function valida_pesquisa_avancada( par_form ) {
+        
+      
+      ret_val = true ;
+
+      aux_frm_date_ini = par_form.frm_data_ini.value ;
+      aux_frm_date_fim = par_form.frm_data_fim.value ;
+
+      
+      aux_frm_date_ini = aux_frm_date_ini.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+      aux_frm_date_fim = aux_frm_date_fim.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+        
+
+
+      
+      aux_date_ini = null ;
+      if ( aux_frm_date_ini != "" ) {
+        aux_date_ini = cal_prs_date1( aux_frm_date_ini ) ;
+        if ( aux_date_ini == null ) {
+          ret_val = false ;
+        }
+      }
+
+      
+      aux_date_fim = null ;
+      if ( aux_frm_date_fim != "" ) {
+        aux_date_fim = cal_prs_date1( aux_frm_date_fim ) ;
+        if ( aux_date_fim == null ) {
+          ret_val = false ;
+        }
+      }
+
+        
+
+
+      
+      if ( aux_date_ini != null  &&  aux_date_fim != null ) {
+        aux_time_ini = aux_date_ini.getTime() ;
+        aux_time_fim = aux_date_fim.getTime() ;
+          
+
+        if ( aux_time_ini!=0  &&  aux_time_fim!=0 ) {
+          if ( aux_time_ini > aux_time_fim ) {
+            alert( "The initial date must be prior to the final date" ) ;
+            ret_val = false ;
+          }
+        }
+
+      } 
+
+        
+      return ret_val ;      
+    } 
+
+
+    
+    function valida_data( par_form_input ) {
+        
+
+      
+      aux_trim = par_form_input.value.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+
+      
+      aux_valid = cal_prs_date1( aux_trim );
+      if ( !aux_valid  &&  aux_valid != '' ) {
+        par_form_input.focus();		
+      } else {
+        
+        par_form_input.value = aux_trim ;
+      }
+
+    } 
+
+
+    //-->  
+  </script>
+  
+  
+  
+
+<!-- Fim pesquisa -->
+<!-- ???? -->
+
+    </div><!-- /.navbar-collapse -->
+
+  </div><!-- /.container-fluid -->
+
+  </nav>
+               </div>
+            </div>
+         </div>
+      </section>
+      </header>
+
+<!-- User LogIn -->
+<div class="container">
+    
+
+
+
+<!--   <div align="right"> -->
+  
+<!--        <DIV id="menu_esq"> -->
+<!--     <UL id="umenu_esq"> -->
+<!-- <LI> -->
+
+<!-- <UL> -->
+
+
+<!-- </LI></UL></LI></UL> -->
+<!--     </div> -->
+<!--   </div>fim da div login -->
+
+</div>
+
+<!-- Fim User LogIn --><!-- Alvo do link "Skip to main content" do cabecalho.
+     O id="specific_content" mantem-se num <div> interior (pode haver CSS/JS a usa-lo). -->
+<main id="conteudo-principal" tabindex="-1">
+<div class="container">
+	<div class="row escaparate">
+		<div id="specific_content"><!--START_EDIT_AREA_content--> 
+<!-- Caminho Breadcrumb -->
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="/xportal/xmain?xpid=INE&xpgid=ine_main">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Search</li>
+  </ol>
+</nav>
+<!--FIM Caminho Breadcrumb -->  
+
+<div id="specific_content">
+
+
+
+        
+
+
+<div id="pesquisa_resultados">
+
+
+  
+  <div class='linha_cinzenta'></div>
+  <br>
+  <p><strong>Search results</strong></p>
+  <br>
+  
+    <p>
+      <strong>Your search found the following number of results</strong>
+      (in <strong>0.342</strong> seconds):
+    </p>
+    <table class='pesquisa_cells_coladas' ><tfoot><tr><td class='pesquisa_linha_impar pesquisa_border_top_largo pesquisa_border_right_fino' >&nbsp;<span class='pesquisa_txt_azul'><strong>total</strong></span>&nbsp;</td><td class='pesquisa_linha_impar pesquisa_border_top_largo alinhar_direita' ><span class='pesquisa_numeros'><strong>761</strong></span></td></tr></tfoot><tr><th class='pesquisa_linha_impar pesquisa_border_bottom_largo pesquisa_border_right_fino alinhar_centro' >&nbsp;<span class='pesquisa_txt_azul'><strong>Area</strong></span>&nbsp;</th><th class='pesquisa_linha_impar pesquisa_border_bottom_largo alinhar_centro' >&nbsp;<span class='pesquisa_txt_azul'><strong>Results</strong></span>&nbsp;</th></tr><tr><td class='pesquisa_linha_par pesquisa_border_right_fino' >&nbsp;<a href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_accao=PESQUISAR&amp;frm_show_page_num=1&amp;frm_modo_pesquisa=PESQUISA_SIMPLES&amp;frm_texto=despesas+das+familias&amp;frm_modo_texto=MODO_TEXTO_ALL&amp;frm_data_ini=&amp;frm_data_fim=&amp;frm_tema=QUALQUER_TEMA&amp;frm_area=o_ine_area_Publicacoes' title='See only the results of the area Publications' class='pesquisar_pela_Area'>Publications</a>&nbsp;</td><td class='pesquisa_linha_par alinhar_direita'  ><span class='pesquisa_numeros'>737</span></td></tr><tr><td class='pesquisa_linha_impar pesquisa_border_right_fino' >&nbsp;<a href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_accao=PESQUISAR&amp;frm_show_page_num=1&amp;frm_modo_pesquisa=PESQUISA_SIMPLES&amp;frm_texto=despesas+das+familias&amp;frm_modo_texto=MODO_TEXTO_ALL&amp;frm_data_ini=&amp;frm_data_fim=&amp;frm_tema=QUALQUER_TEMA&amp;frm_area=o_ine_area_Destaques' title='See only the results of the area Press releases' class='pesquisar_pela_Area'>Press&nbsp;releases</a>&nbsp;</td><td class='pesquisa_linha_impar alinhar_direita'  ><span class='pesquisa_numeros'>23</span></td></tr><tr><td class='pesquisa_linha_par pesquisa_border_right_fino' >&nbsp;<a href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_accao=PESQUISAR&amp;frm_show_page_num=1&amp;frm_modo_pesquisa=PESQUISA_SIMPLES&amp;frm_texto=despesas+das+familias&amp;frm_modo_texto=MODO_TEXTO_ALL&amp;frm_data_ini=&amp;frm_data_fim=&amp;frm_tema=QUALQUER_TEMA&amp;frm_area=o_ine_area_Metainformacao' title='See only the results of the area Metadata' class='pesquisar_pela_Area'>Metadata</a>&nbsp;</td><td class='pesquisa_linha_par alinhar_direita'  ><span class='pesquisa_numeros'>1</span></td></tr></table>
+    <br>
+    <div class='pesquisa_resultados_lista'>
+
+          <br>
+          <div>
+            <strong>Press releases</strong>
+          </div>
+          <div class="linha_cinzenta"></div>
+          <ol class='pesquisa_resultados_2019'>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=281137062&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;298555579' target='_self'>60% of household expenditures on housing, food and transport</a><span class=''>&nbsp;-&nbsp;2015 / 2016</span></div><br><span class='datadst_dir'>Household budget survey</span><br><span class='datadestaques'>17 July 2017</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;631 KB</span><br><span class=''>The Inqu&eacute;rito &agrave;s Despesas das Fam&iacute;lias 2015/2016 (Household Budget Survey/HBS series) definitive data show that the total annual mean consumption expenditure per household living </span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=281137062&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;298555579' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=133544070&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;150241091' target='_self'>Private consumption and investment diminish less intensely in October. Nominal exports decelerate and imports decrease less significantly.</a><span class=''>&nbsp;-&nbsp;November 2012</span></div><br><span class='datadst_dir'>Monthly Economic Survey</span><br><span class='datadestaques'>19 December 2012</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;828 KB</span><br><span class=''>In November, the economic sentiment and the consumer confidence indicators for the Euro Area (EA) recorded a new reduction. In the same month, the raw materials and oil prices presented monthly</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=133544070&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;150241091' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=133410629&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;141658312' target='_self'>Households'housing expenditures increased - 2010/2011</a><span class=''>&nbsp;-&nbsp;2010</span></div><br><span class='datadst_dir'>Household budget survey</span><br><span class='datadestaques'>20 June 2012</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;168 KB</span><br><span class=''>The household annual mean consumption expenditure was 20,391 euros in 2010/2011, according to the final results of the Inqu&eacute;rito &agrave;s Despesas das Fam&iacute;lias 2010/2011. Housing,</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=133410629&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;141658312' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=26197603&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;27080710' target='_self'>INE publishes Inquérito às Despesas das Famílias 2005/2006</a></div><br><span class='datadst_dir'>Household budget survey</span><br><span class='datadestaques'>12 August 2008</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;145 KB</span><br><span class=''>The publication &ldquo;Inqu&eacute;rito &agrave;s Despesas das Fam&iacute;lias 2005/2006&rdquo;, released today, integrates the statistical data on income and expenditures of the households living in </span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=26197603&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;27080710' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454408&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5471100' target='_self'>Statistical Yearbook of Portugal 2005</a><span class=''>&nbsp;-&nbsp;2005</span></div><br><span class='datadst_dir'>Statistical yearbook of Portugal</span><br><span class='datadestaques'>29 December 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;87 KB</span><br><span class=''>Statistics Portugal released its main reference publication, ¿Anuário Estatístico de Portugal¿ (Statistical Yearbook of Portugal). The 2005 issue is divided into four main chapters ¿Territory,</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454408&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5471100' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=1512433&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5455098' target='_self'>Volume change in current health expenditure</a><span class=''>&nbsp;-&nbsp;2000 - 2004</span></div><br><span class='datadst_dir'>Satellite Account health</span><br><span class='datadestaques'>29 December 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;90 KB</span><br><span class=''>The total current health expenditure grew, in real terms, higher than GDP growth. Growth in volume exceeded 3% in 2001 and 2002, reached 4.7% in 2003, and decelerated to 2.0% in 2004.</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=1512433&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5455098' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454405&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5470772' target='_self'>Social Indicators ¿ 2005 edition</a><span class=''>&nbsp;-&nbsp;2005</span></div><br><span class='datadst_dir'>Social indicators</span><br><span class='datadestaques'>22 December 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;238 KB</span><br><span class=''>Statistics Portugal releases the 2005 edition of ¿Indicadores sociais¿ (Social Indicators), wich discloses, yearly, the main statistical data of social nature.</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454405&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5470772' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453880&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5479565' target='_self'>Portugal and Spain: Similarities and differences</a><span class=''>&nbsp;-&nbsp;2006</span></div><br><span class='datadst_dir'>The Iberian Peninsula in Figures</span><br><span class='datadestaques'>20 December 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;175 KB</span><br><span class=''>Portugal and Spain¿s characteristics and comparison with the other European Union countries, from a set of indicators of different fields, reported as statistical charts, maps and tables.</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453880&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5479565' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454193&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5477062' target='_self'>Gross Domestic Product up by 1.5% in volume</a><span class=''>&nbsp;-&nbsp;3rd Quarter 2006</span></div><br><span class='datadst_dir'>Quarterly national accounts</span><br><span class='datadestaques'>07 December 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;122 KB</span><br><span class=''>In the third quarter of 2006 the year-on-year rate of change in the Portuguese Gross Domestic Product (GDP) was 1.5%, in real terms, accelerating from the previous period (0.8%). Compared to the</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454193&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5477062' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454227&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5478337' target='_self'>Gross Domestic Product up by 0.9% in volume</a><span class=''>&nbsp;-&nbsp;2nd Quarter 2006</span></div><br><span class='datadst_dir'>Quarterly national accounts</span><br><span class='datadestaques'>08 September 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;232 KB</span><br><span class=''>In the second quarter of 2006, the yearly change in the Portuguese Gross Domestic Product (GDP) was 0.9%, in real terms, decelerating slightly from the previous period. The change from the first</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5454227&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5478337' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453572&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5474753' target='_self'>Health expenditure in 2003 and 2004</a><span class=''>&nbsp;-&nbsp;2003 - 2004</span></div><br><span class='datadst_dir'>Satellite Account health</span><br><span class='datadestaques'>18 July 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;80 KB</span><br><span class=''>In 2004 total health expenditure had a nominal growth rate of 6.5%, and its growth continued to be higher than that of Gross Domestic Product, at market prices (GDP mp). In 2004 total health</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453572&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5474753' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453584&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5471424' target='_self'>Gross Domestic Product rose by 1.0% in volume</a><span class=''>&nbsp;-&nbsp;1st Quarter 2006</span></div><br><span class='datadst_dir'>Quarterly national accounts</span><br><span class='datadestaques'>09 June 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;121 KB</span><br><span class=''>The year-on-year change in the Portuguese Gross Domestic Product (GDP) was 1.0%, in real terms, in the first quarter of 2006, accelerating from the previous period (0.8%). The contribution of net</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453584&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5471424' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453552&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5472977' target='_self'>Health Accounts in Portugal, 2000-2003 - Analysis of the data</a><span class=''>&nbsp;-&nbsp;2000 - 2003</span></div><br><span class='datadst_dir'>Satellite Account health</span><br><span class='datadestaques'>10 April 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;134 KB</span><br><span class=''>From 2000 to 2003 total health expenditure in Portugal accounted for approximately 9.0% of Gross Domestic Product (GDP) at market prices. In this period, total health expenditure had an overall</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453552&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5472977' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453664&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5473545' target='_self'>Gross Domestic Product grew in volume by 0.7% in the fourth quarter of 2005 and by 0.3% in the year as a whole</a><span class=''>&nbsp;-&nbsp;4th Quarter 2005</span></div><br><span class='datadst_dir'>Quarterly and annual national accounts</span><br><span class='datadestaques'>10 March 2006</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;159 KB</span><br><span class=''>Statistics Portugal released the first estimates for the National Accounts for the fourth quarter and for 2005 as a whole. It also disclosed the final and detailed results for 2001 and 2002. In the</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453664&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5473545' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453121&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5455633' target='_self'>Social indicators ¿ 2004 edition</a><span class=''>&nbsp;-&nbsp;2004</span></div><br><span class='datadst_dir'>Social indicators</span><br><span class='datadestaques'>27 December 2005</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;130 KB</span><br><span class=''>The 2004 edition of the publication ¿Indicadores sociais¿ (Social Indicators) is available. Its main purpose is to update, on an annual basis, the main statistical data of social nature.</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453121&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5455633' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453092&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5455294' target='_self'>Gross Domestic Product grows by 0.2% in volume</a><span class=''>&nbsp;-&nbsp;3rd Quarter 2005</span></div><br><span class='datadst_dir'>Quarterly national accounts</span><br><span class='datadestaques'>09 December 2005</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;108 KB</span><br><span class=''>The year-on-year change in the Portuguese Gross Domestic Product (GDP) was 0.2% in real terms in the third quarter of 2005, decelerating from the previous period (0.4%). Domestic demand declined by</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453092&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5455294' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453321&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5464774' target='_self'>National Accounts - Base 2000</a><span class=''>&nbsp;-&nbsp;1995 - 2000</span></div><br><span class='datadst_dir'>National Accounts</span><br><span class='datadestaques'>29 July 2005</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;164 KB</span><br><span class=''>The benchmark revision of the Sistema de Contas Nacionais Portuguesas (Portuguese national accounts system) led to an average revaluation of GDP at 4.9% for the period now made available (1995-2000), </span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453321&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5464774' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453220&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5460010' target='_self'>Gross Domestic Product up by 0.1% in volume</a><span class=''>&nbsp;-&nbsp;1st Quarter 2005</span></div><br><span class='datadst_dir'>Quarterly national accounts</span><br><span class='datadestaques'>09 June 2005</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;94 KB</span><br><span class=''>The year-on-year change in the Portuguese Gross Domestic Product (GDP) was 0.1% in real terms in the first quarter of 2005, decelerating from the previous period (0.5%). The contribution of net</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453220&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5460010' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453169&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5457981' target='_self'>Statistics Portugal releases social indicators ¿ 2003 issue</a><span class=''>&nbsp;-&nbsp;2003</span></div><br><span class='datadst_dir'>Social indicators</span><br><span class='datadestaques'>04 May 2005</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;114 KB</span><br><span class=''>The 2003 issue of the publication Indicadores Sociais (Social indicators) is made available as from this date. Its main purpose is to update the main social statistical data on an annual basis.</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453169&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5457981' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+<li class='pesquisa_resultado_2019'>
+<div class='destaque_item'>
+<div class='container'>
+<div class='linkdestaques'><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453048&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5458183' target='_self'>Expenditure with environmental protection up by 5%</a><span class=''>&nbsp;-&nbsp;2003</span></div><br><span class='datadst_dir'>Environment statistics</span><br><span class='datadestaques'>18 March 2005</span><br><span class='cont_files'>PDF&nbsp;|&nbsp;59 KB</span><br><span class=''>In 2003 general government expenditure in initiatives related to environmental protection attained €926 million (up 5% from 2002), accounting for 0.71% of Gross Domestic Product.</span><a class='linkdestaques' href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=5453048&amp;DESTAQUESmodo=2' title='See more information about&nbsp;press release&nbsp;5458183' target='_self'>&nbsp;...</a><br>
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div class='linha_cinzenta'></div>
+<br><br><br>
+<div class='pesquisa_resultados_navegacao_pags' ><form id='frm_Navegacao_Pages' name='frm_Navegacao_Pages' action='https://www.ine.pt/xportal/xmain' method='get' ><input type='hidden' name='xpid'  value='INE'><input type='hidden' name='xpgid' value='ine_pesquisa'><input type='hidden' name='frm_accao' value='PESQUISAR'>&nbsp;&nbsp;<label for='frm_show_page_num' class='linkdestaques' ></label><input type='text' id='frm_show_page_num' name='frm_show_page_num' value='1' size='4' maxlength='4' title='Page number (Enter to)' class='combobox'>&nbsp;&nbsp;of&nbsp;39&nbsp;&nbsp;<input type='hidden' name='frm_modo_pesquisa' value='PESQUISA_SIMPLES'><input type='hidden' name='frm_texto' value='despesas das familias'><input type='hidden' name='frm_modo_texto' value='MODO_TEXTO_ALL'><input type='hidden' name='frm_data_ini' value=''><input type='hidden' name='frm_data_fim' value=''><input type='hidden' name='frm_tema' value='QUALQUER_TEMA'><input type='hidden' name='frm_area' value='QUALQUER_AREA'><a href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_accao=PESQUISAR&amp;frm_show_page_num=2&amp;frm_modo_pesquisa=PESQUISA_SIMPLES&amp;frm_texto=despesas+das+familias&amp;frm_modo_texto=MODO_TEXTO_ALL&amp;frm_data_ini=&amp;frm_data_fim=&amp;frm_tema=QUALQUER_TEMA&amp;frm_area=QUALQUER_AREA' title='following page' class='menudestaques'>&gt;</a>&nbsp;&nbsp;<a href='https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_accao=PESQUISAR&amp;frm_show_page_num=39&amp;frm_modo_pesquisa=PESQUISA_SIMPLES&amp;frm_texto=despesas+das+familias&amp;frm_modo_texto=MODO_TEXTO_ALL&amp;frm_data_ini=&amp;frm_data_fim=&amp;frm_tema=QUALQUER_TEMA&amp;frm_area=QUALQUER_AREA' title='last page' class='menudestaques'>&gt;&gt;</a></form></div>
+
+
+</div> 
+
+
+        
+  
+  <script type='text/javascript'>
+    <!--  
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    function valida_pesquisa_simples( par_form ) {
+        
+      ret_val = true ;
+
+      if ( par_form.frm_texto.value == null ) {
+        ret_val = false ;
+      } else {
+
+        
+        
+        aux_regexp = "^\\s*$" ;
+        if ( par_form.frm_texto.value.search(aux_regexp) != -1 ) {
+          
+          ret_val = false ;
+        } 
+
+      } 
+
+        
+        
+      return ret_val ;
+
+    } 
+
+
+    
+    function valida_pesquisa_avancada( par_form ) {
+        
+      
+      ret_val = true ;
+
+      aux_frm_date_ini = par_form.frm_data_ini.value ;
+      aux_frm_date_fim = par_form.frm_data_fim.value ;
+
+      
+      aux_frm_date_ini = aux_frm_date_ini.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+      aux_frm_date_fim = aux_frm_date_fim.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+        
+
+
+      
+      aux_date_ini = null ;
+      if ( aux_frm_date_ini != "" ) {
+        aux_date_ini = cal_prs_date1( aux_frm_date_ini ) ;
+        if ( aux_date_ini == null ) {
+          ret_val = false ;
+        }
+      }
+
+      
+      aux_date_fim = null ;
+      if ( aux_frm_date_fim != "" ) {
+        aux_date_fim = cal_prs_date1( aux_frm_date_fim ) ;
+        if ( aux_date_fim == null ) {
+          ret_val = false ;
+        }
+      }
+
+        
+
+
+      
+      if ( aux_date_ini != null  &&  aux_date_fim != null ) {
+        aux_time_ini = aux_date_ini.getTime() ;
+        aux_time_fim = aux_date_fim.getTime() ;
+          
+
+        if ( aux_time_ini!=0  &&  aux_time_fim!=0 ) {
+          if ( aux_time_ini > aux_time_fim ) {
+            alert( "The initial date must be prior to the final date" ) ;
+            ret_val = false ;
+          }
+        }
+
+      } 
+
+        
+      return ret_val ;      
+    } 
+
+
+    
+    function valida_data( par_form_input ) {
+        
+
+      
+      aux_trim = par_form_input.value.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+
+      
+      aux_valid = cal_prs_date1( aux_trim );
+      if ( !aux_valid  &&  aux_valid != '' ) {
+        par_form_input.focus();		
+      } else {
+        
+        par_form_input.value = aux_trim ;
+      }
+
+    } 
+
+
+    //-->  
+  </script>
+  
+  
+  
+</div>
+<!--END_EDIT_AREA_content--></div>
+	</div>
+</div>
+</main>
+
+<!-- Ligacoes (substitui o antigo <div align="center">; o CSS .inst-ligacoes esta no cabecalho do modelo) -->
+<nav class="container" aria-labelledby="mod-tit-ligacoes">
+  <h2 id="mod-tit-ligacoes" class="visually-hidden">Links</h2>
+  <div class="row escaparate text-center">
+
+    <ul class="row list-unstyled inst-ligacoes">
+      <li class="col-md-2">
+        <a href="http://webinq.ine.pt/home.aspx"><img style="padding:0px;" alt="WebInq" title="WebInq" class="img-responsive" src="/img/1_WebInq_170x44.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="http://www.sicae.pt/"><img style="padding:0px;" alt="SICAE" title="SICAE" class="img-responsive" src="/img/sicae.gif"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="/xportal/xmain?xpid=INE&amp;xpgid=ipc&amp;xlang=en"><img style="padding:0px;" alt="IPC - Simulator" title="IPC - Simulator" class="img-responsive" src="/img/5_IPC_170x44.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_perfsdg&amp;xlang=en"><img style="padding:0px;" alt="SDG" title="SDG" class="img-responsive" src="/img/7_SDG_170x44.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="https://www.ine.pt/xportal/xmain?xpgid=IGenero_Main&amp;xpid=IGEN&amp;xlang=en"><img style="padding:0px;" alt="National Statistics System on Gender Equality" title="National Statistics System on Gender Equality" class="img-responsive" src="/img/6_GenderEquality_170x44.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_cnacionais&amp;xlang=en"><img style="padding:0px;" class="img-responsive" alt="Portuguese National Accounts" title="Portuguese National Accounts" src="/img/4_NationalAccounts_170x44.png"></a>
+      </li>
+    </ul>
+
+    <div class="row" aria-hidden="true">
+      <div class="col-md-12">&nbsp;</div>
+    </div>
+
+    <ul class="row list-unstyled inst-ligacoes">
+      <li class="col-md-2">
+        <a href="https://esc2026.ine.pt/"><img style="padding:0px;" class="img-responsive" alt="ESC2026" title="ESC2026" src="/img/esc2022_rodape.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="https://posters-islp.ine.pt"><img style="padding:0px;" class="img-responsive" alt="International Statistical Literacy Project - ISLP" title="International Statistical Literacy Project - ISLP" src="/img/islp_170x44.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="https://alea.ine.pt/"><img style="padding:0px;" class="img-responsive" alt="Local Applied Statistics Action - ALEA" title="Local Applied Statistics Action - ALEA" src="/img/alea2018.jpg"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="https://cse.ine.pt/xportal/xmain?xpgid=cse_home&amp;xpid=CSE"><img style="padding:0px;" class="img-responsive" alt="Statistical Council - CSE" title="Statistical Council - CSE" src="/img/cse_rodape.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_see&amp;ine_smenu.boui=133216385"><img style="padding:0px;" class="img-responsive" alt="European Statistical System - ESS" title="European Statistical System - ESS" src="/img/see.png"></a>
+      </li>
+      <li class="col-md-2">
+        <a target="_blank" rel="noopener" href="https://censos.ine.pt/"><img style="padding:0px;" class="img-responsive" alt="Censos 2021" title="Censos 2021" src="/img/2_Censos_170x44.png"><span class="sr-only"> (opens in a new window)</span></a>
+      </li>
+    </ul>
+
+  </div>
+</nav>
+
+<!--END_EDIT_AREA_content--><footer role="contentinfo">
+   <div class="footer" id="footer">
+      <div class="container">
+         <div class="row">
+            <br>
+
+            <!-- Coluna esquerda -->
+            <nav class="col-md-4 col-lg-3 rodape-col rodape-col-esq" aria-label="About">
+               <ul class="list-unstyled">
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_sobre_o_ine" title="Menu: About">About</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=inews&amp;INST=80066558" title="Menu: INEWS (Newsletter)">INEWS (Newsletter)</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_autenticacao_login" title="Menu: Users Area">Users Area</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_ped_informacao" title="Menu: Ask for data or Information">Ask for data or Information</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_captcha_elo_rec" title="Menu: Comments/Complaints/Compliments">Comments/Complaints/Compliments</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_denuncia" title="Menu: Whistleblowing Channel">Whistleblowing Channel</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_ligacoes&amp;INST=57965&amp;ine_smenu.boui=13711379&amp;xlang=en" title="Menu: Links">Links</a></li>
+                  <li class="rodape_title"><a class="blue_n" target="_Blank" href="https://recrutamento.ine.pt/" title="Menu: Join Us">Join Us</a></li>
+               </ul>
+            </nav>
+
+            <!-- Coluna central -->
+            <div class="col-md-4 col-lg-6 text-center rodape-centro">
+               <ul class="list-inline">
+                  <li><a href="https://www.facebook.com/INEPORTUGAL/"><img alt="Facebook - INE" title="Facebook - INE" style="padding:3px;" src="https://www.ine.pt/img/face_s.png"></a></li>
+                  <li><a href="https://www.instagram.com/pt_ine/"><img alt="Instagram - INE" title="Instagram - INE" style="padding:3px;" src="https://www.ine.pt/img/instaicon.png"></a></li>
+                  <li><a href="https://www.pinterest.pt/INE_Portugal/"><img alt="Pinterest - INE" title="Pinterest - INE" style="padding:3px;" src="https://www.ine.pt/img/pint_s.png"></a></li>
+                  <li><a href="https://twitter.com/pt_ine"><img alt="twitter - INE" title="twitter - INE" style="padding:3px;" src="https://www.ine.pt/img/twee_s.png"></a></li>
+                  <li><a href="https://www.youtube.com/channel/UCDNaM16x_CTjzs_Hg0qrzLw"><img alt="YouTube channel - INE" title="YouTube channel - INE" style="padding:3px;" src="https://www.ine.pt/img/you_t_s.png"></a></li>
+                  <li><a href="https://pt.linkedin.com/company/ine"><img alt="Linkedin - INE" title="Linkedin - INE" style="padding:3px;" src="https://www.ine.pt/img/in_s.png"></a></li>
+               </ul>
+               <br>
+               <nav aria-label="Statistics Portugal policies">
+                  <ul class="list-unstyled">
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_pppdpessoais&amp;xlang=en" title="Link: Privacy Policy and Protection of Personal Data">Privacy Policy and Protection of Personal Data</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_psinformacao&amp;xlang=en" title="Link: Information Security Policy">Information Security Policy</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_pqualidade&amp;xlang=en" title="Link: Statistics Portugal's Quality Policy">Statistics Portugal's Quality Policy</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_confestatistica&amp;xlang=en" title="Link: Policy of Statistical Confidentiality">Policy of Statistical Confidentiality</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_cookies" title="Link: Use of Cookies">Use of Cookies</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_cookies" onclick="if (window.ineCookies) { return ineCookies.abrir(); }">Change cookie preferences</a></li>
+                  </ul>
+               </nav>
+            </div>
+
+            <!-- Coluna direita -->
+            <nav class="col-md-4 col-lg-3 rodape-col rodape-col-dir" aria-label="Resources">
+               <ul class="list-unstyled">
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ics_feeds&amp;ine_smenu.boui=357197120&amp;ine_smenu.selected=357197349" title="Link: Resources (Services, Feeds and API&acute;s)">Resources (Services, Feeds and API&acute;s)</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/publicacoes/catalogo/index.html" title="Link: Catalogue of Publications">Catalogue of Publications</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_statslab" title="Link: STATSLAB - Portugal">STATSLAB</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=prr_2023&amp;xlang=en" title="Link: Recovery and Resilience Plan (RRP) at Statistics Portugal">Recovery and Resilience Plan (RRP) at Statistics Portugal</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="https://revstat.ine.pt" title="REVSTAT">REVSTAT - Statistical Journal </a></li>
+                  <li class="rodape_title"><a class="blue_n" target="_blank" rel="noopener" href="https://metrics.ine.pt" title="METRICS">METRICS - Working Paper Series<span class="sr-only"> (opens in a new window)</span></a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_sem_lista" title="Link: Events">Events</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_faqs" title="link: FAQs">FAQ</a></li>
+               </ul>
+            </nav>
+
+         </div>
+         <!--/.row-->
+      </div>
+      <!--/.container-->
+   </div>
+   <!--/.footer-->
+
+   <div class="footer-bottom">
+      <div class="container">
+         <ul class="row list-unstyled rodape-selos">
+            <li class="col-md-2 col-sm-3 col-xs-6">
+               <a title="Menu: Award - Healthy Workplaces Award 2024" href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_hwadistincao"><img class="img-responsive" style="padding:15px;" alt="Award - Healthy Workplaces Award 2024" src="https://www.ine.pt/img/OPP_HWA24_Selos_Horizontal_RGB_policromatico_2.png"></a>
+            </li>
+            <li class="col-md-2 col-sm-3 col-xs-6">
+               <a title="Security Awards 2024 - Security Magazine" href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_segpremio"><img class="img-responsive" style="padding:15px;" alt="Security Awards 2024 - Security Magazine" src="https://www.ine.pt/img/premio_sem%20_fundo.png"></a>
+            </li>
+            <li class="col-md-2 col-md-offset-4 col-sm-3 col-xs-6">
+               <a title="ISO/IEC 27001:2022 Certification of Statistics Portugal's Information Security Management System" href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_sgicertificacao"><img class="img-responsive" style="padding:15px;" alt="ISO/IEC 27001:2022 Certification of Statistics Portugal's Information Security Management System" src="https://www.ine.pt/img/apcer.png"></a>
+            </li>
+            <li class="col-md-2 col-sm-3 col-xs-6">
+               <a title="Statistics Portugal Integrated Management System ISO 9001 and 27001 Certification" href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_sgicertificacao"><img class="img-responsive" style="padding:15px;" alt="Statistics Portugal Integrated Management System ISO 9001 and 27001 Certification" src="https://www.ine.pt/img/ISO_9001_IQNET_COR.png"></a>
+            </li>
+         </ul>
+      </div>
+
+      <div class="container">
+         <br>
+         <p class="pull-right rodape-copyright"><a title="Web Accessibility" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_acess_usabilidade">Accessibility</a> | <a title="Copyright &copy;" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_cont_inst&amp;INST=3585857">Copyright &copy; Statistics Portugal</a></p>
+      </div>
+   </div>
+   <!--/.footer-bottom-->
+</footer>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://matomo.ine.pt/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '2']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<noscript><p><img referrerpolicy="no-referrer-when-downgrade" src="https://matomo.ine.pt/matomo.php?idsite=2&amp;rec=1" style="border:0;" alt="" /></p></noscript>
+<!-- End Matomo Code -->
+</body>
+</html>

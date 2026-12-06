@@ -1,0 +1,170 @@
+3. Household Consumption
+Total annual household consumption amounted to SBD 16.1 billion, with spending highly concentrated in a
+few categories. Food and non-alcoholic beverages accounted for the largest share of consumption at SBD 6.8
+billion (42.2 percent), followed by housing at SBD 3.4 billion (20.8 percent). 9 Together, these two categories
+represented nearly two-thirds of total household consumption. Other major expenditure categories included
+accommodation and food away from home (SBD 1.6 billion; 10.0 percent), transport (SBD 1.0 billion; 6.5
+percent), and education (SBD 952 million; 5.9 percent). In contrast, spending on recreation and culture and
+miscellaneous goods and services was minimal, with each accounting for less than half a percent of total
+consumption. Outlier detection and correction procedures applied to the underlying variables are described in
+Annex B.
+
+Consumption was primarily composed of cash expenditures, with the exception of food and housing. Food
+consumption included substantial non-cash components – in particular, home production (SBD 2.7 billion) and
+gifts received (SBD 277 million) – in addition to large cash expenditures (SBD 3.8 billion). In contrast, housing
+consumption was driven almost entirely by imputed rents (SBD 3.3 billion) rather than direct household
+spending. 10 Overall, cash expenditures (SBD 9.9 billion) accounted for about 61 percent of total consumption,
+while imputed rents (20 percent) and home production (17 percent) contributed significantly to household
+welfare, highlighting the importance of non-monetary sources of consumption alongside direct purchases.
+
+Table 17. Total Annual Household Consumption in COICOP Division by Source, $SBD
+
+
+
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+Total rural consumption (SBD 9.2 billion) is higher than total urban consumption (SBD 6.9 billion), given the
+large number of rural households in Solomon Islands. Around 74 percent of households in Solomon Islands are
+located in rural areas, compared with 26 percent in urban areas, and that the country's population is
+predominantly rural. This results in greater total spending across most categories for rural areas compared to
+urban areas, including food, clothing, housing, health, and transport. In urban areas, expenditure on alcohol &
+tobacco, communication, education, and food away from home was greater. Yet, aggregate rural totals do not
+indicate higher rural spending per household; average household consumption (Table 20) shows that urban
+households in fact spend more than twice as much as rural households on average. Among provinces, Honiara
+had the highest level of total household consumption (SBD 4.9 billion), followed by Guadalcanal (SBD 4.2 billion)
+and Malaita (SBD 2.6 billion), while Rennell-Bellona (SBD 0.57 billion) and Temotu (SBD 0.35 billion) recorded
+the lowest totals– expected, given their small population sizes. Food and non-alcoholic beverages were the
+
+9 The food share reported in this report differs from the food share in the total welfare aggregate (57.5 percent). This is because the two
+
+aggregates are constructed differently. The figure reported here reflects food and non-alcoholic beverages as a share of total household
+consumption in nominal terms, valued at market prices and including cash, own-produced, and gift components. The welfare aggregate used
+for poverty measurement is expressed at the real per-adult-equivalent level, uses only the sub-components of consumption that reflect
+current household use of goods and services (excluding, for example, expenditures on investment, production inputs, or catastrophic health),
+and adjusts for spatial and temporal price variation. These methodological differences also apply to the denominators used to compute the
+shares, which further contribute to the observed gap.
+10 Imputed rent is the value that owner-occupier households would pay if they were to rent their dwelling on the market. It is included in the
+
+consumption aggregate to ensure that owner-occupier and renter households are treated consistently, since both benefit from the housing
+services provided by the dwelling. Following standard practice, imputed rents in the 2024/25 HIES are based on the household's own reported
+estimate of the amount they would pay in rent if the property were rented on the market. This is the approach recommended by the Pacific
+Statistics Methods Board (PSMB) for Pacific Island countries where the rental market is small and geographically concentrated.
+
+                                                                     15
+largest consumption component in every province, while housing expenditures were especially concentrated in
+urban centres.
+
+Table 18. Total Annual Household Consumption in COICOP Division by Urban-Rural Area and Province, $SBD
+
+
+
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+Average annual household consumption was SBD 100,073. Table 19, Table 20, and Table 21 present average
+annual household consumption in contrast to total annual household consumption, in order to highlight
+household-level variations. As with the total annual household consumption, food and non-alcoholic beverages
+accounted for the largest share of household consumption at SBD 42,237, followed by housing at SBD 20,783.
+Consumption remained primarily composed of cash expenditures, with the exception of food & non-alcoholic
+beverages and housing. Given the skewness of household expenditure distributions, median values often
+provide a more representative picture of typical households than the mean. Table 22 presents median annual
+household consumption in COICOP division by urban-rural area and province, alongside the mean values
+reported in Table 21 for comparison.
+
+An urban household spends more than twice as much as a rural household. Urban households are spending
+more in every category than rural households, consuming SBD 165,040 annually compared to just SBD 77,172.
+This is particularly evident at the provincial level, where households in Honiara spend the most of any other
+province (SBD 184,899) – nearly 3 times more than households in Temotu, Malaita, and Western Provinces. As
+with total consumption, expenditure on alcohol, transportation, and food away from home is skewed towards
+urban areas while food expenditure remains the largest category of spending regardless of province.
+
+Table 19. Average Annual Household Consumption in COICOP Division by Source, $SBD
+
+
+
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+
+
+
+                                                               16
+Table 20. Average Annual Household Consumption in COICOP Division by Urban-Rural Area and Province, $SBD
+
+
+
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+Table 21. Average Annual Household Consumption in COICOP Division (incl. Sub-Division) by Urban-Rural Area
+and Province, $SBD
+
+
+
+
+1 Barter and unknown as sources of consumption expenditure were not explicitly collected by the questionnaire
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+Table 22. Median Annual Household Consumption in COICOP Division (incl. Sub-Division) by Urban-Rural Area
+and Province, $SBD
+
+
+
+
+1 Barter and unknown as sources of consumption expenditure were not explicitly collected by the questionnaire
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+Figure 2. Shares of Average Annual Household Consumption by Sources and Urban-Rural Area (%)
+
+     Rural
+                                                                                                                Cash
+
+    Urban                                                                                                       Gift Received
+                                                                                                                Home Production
+ National
+                                                                                                                Imputed Rents
+
+             0%     10%       20%      30%      40%      50%       60%      70%      80%      90%      100%
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+
+
+
+                                                                   17
+4. Food Consumption
+Nationally, cereals, roots and tubers, fish and shellfish, fruits, and composite dishes are the most commonly
+consumed food groups. However, there are substantial differences in household food consumption across
+urban and rural areas, and provinces. Urban households are consuming considerably more fish, meat, and
+composite dishes than rural households, while rural households consume more roots and tubers and pulses. The
+largest urban-rural disparities are observed for composite dishes (SBD 22,633 for urban households versus SBD
+5,744), meat products (SBD 6,892 versus SBD 1,739), and beverages (SBD 5,021 versus SBD 1,698).
+
+There is substantial geographic variation in diets, with urban areas exhibiting more diverse and processed
+food consumption patterns and rural areas maintaining stronger consumption of traditional staples and fresh
+foods. At the provincial level, consumption patterns vary widely. Choiseul records exceptionally high
+consumption of roots and tubers (SBD 14,349), while Makira-Ulawa has the highest fruit consumption (SBD
+11,402). Honiara stands out for the high consumption of fish and shellfish (SBD 10,004) and vegetables (SBD
+5,129). The urban centres of Honiara and Guadalcanal report comparatively high levels of composite dish
+consumption, while Malaita, Makira-Ulawa, and Isabel report greater reliance on traditional staples such as
+roots, tubers, fruits, and fish.
+
+Table 23. Average Annual Household Consumption of Food Groups by Urban-Rural Area and Province, $SBD
+
+
+
+
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey
+
+Diets are limited and household energy intake is concentrated in a relatively small number of staple foods.
+The top 20 food items contribute nearly three-quarters of total dietary energy consumption, with the top 10
+food items contributing half. Rice is the most common food item consumed in the Solomon Islands, followed by
+cooking bananas, cassava, sweet potato, and fish.
+
+
+
+
+                                                               18
+

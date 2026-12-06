@@ -1,0 +1,612 @@
+
+===== 0 =====
+THE CAYMAN ISLANDS’ 
+HOUSEHOLD 
+BUDGET SURVEY  
+2023 REPORT 
+July 2025
+
+===== 1 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+i 
+Economics and Statistics Office 
+ 
+Table of Contents 
+1. INTRODUCTION ................................................................................................................................. 1 
+1.1 PURPOSE OF HOUSEHOLD BUDGET SURVEY 2023 ................................ ................................ ..................... 1 
+1.2 MANDATE AND SURVEY IMPLEMENTATION ................................ ................................ ................................ . 2 
+1.3 ORGANISATION OF THE REPORT ................................ ................................ ................................ ................... 2 
+2. SURVEY METHODOLOGY ................................................................................................................ 3 
+2.1 SURVEY COVERAGE ................................ ................................ ................................ ................................ ......... 3 
+2.2 SURVEY DESIGN ................................ ................................ ................................ ................................ ............... 3 
+2.3 DATA COLLECTION INSTRUMENTS ................................ ................................ ................................ ................ 3 
+2.4 DATA COLLECTION ................................ ................................ ................................ ................................ .......... 5 
+2.5 DATA PROCESSING ................................ ................................ ................................ ................................ .......... 5 
+2.6 AGGREGATION ................................ ................................ ................................ ................................ ................. 6 
+3. KEY CONCEPTS AND DEFINITIONS ............................................................................................. 9 
+3.1 HOUSEHOLD EXPENDITURE ................................ ................................ ................................ ...........................  9 
+3.2 CONSUMPTION EXPENDITURE ................................ ................................ ................................ .......................  9 
+3.3 NATIONAL CONSUMPTION EXPENDITURE ................................ ................................ ................................ .. 10 
+3.4 NON-CONSUMPTION EXPENDITURE ................................ ................................ ................................ ........... 10 
+4. MAIN FINDINGS ............................................................................................................................... 12 
+4.1 HIGHLIGHTS ................................ ................................ ................................ ................................ ................. 12 
+4.2 NATIONAL HOUSEHOLD CONSUMPTION EXPENDITURE ................................ ................................ .......... 13 
+4.2 COMPARISON WITH 2015 CONSUMPTION EXPENDITURE ................................ ................................ ...... 15 
+4.3 CONSUMPTION EXPENDITURE BY QUINTILE ................................ ................................ .............................  19 
+4.4 HOUSING, WATER, ELECTRICITY, GAS AND OTHER FUELS EXPENDITURE ................................ ............... 20 
+4.5 TRANSPORT EXPENDITURE ................................ ................................ ................................ .........................  21 
+4.6 FOOD AND NON-ALCOHOLIC BEVERAGES EXPENDITURE ................................ ................................ .......... 22 
+4.7 RESTAURANTS AND ACCOMMODATION SERVICES ................................ ................................ .................... 23 
+4.8 INSURANCE AND FINANCIAL SERVICES ................................ ................................ ................................ ...... 23 
+4.9 FURNISHINGS, HOUSEHOLD EQUIPMENT, AND ROUTINE HOUSEHOLD MAINTENANCE ......................  24 
+4.10 PERSONAL CARE, SOCIAL PROTECTION AND MISCELLANEOUS GOODS AND SERVICES EXPENDITURE
+ ................................ ................................ ................................ ................................ ................................ .............. 24 
+4.11 INFORMATION AND COMMUNICATION ................................ ................................ ................................ .... 25 
+4.12 ANNUAL TOTAL CONSUMPTION EXPENDITURE ON RECREATION, SPORT AND CULTURE ................. 25 
+4.13 HEALTH ................................ ................................ ................................ ................................ ......................  26 
+4.14 EDUCATION SERVICES ................................ ................................ ................................ ..............................  26 
+4.15 CLOTHING AND FOOTWEAR ................................ ................................ ................................ ......................  27 
+4.16 ALCOHOLIC BEVERAGES AND TOBACCO ................................ ................................ ................................ ... 27 
+ 
+ 
+ 
+===== 2 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+ii 
+Economics and Statistics Office 
+ 
+ 
+5. APPENDIX TABLES ......................................................................................................................... 29 
+TABLE 5.1 ANNUAL HOUSEHOLD CONSUMPTION EXPENDITURE BY DIVISION, 2023 AND 2015 ........... 29 
+TABLE 5.1A   QUINTILE 1: ANNUAL HOUSEHOLD CONSUMPTION EXPENDITURE BY DIVISION, 2023 & 
+2015 ................................ ................................ ................................ ................................ ................................ .... 29 
+TABLE 5.1B QUINTILE 2 ANNUAL HOUSEHOLD CONSUMPTION EXPENDITURE BY DIVISION, 2023 AND 
+2015 ................................ ................................ ................................ ................................ ................................ .... 30 
+TABLE 5.1C QUINTILE 3 ANNUAL HOUSEHOLD CONSUMPTION EXPENDITURE BY DIVISION, 2023 AND 
+2015 ................................ ................................ ................................ ................................ ................................ .... 30 
+TABLE 5.1D QUINTILE 4 ANNUAL HOUSEHOLD CONSUMPTION EXPENDITURE BY DIVISION, 2023 AND 
+2015 ................................ ................................ ................................ ................................ ................................ .... 31 
+TABLE 5.1E QUINTILE 5 ANNUAL HOUSEHOLD CONSUMPTION EXPENDITURE BY DIVISION, 2023 AND 
+2015 ................................ ................................ ................................ ................................ ................................ .... 32 
+TABLE 5.2A MEAN ANNUAL HOUSEHOLD CONSUMPTION BY STATUS OF HOUSEHOLD HEAD AND BY 
+QUINTILE, 2023 ................................ ................................ ................................ ................................ ................. 32 
+TABLE 5.2B MEAN ANNUAL HOUSEHOLD CONSUMPTION BY SEX OF HOUSEHOLD HEAD AND BY 
+QUINTILE, 2023 ................................ ................................ ................................ ................................ ................. 33 
+TABLE 5.2C MEAN ANNUAL HOUSEHOLD CONSUMPTION BY HOUSEHOLD SIZE AND BY QUINTILE, 2023
+ ................................ ................................ ................................ ................................ ................................ .............. 33 
+TABLE 5.2D MEAN ANNUAL HOUSEHOLD CONSUMPTION BY USUAL EMPLOYMENT STATUS OF 
+HOUSEHOLD HEAD AND BY QUINTILE, 2023 ................................ ................................ ................................ .. 33 
+TABLE 5.2E MEAN ANNUAL HOUSEHOLD CONSUMPTION BY FAMILY COMPOSITION AND BY QUINTILE, 
+2023 ................................ ................................ ................................ ................................ ................................ .... 34 
+TABLE 5.2F MEAN ANNUAL HOUSEHOLD CONSUMPTION BY TENURE OF DWELLING AND BY QUINTILE, 
+2023 ................................ ................................ ................................ ................................ ................................ .... 34 
+ 
+ 
+ 
+ 
+  
+===== 3 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+1 
+Economics and Statistics Office 
+ 
+1. INTRODUCTION 
+ 
+This report presents the preliminary results of the Household Budget Survey (HBS) 2023. 
+The E conomics and Statistics Office (ESO)  conducted the HBS  2023, which spanned 
+twelve months  from February 2023 to January 2024. The HBS 20 23 sampled 2,400 
+randomly selected households in Grand Cayman, Cayman Brac, and Little Cayman.  
+ 
+This preliminary report pr esents household consumption expenditure for goods and 
+services comprising the thirteen major divisions of the Cayman Islands Classification of 
+Individual Consumption According to Purpose (COICOP). Overall expenditure for each 
+division’s group s, as well as  for classes of food and non -alcoholic beverage s, is  also 
+presented. The final report will include the consumption expenditure for all products and 
+will be presented as part of the 2023 Consumer Price Index (CPI) Basket Report, which is 
+scheduled for release in late 2025. 
+ 
+HBS 2023 is the fifth in the ESO's history. The first HBS was conducted in 1984, the second 
+from October 1990 to September 1991, and the third from February to May 2007. The third 
+HBS was conducted in conjunction with the Survey of Living Conditions  2007, which 
+served as the primary data source for the CPI basket in 2008. The  HBS 2015 survey was 
+used for the current CPI Basket in 2016.  
+ 
+1.1 Purpose of Household Budget Survey 2023 
+The main purpose of HBS 20 23 was to collect data necessary for developing a  new CPI 
+basket. The CPI is the country's indicator of inflation, and wages, salaries, pensions, and 
+electricity rates are often adjusted to reflect changes in the CPI, or cost of living. Detailed 
+expenditure information collected from the survey will be used to derive the new 
+“basket” of goods and services on which households typically spend money. It will also 
+be used to derive the “weight” for the different expenditure categories. 
+ 
+The new CPI basket for the country will represent changes in households' spending 
+patterns resulting from the many new items that have appeared in the marketplace since 
+2015, when the last HBS was conducted. The new basket would also represent the 
+normalisation of the spending pattern from the post-pandemic period, population spike, 
+and surge in the housing market, which  impacted actual rents and imputed rents of 
+owner-occupied housing. 
+ 
+The other key uses of the HBS data are as follows: 
+ 
+a) Estimation of the final consumption expenditure of households, a key component 
+of Gross Domestic Product (GDP), by the expenditures approach. GDP is a major 
+indicator of a country's economic activity. 
+ 
+===== 4 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+2 
+Economics and Statistics Office 
+ 
+b) Estimating residents’ travel expenses as input for the current account of the 
+Balance of Payments  (BOP). The BOP summarises all economic and financial 
+transactions of the Cayman Islands’ residents with the rest of the world. 
+ 
+c) Calculation of the “expenditure multipli er” or total economic impact of private 
+and public spending in the economy. A one-dollar increase in new spending in the 
+local economy becomes household income through employment and, when spent, 
+generates income for another household, and so on. The final  increase in income 
+of the entire economy depends on the household sector’s marginal propensity to 
+consume in the domestic economy. The higher this propensity, the higher the 
+multiplier effect of government spending or private investment. The HBS provides 
+the data to calculate the marginal propensity to consume. The use of multipliers 
+enriches the evaluation of fiscal policies or projects , such as constructing a new 
+waste processing site or a new hotel project. The government can then be guided 
+in prioritising projects or programs that require budgetary funding or concessions.  
+ 
+d) Measuring the distribution of consumption across population segments as a proxy 
+indicator of income distribution in the country. 
+ 
+e) Providing consumption information on specific population segments, such as the 
+elderly or households with young children, for policy -making or program 
+implementation and monitoring.  
+ 
+f) Assisting the business sector in making reliable estimates of consumer demand for 
+various goods and services. 
+ 
+1.2 Mandate and survey implementation    
+Preparation for the HBS 20 23 was recommended by the ESO, a department under the 
+Ministry of Finance and Economic Development, and approved by the Cabinet as part of 
+the ESO surveys and statistical services for 2024-2025.  The Cabinet also approved 
+fieldwork for 2023-24 as part of the ESO's surveys and statistical services for FY 20 22-
+2023. (Approval by the Cabinet for all ESO surveys is requi red under the Statistics Act 
+(2016 Revision)). 
+ 
+The ESO Social Statistics Unit implemented all phases of the survey . Trained short-term 
+enumerators complemented the ESO survey team , and the ESO staff provided field 
+supervision and processed data. 
+ 
+1.3 Organisation of the Report 
+Section 2 of the Report summarises the HBS methodology. Section 3 presents key 
+concepts and definitions. Section 4 provides the main findings from the survey results,  
+including the main tables, and Section 5 comprises the Appendix Tables.    
+===== 5 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+3 
+Economics and Statistics Office 
+ 
+2. SURVEY METHODOLOGY 
+ 
+2.1 Survey coverage 
+Households with members who lived or intended to live in the Cayman Islands for six 
+months or more were included in the sample frame. Persons who did not meet the six -
+month criterion or persons residing in group dwellings or institutions, such as hotels and 
+prisons, were excluded from the survey. 
+ 
+2.2 Survey design 
+The Cayman Islands is divided into six strata along the same geographical lines as the 
+districts of the Cayman Islands. Cayman Brac and Little Cayman were combined to form 
+the stratum of the Sister Islands. 
+ 
+The original HBS 2023 sample size consisted of 2,400 households , representing 
+approximately 8.1 percent of all households in the ESO Household Register as of 
+November 20 22. The Household Register served as the sample frame for selecting  
+household address es for the  survey. The Register listed all househo ld dwelling units 
+within the Cayman Islands and was updated in the 2021 Census. 
+ 
+Probability proportionate to population size, as revealed in the 20 21 Population and 
+Housing Census, was used when allocating the number of selected households across 
+strata. Households were randomly selected from all six districts; within each district, the 
+households were selected with equal probability, and the final sample represented 
+approximately 8.1 percent of households  within respective districts. The likelihood of 
+selection for the sampled households in each district can be expressed as follows: 
+ 
+Ph = mh/ Mh 
+ 
+Where: 
+Ph =probability of selection for the sample households in the h-th stratum (district) 
+Mh = total number of households in the sample frame for the h-th stratum 
+mh = the number of sample households selected in the h-th stratum 
+ 
+2.3 Data collection instruments 
+The HBS 2023 questionnaires were designed to gather information from households on 
+their buying habits (expenditures), income, and other characteristics. The questionnaires 
+also collected data on basic demographic information , dwelling characteristics, and  
+overseas expenses. 
+ 
+===== 6 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+4 
+Economics and Statistics Office 
+ 
+Five paper forms were used in collecting data from the households as follows1: 
+ 
+1) Household Questionnaire  – This was intended for the household head  (or the 
+most informed member of the household) as respondent and includes the survey 
+visit record a nd listing of household members;  questions on hous ing 
+characteristics (section 1)  and expenditure on consumption items that are 
+generally indivisible among household members such as expenditure on housing 
+and utilities (section 2);  major types of household expenses (s ection 3); furniture, 
+furnishings and h ousehold equipment (section 4); c leaning and household 
+maintenance products (section 5); r epairs and servicing of household a rticles 
+(section 6); regularity of purchase (section 7); and home production (section 8). 
+ 
+2) Individual Questionnaire I – This was administered to all households with 
+individuals 15 years old and older who were considered spenders ( i.e., they 
+purchase from their ow n resources or resources provided by other  family 
+members). The questionnaire includes questions on individual socio-demographic 
+characteristics (sections 1 and 2): education (section 3); economic status including 
+usual employment (section 4); expenditure on food and non-alcoholic beverages 
+(section 5); expenditure on clothing and footwear (section 6); health and health 
+expenditure (sections 7A-E); t ransport expenditure (section 8); education 
+expenditure (sections 9A-B); communication expenses (section 10); entertainment 
+and recreation (section 11A-C): expenses for other services (section 12); expenses 
+for personal care (section 1 3); Personal and other expenses (section 1 4); digital 
+reading m aterials and recreational items (section 1 5); o ther personal expenses 
+(section 1 6A); local i nsurance companies as providers of insurance services  
+(section 1 6B); o ther disbursements (section 1 7); gifts/d onations (section 1 8); 
+expenses for personal travel abroad and staycation (section 19): expense patterns 
+for food, drinks, and tobacco (section 20); and income for all persons (section 21). 
+ 
+3) Individual Questionnaire II—This was administered to all households with 
+children under 15 years old who are considered spenders ( i.e., they purchase 
+goods from their resources or resources provided by other family members). The 
+questionnaire includes questions on individual socio-demographic characteristics 
+(sections 1 and 2): education (section 3), health and health expenditure (section 4), 
+and general expenses (section 5). 
+ 
+4) Memory Jogger—This is a small booklet given to household spenders to record 
+their daily purchases during the two-week survey period.  
+ 
+ 
+1  Copies of the questionnaires are available at  https://www.eso.ky/household-budget-survey-
+2023.html   
+===== 7 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+5 
+Economics and Statistics Office 
+ 
+5) Household Expenditure Diary —The enumerators use the diaries to record all 
+entries of household members in the memory joggers and  unrecorded purchases 
+for which the spenders provided receipts. 
+ 
+2.4 Data collection2 
+Staff from the ESO conducted eight days of intensive training in preparation for the 
+fieldwork phase of HBS 2023. A total of 25 individuals with prior experience in household 
+surveys received training on the purpose of the survey, key concepts and definitions, 
+interviewing techniques, and the process of administering the HBS questionnaires and 
+related household diaries. The trained interviewers comprised ESO staff members  and 
+other trained temporary survey workers.  
+ 
+Approximately 200 households were interviewed every month beginning February 2023 
+and concluding in January 2024, with the la st month s cheduled as the final sweep for 
+those households with incomplete returns. 
+ 
+The HBS questionnaires were administered to each household in the sample . Each 
+household was visited at least four times until all the survey forms were collected. 
+Individual spenders who completed their memory joggers and individual questionnaires 
+were given a $25 grocery voucher.3 
+ 
+2.5 Data processing 
+The ESO trained a team of editors and coders to perform manual edit checks on the 
+household diaries and questionnaires. Coding of expenditure items in the diaries 
+required the use of the updated Cayman Islands COICOP, which is derived from the 
+COICOP publi shed by the UN Statistics Division (All items in the household and 
+individual questionnaires were pre-coded using 8-digit COICOP4 ). 
+  
+The expenditures missing from both the recall and diary surveys were estimated using 
+imputation techniques in instances where households indicated they had purchased 
+items but could not provide the exact cost of the item.  
+ 
+The primary imputation method us ed to estimate missing item expenditure was the 
+average expenditure of households that reported spending for the item of interest. 
+Examples of items that required imputation are clothing and food purchases , as well as 
+payments for electricity, water, cable , and internet, which  were included as part of the 
+ 
+2  Detailed information on the HBS 2023 data collection, including the administration of questionnaires, is 
+available as part of the HBS 2023 Manual provided at https://www.eso.ky/household-budget-survey-
+2023.html  
+3 The total number of vouchers disbursed is valued at $86,875 as a token appreciation for completing the 
+survey.  
+4https://unstats.un.org/unsd/classifications/Econ/Download/COICOP_2018_draft_publication.pdf    
+===== 8 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+6 
+Economics and Statistics Office 
+ 
+strata paid by some households. Additionally, imputations were made for unreported 
+values of automobile operations costs and home maintenance and repair expenditures. 
+ 
+The other imputation method used was hedonic regression. In some cases, homeowners 
+were unable to provide an estimate of the monthly rental value of their houses; therefore, 
+a hedonic regression model was used to estimate their rental value. The hedonic 
+regression model used reported rent as the dependent variable and reported household 
+characteristics (such as the number of bedrooms, location, and materials of outer walls ) 
+as the independent variables. The imputed values for the missing rents were estimated 
+using the parameters from the regression model.  
+ 
+2.6 Aggregation  
+This process derived household annualized total, average, and per -capita expenditures. 
+Due to multiple recall periods in the questionnaires  and diary , it was necessary to 
+annualize expenditures to a single reporting period. Household and individual data were 
+annualized by multiplying the expenditure recall periods and their respective annual 
+factors. For example, if the recall period for an item was a month, the item expenditure 
+was multiplied by an annual factor of 12. Similarly, if the recall period was quarterly (3 
+months), the item expenditure was multiplied by a factor of 4 to obtain annual 
+expenditure. Additionally, household diary expenditures represented two weeks of 
+household consumption; therefore, item expen ditures were multiplied by a factor of 26 
+to annualise the data.   
+ 
+Recall surveys aggregation.  The aggregation of detailed item expenditures was 
+computed at the Division (2-digit), Group (3-digit), Class (4-digit), and Sub-class (5-digit) 
+levels of the Cayman Islands COICOP.  
+ 
+There were 1,705 sample units responding to the household recall survey and 1,646 to the 
+individual questionnaires. The household and diary were aggregated separately and then 
+summed. The method used for calculating the aggregate annual expenditure was to raise 
+each annualised sample expenditure item in a district ( 𝑒𝑠
+𝑖,𝑑) to the district population 
+expenditure level ( 𝐸𝐴
+𝑑) by multiplying the raising factor for the district ( 𝐹𝑅
+𝑑)5. The 
+approach used the following formula: 
+ 
+𝐸𝐴
+𝑑 = ∑ 𝑒𝑠
+𝑖,𝑑
+𝑛
+𝑠=1
+× 𝐹𝑅
+𝑑 
+ 
+ 
+5 Raising factors represent the combined total of the population expansion factor (inverse of the sampling 
+ratio) and a nonresponse adjustment factor for sample units that did not respond to the survey.  
+===== 9 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+7 
+Economics and Statistics Office 
+ 
+The expenditures for each item were summed to obtain the district total and then raised 
+to the population total for the district by the district’s raising factor , as shown in Tables 
+2.1 and 2.2. 
+ 
+Table 2.1: Household Recall Survey Raising Factors by Districts 
+ 
+ 
+Table 2.2: Individuals' Recall Survey Raising Factors by Districts 
+ 
+ 
+Diaries aggregation. Diary expenditure consisted of two categories, namely food and 
+non-food expenditure. There were 1,164 and 1,178 households that reported expenditures 
+on food and non-food dairy items, respectively. Diary item expenditures were coded and 
+aggregated using the Cayman Islands’ COICOP at the 8-digit level and further 
+aggregated to the household and district level. Two separate weighting factors were 
+applied to the diaries to annualise food and non-food item expenditures to population 
+levels. The diary weights were derived by district and are shown in Table 2.2.  
+District Household 
+Frame
+Sample 
+Size
+Fully & Partially 
+Completed
+Raising 
+Factor
+Total 29,699        2,400        1,705                     17.4            
+George Town 15,331        1,242        941                        16.3            
+West Bay 6,408          502           340                        18.8            
+Bodden Town 5,478          444           275                        19.9            
+North Side 726             62             39                          18.6            
+East End 696             58             46                          15.1            
+Sister Islands 1,060          92             64                          16.6            
+District Household 
+Frame
+Sample 
+Size
+Fully & Partially 
+Completed
+Raising 
+Factor
+Total 29,699        2,400        1,646                     18.0            
+George Town 15,331        1,242        906                        16.9            
+West Bay 6,408          502           327                        19.6            
+Bodden Town 5,478          444           266                        20.6            
+North Side 726             62             40                          18.1            
+East End 696             58             46                          15.1            
+Sister Islands 1,060          92             61                          17.4            
+===== 10 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+8 
+Economics and Statistics Office 
+ 
+Table 2.3: Diary Survey Food and Non-Food Raising Factors by District 
+ 
+ 
+ 
+Aggregated annual  expenditure. The aggre gated yearly expenditure data f rom the 
+household and individual questionnaires and d iaries were combined to provide a 
+comprehensive view of consumption items at the 8-digit COICOP level. 
+ 
+The aggregate expenditure estimates for the Cayman Islands were derived by  summing 
+the annual expenditures for each district: 
+ 
+𝐸𝐴
+𝐶 = ∑ 𝐸𝐴
+𝑑
+6
+𝐴=1
+ 
+ 
+The household register used as the sampling frame in the survey was prepared in 2021.  
+Due to the population increase between 2015 and 2023, the total annual national 
+consumption expenditure in 2023 at various COICOP digits was estimated by 
+multiplying the per capita consumption expenditure by 84,204 persons (the average of 
+the 2023 Spring and Fall population estimates).  
+Food Non Food Food Non Food
+Total 29,699        2,400        1,164                     1,178          25.5            25.2            
+George Town 15,331        1,242        676                        683             22.7            22.4            
+West Bay 6,408          502           236                        242             27.2            26.5            
+Bodden Town 5,478          444           140                        143             39.1            38.3            
+North Side 726             62             32                          32               22.7            22.7            
+East End 696             58             43                          42               16.2            16.6            
+Sister Islands 1,060          92             37                          36               28.6            29.4            
+District Household 
+Frame
+Sample 
+Size
+Diaries Completed Raising Factor
+===== 11 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+9 
+Economics and Statistics Office 
+ 
+3. KEY CONCEPTS AND DEFINITIONS 
+ 
+The following is a list of key concepts and definitions used in the HBS 20 23. The 
+demographic and labour force concepts and definitions used in HBS 2023 are consistent 
+with those adopted in the Census 2021 and the regular Labour Force Surveys, and are not 
+presented here. These and other definitions can be accessed at 
+https://www.eso.ky/UserFiles/page_docums/files/uploads/hbs_manual_2023_final.
+pdf.  
+ 
+Concepts and definitions are adopted from the Consumer Price Index Manual: Theory and 
+Practice (2020) by the International Labour Organisation Inter-Secretariat Working Group 
+on Price Statistics.6 
+ 
+3.1 Household expenditure  
+These comprise expenditure by household members for goods and services that are (a) 
+acquired only during the reference period , irrespective of when they were wholly paid 
+for or used; and/or (b) used during the reference period, irrespective of when they were 
+acquired or wholly paid for.   
+ 
+Households acquire goods when they become the legal or de facto owners of these goods. 
+When the  acquisition of goods coincides with or shortly after payment, there is little 
+difference between the timing of acquisition and payment . For credit purchases, 
+acquisition occurs before payment or before the completion of payment; however, the 
+purchaser exercises complete control over the use of the item at the time of  acquisition, 
+even though they are not yet the legal owner. In any event, there is already a liabi lity to 
+pay on acquisition. 
+ 
+3.2 Consumption expenditure  
+These are expenditures for goods and services acquired through monetary transactions 
+or used by households to satisfy the needs and wants of household members.   
+ 
+Similar to the current CPI basket, these goods and services are classified using an updated 
+version of the Cayman Islands’ COICOP, which is a derivative of the COICOP published 
+by the United Nations Statistic s Division.  Most tables in this Report present total 
+expenditures classified by the following COICOP divisions: 
+Division 01: Food and Non-alcoholic Beverages; 
+Division 02: Alcoholic Beverages and Tobacco; 
+Division 03: Clothing and Footwear; 
+Division 04: Housing, Water, Electricity, Gas and Other Fuels; 
+ 
+6 http://www.ilo.org/public/english/bureau/stat/guides/cpi/   
+===== 12 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+10 
+Economics and Statistics Office 
+ 
+Division 05: Furnishings, Household equipment, and Routine Household 
+Maintenance; 
+Division 06: Health; 
+Division 07: Transport; 
+Division 08: Information and Communication; 
+Division 09: Recreation, Sport and Culture; 
+Division 10: Education Services; 
+Division 11: Restaurants and Accommodation Services;  
+Division 12: Insurance and Financial Services; and 
+Division 13: Personal Care, Social Protection and Miscellaneous Goods and 
+Services. 
+ 
+3.3 National consumption expenditure   
+This report includes the consumption of all resident households, acquired both locally 
+and abroad. Expenditures of tourists (persons who stayed on the Islands or intended to 
+stay for less than six (6) months) were not included in national consumption expenditure.   
+ 
+3.4 Non-consumption expenditure 
+The following are excluded from household consumption expenditure: 
+ 
+1) Household expenditures that are not considered as consumer goods and services, 
+such as investment items , dwellings7, land; mortgage payments ; bonds, stocks; 
+financial assets8, and life insurance net premiums , which constitute the purchase 
+of a financial asset9. 
+ 
+2) Transfers, which are unilateral payments that do not result in the consumer 
+acquiring any good or service in return, that is, there is no “ quid pro quo ”.  
+Important examples of transfers include payments directly related to the 
+ownership of assets, such as property taxes or taxes on capital gains; national or 
+social secur ity contributions, including non -life insurance; subscriptions, 
+donations, and gifts.   
+ 
+3) Goods and services acquired through non-monetary transactions such as in the 
+following instances: (i) those produced by households themselves for their own 
+ 
+7 While the acquisition cost of dwellings is excluded, an imputed expenditure on household services 
+derived from the use of the owner-occupied dwelling is included. 
+8 An implicit or explicit fee or service charge paid by households for the services rendered by financial 
+auxiliaries such as brokers, banks, insurers (life and non -life), pension fund managers, financial advisors, 
+accountants etc. are within the scope of the HBS expenditures. Payments of such fees are simply purchases 
+of services. 
+9 However, life/non-life insurance premium (including health insurance) is included in the CPI basket as 
+a proxy for life/non-life insurance provider fee, which is normally included in the premium. 
+===== 13 =====
+                                                                      
+             Household Budget Survey 2023 Report 
+ 
+ 
+11 
+Economics and Statistics Office 
+ 
+consumption such as conch caught or food eaten by the household from a 
+backyard garden; (ii) those received as remuneration in kind for work done ; (iii) 
+those received as gifts or transfers from the government, friends, church, etc. As a 
+consequence of the above concept, government-funded education, health or other 
+services are excluded. Only out -of-pocket expenses of the households for such 
+services are included.  
+ 
+  

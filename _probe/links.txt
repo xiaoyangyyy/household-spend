@@ -1,0 +1,24 @@
+
+== am_home.html 30696 ==
+Consumer Price Index, % | ./?nid=12&amp;id=07001
+
+== md_home.html 126088 ==
+Household surveys | https://statistica.gov.md/en/household-surveys-190.html
+New statistical surveys in households aligned with the EU requirements | https://statistica.gov.md/en/new-statistical-surveys-in-households-aligned-with-the-eu-requirements-10018.html
+Household Budget Survey (HBS) | https://statistica.gov.md/en/household-budget-survey-hbs-9925.html
+Living standard of the population | https://statistica.gov.md/en/statistic_indicator_details/3
+Living standard of the population | https://statistica.gov.md/en/statistic_indicator_details/3
+ | https://statistica.gov.md/en/consumer-price-index-interactive-dashboard-113_61859.html
+
+== mk_home.html 132305 ==
+Standard of Living | OblastOpsto_en.aspx?id=13
+Consumer Price Index and Retail Price Index, March 2025 | PrikaziSoopstenie_en.aspx?rbrtxt=39
+Consumer Price Index and Retail Price Index, March 2025 | PrikaziSoopstenie_en.aspx?rbrtxt=39
+
+== uy_home.html 71216 ==
+Índice de Precios del Consumo (Var.12 meses) 10/26: 4,87% | https://www5.ine.gub.uy/documents/Estadísticaseconómicas/SERIES%20Y%20OTROS/IPC/Base%20Octubre%202022=100/IPC%20gral%20y%20variaciones_base%202022.xlsx
+Índice de Precios del Consumo (IPC) | /instituto-nacional-estadistica/comunicacion/calendario-actividades/indice-precios-del-consumo-ipc-48
+Encuesta Continua de Hogares (ECH) Victimización | /instituto-nacional-estadistica/comunicacion/calendario-actividades/encuesta-continua-hogares-ech-victimizacion-2
+Encuesta Continua de Hogares | https://www.gub.uy/instituto-nacional-estadistica/encuesta-continua-hogares
+Censo de Población, Hogares y Viviendas 2023 | /instituto-nacional-estadistica/censos2023pvh
+Calculadora de precios del consumo | http://www7.ine.gub.uy/Dashboard-IPC/

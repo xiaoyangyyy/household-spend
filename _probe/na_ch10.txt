@@ -1,0 +1,853 @@
+
+
+===== PAGE 95 =====
+10.1 Annual Consumption 
+Annual consumption in this report is described using the total household consumption, average household consumption 
+and the consumption per capita indicators presented in Namibia Dollars (N$). Some important household characteristics are 
+used as the background information to disaggregate the results. In all tables, households and population in percentage are 
+included for ease of reference along with household size.
+Table 10.1.1 shows that the estimated total consumption in the Namibian households over the survey period was about 
+N$64 849 million or N$64 billion. The average annual consumption and the per capita consumption were found to be N$119 
+065 and N$28 434 respectively. Contribution of the urban households towards the total consumption was roughly double 
+that of the rural households. There were large differences between the urban and rural areas showing the wide disparities 
+that still exists. Average consumption of urban households (N$150 692) was almost double while the consumption per capita 
+was more than double those of rural households respectively.
+At regional level, the highest per capita consumption was in the Khomas region followed by Erongo and the lowest was 
+observed in Kavango West and Kavango East regions.  Kavango West, Kavango East and Zambezi  regions had about half the 
+national average  of consumption per capita while only about one fifth that of Khomas region. Although Kunene, Ohangwena, 
+Omaheke, Omusati, Oshikoto and Otjozondjupa regions had a higher consumption per capita compared to Kavango West 
+and Kavango East regions, they were still below the national average and had only about one fourth of the Khomas region.
+Table 10.1.1 Annual consumption by region and urban/rural areas
+Region
+Households Population Average 
+Household size Total Consumption Average household 
+consumption
+Consumption 
+per capita
+% % Million N$ % N$ N$
+Namibia 100 100 4.2 64 849 100 119 065 28 434
+Urban 54.1 46.9 3.6 44 428 68.5 150 692 41 575
+Rural 45.9 53.1 4.9 20 421 31.5 81 742 16 848
+!Karas 4.3 3.7 3.6 2 754 4.2 116 875 32 760
+Erongo 10.7 7.7 3.0 7 518 11.6 128 617 42 752
+Hardap 3.8 3.8 4.1 3 055 4.7 146 157 35 675
+Kavango East 4.6 6.4 5.8 1 767 2.7 69 844 12 091
+Kavango West 2.7 3.9 6.1 1 065 1.6 73 358 12 006
+Khomas 20.6 17.5 3.6 23 534 36.3 209 555 58 807
+Kunene 3.9 4.2 4.5 1 344 2.1 62 612 14 059
+Ohangwena 8.9 11.1 5.2 4 581 7.1 94 482 18 082
+Omaheke 3.6 3.2 3.8 1 554 2.4 79 140 20 992
+Omusati 9.7 10.9 4.7 3 599 5.5 67 792 14 484
+Oshana 8.3 8.2 4.1 5 327 8.2 117 508 28 541
+Oshikoto 7.6 8.4 4.6 3 725 5.7 89 944 19 352
+Otjozondjupa 7.0 6.7 4.0 3 816 5.9 99 805 25 051
+Zambezi 4.0 4.3 4.4 1 209 1.9 55 112 12 446
+95
+10. Annual Consumption
+
+
+===== PAGE 96 =====
+Figure 10.1.1 clearly shows the share of the households and their contributions towards the total consumption for each of 
+the regions. The households in Khomas region contributed a much larger component to the total consumption compared 
+to all other regions and the consumption share was also much larger than the share of the households. Erongo and Hardap 
+were the only other regions where the consumption share exceeded the population share but with a lesser extent compared 
+to Khomas region. Most of the other regions had much larger share of households but smaller contributions towards the 
+total consumption, except !Karas and Oshana regions with an almost equal consumption share and population share.
+Figure 10.1.1 Annual household consumption by region
+Total consumption of the male-headed households in Namibia is about 63 percent, which was almost double the contribution 
+of the female-headed households. A similar pattern could be observed in urban areas with 66.2 percent for the male-headed 
+households against 33.8 percent for female-headed households.  Average household consumption and the consumption per 
+capita of the female-headed households in urban areas were also lower than the male-headed households, N$121 456 and 
+N$32 251 compared to N$171 807 and N$48 775, respectively.
+Table 10.1.2 Annual consumption by urban/rural areas and sex of head of household
+U r b a n / R u r a l                            
+Sex of head Households Population Average 
+Household size Total Consumption Average household 
+consumption
+Consumption 
+per capita
+% % Million N$ % N$ N$
+Namibia
+Female 44.0 47.2 4.5 23 824 36.7 99 343 22 119
+Male 56.0 52.8 3.9 41 025 63.3 134 580 34 085
+Both sexes 100 100 4.2 64 849 100 119 065 28 434
+96
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 97 =====
+U r b a n / R u r a l                            
+Sex of head Households Population Average 
+Household size Total Consumption Average household 
+consumption
+Consumption 
+per capita
+% % Million N$ % N$ N$
+Urban
+Female 41.9 43.6 3.8 15 017 33.8 121 456 32 251
+Male 58.1 56.4 3.5 29 411 66.2 171 807 48 775
+Both sexes 100 100 3.6 44 428 100 150 692 41 575
+Rural
+Female 46.5 50.4 5.3 8 807 43.1 75 808 14 403
+Male 53.5 49.6 4.5 11 614 56.9 86 899 19 337
+Both sexes 100 100 4.9 20 421 100 81 742 16 848
+There was very high variation in the household consumption by the main language spoken in the household. Per capita 
+consumption of the households where the main Language spoken is Rukavango and Khoisan were the lowest with N$13 
+274 and N$7 088, respectively. Households where the main language spoken were German and English reported the highest 
+consumption per capita of N$199 330 and N$133 256, respectively. Households where German was the main language spoken 
+had a consumption per capita which is 28 times higher than that of Khoisan-spoken households and about 8 times higher than 
+the Oshiwambo-spoken households.
+The population share of the households where German is the main language spoken was 0.2 percent while for Rukavango or 
+Khoisan households was 11.8  and 1.5 percent, respectively. Households where the main language spoken is Oshiwambo had 
+the highest population share of 50.8 percent and a consumption per capita of N$23 626, which was still below the national 
+average.
+Table 10.1.3 Annual consumption by main language spoken in the household
+Main language 
+spoken
+Households Population Average 
+Household size Total Consumption Average household 
+consumption
+Consumption 
+per capita
+% % Million N$ % N$ N$
+Khoisan 1.1 1.5 5.6 242 0.4 39 606 7 088
+Zambezi languages 4.3 4.2 4.1 1 590 2.5 67 928 16 489
+Otjiherero 9.1 8.9 4.1 5 016 7.7 101 231 24 827
+Rukavango 9.2 11.8 5.4 3 573 5.5 71 021 13 274
+Nama/Damara 11.6 12 4.3 5 938 9.2 93 948 21 661
+Oshiwambo 51.5 50.8 4.1 27 369 42.2 97 669 23 626
+Setswana 0.2 0.2 2.7 126 0.2 96 116 35 966
+Afrikaans 7.4 6.3 3.6 10 422 16.1 258 406 72 017
+German 0.4 0.2 2.4 1 014 1.6 483 059 199 330
+English 1.4 1.1 3.1 3 204 4.9 409 955 133 256
+Other European 0.6 0.4 3.0 826 1.3 270 465 89 087
+Other African 1.1 0.7 2.8 1 316 2 218 232 79 018
+Others 2.1 1.9 3.8 4 212 6.5 376 276 97 793
+   
+Total 100 100 4.2 64 849 100 119 065 28 434
+97
+10. Annual Consumption
+
+
+===== PAGE 98 =====
+Households that reported commercial farming as the main source of income had the highest average household consumption 
+and consumption per capita of N$478 749 and N$132 016 (Table 10.1.4), respectively. Furthermore, households where the 
+subsistence farming is the main source of income had a low per capita consumption of N$13 836. The population share of 
+the commercial farming households was very low, (0.3 percent) and they also had a low average household size of 3.6, while 
+those for the subsistence farming households were 14.2 percent and 5.6 percent, respectively. The households who reported 
+salaries and wages as their main source of income had the highest population share of 45.1 percent and contributes 59.4 
+percent towards total consumption with a consumption per capita of N$37 399.
+Households whose main source of income is business activities (non-farming) and others had a higher consumption per capita 
+than the national average. The households who reported any of the remaining categories as their main source of income 
+had low consumption per capita than the national average of N$28 434. Among this group the highest population share of 
+15.4 percent was observed for the households with pension as the main source of income but having a low consumption per 
+capita of N$14 990.
+Table 10.1.4 Annual consumption by main source of income
+Main source of 
+income
+Households Population Average 
+Household size Total Consumption Average household 
+consumption
+Consumption 
+per capita
+% % Million N$ % N$ N$
+Salaries & wages 53.6 45.1 3.5 38 499 59.4 131 993 37 399
+Pension 11.0 15.4 5.9 5 282 8.1 88 045 14 990
+Subsistence farming 10.6 14.2 5.6 4 492 6.9 77 447 13 836
+Business income 9.1 9.4 4.3 7 767 12 156 930 36 141
+Remittances/grants 9.6 10.1 4.4 4 655 7.2 88 850 20 180
+Drought/in-kind 
+receipts 2.7 2.6 4.1 653 1 44 280 10 885
+Commercial farming 0.3 0.3 3.6 876 1.4 478 749 132 016
+Others 3.0 2.7 3.8 2 626 4 158 854 42 298
+   
+Total 100 100 4.2 64 849 100 119 065 28 434
+Households are classified into percentile groups and deciles based on the adjusted per capita income (APCI) as indicated in 
+Table 10.1.5. The first percentile group 1-25 includes the 25 percent of households with the lowest APCI. The last group 99 – 
+100 includes the 2 percent households with the highest APCI. The deciles divide the households into ten equal sized groups.
+Both the percentile groups and the deciles revealed the disparities that exist among the Namibian households with regard 
+to the distribution of household consumption, which is skewed to the right. The 25 percent of the households in the first 
+percentile group 1-25 which had on the average 6 to 7 persons, contributed 3.7 percent to the total consumption. The 2 
+percent of the households in the last percentile group had only 2 to 3 persons in the household and their contribution to 
+the total consumption is 22.7 percent, which was more than six times the first group even though the population share 
+of the first group was about 16 percent. The average household consumption of the first percentile group was N$27 301 
+compared to the N$733 245 of the last group which was about 26 times larger . Disparity becomes even more evident when 
+consumption per capita is considered when N$4 194 of the first group is compared against the N$322 808 of the second 
+group which was about 75 times higher .
+Deciles also revealed a similar picture where the 10th decile has a per capita consumption of N$142 637 compared to the 
+N$2 566 of the first decile which was about 55 times higher .
+98
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 99 =====
+Table 10.1.5 Annual consumption by percentile group and deciles after adjusted per capita income
+Percentile 
+group/deciles
+Households Population Average 
+Household size Total Consumption Average household 
+consumption
+Consumption 
+per capita
+% % Million N$ % N$ N$
+Percentiles
+1-25 25.0 16.1 6.5 2 391 3.7 27 301 4 194
+26-50 25.0 20.7 5.1 5 436 8.4 48 160 9 533
+51-75 25.0 26.4 4.0 10 847 16.7 75 540 19 017
+76-90 15.0 20.2 3.1 13 646 21 123 911 39 912
+91-95 5.0 8.0 2.6 8 863 13.7 202 523 77 670
+96-98 3.0 4.9 2.6 8 948 13.8 335 875 130 903
+99-100 2.0 3.7 2.3 14 719 22.7 733 245 322 808
+Total 100 100 4.2 64 849 100 119 065 28 434
+Deciles
+1 10 5.9 7.1 585 0.9 18 299 2 566
+2 10 6.6 6.4 1 087 1.7 30 377 4 766
+3 10 7.4 5.7 1 530 2.4 38 013 6 704
+4 10 7.9 5.3 2 030 3.1 46 995 8 891
+5 10 9.0 4.6 2 595 4 52 693 11 397
+6 10 9.8 4.3 3 379 5.2 63 403 14 801
+7 10 10.6 4.0 4 555 7 78 910 19 959
+8 10 12.4 3.4 6 371 9.8 94 622 27 978
+9 10 13.8 3.0 10 188 15.7 135 176 44 673
+10 10 16.6 2.5 32 529 50.2 359 540 142 637
+Figure 10.1.2 presents a comparison of monthly per capita consumption since 2003/2004 and it shows that the monthly per 
+capita consumption had increased over the years, from N$900 in 2003/2004 to N$2 213 in 2015/2016.
+Figure 10.1.2 Monthly per capita consumption (N$), 2003/2004 to 2015/2016
+2003/2004 2009/2010 2015/2016
+99
+10. Annual Consumption
+
+
+===== PAGE 100 =====
+11. Distribution of annual 
+consumption
+Tables in this chapter are about distribution of consumption of selected consumption groups. Food consumption ratio and 
+type of transaction show relationships with various household characteristics such as household composition, orphan-hood 
+and income. 
+11.1 Consumption Groups
+Table 11.1.1 shows that households in Namibia spent 36.3 percent of their total expenditure on food and beverages (including 
+alcoholic beverages and tobacco), 31.8 percent on housing, 7.5 percent on transport and communication and 10.8 percent 
+of consumption on “other” goods and services. The category “other” includes recreation, culture, accommodation services 
+and miscellaneous goods and services. As it was demonstrated during the NHIES 2003/04 and NHIES 2009/2010 surveys 
+data, Education and Health continued to make up a very small proportion of total household consumption with 2.6 percent 
+and 1.6 percent respectively, while the proportion of consumption on clothing and footwear reported was 4.2 percent.
+It was also observed that urban households continued to spend a smaller proportion of their consumption on food and 
+beverages (26.9 percent) than rural households (56.6 percent). Nevertheless, urban households tend to spend a large 
+proportion of their consumption on housing (35.4 percent), a trend observed in 2003/04 and 2009/2010.
+The higher proportion of food consumption, between 48 percent and 64 percent, was observed in Omusati, Kavango West, 
+Ohangwena, Oshikoto, Kunene and Oshana regions. High proportion of consumption on housing, between 37 percent and 
+39 percent were observed in the regions of Erongo, Hardap and Khomas.
+Table 11.1.1 Annual consumption by consumption group, region and urban/rural areas
+Region             
+Urban/Rural
+Annual consumption, % Total household 
+consumption
+Average household 
+consumption
+Food and 
+beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Namibia 36.3 31.8 4.2 1.6 2.6 5.3 7.5 10.8 100 64 849 119 065
+  
+Urban 26.9 35.4 4.8 2.0 3.2 5.7 8.9 13.0 100 44 428 150 692
+Rural 56.6 23.9 2.8 0.9 1.2 4.3 4.6 5.8 100 20 421 81 742
+!Karas 31.5 28.5 3.2 1.9 2.4 5.9 9.8 16.9 100 2 754 116 875
+Erongo 23.1 38.6 5.3 1.8 1.8 6.1 10.5 12.8 100 7 518 128 616
+Hardap 26.3 38.7 3.8 1.3 1.3 5.9 9.9 12.7 100 3 055 146 157
+Kavango East 42.3 27.3 3.8 1.0 2.1 6.4 6.1 10.9 100 1 767 69 844
+Kavango West 57.0 21.3 3.4 1.2 1.5 4.9 5.2 5.5 100 1 065 73 358
+Khomas 25.5 36.9 4.5 2.5 4.1 5.5 8.0 13.0 100 23 534 209 555
+100
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+11. Distribution of annual consumption
+
+===== PAGE 101 =====
+Region             
+Urban/Rural
+Annual consumption, % Total household 
+consumption
+Average household 
+consumption
+Food and 
+beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Kunene 50.5 24.4 4.0 1.4 2.2 5.7 4.6 7.1 100 1 344 62 612
+Ohangwena 56.0 25.9 3.8 0.8 0.9 3.8 4.7 4.2 100 4 581 94 482
+Omaheke 46.7 24.6 4.3 1.3 1.7 4.7 9.2 7.3 100 1 554 79 140
+Omusati 63.5 21.6 3.2 0.5 1.8 4.1 1.6 3.8 100 3 599 67 792
+Oshana 47.9 23.5 4.3 0.6 2.1 3.9 8.8 8.8 100 5 327 117 508
+Oshikoto 53.5 28.0 2.4 0.6 1.2 3.8 3.9 6.5 100 3 725 89 944
+Otjozondjupa 38.4 28.5 3.7 1.7 1.6 5.5 7.1 13.6 100 3 816 99 805
+Zambezi 41.5 22.9 5.7 1.0 1.9 10.8 9.7 6.5 100 1 209 55 112
+Table 11.1.2 presents the distribution of annual consumption by area and sex of the head of the household. The result 
+indicates that consumption on food and beverages was higher in female-headed households than in male-headed households 
+with 41 percent of the total annual consumption compared to 33.6 percent in male-headed households. The distribution of 
+consumption on housing, clothing/footwear, health, education and furnishing did not differ much between female-headed 
+and male-headed households. However, for male-headed households, 8.6 percent of the annual consumption is spent on 
+transport/communication and 11.3 percent on other items, compared to 5.7 percent and 9.9 percent respectively for female-
+headed households. This difference in consumption pattern was reflected in both urban and rural households, except for 
+consumption on housing in urban areas, where a higher proportion was observed among female-headed households with 
+36.1 percent.
+Table 11.1.2 Annual consumption by consumption group, urban/rural areas and sex of head of household
+Urban/Rural Sex of 
+head
+Annual consumption, % Total household 
+consumption
+Average household 
+consumption
+Food and 
+beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Namibia
+Female 41.0 30.5 3.9 1.3 2.9 4.7 5.7 9.9 100 23 824 99 343
+Male 33.6 32.5 4.3 1.8 2.3 5.6 8.6 11.3 100 41 025 134 580
+Total 36.3 31.8 4.2 1.6 2.6 5.3 7.5 10.8 100 64 849 119 065
+Urban
+Female 27.5 36.1 4.6 1.7 4.0 5.4 7.7 12.9 100 15 017 121 456
+Male 26.7 35.0 4.9 2.2 2.8 5.9 9.5 13.1 100 29 411 171 807
+Total 26.9 35.4 4.8 2.0 3.2 5.7 8.9 13.0 100 44 428 150 692
+Rural
+Female 64.0 20.9 2.7 0.6 1.2 3.6 2.4 4.6 100 8 807 75 808
+Male 51.0 26.1 2.8 1.1 1.1 4.9 6.3 6.7 100 11 614 86 899
+Total 56.6 23.9 2.8 0.9 1.2 4.3 4.6 5.8 100 20 421 81 742
+101
+11. Distribution of annual consumption
+
+
+===== PAGE 102 =====
+Table 11.1.3 shows major differences among households speaking different main languages. The Khoisan-speaking 
+households had the lowest annual average household consumption of N$39 606 and the highest proportion spent on 
+food and beverages (73.6 percent). German-speaking households and households speaking English had the highest annual 
+average household consumption of N$483 059 and N$409 955 respectively. They also had the lowest spending on food and 
+beverages with English-speaking households spending 13.6 percent while German-speaking households spent 20.3 percent.
+Households where the main languages spoken were Khoisan, Rukavango, Zambezi languages or Oshiwambo languages, had 
+a lower proportion of consumption on housing, 13.2 percent, 24.3 percent, 25 percent and 27.4 percent respectively.
+Table 11.1.3 Annual consumption by consumption group and main language spoken in the household
+Main language spoken
+Annual consumption, %
+Total 
+household 
+consumption
+Average 
+household 
+consumption
+Food and beverages
+Housing
+Clothing and footwear
+Health
+Education
+Furnishing and equipment
+Transport and communication
+Other
+Total
+Million N$ N$
+Khoisan 73.6 13.2 2.9 0.4 0.4 2.1 3.7 4.1 100 242 39 606
+Zambezi languages 37.9 25.0 6.1 1.3 2.7 9.4 8.2 9.4 100 1 590 67 928
+Otjiherero 41.5 30.7 3.9 1.1 2.6 4.2 6.7 9.3 100 5 016 101 231
+Rukavango 46.6 24.3 3.8 1.0 2.0 5.3 6.5 10.4 100 3 573 71 021
+Nama/Damara 40.3 30.6 4.5 1.0 2.2 4.3 5.8 11.2 100 5 938 93 948
+Oshiwambo 45.0 27.4 4.4 0.9 2.4 4.2 7.2 8.5 100 27 369 97 669
+Setswana 29.4 42.1 4.8 0.8 4.0 4.0 3.2 12.7 100 126 96 116
+Afrikaans 24.2 38.5 3.5 1.8 2.6 7.3 8.2 13.8 100 10 422 258 406
+German 20.3 41.3 1.8 5.0 3.9 4.6 9.5 13.4 100 1 014 483 059
+English 13.6 32.8 4.8 7.1 2.4 5.1 13.9 20.3 100 3 204 409 955
+Other European 18.3 35.0 8.2 2.2 5.7 16.6 2.9 11.0 100 826 270 465
+Other African 18.8 39.3 3.7 4.6 4.0 7.4 8.9 13.2 100 1 316 218 232
+Others 16.0 50.4 3.1 2.4 2.9 5.6 7.8 11.8 100 4 212 376 276
+Total 36.3 31.8 4.2 1.6 2.6 5.3 7.5 10.8 100 64 849 119 065
+Households that reported drought/in-kind receipts, pension and subsistence farming as their main source of income had 
+the highest proportion of consumption on food and beverages (69.1, 64.1, and 63.9 percent). Similarly, Commercial farmers 
+spend about 27 percent of their consumption on food and beverages.
+102
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 103 =====
+Table 11.1.4 Annual consumption by consumption group and main source of income
+Main source of 
+income
+Annual consumption, % Total 
+household 
+consumption
+Aver age 
+household 
+consumption
+Food and 
+beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Salaries & wages 30.0 31.8 5.1 2.0 2.9 5.9 9.1 13.3 100 38 499 131 993
+Pension 64.1 22.8 1.8 1.0 1.2 3.1 2.7 3.3 100 5 282 88 045
+Subsistence farming 63.9 23.1 2.4 0.6 1.0 3.4 2.7 2.9 100 4 492 77 447
+Business income 30.4 37.5 3.7 1.3 2.5 6.3 7.8 10.5 100 7 767 156 930
+Remittances/grants 45.5 29.6 3.7 0.7 3.9 3.6 4.8 8.2 100 4 655 88 850
+Drought/in-kind receipts 69.1 18.4 2.6 0.5 2.3 2.5 2.0 2.8 100 653 44 280
+Commercial farming 27.6 31.5 0.6 1.7 1.0 8.9 14.0 14.6 100 876 478 749
+Others 21.2 55.0 2.4 2.1 1.3 3.7 5.9 8.3 100 2 626 158 854
+Total 36.3 31.8 4.2 1.6 2.6 5.3 7.5 10.8 100 64 849 119 065
+The percentile groups showed a skewed distribution of average household consumption whereby the last two percent of 
+households reported an average household consumption of N$733 245 compared to N$27 301 reported by the first quarter . 
+The share of housing consumption was highest in the last two percent of households compared to other consumption items.
+The decile grouping showed a clear increasing trend on furnishing/equipment, transport and communication and other 
+consumption, increasing from the first to the last decile as average household consumption increased. Food/beverages 
+consumption on the other hand, decreased with an increase in the average household consumption.
+Table 11.1.5 Annual consumption by consumption group and percentile group after adjusted per capita income
+Percentile group/ 
+deciles
+Annual consumption, % Total household 
+consumption
+Average household 
+consumption
+Food and beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Percentiles
+1-25 57.1 22.4 3.8 0.7 2.4 4.1 3.5 6.0 100 2 391 27 301
+26-50 55.2 23.1 4.2 0.6 1.8 4.4 3.6 6.9 100 5 436 48 160
+51-75 47.7 26.0 4.1 1.0 2.8 4.9 4.6 9.0 100 10 847 75 540
+76-90 36.8 31.8 5.1 1.3 2.9 5.5 5.7 11.0 100 13 646 123 911
+91-95 30.2 33.4 5.1 1.9 3.8 5.8 7.0 12.9 100 8 863 202 523
+96-98 25.3 36.8 4.3 1.4 2.9 5.7 10.8 12.8 100 8 948 335 875
+99-100 27.4 36.7 2.8 3.0 1.4 5.2 11.9 11.6 100 14 719 733 245
+Total 36.3 31.8 4.2 1.6 2.6 5.3 7.5 10.8 100 64 849 119 065
+103
+11. Distribution of annual consumption
+
+
+===== PAGE 104 =====
+Percentile group/ 
+deciles
+Annual consumption, % Total household 
+consumption
+Average household 
+consumption
+Food and beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Deciles
+1 55.7 23.4 3.6 0.7 2.7 4.6 3.6 5.6 100 585 18 299
+2 56.2 22.7 4.0 0.7 2.8 4.0 3.3 6.2 100 1 087 30 377
+3 58.6 20.9 4.0 0.6 2.0 4.4 3.5 6.1 100 1 530 38 013
+4 56.5 22.0 3.9 0.7 1.8 4.1 3.9 7.0 100 2 030 46 995
+5 53.6 24.7 4.4 0.6 1.6 4.5 3.5 7.1 100 2 595 52 693
+6 52.5 24.5 3.8 0.9 2.2 4.3 4.1 7.8 100 3 379 63 403
+7 46.8 26.0 4.1 1.1 2.5 5.3 5.0 9.2 100 4 555 78 910
+8 42.3 28.8 4.5 0.9 3.3 5.3 4.8 10.0 100 6 371 94 622
+9 35.2 32.5 5.3 1.4 3.0 5.5 5.9 11.3 100 10 188 135 176
+10 27.6 35.8 3.8 2.3 2.5 5.5 10.3 12.3 100 32 529 359 540
+11.2 Poverty and Inequality
+In 2003/2004 Namibia introduced a paradigm shift from the use of the conventional food consumption ratio to the use of the 
+cost of basic needs approach as a measure of the poverty threshold. Poverty thresholds are particularly useful for creation 
+of the poverty profiles, poverty mapping, estimating deprivation indices, implementing poverty social impact analysis on 
+the poor and the vulnerable. It is also used for exploring and re-evaluating determinants of poverty and ultimately guiding 
+policy interventions aimed at eradicating poverty as stipulated in the National Development Plans, Vision 2030, the Harambe 
+Prosperity Plan, the Africa Agenda 2063 and in the Sustainable Development Goals (SDGs).
+11.2.1 Poverty lines
+In this chapter poverty is defined as the number of people who are unable to command sufficient resources to satisfy basic 
+needs. They are counted as the total number of people living below a specified minimum level of income or below a national 
+poverty line. Table 11.2.1 shows the estimated poverty lines for 2015/2016. 
+The table further shows the computed poverty lines for 2015/2016 periods using a similar methods used in 2003/2004 and 
+2009/2010. The poverty lines (both the lower and upper bound) are calculated as the amount below which persons are 
+classified as severely poor or simply as poor. The figures are adjusted for inflation effects. The food poverty line estimate for 
+2015/2016 is N$ 293.1, with the lower bound poverty line estimated at N$ 389.3 and the upper bound poverty line at N$ 
+520.8.
+Table 11.2.1 Namibia’s poverty lines (current ND/adult/month), 2003/04-2015/2016
+Poverty lines 2003/2004
+N$
+2009/2010
+N$
+2015/2016
+N$
+FPL (Food poverty line) 127.15 204.05 293.1
+LBPL (Lower bound poverty line) 184.56 277.54 389.3
+UBPL (Upper bound poverty line) 262.45 377.96 520.8
+104
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 105 =====
+The upper bound poverty line identifies persons that are considered to be poor while the lower bound poverty line 
+identifies persons that are food poor since their total consumption expenditures are insufficient to meet their daily calorific 
+requirement. For instance any person who was not able to spend at least N$389.30 per month on basic necessities was 
+considered severely poor. A person who was not able to spend at least N$520.80 per month on basic needs was considered 
+to be poor.
+Table 11.2.2 summarizes a selection of the main findings of the poverty estimates. Most of the estimates suggested that 
+poverty has further decreased during the last five years. In total 6.1 percent of the population (139 124 persons) in the 
+country could not afford to buy the minimum (2 100 kcal) calories per day. The table also revealed that 10.7 percent of the 
+population (244 037 persons) were still below the lower bound poverty line while 17.4 percent of the population (396,845) 
+were still below the upper bound poverty line.
+Table 11.2.2 Selected inequality and poverty estimates, 2003/04-2015/2016
+ 2003/04 2009/2010 2015/2016  diff. (%) diff. (%) diff. (%)
+ 1 2 3  (2) - (1) (3)- (2) (3) - (1)
+Population  1 817 251  2 066 398  2 280 716  13.7 10.4 25.5
+FOOD POVERTY LINE
+Headcount ratio (%) 11.0 7.2 6.1  -34.3 -15.8 -44.6
+LOWER POVERTY LINE
+Headcount ratio (%) 21.8 15.4 10.7  -29.3 -30.7 -51.0
+UPPER POVERTY LINE
+Headcount ratio (%) 37.5 28.8 17.4  -23.4 -39.5 -53.7
+Table 11.2.3 shows the incidence, depth and severity of poverty as measured by the conventional P0, P1 and P2 indices 
+respectively for both the upper and lower bound poverty lines. According to these measures, 17.4 percent of the population 
+in Namibia were considered poor using the upper bound poverty line (N520.8). This indicated a decline in poverty levels 
+since 2009/2010.
+Table 11.2.3 Incidence, depth and severity of poverty by category of poor persons, 2015/2016
+Incidence (P0) Depth (P1) Severity (P2)
+Poor 17.4% 6.0% 2.9
+Severely poor 10.7% 3.4% 1.5
+   
+On average those poor people were just 6.0 percent below the poverty line, meaning that they were N$31.2 on average 
+below the upper bound poverty line. In other words, they needed just N$31.2 each to be removed from poverty.
+P2 shows the severity index over time. The measurement of the severity of poverty gives a higher weight to the poorest of 
+the poor. This measure can be particularly useful in tracking developments for the poorest over time and comparing severe 
+deprivation across groups. About 10.7 percent of the population were severely poor or food poor as measured by the lower 
+bound poverty line of N$389.3. On average, severely poor people were just 3.4 percent below the severe poverty line. This 
+measurement of the depth of severe poverty says that an average of N$13.2 additional consumption expenditure per person 
+would be needed to lift severely poor Namibians out of severe poverty (that is, 3.4 percent times N$389.3). 
+105
+11. Distribution of annual consumption
+
+
+===== PAGE 106 =====
+Figure 11.2.1 shows the incidence of poverty by sex of the head of household. The incidence of poverty in female-headed 
+households is higher with 19.2 percent compared to the male-headed households with 15.8 percent. The female-headed 
+households also have a larger incidence of severely poor with 11.7 percent compared to 9.9 percent for male-headed 
+households. Comparisons with the 2009/2010 survey show that poverty levels have fallen from 22.4 to 19.2 percent for 
+female-headed households and from 17.6 to 15.8 percent for male-headed households, respectively. The incidence of 
+severely poor households has only slightly increased from 11.1 to 11.7 percent for female-headed households and from 
+8.5 to 9.9 percent for male-headed households. The statistics shows that despite the overall reductions in the incidence of 
+poverty, the incidence of severely poor households, slightly increased and still remains disproportionately higher in female 
+headed households.  
+Figure 11.2.1 Incidence of Poverty by Sex of head of household
+Figure 11.2.2 indicates that the poor are disproportionately located in rural areas. About 25.1 percent of rural households 
+are poor, compared to 8.6 percent for urban households. The incidence of severely poor households is also higher among 
+rural households, where 15.9 percent of the households were found to be severely poor compared to 4.8 percent in urban 
+areas. When compared to the 2009/2010 NHIES, the number of severely poor people in rural areas has increased from 13.56 
+percent to 15.9 percent.
+Figure 11.2.2 Incidence of Poverty by Urban and Rural Areas
+106
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 107 =====
+Figure 11.2.3 shows the distribution of poverty across the country. The dark colours represent regions with higher poverty 
+levels and the light colours the regions with lower poverty levels. There are very high levels of poverty in the Kunene, 
+Kavango East, Zambezi and Omaheke regions. These regions have poverty levels above the national average of 17.4 percent. 
+Lower levels of poverty are observed in Khomas, Erongo and !Karas regions. 
+Similarly, the distribution of severely poor households across the country is highly concentrated in Kunene, Kavango East, 
+Zambezi and Omaheke regions. These regions have severely poverty rate above the national average of 10.7%.  Lower levels 
+of severely poor are found in Khomas and  Erongo regions.
+Figure 11.2.3 Distribution of Poverty by Regions
+11.3 The GINI-Coefficient
+The GINI coefficient for Namibia over the three years survey periods is represented in figure 11.3.1 below for 2003/2004, 
+2009/2010 and 2015/2016 and is 0.60, 0.58 and 0.56 respectively. The GINI coefficient is calculated on the adjusted per 
+capita income for every single household member . Thus, it shows that inequality in the distribution of income has decreased 
+albeit incrementally. Despite this decline however, the level of inequality in Namibia remains among the highest in the world.
+Figure 11.3.1 Lorenz diagram for income distribution among the population in Namibia
+107
+11. Distribution of annual consumption
+
+
+===== PAGE 108 =====
+Appendix 1: Detailed Tables
+Table 1 Annual consumption by urban/rural areas and region 
+Region
+Households Population
+Average 
+Household 
+size
+Total Consumption
+Average 
+household 
+consumption
+Consumption per 
+capita
+% % Million N$ % N$ N$
+!Karas
+Urban 58.5 68.5 4.2 1 729 62.8 125 449 30 014
+Rural 41.5 31.5 2.7 1 026 37.3 104 801 38 735
+Total 100 100 3.6 2 754 100 116 875 32 760
+Erongo
+Urban 89.9 89.7 3.0 7 115 94.6 135 340 45 105
+Rural 10.1 10.3 3.1 403 5.4 68 502 22 250
+Total 100 100 3.0 7 518 100 128 616 42 752
+Hardap
+Urban 70.1 78.5 4.6 2 167 70.9 147 951 32 235
+Rural 29.9 21.5 2.9 888 29.1 141 958 48 230
+Total 100 100 4.1 3 055 100 146 157 35 675
+Kavango East
+Urban 46.1 40.4 5.1 1 032 58.4 88 421 17 474
+Rural 53.9 59.6 6.4 735 41.6 53 933 8 440
+Total 100 100 5.8 1 767 100 69 844 12 091
+Kavango West
+Urban 7.2 5.7 4.8 93 8.7 89 011 18 419
+Rural 92.8 94.3 6.2 972 91.3 72 147 11 620
+Total 100 100 6.1 1 065 100 73 358 12 006
+Khomas
+Urban 96.2 96.1 3.6 23 022 97.8 213 040 59 869
+Rural 3.8 3.9 3.7 512 2.2 120 766 32 719
+Total 100 100 3.6 23 534 100 209 555 58 807
+Kunene
+Urban 41.9 42.3 4.5 636 47.3 70 795 15 720
+Rural 58.1 57.7 4.4 708 52.7 56 718 12 838
+Total 100 100 4.5 1 344 100 62 612 14 059
+Ohangwena
+Urban 18.0 9.7 2.8 777 17.0 88 927 31 630
+Rural 82.0 90.3 5.8 3 804 83.0 95 704 16 627
+Total 100 100 5.2 4 581 100 94 482 18 082
+108
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 109 =====
+Region
+Households Population
+Average 
+Household 
+size
+Total Consumption
+Average 
+household 
+consumption
+Consumption per 
+capita
+% % Million N$ % N$ N$
+Omaheke
+Urban 46.8 49.4 4.0 796 51.2 86 586 21 777
+Rural 53.2 50.6 3.6 758 48.8 72 588 20 226
+Total 100 100 3.8 1 554 100 79 140 20 992
+Omusati
+Urban 9.3 4.7 2.3 329 9.1 66 406 28 274
+Rural 90.7 95.3 4.9 3 270 90.9 67 934 13 806
+Total 100 100 4.7 3 599 100 67 792 14 484
+Oshana
+Urban 54.5 42.9 3.2 2 891 54.3 117 083 36 141
+Rural 45.5 57.1 5.2 2 436 45.7 118 017 22 840
+Total 100 100 4.1 5 327 100 117 508 28 541
+Oshikoto
+Urban 17.6 11.7 3.1 722 19.4 99 331 32 172
+Rural 82.5 88.3 5.0 3 003 80.6 87 946 17 660
+Total 100 100 4.6 3 725 100 89 944 19 352
+Otjozondjupa
+Urban 58.0 60.7 4.2 2 464 64.6 111 063 26 658
+Rural 42.0 39.3 3.7 1 352 35.4 84 244 22 572
+Total 100 100 4.0 3 816 100 99 805 25 051
+Zambezi
+Urban 32.0 30.2 4.2 655 54.2 93 190 22 336
+Rural 68.0 69.8 4.5 555 45.9 37 178 8 174
+Total 100 100 4.4 1 209 100 55 112 12 446
+Namibia
+Urban 54.1 46.9 3.6 44 428 68.5 150 692 41 575
+Rural 45.9 53.1 4.9 20 421 31.5 81 742 16 848
+Total 100 100 4.2 64 849 100 119 065 28 434
+ 
+109
+Appendix 1: Detailed Tables
+
+
+===== PAGE 110 =====
+Table 2 Annual consumption by group and urban/rural areas 
+Region Urban/Rural
+Annual consumption, % Total 
+household 
+consumption
+Average 
+household 
+consumption
+Food and 
+beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+!Karas
+Urban 31.7 31.1 3.3 1.6 2.5 4.9 7.6 17.2 100 1 729 125 449
+Rural 31.2 24.0 2.9 2.2 2.3 7.5 13.5 16.4 100 1 026 104 801
+Total 31.5 28.5 3.2 1.9 2.4 5.9 9.8 16.9 100 2 754 116 875
+Erongo
+Urban 22.6 38.7 5.4 1.7 1.9 6.0 10.8 12.8 100 7 115 135 340
+Rural 32.3 36.2 4.5 2.5 0.7 6.0 5.0 12.7 100 403 68 502
+Total 23.1 38.6 5.3 1.8 1.8 6.1 10.5 12.8 100 7 518 128 616
+Hardap
+Urban 23.5 36.7 4.5 1.4 1.6 6.6 11.1 14.5 100 2 167 147 951
+Rural 32.8 43.6 2.1 1.4 0.6 4.4 6.8 8.3 100 888 141 958
+Total 26.3 38.7 3.8 1.3 1.3 5.9 9.9 12.7 100 3 055 146 157
+Kavango East
+Urban 31.6 32.2 4.7 1.0 2.5 7.2 7.8 13.2 100 1 032 88 421
+Rural 57.4 20.5 2.7 1.0 1.5 5.3 3.7 7.9 100 735 53 933
+Total 42.3 27.3 3.8 1.0 2.1 6.4 6.1 10.9 100 1 767 69 844
+Kavango West
+Urban 28.0 31.2 6.5 1.1 2.2 7.5 11.8 10.8 100 93 89 011
+Rural 59.8 20.4 3.1 1.2 1.4 4.6 4.5 5.0 100 972 72 147
+Total 57.0 21.3 3.4 1.2 1.5 4.9 5.2 5.5 100 1 065 73 358
+Khomas
+Urban 25.1 36.9 4.5 2.5 4.2 5.5 8.2 13.1 100 23 022 213 040
+Rural 41.4 38.9 1.6 0.4 0.2 3.9 2.5 11.1 100 512 120 766
+Total 25.5 36.9 4.5 2.5 4.1 5.5 8.0 13.0 100 23 534 209 555
+Kunene
+Urban 32.9 28.8 5.0 2.4 4.1 7.2 6.8 12.9 100 636 70 795
+Rural 66.2 20.5 3.1 0.6 0.6 4.1 2.7 2.0 100 708 56 718
+Total 50.5 24.4 4.0 1.4 2.2 5.7 4.6 7.1 100 1 344 62 612
+Ohangwena
+Urban 43.9 26.4 6.8 1.8 0.4 6.0 5.4 9.1 100 777 88 927
+Rural 58.5 25.7 3.1 0.6 1.0 3.3 4.5 3.2 100 3 804 95 704
+Total 56.0 25.9 3.8 0.8 0.9 3.8 4.7 4.2 100 4 581 94 482
+110
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 111 =====
+Region Urban/Rural
+Annual consumption, % Total 
+household 
+consumption
+Average 
+household 
+consumption
+Food and 
+beverages
+Housing
+Clothing and 
+footwear
+Health
+Education
+Furnishing and 
+equipment
+Transport and 
+communication
+Other
+Total Million N$ N$
+Omaheke
+Urban 31.8 30.2 6.2 1.4 3.0 6.3 10.7 10.6 100 796 86 586
+Rural 62.4 18.9 2.4 1.2 0.4 3.2 7.7 4.0 100 758 72 588
+Total 46.7 24.6 4.3 1.3 1.7 4.7 9.2 7.3 100 1 554 79 140
+Omusati
+Urban 42.9 29.5 5.8 0.3 3.3 5.5 4.0 9.1 100 329 66 406
+Rural 65.5 20.9 3.0 0.5 1.6 3.9 1.3 3.3 100 3 270 67 934
+Total 63.5 21.6 3.2 0.5 1.8 4.1 1.6 3.8 100 3 599 67 792
+Oshana
+Urban 32.5 28.9 5.8 0.8 2.8 4.6 12.4 12.1 100 2 891 117 083
+Rural 66.2 17.2 2.5 0.5 1.2 3.0 4.4 4.9 100 2 436 118 017
+Total 47.9 23.5 4.3 0.6 2.1 3.9 8.8 8.8 100 5 327 117 508
+Oshikoto
+Urban 35.3 33.1 5.4 1.1 1.7 5.4 5.4 12.6 100 722 99 331
+Rural 57.8 26.8 1.7 0.5 1.1 3.5 3.6 5.0 100 3 003 87 946
+Total 53.5 28.0 2.4 0.6 1.2 3.8 3.9 6.5 100 3 725 89 944
+Otjozondjupa
+Urban 33.6 31.8 4.3 1.5 2.2 5.3 7.0 14.3 100 2 464 111 063
+Rural 47.1 22.3 2.5 1.9 0.7 5.8 7.5 12.3 100 1 352 84 244
+Total 38.4 28.5 3.7 1.7 1.6 5.5 7.1 13.6 100 3 816 99 805
+Zambezi
+Urban 29.9 31.3 5.2 1.1 2.4 9.3 12.2 8.7 100 655 93 190
+Rural 55.3 13.0 6.5 0.9 1.3 12.4 6.7 4.0 100 555 37 178
+Total 41.5 22.9 5.7 1.0 1.9 10.8 9.7 6.5 100 1 209 55 112
+Namibia
+Urban 26.9 35.4 4.8 2.0 3.2 5.7 8.9 13.0 100 44 428 150 692
+Rural 56.6 23.9 2.8 0.9 1.2 4.3 4.6 5.8 100 20 421 81 742
+Total 36.3 31.8 4.2 1.6 2.6 5.3 7.5 10.8 100 64 849 119 065
+ 
+111
+Appendix 1: Detailed Tables
+
+
+===== PAGE 112 =====
+Table 3 Households by ownership of and access of assets
+Assets Owns Has Access Has no access Total
+Motor car, station wagon 15.9 30.9 53.2 100
+Buses & Mini-buses 0.7 29.9 69.4 100
+Bakkies and 4-wheel drives 11.4 35.9 52.6 100
+Motor cycle/scooter 1.0 3.4 95.6 100
+Bicycle 10.8 10.0 79.3 100
+Electric stove 35.4 5.8 58.7 100
+Gas or paraffin stove 23.0 4.6 72.4 100
+Microwave oven 25.2 6.0 68.8 100
+Refrigerator 37.8 10.3 51.8 100
+Freezer 17.8 18.9 63.3 100
+Washing machine 18.6 5.2 76.2 100
+Sewing/knitting machine 7.8 11.0 81.2 100
+Radio 45.6 23.7 30.7 100
+Stereo/HiFi/tape recorder 14.3 6.5 79.2 100
+Television 42.5 11.8 45.7 100
+Internet aerial/dish 15.0 8.2 76.7 100
+Video cassette recorder/DVD 18.9 6.2 74.9 100
+Telephone handset/receiver 4.9 9.1 86.0 100
+Cell telephone 93.3 2.5 4.2 100
+Computer-laptop or desktop 18.7 9.2 72.1 100
+Tablet-ipad, etc 4.4 4.7 90.9 100
+Camera 10.3 20.5 69.2 100
+Generator 3.8 6.4 89.8 100
+Living room furniture set 30.6 5.5 63.8 100
+Bedroom furniture set 57.8 3.8 38.5 100
+Dining room/kitchen furniture 25.4 7.4 67.2 100
+Donkey cart/Ox Cart 6.0 9.1 84.9 100
+Plough 15.6 11.3 73.1 100
+Tractor 0.6 16.2 83.2 100
+Wheelbarrow 21.2 15.5 63.3 100
+Grinding mill 0.7 17.4 82.0 100
+112
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report

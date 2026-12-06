@@ -1,0 +1,403 @@
+
+
+===== PAGE 112 =====
+8 Annual consumption and income
+Central Bureau of Statistics 101
+There is a strong correlation between educational attainment of the head of household and 
+consumption in the household (Table 8.1.5). The higher the educational attainment of the 
+head of household, the higher the consumption per capita. In households where the head 
+has no formal education the consumption per capita is N$2 910, compared to N$10 993 in 
+households where the head has attained a secondary education and N$35 329 in households 
+where the head has a tertiary education. 
+Table 8.1.5 
+Annual consumption by highest level of educational attainment 
+of head of household
+Educational  House- Popu- Average Total consumption Average Consumption
+attainment holds lation household household per capita 
+of head size consumption
+ % %  Million N$ % N$ N$
+No formal education 23.8 27.4 5.7 1 461 9.3 16 530 2 910
+Primary 31.4 33.4 5.3 2 591 16.6 22 234 4 233
+Secondary 34.2 30.0 4.3 6 040 38.6 47 584 10 993
+Tertiary 9.9 8.4 4.2 5 454 34.9 147 477 35 329
+Not stated 0.8 0.7 4.2 93 0.6 32 852 7 744
+Total 100 100 4.9 15 639 100 42 078 8 546
+Figure 8.1.5 
+Annual household consumption by highest level of educational attainment 
+of head of household
+0 1 02 03 04 05 0
+Not stated
+Tertiary
+Secondary
+Primary
+No Formal
+Education
+Per cent
+Consumption
+Households
+
+===== PAGE 113 =====
+8 Annual consumption and income
+102 Central Bureau of Statistics
+Consumption per capita is N$67 789 in the relatively few households where commercial 
+farming is the main source of income (Table 8.1.6). This is in contrast with a larger 
+proportion of households which reported subsistence farming as the main source of income 
+but having per capita consumption of N$3 470. The average consumption in households 
+which reported pension as the main source of income is N$24 898.
+Table 8.1.6 
+Annual consumption by main source of income
+Main source  House- Popu- Average Total consumption Average Consumption
+of income holds lation household household per capita 
+size consumption
+ % %  Million N$ % N$ N$
+Salaries/wages 46.3 39.8 4.2 9 599 61.4 55 727 13 165
+Subsistence farming 28.9 36.5 6.2 2 315 14.8 21 530 3 470
+Commercial farming 0.7 0.5 3.3 619 4.0 224 850 67 789
+Business activities 7.1 6.6 4.6 1 664 10.6 63 400 13 772
+Pensions 9.2 9.8 5.3 850 5.4 24 898 4 719
+Remittances/grants 2.8 2.4 4.2 228 1.5 21 675 5 157
+Drought/other receipts 4.0 3.3 4.1 241 1.5 16 150 3 982
+Not stated 0.9 1.0 5.7 122 0.8 37 129 6 515
+Namibia 100 100 4.9 15 639 100 42 078 8 546
+
+===== PAGE 114 =====
+8 Annual consumption and income
+Central Bureau of Statistics 103
+In Table 8.1.7, households are classiﬁ ed in percentile groups and deciles based on adjusted 
+per capita income (APCI). The ﬁ rst percentile group 1-25 includes the 25 per cent households 
+with the lowest APCI. The last group includes the 2 per cent households with the highest 
+APCI. The deciles divide the households in ten equally sized groups. 
+The table illustrates the skewness of consumption distribution among households in 
+Namibia. The 25 per cent households (1-25) with the lowest APCI account for only 6.4 per 
+cent of total annual consumption. On the other hand the two per cent (99-100) households 
+with the highest APCI account for 15 per cent of the total consumption.
+Accordingly, the same skew ness in consumption occurs in the deciles. The ten per cent of 
+households with the lowest adjusted per capita income (decile one) account for only two per 
+cent of the total consumption in Namibia. The ten per cent with the highest incomes (decile 
+ten) account for almost half of all consumption. As a result, the per capita consumption in 
+decile ten is more than 50 times higher than the per capita consumption in decile one (the 
+10 per cent households with the lowest income).
+Table 8.1.7 Annual consumption by percentile group after 
+adjusted per capita income
+Percentile  House- Popu- Average Total consumption Average Consumption
+group holds lation household household per capita 
+Deciles size consumption
+ % %  Million N$ % N$ N$
+Percentiles
+1-25 25.0 34.7 6.8 1 063 6.8 11 432 1 676
+26-50 25.0 27.2 5.4 1 690 10.8 18 195 3 396
+51-75 25.0 21.5 4.2 2 721 17.4 29 283 6 921
+76-90 15.0 11.0 3.6 3 406 21.8 61 151 16 922
+91-95 5.0 3.1 3.1 2 327 14.9 125 210 40 771
+96-98 3.0 1.6 2.6 2 043 13.1 182 475 69 131
+99-100 2.0 0.9 2.3 2 389 15.3 323 386 140 870
+Total 100 100 4.9 15 639 100 42 078 8 546
+Deciles
+1 10 14.9 7.3 317 2.0 8 510 1 158
+2 10 13.4 6.6 474 3.0 12 721 1 931
+3 10 12.4 6.1 570 3.6 15 355 2 521
+4 10 11.1 5.5 649 4.2 17 466 3 198
+5 10 10.1 5.0 744 4.8 20 018 4 038
+6 10 8.9 4.4 874 5.6 23 526 5 363
+7 10 8.5 4.2 1 139 7.3 30 664 7 286
+8 10 7.9 3.9 1 545 9.9 41 523 10 722
+9 10 7.2 3.5 2 570 16.4 69 211 19 604
+10 10 5.7 2.8 6 758 43.2 181 846 65 249
+Monthly per capita consumption for the lowest ten per cent in the income distribution (decile 
+1) increased from N$30 to N$135 or 4.5 times between the two surveys (Table 8.1.8). This 
+contrasts with consumption for the top 10 per cent (decile 10) which increased 1.6 times. But 
+the change in absolute values is greater in the tenth decile than in the ﬁ rst decile. While the 
+monthly consumption of the ﬁ rst decile increased by N$100, the tenth decile increased by 
+N$19 000.
+
+===== PAGE 115 =====
+8 Annual consumption and income
+104 Central Bureau of Statistics
+Table 8.1.8 
+Monthly per capita consumption, 1993/1994-2003/2004 (in N$)
+Deciles 1993/1994 2003/2004 Ratio of 2003/2004 
+to 1993/1994 values
+1 29.74 135.13 4.5
+2 43.11 183.81 4.3
+3 57.40 238.35 4.2
+4 74.47 302.68 4.1
+5 98.85 390.67 4.0
+6 134.79 534.44 4.0
+7 194.17 748.52 3.9
+8 301.52 1 176.32 3.9
+9 687.43 2 579.62 3.8
+10 31 242.11 49 854.20 1.6
+
+===== PAGE 126 =====
+9 Distribution of annual consumption
+Central Bureau of Statistics 115
+9 Distribution of annual consumption
+Tables in this chapter on distribution of consumption of selected consumption groups, 
+food consumption ratio and type of transaction show correlation with various household 
+characteristics such as educational attainment of the head of household, household composition, 
+orphan hood and income, (see deﬁ nition in Chapter 8, “Annual consumption and income”). 
+1.1 Consumption groups 
+ Table 9.1.1 shows that households in Namibia spend 24 per cent of their total expenditures 
+on food and beverages (including alcoholic beverages and tobacco), 21 per cent on housing, 
+16 per cent on transport and communication and 20 per cent of consumption on “other” goods 
+and services. The category “other” includes recreation, culture, accommodation services and 
+miscellaneous goods and services. Education and health make up a very small proportion of 
+total household consumption, 2 and 3 per cent, respectively. 
+Overall, the proportion of household consumption that is spent on food and beverages is highly 
+related to a household’s income.
+Urban households spend a smaller proportion of their consumption on food and beverages 
+(16%) than rural households (39%). However, urban households spend a large proportion of 
+their consumption on housing (24% compared to 17%) 
+The proportion of food consumption is higher in Omusati, Kavango, Ohangwena and Caprivi 
+while housing is higher in Khomas, Erongo and Ohangwena.
+Table 9.1.1 
+Annual consumption by consumption group, region and urban/rural areas
+Region Annual consumption % Total Average 
+Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+       cation   N$ N$
+Caprivi 40.4 14.5 6.6 2.2 2.1 16.2 9.0 9.0 100 452 24 304
+Erongo 17.4 23.5 7.1 2.9 1.9 8.2 14.6 24.4 100 1 460 52 675
+Hardap 22.0 15.9 4.5 1.5 1.2 11.9 20.8 22.1 100 680 41 575
+Karas 22.7 16.6 5.2 1.4 2.0 7.9 18.2 26.0 100 673 43 248
+Kavango 42.8 17.6 5.9 1.4 2.5 7.7 9.6 12.5 100 739 22 849
+Khomas 12.2 26.8 5.4 1.8 3.2 8.2 19.8 22.7 100 5 782 89 065
+Kunene 38.8 17.4 5.6 2.4 1.5 8.4 11.6 14.3 100 346 25 915
+Ohangwena 42.3 23.2 7.1 1.4 1.8 5.2 9.0 10.0 100 821 21 685
+Omaheke 27.7 11.9 4.4 1.9 3.1 10.6 21.1 19.2 100 523 39 152
+Omusati 46.4 16.9 5.4 1.2 2.0 6.0 10.4 11.8 100 994 25 325
+Oshana 28.3 15.5 7.0 1.5 3.1 8.7 17.9 18.0 100 1 396 43 965
+Oshikoto 39.1 13.4 5.9 1.4 5.6 8.4 9.3 17.0 100 818 25 662
+Otjozondjupa 25.4 22.5 6.7 2.1 1.5 8.6 12.4 20.6 100 955 33 251
+Namibia 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100 15 639 42 078
+Urban                                             15.7 23.7 6.3 1.9 2.9 8.3 18.3 22.9 100 9 764 64 863
+Rural                                             38.7 17.2 5.2 1.5 2.3 8.7 12.3 14.0 100 5 875 26 568
+
+===== PAGE 127 =====
+9 Distribution of annual consumption
+116 Central Bureau of Statistics
+Consumption on food and beverages is higher in female headed than in male headed 
+households, 31 per cent of the total annual consumption in a female headed household 
+compared to 22 per cent in a male headed household. The distribution of consumption on 
+housing, clothing/footwear, health, education and furnishing does not differ much between 
+female and male headed households. However, for male headed households, 18 per cent of 
+the annual consumption is spent on transport/communication and 21 per cent on other items, 
+compared to 10 and 17 per cent, respectively for female headed households. This difference 
+in consumption pattern is re ﬂ ected in both urban and rural households.
+ 
+Table 9.1.2 
+Annual consumption by consumption group, urban/rural areas 
+and sex of head of household
+Urban/rural Annual consumption % Total Average 
+Sex of head Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+      cation   N$ N$
+Urban                                             
+Female 18.9 27.0 7.2 2.1 2.7 8.6 12.8 20.8 100 2 602 45 913
+Male 14.5 22.5 5.9 1.9 3.0 8.2 20.2 23.7 100 7 159 76 324 
+Both sexes 15.7 23.7 6.3 1.9 2.9 8.3 18.3 22.9 100 9 764 64 863
+Rural                                             
+Female 46.1 18.6 5.9 1.7 2.0 8.0 6.3 11.4 100 1 982 21 130
+Male 35.2 16.6 4.9 1.4 2.5 9.0 14.8 15.5 100 3 851 30 584
+Both sexes 38.7 17.2 5.2 1.5 2.3 8.7 12.3 14.0 100 5 875 26 568
+Namibia
+Female 30.6 23.4 6.6 1.9 2.4 8.3 10.0 16.7 100 4 584 30 465
+Male 21.7 20.5 5.6 1.7 2.8 8.5 18.3 20.8 100 11 010 50 113
+Both sexes 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100 15 639 42 078
+
+===== PAGE 128 =====
+9 Distribution of annual consumption
+Central Bureau of Statistics 117
+According to Table 9.1.3, major differences exist among households with different main 
+language spoken in the household. The Khoisan speaking households have the lowest annual 
+average household consumption of N$14 505 and the highest proportion spent on food and 
+beverages of 62 per cent. The German and English speaking households have the highest 
+levels of annual average household consumption, N$193 684 and N$193 505 respectively. 
+They also have the lowest spending on food and beverages; with the German speaking 
+household spending 10 per cent of their total consumption expenditure on this while the 
+English speaking households spend 8 per cent.
+Households where the main languages spoken are Caprivi languages, Khoisan, Rukavango 
+or Oshiwambo, there is a lower proportion of consumption on housing, 17 and 18 per cent.
+Table 9.1.3 
+Annual consumption by consumption group and main language spoken in household
+Main Annual consumption % Total Average 
+language Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+spoken beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+       cation   N$ N$
+Khoisan 62.3 17.2 3.8 0.5 0.3 5.3 4.6 5.9 100 72 14 505
+Caprivi languages 33.8 16.5 6.5 1.8 3.3 14.2 11.6 12.4 100 573 29 133
+Otjiherero 23.7 22.0 7.2 2.2 3.6 7.0 17.5 16.9 100 1 388 42 478
+Rukavango 45.1 17.9 6.3 1.4 2.3 7.5 8.7 10.7 100 718 20 659
+Nama/Damara 28.0 21.8 7.7 2.0 2.2 8.0 11.7 18.7 100 1 016 23 920
+Oshiwambo 32.9 18.3 7.4 1.4 3.2 6.9 14.6 15.4 100 5 657 31 188
+Setswana 23.5 24.4 5.6 1.5 2.5 8.4 12.3 21.7 100 59 40 025
+Afrikaans 13.9 24.0 3.9 2.2 1.9 9.3 19.1 25.8 100 3 668 93 156
+German 9.7 25.7 2.7 2.3 2.8 11.0 16.7 29.1 100 776 193 684
+English 8.4 25.3 3.8 1.8 1.9 9.4 21.5 28.0 100 1 333 193 505
+Other 13.2 25.2 5.8 1.5 5.4 17.9 17.0 14.0 100 294 116 106
+Not stated 23.0 26.3 4.0 1.5 0.3 6.9 16.6 21.4 100 84 58 105
+Total 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100 15 639 42 078
+Table 9.1.4 shows that annual consumption sums and consumption patterns vary between 
+different household compositions. Households with a head or head and spouse spend the 
+lowest proportion on food and beverages (18%). Households, which include relatives spend 
+the highest proportion on food and beverages (32%) and the lowest proportion on health 
+(1.5%).
+Households with orphans spend a higher proportion of their consumption on food and 
+beverages than those without orphans. Average household consumption is also considerably 
+lower in households with orphans than in non-orphan households.
+
+===== PAGE 129 =====
+9 Distribution of annual consumption
+118 Central Bureau of Statistics
+Table 9.1.4 
+Annual consumption by consumption group, household composition and orphan 
+hood
+Household composition Annual consumption % Total Average 
+Orphan hood Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+       cation   N$ N$
+With head or head & spouse only 18.1 23.3 4.2 2.2 1.2 9.6 17.9 23.5 100 2 611 42 745
+With 1 child no relatives 18.5 23.8 4.8 2.0 2.4 8.0 16.1 24.4 100 1 352 47 242
+With 2+ children no relatives 21.5 22.4 5.3 1.9 2.9 8.3 16.4 21.3 100 3 462 51 522
+With relatives 31.6 20.8 7.1 1.5 2.9 7.0 13.0 16.0 100 6 003 33 681
+With non-relatives 19.9 16.9 6.2 1.6 3.5 11.4 21.4 19.1 100 2 212 60 493
+Total 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100 15 639 42 078
+Orphan hood
+Households without orphans 21.9 21.7 5.7 1.8 2.7 8.7 16.7 20.7 100 12 817 44 926
+Households with orphans 35.3 19.2 6.6 1.5 2.8 7.1 12.9 14.6 100 2 822 32 669
+Table 9.1.5 shows that the proportion of consumption on food and beverages decreases with 
+the increase in the level of education of the head of household. Households whose heads 
+have attained tertiary education spend more than one quarter (26%) of their consumption on 
+other goods and services. They also spend a signi ﬁ cant proportion of their consumption on 
+education compared to other households.
+The average consumption is almost 10 times as high in households where the head has attained 
+tertiary education as in households where the head has no formal education. It is three times as 
+high as in households where the head has secondary education.
+Table 9.1.5 
+Annual consumption by consumption group and highest level 
+of educational attainment of head of household
+Educational Annual consumption % Total Average 
+attainment Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+of head beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+       cation   N$ N$
+No formal education 54.3 21.0 5.8 1.5 1.4 5.6 5.0 5.6 100 1 461 16 530
+Primary 41.6 19.7 7.4 1.4 2.7 6.4 10.0 10.5 100 2 591 22 234
+Secondary 22.1 20.5 6.7 2.0 2.1 9.1 16.0 21.0 100 6 040 47 584
+Tertiary 10.6 23.1 4.3 1.8 3.7 9.5 21.0 26.1 100 5 454 147 477
+Not stated 22.5 11.8 4.3 3.4 0.6 8.9 34.0 14.5 100 93 32 852
+Total 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100 15 639 42 078
+
+===== PAGE 130 =====
+9 Distribution of annual consumption
+Central Bureau of Statistics 119
+Households that reported drought and kind receipts and subsistence farming as their main 
+source of income have the highest proportion of their consumption on food (52% and 63%). 
+Commercial farmers use less than10 per cent of their consumption on food and beverages.
+Table 9.1.6 
+Annual consumption by consumption group and main source of income
+Main Annual consumption % Total Average 
+source of Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+income beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+       cation   N$ N$
+Salaries and/or wages 18.1 21.6 6.6 1.8 2.8 8.1 17.7 23.3 100  9 599  55 727
+Subsistence farming 52.4 18.1 5.8 1.3 2.6 6.0 7.1 6.9 100  2 315  21 530
+Commercial farming 9.6 14.9 1.9 1.9 2.2 15.9 28.6 25.1 100   619  224 850
+Pensions 34.3 26.9 3.5 3.0 0.9 6.7 10.4 14.1 100   850  24 898
+Remittances/Grants 34.2 26.1 6.7 1.9 6.2 8.5 8.2 8.1 100   228  21 675
+Drought/kind receipts 63.1 22.3 4.3 0.7 0.8 4.7 1.7 2.3 100   91  10 321
+Business income 18.1 21.6 4.8 1.8 3.0 12.0 19.1 19.7 100  1 664  63 400
+Other 27.0 28.0 3.8 2.1 1.2 8.3 13.4 16.3 100   150  24 540
+Not stated 26.9 24.7 5.8 1.3 1.8 7.4 15.6 16.6 100   122  37 129
+Total 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100  15 639  42 078
+The percentile groups show a skewed distribution of average household consumption 
+whereby the last two per cent of households reported an average household consumption of 
+N$323 386 compared to N$11 432 reported by the ﬁ rst quarter. The share of transport and 
+communication consumption is highest in the last two per cent of households compared to 
+other consumption items.
+The decile grouping shows a much more clear trend on furnishing/equipment and transport, 
+increasing from the ﬁ rst to the last decile as average household consumption increases. 
+Food/beverages consumption on the other hand, decreases with an increase in the average 
+household consumption.
+
+===== PAGE 131 =====
+9 Distribution of annual consumption
+120 Central Bureau of Statistics
+Table 9.1.7 
+Annual consumption by consumption group, percentile group 
+after adjusted per capita income
+Percentile Annual consumption % Total Average 
+group Food/ Housing Clo- Health Edu- Furni- Trans- Other Total con- house-
+Deciles beve- thing/ cation shing/ port/ sump- hold
+rages foot- equip- com- tion consump-
+wear ment muni- Million tion
+       cation   N$ N$
+Percentiles
+1-25 57.2 22.9 6.6 1.2 1.5 3.7 3.0 4.0 100 1 063 11 432
+26-50 51.6 20.4 7.4 1.4 1.4 5.9 5.0 7.0 100 1 690 18 195
+51-75 36.9 19.7 8.4 1.5 2.1 7.9 9.9 13.6 100 2 721 29 283
+76-90 20.1 20.1 7.3 1.8 3.2 8.7 17.3 21.4 100 3 406 61 151
+91-95 11.5 23.3 5.2 2.0 4.3 8.1 19.9 25.7 100 2 327 125 210
+96-98 10.0 25.0 3.5 2.0 2.9 10.4 18.4 27.7 100 2 043 182 475
+99-100 6.9 19.5 2.3 2.1 2.3 11.1 28.9 26.9 100 2 389 323 386
+Total 24.3 21.3 5.9 1.8 2.7 8.4 16.0 19.6 100 15 639 42 078
+Deciles
+1 56.6 25.0 6.2 1.4 1.6 3.2 2.8 3.3 100 317 8 510
+2 57.3 22.1 6.9 1.1 1.4 4.2 3.0 4.0 100 474 12 721
+3 56.0 21.4 7.1 1.2 1.3 4.0 3.6 5.2 100 570 15 355
+4 52.7 21.2 7.4 1.4 1.3 5.0 4.6 6.4 100 649 17 466
+5 49.4 19.4 7.2 1.4 1.6 7.3 5.6 8.0 100 744 20 018
+6 42.9 20.7 8.2 1.3 1.8 6.9 7.4 10.8 100 874 23 526
+7 36.3 18.8 8.6 1.5 2.0 8.3 10.6 13.9 100 1 139 30 664
+8 28.0 19.7 8.2 1.7 2.6 8.9 13.2 17.6 100 1 545 41 523
+9 18.2 20.3 7.0 1.9 3.4 8.6 18.3 22.3 100 2 570 69 211
+10 9.4 22.5 3.7 2.0 3.2 9.9 22.6 26.7 100 6 758 181 846
+
+===== PAGE 132 =====
+9 Distribution of annual consumption
+Central Bureau of Statistics 121
+9.2 Food consumption ratio
+In the NHIES the share of food consumption of total consumption is used as a crude poverty 
+measure. If 60 per cent or more of the household’s total consumption is spent on food then the 
+household is considered “poor” while a household is considered. “severely poor” if 80 per cent 
+or more of household consumption is spent on food.
+In Namibia, 4 per cent of households ﬁ t the above de ﬁ nition of severely poor (Table 9.2.1). 
+The proportion of poor (incl. severely poor) households is 28 per cent. 
+The share of severely poor households is 6 per cent in rural areas and 1 per cent in urban areas. 
+The proportion of poor (incl. severely poor) households in rural areas is 42 per cent and 7 per 
+cent in urban areas. 
+The regions with the highest shares of poor (incl. severely poor) households are Kavango, 
+Oshikoto, Omusati and Caprivi with 50, 47, 47 and 44 per cent, respectively. In Khomas 4 per 
+cent of households can be classiﬁ ed as poor according to this deﬁ nition. 
+Table 9.2.1 
+Households by food consumption ratio, region and urban/rural areas
+Region Food consumption ratio % Total Total  
+80-100 60-79 40-59 00-39 Total consumption number of
+ Per cent of households Million N$  households
+Caprivi 7.1 36.5 29.0 27.5 100 452 18 607
+Erongo 0.4 5.3 19.6 74.7 100 1 460 27 713
+Hardap 4.9 22.7 26.0 46.5 100 680 16 365
+Karas 3.1 15.4 24.5 57.0 100 673 15 570
+Kavango 8.0 42.4 29.1 20.4 100 739 32 354
+Khomas 0.6 3.0 13.0 83.4 100 5 782 64 918
+Kunene 11.2 25.7 27.5 35.6 100 346 13 365
+Ohangwena 0.2 22.5 49.9 27.5 100 821 37 854
+Omaheke 12.4 28.0 26.3 33.3 100 523 13 347
+Omusati 1.8 44.9 34.4 18.9 100 994 39 248
+Oshana 6.0 25.3 29.5 39.2 100 1 396 31 759
+Oshikoto 6.1 40.9 26.5 26.5 100 818 31 871
+Otjozondjupa 3.4 15.3 26.6 54.7 100 955 28 707
+Namibia 3.9 23.9 27.4 44.8 100 15 639 371 678
+Urban                                             0.6 6.0 18.3 75.0 100 9 764 150 533
+Rural                                             6.1 36.0 33.6 24.3 100 5 875 221 145

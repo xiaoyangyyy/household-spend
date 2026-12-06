@@ -1,0 +1,524 @@
+
+
+===== PAGE 41 =====
+30
+Chapter 4 – OVERVIEW OF EXPENDITURE PATTERNS
+4.1 Introduction
+Chapter 4 captures the consumption expenditure of households as a welfare indicator to determine the
+well-being of people in The Gambia. The use of consumption for poverty analysis has two advantages.
+Firstly, consumption is a better measure of well-being for both theoretical and practical reasons — that
+consumption is not closely linked to short-term fluctuations in income, and that consumption is
+smoother and less variable than income. Secondly, the use of consumption as a well-being measure
+gives indication of people living in extreme poverty — that is, those unable to meet their basic food
+needs if they were to allocate all their income to food. This information also enables policy makers to
+developpolicyinterventionstoaddressextremelevelsofpoverty.Consumptionisalsoakeycomponent
+ofeconomic growthasithelpstoattractinvestment leadingtojobcreation,andsubsequently, translates
+into reduced poverty. This section presents the results from the 2020 in some instances compared to
+2015/16.
+4.2 Food Expenditure by Source
+Sources of food were classified in three main categories — purchases, gifts and own-produce. At
+national level, the share of food purchases in total food consumption was 71.3 per cent, which signifies
+that most households depend heavily on purchased food items(Table 9).As expected, the proportionof
+foodpurchased ishigher inurban than inrural areas (75.2% and 63.8%respectively). The share of own
+food production was much higher in rural areas (29.2%) compared to 10.4 per cent in urban areas. The
+shares of own food production were much lower in Banjul, Kanifing and Brikama compared to
+Mansakonko, Kerewan, Kuntaur, Janjanbureh and Basse LGAs. A similar pattern is observed at the
+districtlevel(seeAnnexA.1andA.2).
+Table 9: Food Shares by Key Components by Area of Residence and Local Government Area, 2020
+Food purchases
+Own food
+production Food gifts Food away from home
+Total
+food
+The Gambia 71.3 16.8 4.1 7.8 100.0
+Rural 63.8 29.2 5.0 1.9 100.0
+Urban 75.2 10.4 3.6 10.8 100.0
+Banjul 70.7 8.2 2.4 18.7 100.0
+Kanifing 74.6 8.6 4.3 12.5 100.0
+Brikama 75.8 11.5 3.5 9.2 100.0
+Mansakonko 72.4 20.4 6.0 1.2 100.0
+Kerewan 69.0 24.6 3.7 2.7 100.0
+Kuntaur 56.1 36.6 5.3 2.0 100.0
+Janjanbureh 66.6 25.4 3.7 4.3 100.0
+Basse 61.1 30.8 5.0 3.1 100.0
+
+===== PAGE 42 =====
+31
+4.3 Sources of Food by Expenditure Decile
+Table 10 presents information on sources of food by expenditure deciles. Food purchases form the bulk
+of household food consumption across all deciles. The poorest 10 per cent of households obtained 65.3
+per cent of food consumed from purchases and 29.6 per cent from own-produce. The lowest share of
+ownfoodproductionasasource offood, 8.6per cent wasobserved amongthebottomor 10percent of
+households.
+Table 10: Food Shares by Key Components and Expenditure decile, 2020
+Food purchases Own food production
+Food
+gifts Food away from home Total food
+The Gambia 71.3 16.8 4.1 7.8 100.0
+1 65.3 29.6 4.4 0.7 100.0
+2 66.2 28.2 4.5 1.1 100.0
+3 70.9 23.6 4.2 1.3 100.0
+4 72.2 22.6 3.6 1.6 100.0
+5 73.3 20.2 4.1 2.4 100.0
+6 75.9 17.8 3.2 3.1 100.0
+7 76.5 16.3 3.3 3.9 100.0
+8 76.5 14.7 3.8 4.9 100.0
+9 77.6 11.7 3.6 7.1 100.0
+10 62.6 8.6 5.1 23.7 100.0
+4.4 Food Consumption by COICOP classification
+Table 11 presents the average shares on total food consumption by broad Classification of Individual
+Consumption by purpose (COICOP). At national level, the highest share of food consumption is on
+Bread and Cereals at 29.7 per cent of total food expenditure. The Bread and Cereals class constitutes
+rice, bread and all other cereals. This is followed by Meat and meat products with 15.2 per cent and
+Vegetables, Root Crops and Tubers with 13.6 per cent of the total food expenditure. Fish and fish
+products with 10.1 per cent also has a significant share of the total food expenditure, likewise, Oils and
+Fats with 8.1 per cent of the total food expenditure. Other than Alcoholic Beverages, which has near
+insignificant share, Food Away from Home (0.5%) has the smallest shares of total food expenditure.
+ClassessuchasSugar,Jam,HoneyandSweetswith5.4percent,Non-AlcoholicBeverageswith5.4per
+cent, Milk, Cheese and Eggs with 4.3 per cent, Other Food Products Not Elsewhere Classified (N.E.C)
+with4.2percent,Fruits,andNutswith3.5percentallhavesizeablesharesontotalfoodexpenditures.
+By place of residence, there are distinct consumption habits by the broad COICOP classification. Rural
+areas had higher share on Bread and Cereals with16.2 per cent vis-a-vis 13.5 per cent inthe urban area
+and this is the situation for the class Sugar, Jam, Honey and Sweets (Rural areas with 2.8% and urban
+areas with 2.6%). For Meat, Fish, Milk, Cheese and Eggs, Oils and Fats, Fruits and Nuts, Vegetables,
+
+===== PAGE 43 =====
+32
+Root Crops and Tubers, Other Food Products N.E.C, Non-Alcoholic Beverages, Alcoholic Beverages
+and Food Away from Home all have Urban areas with larger shares on total food consumption than
+Rural areas. Overall, there are not much variations between urban and rural areas in terms of
+consumptionsharesonthebroadCOICOPclassification.
+However, disparities in LGA on eating habits are clearly depicted; with the highest consumption
+recorded on Bread and Cereals by LGA are Basse (8.3%), Brikama (6.8%) and Kerewan (4.5%) while
+foodawayfromhomeislargestinBrikama(0.2%),KanifingandBasseeachwith 0.1percent.
+It is noted that there is a distinct pattern in consumption per capita by consumption quintiles.
+Throughout these consumption categories, consumption is increasing for items that are more expensive
+asonemovefromlowerconsumptionquintiletothehighestconsumptionquintiledependingontheitem
+(see Table 12). Starchy foods consumption shares are large in the poorer deciles when compared to the
+non-poor.
+
+===== PAGE 44 =====
+33
+Table 11: Consumption Shares on Food by Broad COICOP Classification, Area of Residence and Local Government Area, 2020
+Bread and Cereals Meat Fish
+Milk, Cheese and
+Eggs Oils and Fats Fruits and Nuts
+The Gambia 29.7 15.2 10.1 4.3 8.1 3.5
+Rural 16.2 6.3 3.5 1.5 3.9 1.5
+Urban 13.5 8.9 6.6 2.8 4.2 2.1
+Banjul 0.4 0.4 0.3 0.1 0.2 0.1
+Kanifing 3.9 2.9 2.7 1.4 1.1 0.8
+Brikama 6.8 3.5 3.0 1.0 2.0 0.9
+Mansakonko 1.7 0.8 0.4 0.2 0.4 0.2
+Kerewan 4.5 1.8 1.1 0.5 0.9 0.5
+Kuntaur 2.1 0.7 0.4 0.2 0.4 0.1
+Janjanbureh 2.1 0.9 0.5 0.2 0.5 0.2
+Basse 8.3 4.4 1.7 0.8 2.6 0.8
+Vegetables, Root
+Crops and Tubers
+Sugar, Jam, Honey
+and Sweets
+Other Food
+Products
+N.E.C
+Non-Alcoholic
+Beverages
+Alcoholic
+Beverages
+Food Away
+From Home
+The Gambia 13.6 5.4 4.2 5.4 0.1 0.5
+Rural 6.0 2.8 1.6 2.2 0.0 0.1
+Urban 7.6 2.6 2.6 3.1 0.1 0.3
+Banjul 0.3 0.1 0.1 0.1 0.0 0.0
+Kanifing 2.4 0.7 0.9 1.1 0.0 0.1
+Brikama 3.4 1.3 1.3 1.5 0.1 0.2
+Mansakonko 0.7 0.4 0.2 0.2 0.0 0.0
+Kerewan 2.0 0.7 0.4 0.6 0.0 0.0
+Kuntaur 0.5 0.3 0.1 0.2 0.0 0.0
+Janjanbureh 0.9 0.4 0.2 0.4 0.0 0.0
+Basse 3.3 1.6 0.8 1.1 0.0 0.1
+
+===== PAGE 45 =====
+34
+Table 12: Consumption Food Shares by Broad COICOP Classification and Expenditure Decile, 2020
+Bread and Cereals Meat Fish
+Milk, Cheese and
+Eggs Oils and Fats Fruits and Nuts
+The Gambia 29.7 15.2 10.1 4.3 8.1 3.5
+1 1.1 0.2 0.3 0.1 0.3 0.1
+2 1.6 0.4 0.5 0.1 0.4 0.1
+3 1.9 0.6 0.6 0.2 0.5 0.2
+4 2.2 0.7 0.7 0.2 0.6 0.2
+5 2.5 0.9 0.8 0.3 0.6 0.2
+6 2.9 1.2 0.9 0.3 0.7 0.3
+7 3.0 1.5 1.0 0.5 0.8 0.4
+8 3.9 1.8 1.2 0.5 1.0 0.4
+9 4.3 2.8 1.5 0.8 1.3 0.6
+10 6.4 5.1 2.5 1.3 1.9 1.0
+Vegetables, Root
+Crops and Tubers
+Sugar, Jam, Honey
+and Sweets
+Other Food
+Products N.E.C
+Non-Alcoholic
+Beverages
+Alcoholic
+Beverages
+Food Away
+From Home
+The Gambia 13.6 5.4 4.2 5.4 0.1 0.5
+1 0.5 0.2 0.1 0.2 0.0 0.0
+2 0.7 0.3 0.2 0.3 0.0 0.0
+3 0.9 0.4 0.3 0.4 0.0 0.0
+4 1.0 0.5 0.3 0.4 0.0 0.0
+5 1.2 0.5 0.3 0.4 0.0 0.0
+6 1.3 0.5 0.4 0.5 0.0 0.0
+7 1.5 0.5 0.4 0.5 0.0 0.0
+8 1.8 0.7 0.5 0.6 0.0 0.0
+9 2.0 0.7 0.7 0.9 0.0 0.0
+10 2.7 1.1 0.9 1.2 0.0 0.1
+
+===== PAGE 46 =====
+35
+4.5 Food and non-food expenditure
+Informationonhouseholdexpenditureonfoodandnon-fooditemsbyLGAsandareaofresidenceshow
+on average how much an individual spends on food and non-food items. At national level, the mean
+monthly-deflated food and non-food expenditures per capita was estimated at GMD 4,047.6, and GMD
+2,219.9 and GMD 4,986.7 for rural and urban areas respectively. Overall, total non-food expenditure
+washigherinurban(GMD10,810.8)comparedtoruralareas(GMD6,013.6).
+Education and health are key components of human development and investments on these by
+government and by households are key drivers for the country’s future human development prospects.
+Expenditure made on both education and health was much higher in urban areas than in rural areas.
+Across all the LGAs, expenditure on education was higher in Banjul, Kanifing and Brikama and lowest
+in Kuntaur, Janjanbureh, Basse, Kerewan and Mansakonko. The low level of expenditure on education
+in these LGAs could be explained by the fact that most students in these LGAs attend public schools
+wheretuitionfeesarefreeandhouseholdsdonotspendonschooltuitionfees.Expenditureonelectricity
+isalsolowintheruralareascomparedtourbanareas(seeTable13).
+Mean monthly-deflatedexpenditure bydeciles showsthat themean per capita expenditureofthe top10
+per cent of the population is more than 13 times that of the bottom 10 per cent (see Table 14). Mean
+foodandnon-foodexpenditureatdistrictlevelarepresentedinAnnexTableA.4.
+.
+
+===== PAGE 47 =====
+31
+Table 13: Mean Monthly-Deflated Expenditure (GMD) by Key Components, Area of Residence and Local Government Area, 2020
+Food Non-food
+Household
+size
+Food
+purchases
+Own food
+production
+Total
+food Education Health Rent Electricity
+Total
+non-
+food
+Total food
+& non-
+food
+Per
+capita
+The Gambia 7.2 8848.1 2142.8 10990.9 1001.5 89.9 1139.6 577.7 9182.5 20173.4 4047.6
+Rural 9.5 7749.4 3653.7 11403.2 804.6 81.3 666.5 135.9 6013.6 17416.7 2219.9
+Urban 6.0 9412.6 1366.5 10779.1 1102.7 94.4 1382.7 804.8 10810.8 21589.9 4986.7
+Banjul 4.8 11151.2 1386.2 12537.4 1620.3 68.9 1435.1 1050.8 11861.7 24399.1 6475.5
+Kanifing 5.2 10734.5 1285.2 12019.8 1459.6 82.1 1821.7 1000.4 13353.4 25373.2 6407.2
+Brikama 6.2 7940.2 1160.9 9101.1 1269.8 121.4 1076.5 634.7 9310.9 18412 3929.5
+Mansakonko 8.1 8663.7 2686.9 11350.6 474.4 53.3 688.3 194.9 5648.4 16999 2551.3
+Kerewan 9.0 7941.8 2903.5 10845.4 454.5 50.8 814.6 175.9 5750.7 16596 2197.4
+Kuntaur 9.9 6558.3 4192.7 10751 290 52.3 598.5 63.6 3897.8 14648.8 1854
+Janjanbureh 8.1 8330.3 3163.7 11494 341 42.6 637.1 159.3 6889.3 18383.3 3814.3
+Basse 11.0 9371.8 4770.5 14142.3 440 98.2 837.2 375.3 7529.3 21671.6 2484.3
+
+===== PAGE 48 =====
+32
+Table 14: Mean monthly-deflated expenditure (GMD) by key components by Per Capita Expenditure Decile, 2020
+Food Non-food
+Household
+size
+Food
+purchases
+Own food
+production
+Total
+food Education Health Rent Electricity
+Total
+non-food
+Total food
+& non-
+food
+Per
+capita
+The Gambia 7.2 8848.1 2142.8 10990.9 1001.5 89.9 1139.6 577.7 9182.5 20173.4 4047.6
+1 13.1 4291.3 2149.6 6441.0 430.8 46.2 637.2 81.2 3130.4 9571.4 738.7
+2 11.1 5776.5 2636.7 8413.2 527.9 52.1 678.3 139.6 4038.0 12451.2 1117.8
+3 10.3 6900.3 2584.8 9485.1 523.4 48.9 735.6 242.4 4868.4 14353.5 1395.4
+4 9.1 7134.0 2519.4 9653.4 622.1 45.0 793.2 308.6 5547.6 15201.0 1672.9
+5 8.9 8169.2 2723.8 10893.0 656.5 82.0 826.4 372.0 6578.4 17471.4 1957.3
+6 7.9 8460.7 2379.2 10839.9 784.6 58.4 975.4 460.4 7385.6 18225.5 2301.4
+7 7.0 8844.4 2233.8 11078.2 795.9 71.4 1017.1 547.2 8003.4 19081.6 2735.3
+8 6.4 9559.9 2185.2 11745.0 1037.7 106.8 1206.0 692.4 9676.6 21421.7 3358.0
+9 5.5 10336.1 1854.4 12190.4 1230.4 100.0 1418.5 843.1 11157.9 23348.4 4302.8
+10 3.3 11332.7 1502.7 12835.4 1744.1 152.3 1705.0 963.3 15834.2 28669.6 9848.0
+
+===== PAGE 49 =====
+33
+4.6 Household Consumption Patterns
+Thefoodshare intotalconsumptionat nationallevel stoodat 58.5percent withtherural areashavinga
+higherproportionofconsumptionexpenditureonfood;68.8percentcomparedto53.3percentinurban
+areas(seeTable15).HouseholdslivinginKanifinghavearelativelylowershareofexpenditureonfood
+(50.0%)thantheotherLGAs.MeanfoodexpenditureforhouseholdsinallLGAsconstituteatleasthalf
+ofthetotalexpenditure.Generally,asincomerises,theproportionofincomespentonfoodfalls,evenif
+absoluteexpenditureonfoodrises.Thefactthatmorethan60percentofhouseholdexpenditureinrural
+areas goes towards food is an indication of poverty in rural areas as per the Engels’ Law, which states
+that the poorer a family is, the larger the budget share it spends on food. According to Engel (1857),
+food expenditure is an essential expenditure, which dominates low-income household expenditure
+patterns;afallinhouseholds’incomethus,tendstocrowdoutexpenditureonothernon-essentialgoods.
+The total non-food share of household expenditure was higher in urban areas than in rural areas (46.7%
+and 31.2% respectively). Of the LGAs, Kanifing had the highest mean non-food expenditure followed
+by Banjul, Brikama, Kerewan, Basse, Mansakonko, Janjanbureh and Kuntaur. For district profile on
+householdconsumptionsharesseeAnnexTableA.5.
+Table 15: Percentage Share of Consumption by Key Components, Area of Residence and Local
+Government Area, 2020
+Food Non-food
+Total food Education Health Rent Electricity Total non-food
+The Gambia 58.5 3.7 0.4 6.7 2.8 41.5
+Rural 68.8 2.7 0.4 4.9 0.8 31.2
+Urban 53.3 4.2 0.4 7.5 3.9 46.7
+Banjul 53.2 4.5 0.3 6.9 4.4 46.8
+Kanifing 50.0 4.6 0.3 8.2 4.2 50.0
+Brikama 54.4 4.6 0.5 7.2 3.6 45.6
+Mansakonko 67.6 2.8 0.2 5.0 1.3 32.4
+Kerewan 66.2 2.8 0.3 6.0 1.1 33.8
+Kuntaur 74.0 1.7 0.4 4.8 0.4 26.0
+Janjanbureh 71.1 2.0 0.3 4.6 0.8 28.9
+Basse 67.1 2.0 0.5 4.7 1.5 32.9
+Shareoffoodexpenditureintotalhouseholdconsumptionexpenditureisgenerallyhigh inTheGambia.
+Householdsinallthedecilesallocate morethan50percent oftheirconsumptionexpendituretofood.It
+is only the households from the sixth decile to the tenth decile allocate less than 60 per cent of
+consumption expenditure on food; households in the rest of the other deciles allocate more than 60 per
+centofconsumptionexpenditureonfood(seeTable16).
+
+===== PAGE 50 =====
+34
+Table 16: Percentage Share of Consumption by Key Components by Expenditure Decile, 2020
+Food Non-food
+Total food Education Health Rent Electricity Total non-food
+The Gambia 58.5 3.7 0.4 6.7 2.8 41.5
+1 66.2 5.1 0.5 8.0 0.9 33.8
+2 67.4 4.5 0.4 6.5 1.3 32.6
+3 66.6 3.6 0.4 5.9 1.6 33.4
+4 64.0 3.8 0.3 6.1 2.1 36.0
+5 63.4 3.6 0.5 5.5 2.2 36.6
+6 59.9 4.2 0.3 5.9 2.6 40.1
+7 58.5 3.6 0.3 6.1 3.0 41.5
+8 55.3 3.9 0.5 6.9 3.3 44.7
+9 53.7 4.1 0.4 6.9 3.6 46.3
+10 51.6 2.6 0.4 7.6 3.9 48.4
+
+===== PAGE 51 =====
+35
+Chapter 5 – POVERTY MAIN FINDINGS
+5.1 Introduction
+This chapter discusses the main findings on poverty levels in The Gambia based on the IHS data
+focusing on the Foster, Greer and Thorbecke (FGT) poverty measures discussed in Chapter 2 while
+chapter 3 for poverty measurement methodology. The food poverty line was set by costing a national
+basket of a bundle of basic food items, which derived the minimum recommended daily allowance of
+2400kilocaloriesperdayperperson. TheestimatedfoodpovertylinewasGMD1,428.2permonthper
+person. Households whose per capita consumption was below this were considered food poor. On the
+other hand, GMD 2,236.9 was considered as the absolute poverty line that considered both food and
+non-food needs. Households whose per capita total consumption (food and non-food) fell below the
+absolute poverty line were deemed poor. In addition, households were deemed to be hard-core poor if
+they could not afford to meet their basic food requirements with their total expenditure (food and non-
+food)basedonthefoodpovertyline.
+5.2 Comparability with 2015/16 IHS
+The2020roundoftheIHSwasverysimilartotheprevious2015/16round,asthequestionnairesusedin
+the two surveys followed the same structure. The main difference between the two surveys is in the
+number of items for which consumption data is collected. The 2020 round has 292 items, as compared
+with 165 in 2015/16. Since collecting data on disaggregated items tend to capture more consumption
+thanmoreaggregatecategories,thismayleadtounderestimatingtheobservedincreaseinpoverty.
+Another aspect that differs between the two surveys is the way in which outliers were treated when
+constructing the nominal welfare aggregate. For both surveys, Z-scores above a threshold of 3 were
+considered outliers.However, outliers were replaced using different values. Specifically, in2015/16the
+imputation was done using the unweighted median value of the different groups, while in 2020 the
+weightedmedianvaluewasused.
+
+===== PAGE 52 =====
+36
+5.3 Absolute poverty
+5.3.1 National poverty estimates
+Figure 2 shows both the national poverty rate and the number of poor. Although, the national poverty
+rate increased significantly, the number of people living in poverty increased by 0.14 million between
+2015/16and2020.
+Figure 2: National Poverty (%) and Number of Poor (millions), 2015/16 and 2020
+However, Figure 3 shows an increment in poverty in the urban areas and a reduction in the rural areas
+during the two periods (2015/16 and 2020). Poverty in the urban areas increased from 31.6 per cent in
+2015/16 to 34.4 per cent in 2020. On the other hand, the proportion of people living in poverty in the
+ruralareasincreasedfrom69.5percentto76.7percent,representinga7.2percentagepointincrease.
+
+===== PAGE 53 =====
+37
+Figure 3: Rural-urban Poverty (%), 2015/16 and 2020
+Table 17 shows the percentage change in
+poverty rate and the number of people living in
+poverty in 2015/16 and 2020. The number of
+people living in poverty in The Gambia
+increased between 2015/16 and 2020 by 14.9
+per cent. In both urban and rural areas, the
+number of people living in poverty went up but
+at varying proportions. It increased by 16.7 per
+cent in the rural areas while the urban areas
+registered an increase of 15.2 per cent. Fewer
+people live in the rural areas (less than 50 per
+cent of the population), yet the rural areas
+account for more than 60 per cent of people
+livinginpoverty,indicatingthatpovertyismore
+ofaruralphenomenon.
+Table 17: Per cent Change of Poverty and
+Number of Poor, 2015/16 and 2020
+2015/16 2020 % Increase
+Poverty rate
+The
+Gambia 48.6 53.4 9.9
+Rural 69.5 76.7 7.2
+Urban 31.6 34.4 2.8
+Number of poor (millions)
+The
+Gambia 0.94 1.08 14.9
+Rural 0.60 0.70 16.7
+Urban 0.33 0.38 15.2
+Share of poor to total
+The
+Gambia 100.0 100.0 100.0
+Rural 64.3 64.6 0.5
+Urban 35.7 35.4 -0.8
+
+===== PAGE 54 =====
+38
+5.3.2 Poverty by Geographical Location
+Comparison of headcount ratios for 2015/16 and 2020 by LGA in Figure 4 shows that Banjul,
+Kanifing and Brikama, LGAs, experienced reductions in poverty in contrast to predominantly
+rural LGAswhere increasesintheproportionofpeoplelivinginpovertywere observedwiththe
+exception of Janjanbureh. Kuntaur had the highest proportion of people living in poverty while
+Banjulhadthelowest.
+Figure 4: Absolute Poverty (%) by Area of Residence and Local Government Area, 2015/16 and 2020
+The share of the number of people living in poverty across LGAs in 2015/16 and 2020 are
+presented in Figure 5. Except for Banjul and Kanifing LGAs, which show significant reductions
+in their share of people living in poverty, there were slight increases in the remaining LGAs.
+BrikamabeingapredominantlyurbanLGAandhavingthelargershareofthepopulationhadthe
+largest share of people living in poverty (28.4%). Kuntaur stands out for having a particularly
+high poverty headcount ratio compared to the other LGAs. However, it accounts for about 6 per
+cent of the total population and less than 10 per cent of those living in absolute poverty. The
+povertyrateisparticularlylowinBanjul,whichcanbeattributedtoitslowpopulation.Although,
+the poverty rate in Kanifing is not as low as Banjul, it is significantly lower compared to the
+otherLGAs.
+
+===== PAGE 55 =====
+39
+Figure 5: Share of Absolute Poor by Local Government Area, 2015/16 and 2020
+2015/16 2020
+5.3.3 Poverty Gap and Poverty Severity Index
+Nationally, an increase in the number of people living in poverty is observed between 2015/16
+and2020 (the number of poorpeople increased by 148,091). Thisismainly because ofthe rising
+poverty in rural areas. Regionally, poverty rates went down for most of the LGAs (Banjul,
+Kanifing, Brikama, and Janjanbureh) but the four remaining LGAs experienced increase in
+povertyrates.FortheurbanLGAs(BanjulandKanifing)povertyratesdeclined(seeTable18).
+Changesinthepovertygapandsquaredpovertygapfollowsimilarpatternstothoseobservedfor
+the poverty headcount. Kuntaur experienced the largest increase in the poverty gap between
+2015/16and2020.Bassehadthelargestshiftinpopulationsharefrom2015/16to2020.
+Table 18: Poverty Measure Trends and Number of the Poor by Area of Residence and Local
+Government Area, 2015/16 and 2020
+Head
+count
+Poverty
+gap
+Poverty
+Severity
+Population
+distribution
+Poor
+population
+Number of
+poor
+% % % % %
+2015/16
+The Gambia 48.6 15.5 6.7 100.0 100.0 935,282
+Rural 69.5 24.9 11.6 45.0 64.3 601,273
+Urban 31.6 7.8 2.8 55.0 35.7 334,009
+Banjul/Kanifing 16.8 2.7 0.1 21.5 7.4 69,552
+Otherurban 41.1 11.2 4.1 33.4 28.3 264,456
+Banjul 10.8 2.1 0.6 1.6 0.4 3,305
+Kanifing 17.3 2.7 0.6 19.9 7.1 66,247
+
+===== PAGE 56 =====
+40
+Brikama 51.2 16.1 6.9 38.0 40 374,091
+Mansakonko 60.1 20.1 9.0 4.3 5.3 49,432
+Kerewan 59.8 18.6 7.6 11.7 14.4 134,970
+Kuntaur 72.4 25.9 12.2 5.1 7.7 71,611
+Janjanbureh 71.4 24.8 10.9 6.6 9.7 90,923
+Basse 59.4 22.1 10.8 12.7 15.5 144,702
+2020
+The Gambia 53.4 19.4 9.4 100.0 100.0 1,083,373
+Rural 76.7 30.8 15.7 45.0 64.6 699,572
+Urban 34.4 10.1 4.3 55.0 35.4 383,801
+Banjul/Kanifing 11.3 2.0 0.7 18.7 4.0 42,841
+Otherurban 46.3 14.3 6.1 36.3 31.5 340,959
+Banjul 7.6 0.8 0.1 1.6 0.2 2,475
+Kanifing 11.6 2.1 0.8 17.1 3.7 40,367
+Brikama 48.3 16.1 7.3 31.4 28.4 307,501
+Mansakonko 63.9 23.4 11.2 5.1 6.0 65,421
+Kerewan 73.8 29.3 14.8 13.8 19.0 206,231
+Kuntaur 86.3 40.0 22.0 5.8 9.3 100,656
+Janjanbureh 68.2 24.6 11.7 6.3 8.0 87,151
+Basse 71.1 26.1 12.6 19.0 25.3 273,572
+Note: Other urban refers to all other urban settlements in the other 6 Local Government Areas
+5.3.4 District absolute poverty for 2020
+A district mountain of absolute poverty for 2020 is presented in Figure 6. As evident, Sabach
+SanjalisthepoorestdistrictinTheGambiawithapovertyprevalenceof90.4percent.However,
+districts such as Kiang West, Kiang East, Janjanbureh, Foni Bondali and Kiang Central have
+experienced larger reductions in poverty levels compared to 2015/16. Banjul and Kanifing21
+mainlydrivethelowurbanpoverty.
+21 BanjulandKanifingareconsideredindividualdomainsduringthesampledesign,thatiswhytheyare appearing
+inthebelowchartbelowasdistrictsbuttheyarenotdistricts
+
+===== PAGE 57 =====
+41
+Figure 6: District Mountain of Absolute Poverty (%), 2020
+
+
+===== PAGE 58 =====
+42
+5.4 Extreme Poverty
+The prevalence of extreme poverty for The Gambia was 20.8 per cent in 2015/16 and it is 26.3
+per cent in 2020, showing an increase of 5.5 percentage points (see Table 19). Extreme poverty
+showsthe level of vulnerability faced byhouseholds that cannot meet their basic food minimum
+needs even if they allocated all their incomes to food. However, it is worth mentioning that
+households above the food poverty line could be food poor depending on how they choose to
+spendtheirmonies.
+Estimates based on the 2020 IHS suggest that in rural areas, 44.1 per cent of the population
+cannot meet the required daily minimum calories of 2400 per person even if they limit their
+consumption to just food. This is an increase of 8.2 percentage points over 2015/16 figure of
+35.9 per cent, showing increasing vulnerability of the rural population living in poverty to
+destitution. Notwithstanding, the prevalence of extreme poverty across LGAs shows a higher
+prevalence in 2020 in most of the LGAs compared to 2015/16; and these are Mansakonko,
+Kuntaur,Kerewan,JanjanburehandBasse.
+The poverty gap index, which shows the depth of poverty was estimated at 7.5 per cent in 2020
+that is 2.5 percentage points higher compared to 2015/16. This implies that those living in
+extreme poverty are not better off as the gap from the poverty line is higher. This means that
+more resources andinterventionswill be neededto eliminateextremepoverty in2020compared
+to2015/16.
+Regarding the severity of poverty measured by the squared poverty gap, it is worth mentioning
+that disparities exist in the welfare levels of the people living in extreme poverty. This is
+indicatedbytheoverallpovertyseverityindexorsquaredpovertygapindexof3.1percentatthe
+national level and 5.4per cent and1.1per cent intherural and urban areasrespectivelyin2020.
+These values are high compared to 2015/16, and there remain wide variations in inequalities
+amongtheextremelypoorpeopleatLGAlevelwithKuntaurhavingthehighestsquaredpoverty
+gapindexvaluefollowedbyKerewanandBasse.Variationsamongtheextremelypoorpeoplein
+BanjulLGAisalmostnon-existentwhileKanifingregisteredavalueof0.3.
+Compared to 2015/16, the squared poverty gap index has increased significantly at national as
+well as sub-national levels. Kuntaur LGA for example saw its squared poverty gap index
+increasefrom3.9percentin2015/16to8.6percentin2020.

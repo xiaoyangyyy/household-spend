@@ -1,0 +1,8 @@
+HTTP/1.1 301 Moved Permanently
+Content-Length: 194
+Content-Type: text/html; charset=UTF-8
+Location: https://data.stat.gov.rs/Home/DownloadExcel/01010201?languageCode=en-US
+Server: Microsoft-IIS/10.0
+X-Powered-By: ASP.NET
+Date: Thu, 03 Dec 2026 02:39:48 GMT
+

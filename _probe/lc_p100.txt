@@ -1,0 +1,26 @@
+ 
+72 
+monetary and MPI poverty. The X -axis graphics shows the percent of the deprivations 
+experienced and the Y axis reflects per capita adult equivalent consumption expenditure used 
+to measure MPI poverty. 
+4.3.2.1 Combining Consumption/Income and Social Deprivations 
+In combining multidimensional poverty with consumption -based poverty, it is necessary to 
+consider simultaneously both spaces in order to identify the cross classified groups in the 
+population based on the 2016 SLC-HBS dataset. To do so, the classification method illustrated 
+in Figure 4.16 is used. Th e vertical axis of Figure 4.16 represents the space of economic 
+wellbeing, which is measured by people’s per capita adult equivalent consumption. The 
+wellbeing threshold makes it possible to differentiate whether or not people have sufficient 
+consumption as specified by the monetary poverty line determined from the 2016 SLC-HBS 
+dataset. 
+ 
+Figure 4.16: Population in Multi-Dimensional Poverty 
+The horizontal axis represents the space of social deprivations specified in our table of 
+dimensions and indicators and measured through the raw head count index numbers by 
+indicator. Unlike the usual presentation in Cartesian graphs, the population located to the left 
+of this axis shows a greater percentage of deprivations than those to the right. Likewise, given 
+that people who show at least 30% of deprivations are considered socially deprived, the value 
+of the deprivation threshold is 30%. 
+According to this figure, once the poverty line and the deprivation index are determined, any 
+person may be classified in one, and only one, of the following quadrants: 
+I. Multidimensional poor . 36,780 or 21.4% of the population with per capita adult 
+equivalent consumption below the poverty line and with 30% or more deprivations. 

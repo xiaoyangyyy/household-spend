@@ -1,0 +1,559 @@
+
+
+===== PAGE 1 =====
+REPUBLIC OF NAMIBIA
+2003 / 2004
+Namibia Household 
+Income
+&
+Expenditure Survey
+Central Bureau of Statistics
+National Planning Commission
+Private Bag 13356, Windhoek
+Main Report
+November 2006
+N$ 100.00
+
+===== PAGE 2 =====
+Namibia Household Income and 
+Expenditure Survey (NHIES) 2003/2004
+Previous publications  Living Conditions in Namibia 
+    Basic description with highlights  
+The 1993/1994 Namibia Household Income and Expenditure Survey
+Producer   Central Bureau of Statistics
+    National Planning Commission Secretariat
+    Private Bag 13356, Windhoek
+    www.npc.gov.na
+Inquiries    Ms N.C. Kali
+      +264 61 2834111
+    nkali@npc.gov.na
+    
+    Mr. ST Quita     
+    +264 61 2834111
+    squita@npc.gov.na
+When quoting the information from this publication, please state the source as follows:
+Source: Central Bureau of Statistics, Namibia Household Income and Expenditure Survey 2003/2004
+Central Bureau of Statistics (CBS)
+2006
+
+===== PAGE 3 =====
+Preface
+The Namibia Household Income and Expenditure Survey (NHIES 2003/2004) alternatively 
+known as Household Budget Survey, is the second of its kind to have been conducted in 
+independent Namibia after the NHIES 1993/94.  
+Budget surveys are specialized statistical frameworks for monitoring and evaluation of 
+socioeconomic policy performances on the one hand and on the other, instruments for updating 
+and re-basing of National Accounts and the Consumer Price Index (CPI).  According to the 
+international best practices budget surveys should be undertaken at least once in three to ﬁ ve 
+years in order to ensure policy relevance.  However, budget surveys are quite costly, due to 
+their coverage and other methodological requirements, which dictate that the data collection 
+should cover a full calendar year and meet regional dissaggregation by rural and urban areas. 
+The objectives of NHIES 2003/2004 are inter-alia to provide data for NDP 2 terminal review, 
+benchmark for NDP 3 formulation, provide data for the assessment of various policies on 
+poverty and income inequalities reduction and all these in pursuit of Vision 2030 goals. 
+The Central Bureau of Statistics (CBS) has applied the latest available techniques in the 
+processing of NHIES data mindful of burning policy demands for this data. A Preliminary 
+report from the NHIES was published in March 2006.
+The present report is the main report from the NHIES. It provides a basic description of 
+the living conditions in Namibia concerning economic activity, housing and infrastructure, 
+possession of capital goods and property, economic standards as well as consumption and 
+expenditure patterns. The statistics are disaggregated by regions, urban and rural areas, sex of 
+head of households, main languages spoken in households, household composition, educational 
+attainment levels, economic activity and main source of income.
+Due to resource constraints detailed poverty analysis were not accomplished and similarly 
+analysis of the data collected on household income.
+The CBS has at this point anonymised the NHIES data set to enable other stakeholders to 
+access and add value to this data.
+The Methodological report will be released shortly. This report will provide detailed description 
+of the survey.
+I would like to thank the Swedish International Development Agency (SIDA), UNDP and 
+UNCEF for their technical and ﬁ nancial support to this survey. I would also like to thank the 
+responded households, government, the general public and the media.
+Last but not least many thanks to the staff of the NPCS both permanent and casual who made 
+this survey a resounding success
+Fanuel S.M Hangula
+Government Statistician
+Central Bureau of Statistics                                                       Windhoek, November 2006
+
+
+===== PAGE 4 =====
+Contents
+Executive summary ...................................................................................................................... i
+1 Background and Overview.................................................................. 1
+1.1 Introduction ..................................................................................................................... 1
+1.2 Objectives ....................................................................................................................... 1
+1.3 Survey design and implementation ................................................................................ 2
+1.4 Estimation  ...................................................................................................................... 2
+1.5 Consultation with stakeholders ....................................................................................... 3
+1.6 Questionnaires, contents and manuals .......................................................................... 3
+1.7 Pilot survey .............................................................................................................. ....... 3
+1.8 Field organization ........................................................................................................ ... 3
+1.10 Survey publicity ......................................................................................................... ..... 4
+1.11 Data collection .......................................................................................................... ...... 4
+1.12 Survey monitoring   ...................................................................................................... .. 4
+1.13 Data processing .......................................................................................................... ... 5
+ 1.13.1 Data capturing  ................................................................................................ 5
+ 1.13.2 Data cleaning ................................................................................................... 5
+ 1.13.3 Database design and contents ........................................................................ 5
+ 1.13.4 Tabulation ........................................................................................................ 5
+1.14 De ﬁ nitions ....................................................................................................................... 6
+1.15 Coverage and response rate .......................................................................................... 8
+ 1.15.1 Primary sampling units .................................................................................... 8
+ 1.15.2  Household response rate................................................................................. 8
+1.16 Quality  ................................................................................................................. ........ 10
+ 1.16.1 Comparison with the post enumeration survey................................................ 10
+ 1.16.2 Comparison with Census 2001  ....................................................................... 11
+ 1.16.3 Comparison with NHIES 1993/1994 ................................................................ 11
+1.17 The structure of the report  .............................................................................................  12
+ Administrative regions of Namibia .................................................................................. 13
+2 Demographic characteristics.............................................................. 15
+2.1 Households and population ............................................................................................ 15
+2.2 Population by age and sex ............................................................................................. 16
+2.3 Households ................................................................................................................ .... 20
+3 Education .............................................................................................. 25
+3.1 Literacy  ................................................................................................................. ........ 25
+3.2 School attendance .......................................................................................................... 26
+3.3 Educational attainment ................................................................................................... 30
+4 Main source of income ........................................................................ 33
+5 Housing and utilities ............................................................................ 39
+5.1 Type of dwelling .............................................................................................................. 39
+2.2 Materials used for the dwelling ....................................................................................... 45- 8
+5.3 Type of tenure  ........................................................................................................... .... 49
+5.4 Source of energy .......................................................................................................... .. 49
+5.5 Main source of drinking water ........................................................................................ 53
+5.6 Toilet facilities ......................................................................................................... ........ 55
+
+===== PAGE 5 =====
+5.7 Selected housing indicators ........................................................................................... 56
+6 Access to services .............................................................................. 59
+6.1 Distance to drinking water .............................................................................................. 5 9
+6.2 Distance to health facilities .............................................................................................  61
+6.3 Distance to public transport ............................................................................................ 6 3
+6.4 Distance to local shop or market  ................................................................................... 64
+6.5 Distance to primary school ............................................................................................. 65
+6.6 Distance to high school  ................................................................................................. 66
+6.7 Distance to combined school ......................................................................................... 67
+6.8 Distance to post of ﬁ ce .................................................................................................... 68
+6.9 Distance to police station ............................................................................................... 69
+6.10 Distance to magistrate court ........................................................................................... 70
+7 Ownership of and access to assets ................................................... 71
+7.1 Ownership of/access to selected assets ........................................................................ 71-82
+7.2 Ownership of/access to animals and land ...................................................................... 83
+8 Annual consumption and income ...................................................... 95
+8.1 Annual consumption  ...................................................................................................... 97
+8.2 Annual income  ............................................................................................................... 105-113
+8.3 The GINI-coef ﬁ cient ....................................................................................................... 114
+9 Distribution of annual consumption .................................................. 115
+9.1 Consumption groups  ..................................................................................................... 1 15
+9.2 Food consumption ratio .................................................................................................. 1 21
+9.3 Annual consumption in kind and cash ............................................................................ 124
+ Urban  ....................................................................................................................... .. 125
+ Rural   ...................................................................................................................... ... 125
+APPENDICES  ................................................................................................... 129
+Appendix 1 Regional tables distributed by urban/rural areas ...................................................... 130
+Appendix 2 Detailed tables .......................................................................................................... 135
+Appendix 3 Sampling errors..................................................................................................... .... 141-144
+Namibia Household Income and Expenditure Survey 2003/04 Form 1 ....................................... 145-186
+Daily Record Book Form 2 ........................................................................................................... 187-190
+Daily Record of Household `Expenditure and Receipts ............................................................... 191-201
+Processing  ................................................................................................................... ...... 202
+Appendix 5 Speciﬁ cation of sub groups ....................................................................................... 203
+Education...................................................................................................................................... 203
+Main source of income ................................................................................................................. 203
+Housing  ....................................................................................................................................... 204
+Housing continued.. ...................................................................................................................... 205
+Housing continued.. ...................................................................................................................... 206
+Consumption ................................................................................................................................ 207
+Abbreviations ................................................................................................................................ 208
+
+===== PAGE 6 =====
+Executive summary
+Central Bureau of Statistics i
+Executive summary
+Background and overview (Chapter 1)
+The main objective of the NHIES 2003/2004 is to comprehensively describe the levels of 
+living of Namibians using actual patterns of consumption and income, as well as a range 
+of other socio-economic indicators based on collected data. This survey was designed to 
+inform policy making at the national and regional levels within the context of the Second and 
+Third National Development Plans in support of monitoring and evaluation of Vision 2030 
+and the Millennium Development Goals. International reporting is yet another important 
+consideration. 
+The NHIES was designed to provide policy decision making with reliable estimates at 
+regional levels as well as to meet rural - urban disaggregation requirements, this had obvious 
+cost implications on a sample to be selected to meet this criteria.  A representative sample 
+of about 11 thousand households was selected over a twelve month period consisting of 13 
+survey rounds excluding the post enumeration survey (PES).  
+Two questionnaires (Form 1 and Form 2) were administered to sampled households. While 
+the data collection methodology of the 1993/94 and 2003/04 NHIES have remained basically 
+the same there is however, a notable improvement in coverage, and additional questions were 
+added to the questionnaire for NHIES 2003/2004 in response to users grown identi ﬁ ed needs 
+at the time. Furthermore in cases where additional collections are found to have serious 
+comparison implications between the two surveys, such limitations will be clearly pointed 
+out in the respective chapters.
+ Some methodological issues are partly discussed in Chapter 1 of this report, but are however 
+more exhaustively treated in the survey Methodological report. 
+The need to have relevant and timely budget survey data cannot be overstressed. The current 
+NHIES cycle of ten (10) years is extremely out of line with both national data requirements 
+and international best practices. Budget surveys are quite costly in comparison to other 
+conversional sample surveys, on account of duration and other cost considerations. The 
+NHIES 2003/2004 has so far cost approximately N$45 million of which about N$30  
+million has come from the government, N$13.7 million from SIDA and the rest from other 
+partners. The cost involved is understandably high, however the budget surveys being the 
+sole source of critical data for monitoring and evaluation of national development plans and 
+programmes, it has now been concluded that the NHIES will have a ﬁ ve years cycle instead 
+of the current ten years practice. This resolve addresses international recommendations on 
+budget surveys and meets international reporting requirements at the same time. 
+
+===== PAGE 7 =====
+Executive summary
+ii Central Bureau of Statistics
+The previous NHIES was conducted in 1993/94 and while efforts have been made to 
+ensure comparability there has invariably been some changes in methodologies, especially 
+in larger sample and the content of the household questionnaire, which makes it dif ﬁ cult 
+to separate the effects of change in methodology from actual development when the two 
+surveys are compared. Therefore, as a general rule the reader is urged to treat observed 
+changes between the two surveys as more indicative of direction rather than as precise 
+estimates.
+Demographic characteristics (Chapter 2)
+There were an estimated 371 678 private households during the survey, with an estimated 
+household popu1ation of 1 830 000. Most of the population and households lived in the 
+rural areas 65 and 60 per cent respectively.  Khomas is the most populated region with 14 
+per cent of the total population, whereas Omaheke is the least populated with 3 per cent 
+of the population. The estimated average household size in Namibia is 4.9 persons. On 
+average rural households are bigger than urban households, 5.4 compared to 4.2 persons per 
+household respectively. The national average household size has decreased from 5.7 persons 
+since the previous survey in 1993/1994. 
+Education (Chapter 3)
+Literate persons in the population aged 15 years and over are 83 per cent, and those not 
+literate 17 percent. The difference in literacy rates between males and females at national 
+level are insigni ﬁ cant. 
+In the NHIES, of all persons aged 6 years and above 85 per cent reported that they have been 
+to school and 15 per cent that they have never been to school. Among those aged between 6 
+and 16 years, 10 per cent reported that they have never been to school. While 7 per cent of 
+urban children aged 6-16 reported that they have never been to school, the proportion is 12 
+per cent among rural children.
+It is estimated that 17 per cent of the population aged 15 years and above have no formal 
+education, 32 per cent have primary education as their highest educational level attainment, 
+46 per cent secondary education and 6 per cent have attained tertiary education. There are 
+great differences between urban and rural areas. The proportion of those who have no formal 
+education is 23 per cent in rural areas compared to 7 per cent in urban areas.
+Levels of educational attainment in Namibia show an improvement over the last decade. The 
+percentage of the population 15 years and above that have no formal education has decreased 
+from 30 per cent in 1993/1994 to 17 per cent in 2003/2004, a decline almost by half .
+Main source of income (Chapter 4)
+In the survey, households were asked for their main source of income from a list of 11 
+possible source categories, including salaries and/or wages, subsistence farming, commercial 
+farming, pensions, cash remittances, maintenance grants, drought relief, in kind receipts, 
+etc. Almost half of all households in Namibia reported salaries/wages as their main source of 
+income. Subsistence farming is the main source of income for 29 per cent of the households 
+and pensions for 9 per cent. There is a large difference between urban and rural households. 
+In rural areas 48 per cent reported subsistence farming as their main source of income, as 
+compared to only 1 per cent of urban households. On the other hand, 77 per cent of urban 
+households reported salaries/wages compared to 26 per cent of rural households.
+Housing and utilities (Chapter 5)
+The NHIES collected information on type of dwelling categorised as follows: traditional 
+dwelling, detached house, semi-detached house, improvised house and ﬂ at as well as on 
+type of tenure or ownership.
+
+===== PAGE 8 =====
+Executive summary
+Central Bureau of Statistics iii
+Overall, 44 per cent of households reported that they live in a traditional dwelling, making 
+this the most common form of reported dwelling. Of all households 27 per cent live in a 
+detached house, 7 per cent in a semi-detached house and 3 per cent in a ﬂ at. These three 
+categories together can be considered as modern housing. On the other hand, 17 per cent 
+of households live in improvised housing. In rural areas, 71 per cent of households live in 
+traditional dwellings compared to 4 per cent in urban areas. 
+In the NHIES, households were classi ﬁ ed according to the type of tenure or ownership of 
+the dwelling. The survey revealed that 76 per cent of households reported that they owned 
+their dwellings. The proportions of households, which rent and occupy the dwelling for free 
+are 12 and 11 per cent respectively. In rural areas 81 per cent of households as compared to 
+41 per cent in urban areas own their dwelling without a mortgage.
+The survey also collected data on main source of drinking water. Piped water is the main 
+source of drinking water for 75 per cent of all households, 12 per cent reported a borehole or 
+protected well, 8 per cent stagnant water and 5 per cent ﬂ owing water. A larger proportion of 
+urban households, 99 per cent, use piped water compared to rural households that accounted 
+for 58 per cent.  
+The type of toilet at the disposal of household is one of the important indicators of 
+sanitation.
+The survey reported that 37 per cent of households use ﬂ ush toilet as the toilet facility, 8 
+per cent use pit latrine, 1 per cent use bucket toilet and 53 per cent, use the bush/no toilet. A 
+large proportion of urban households use ﬂ ush toilet (75%), compared to rural households 
+(11%). 
+The availability of modern toilet facilities has improved only modestly over the past decade. 
+The percentage of households using bush/no toilet has decreased slightly overall but has 
+almost doubled in urban areas, con ﬁ rming the rise in informal urban settlements as a direct 
+consequence of rural-urban migration.
+Distance to services (Chapter 6)
+A majority of households in Namibia or 65 per cent reported that they are less than 1 
+kilometre to their source of drinking water. For 7 per cent of the households the distance is 3 
+kilometres while the remaining 28 percent of the households cover the distance of more than 
+3 kilometres. In urban areas, 96 per cent of households are less than 1 kilometre from the 
+source of drinking water, whereas 56 per cent of rural households are 1 kilometre or more. 
+Less than 30 per cent of households in Namibia reported that they are less than 1 kilometre 
+to the nearest hospital or clinic, over 7 per cent, however, are more than 40 kilometres. 
+For urban households, 97 per cent are less than 6 kilometres from a health facility. The 
+corresponding proportion of rural households is 41 per cent. 
+The distance to the nearest primary school is less than 1 kilometre for 46 per cent of 
+households in Namibia. Less than 8 per cent of households in Namibia are more than 20 
+kilometres. Among urban households, 66 per cent are within 1 kilometre of a primary school 
+compared to 32 per cent of rural households. Out of all rural households nearly 19 per cent 
+are 11 kilometres or more to the nearest primary school. In Omaheke, 21 per cent of all 
+households are more than 50 kilometres to the nearest primary school.
+Ownership and access to assets (Chapter 7)
+In order to gauge changes in welfare status of households in terms of access to assets, the 
+survey inquired on three broad categories of owning, no owning but have access and neither 
+owning nor having access to assets.
+The survey reported that over 71 per cent of households own a radio, 13 per cent reported 
+access to a radio and 15 per cent neither owned nor had access. Access to a radio is quite  
+prevalent in urban areas where 79 per cent of households own a radio compared to 66 per 
+
+===== PAGE 9 =====
+Executive summary
+iv Central Bureau of Statistics
+cent in rural areas. The percentage of households owning a radio has increased from 65 to 
+71 per cent since the NHIES 1993/1994.
+Regarding the ownership of or access to television, 29 per cent of households reported that 
+they own a TV , 10 per cent reported access and 60 per cent no access. A higher percentage 
+of urban households have access to TV , 70 percent compared to 18 per cent of rural 
+households. 
+Ownership of a telephone or cell phone has increased signi ﬁ cantly since the NHIES 
+1993/1994. The percentage of households that own a phone has increased from 17 to 34 
+per cent. In the survey 34 per cent of households reported that they own a telephone or cell 
+phone, 33 per cent have access to a phone and 33 per cent have no access. In urban areas 
+60 per cent of households own a telephone or cell phone compared to 15 per cent in rural 
+areas. 
+Nearly half, 49 per cent, of households reported in the survey that they own poultry, 39 per 
+cent own goats and 34 per cent own cattle. 
+Annual consumption and income (Chapter 8)
+The estimated total households consumption during the survey period was N$15 639 million. 
+The average annual consumption per household is N$42 078 while the consumption per 
+capita is N$8 546. Annual consumption is signi ﬁ cantly higher in urban areas. For example, 
+while rural areas account for 60 per cent of all households in the country, they only account 
+for 38 per cent of total consumption. Average consumption per capita is N$4 914 in rural 
+areas compared to N$15 393 in urban areas, a factor of more than three times as high. 
+Female headed households constitutes 41 per cent of all households, but only consume 
+a marginal 29 per cent of total consumption. Consequently, the average consumption in 
+male headed households is N$50 113 compared to N$30 465 in female headed households. 
+Similarly, consumption per capita in male headed households is N$10 204 as compared to 
+N$6 132 in households headed by females. In other words, consumption per capita is 40 per 
+cent lower in female headed households compared to male headed households.
+The NHIES results show that the total income in Namibian households over the survey 
+period was N$16 176 million. The average annual income per household is N$43 521and 
+the per capita income is N$8 839. 
+Household income also varies greatly across language groups. Income per capita in 
+households where Khoisan is the main language spoken is N$2 642 compared to N$81 
+772 in households where the main language is German. In other words individuals in a 
+German-speaking household on average have a level of income that is 31 times higher than 
+individuals in a Khoisan-speaking household.
+The GINI coef ﬁ cient for Namibia is 0.604 according to results from NHIES 2003/2004 
+compared to 0.701 in 1993/1994. Thus, this survey shows that inequality in the distribution 
+of income has decreased albeit incrementally. Despite this decline however, the level of 
+inequality in Namibia remains among the highest in the world. 
+ 
+Distribution of annual consumption (Chapter 9)
+Most consumption in Namibia is on food and beverages, 24 per cent, followed by housing, 
+21 per cent and transport and communications, 16 per cent. In urban areas the largest share of 
+consumption is allocated to housing (24%), while in rural areas most of the consumption is on 
+food (39%). 
+Female headed households have a higher share of consumption on food/beverages and housing 
+than male headed households. 
+In the NHIES the ratio of food consumption to total consumption is used as a crude poverty 
+measure. If 60 per cent or more of the household’s total consumption is spent on food then the 
+
+===== PAGE 10 =====
+Executive summary
+Central Bureau of Statistics v
+household is considered “poor”, while a household is considered. “severely poor” if 80 per 
+cent or more of household consumption is spent on food. 
+According to this de ﬁ nition of poverty, the severely poor households in Namibia constituted 
+4 per cent and the poor households (incl. severely poor) 28 per cent. The proportion of 
+severely poor households is 6 per cent in rural areas and in urban areas 1 per cent. The 
+percentage of poor (incl. severely poor) households in rural areas is 42 per cent and 7 per 
+cent in urban areas.
+Most transactions in Namibia are in cash. At the national level about 75 per cent of total 
+consumption is in cash and 25 per cent is in kind. Male headed households account for a 
+higher percentage of cash transactions than female headed households.
+
+===== PAGE 11 =====
+Executive summary
+vi Central Bureau of Statistics
+Key indicators, 1993/1994-2003/2004
+1993/1994 2003/2004
+Average household size
+Namibia 5.7 4.9
+Urban 4.8 4.2
+Rural 6.1 5.4
+Proportion of population aged 15+ with no formal education
+Namibia 30% 17%
+Urban 11% 7%
+Rural 39% 23%
+Proportion of households cooking without electricity or gas
+Namibia 73% 65%
+Urban 28% 28%
+Rural 95% 91%
+Proportion of households with no toilet/use bush
+Namibia 57% 53%
+Urban 8% 16%
+Rural 81% 79%
+Proportion of households that own a radio
+Namibia 65% 71%
+Urban 80% 79%
+Rural 57% 66%
+Average annual per capita income
+Namibia 3 031 8 839
+Female headed 1 804 6 320
+Male headed 3 783 10 570
+Proportion of households that are “poor” or “severely poor”
+Severely poor households 9% 4%
+Poor households (incl. 
+severely poor)
+38%
+28%
+GINI-coefﬁ cient 0.701 0.604
+
+===== PAGE 12 =====
+1 Background and overview
+Central Bureau of Statistics 1
+1 Background and Overview
+1.1 Introduction
+This report presents basic salient ﬁ ndings of the NHIES 2003/2004 albeit in limited scope 
+in some respects. Firstly, the detailed analysis of some important themes such as poverty are 
+deferred on account of time and specialised skills input requirements.
+Secondly, colleted data on income that will permit autonomous or independent determination 
+of income levels is similarly deferred. As a result, income estimates in this report are derived 
+as a mirror re ﬂ ection of expenditure or consumption - a method universally accepted and 
+extensively used. It has been generally established with reasonable precision that data 
+directly collected from respondents on incomes has a tendency to under-estimate income 
+levels due to under-reporting.
+Once analysis on income is carried out, results will be compared to the ﬁ ndings based on 
+the consumption method and the relationship will be established accordingly in this speci ﬁ c 
+case.  It should be stressed that the above mentioned outstanding tasks are too enormous 
+to be left to the under-resourced CBS alone to accomplish.  In fact, thanks to modern 
+techniques and information technology the Central Bureau of Statistics has anonymised the 
+current NHIES dataset and other related data sets to enable other players to have access and 
+to add value to the NHIES data.  This practise is assuming prominence internationally. 
+As mentioned in the Executive Summary, the Namibia Household Income and Expenditure 
+Survey (NHIES) 2003/2004 was conducted by the Central Bureau of Statistics under the 
+Statistics Act No. 66 of 1976 and as was set out in the Strategic Plan of the Second National 
+Statistical Plan (NSP2). This is the second such survey that has been conducted in post 
+independent Namibia, following the ﬁ rst Namibia Household Income and Expenditure 
+Survey that was conducted in 1993/1994 (NHIES 1993/1994). The purpose of the 
+Methodological report is to serve as a technical guide to users and researchers on survey 
+methodology, de ﬁ nitions, methods, standards applied, etc. 
+1.2 Objectives
+The main objective of the NHIES 2003/2004 is to describe the living conditions of 
+Namibians using actual patterns of consumption and income that obtained in Namibia 
+at the time, as well as a range of other social and economic indicators. This survey was 
+designed to inform policy making at the national and regional levels within the context of 
+the Second National Development Plan terminal review, provide benchmark data for the 
+Third National Development Plan formulation exercise and all these provide objective basis 
+for the achievement of Vision 2030 and the Millennium Development Goals monitoring and 
+evaluation. 
+Other speciﬁ c objectives include:  to provide information for poverty indicators and pro ﬁ les, 
+to provide data on income distribution and differentials, to constitute a platform in order to 
+specify a set of basic economic and social welfare indicators to be monitored over time, to 
+obtain consumption and expenditure patterns and other data for the construction of a revised 
+basket and weights for consumer price indices, the data will also be used in the National 
+Accounts compilations, welfare and poverty studies and to cover international reporting.
+
+===== PAGE 13 =====
+1 Background and overview
+2 Central Bureau of Statistics
+1.3 Survey design and implementation
+The target population of NHIES 2003/2004 was the private household population of Namibia. 
+The population living in institutions, such as hospitals, hostels, police barracks and prisons 
+were not covered in the survey. However, private households residing within institutional 
+settings were covered.
+The sample design for the survey was a strati ﬁ ed two-stage probability sample, where the 
+ﬁ rst stage units were geographical areas designated as the Primary Sampling Units (PSUs)1 
+and the second stage units were the households. The ﬁ rst stage units were selected from 
+the sampling frame of PSUs and the second stage units were selected from a current list of 
+households within each selected PSU, which was compiled just before the interviews for the 
+survey.
+PSUs were selected using probability proportional to size sampling coupled with the 
+systematic sampling procedure where the size measure was the number of households within 
+the PSU in the 2001 Population and Housing Census. The households were selected from 
+the current list of households using systematic sampling procedure. 
+The sample size was designed to achieve reliable estimates at the regional level 
+and for urban and rural areas within each region. The ﬁ nal sample consists of 10 
+920 households in 546 PSUs. The selected PSUs were randomly allocated to the 13 
+survey rounds.
+Table 1.1 
+Distribution of sample PSUs and households by region and urban/rural areas
+Region
+Sample PSUs Sample households Total number 
+of 
+households
+Sampling 
+fraction, %Urban Rural Total Urban Rural Total
+Caprivi 15 24 39 300 480 780 16 974 4.6
+Erongo 26 13 39 520 260 780 27 555 2.8
+Hardap 15 24 39 300 480 780 15 147 5.1
+Karas 20 19 39 400 380 780 15 655 5.0
+Kavango 15 24 39 300 480 780 30 881 2.5
+Khomas 52 13 65 1 040 260 1 300 58 590 2.2
+Kunene 13 13 26 260 260 520 12 563 4.1
+Ohangwena 13 26 39 260 520 780 36 015 2.2
+Omaheke 13 13 26 260 260 520 12 548 4.1
+Omusati 13 39 52 260 780 1 040 38 518 2.7
+Oshana 20 32 52 400 640 1 040 29 647 3.5
+Oshikoto 13 39 52 260 780 1 040 28 482 3.7
+Otjozondjupa 18 21 39 360 420 780 25 223 3.1
+Namibia 246 300 546 4 920 6 000 10 920 347 798 3.1
+1.4 Estimation 
+Population ﬁ gures were estimated by raising sample ﬁ gures using sample weights. Sample 
+weights were calculated based on probabilities of selection at each stage. First stage weight 
+was calculated using the sample selection information from the sampling frame and the 
+second stage weight was based on sample selection information on the listing form. In the 
+second stage some households out of the selected 20 households in a PSU did not participate 
+in the survey due to refusals, non-contact or non-completion of interview, etc. The ﬁ nal 
+sample weight was the product of the ﬁ rst and the second stage weights.
+
+===== PAGE 14 =====
+1 Background and overview
+Central Bureau of Statistics 3
+For detailed estimation procedures and sampling errors refer to Appendix 3 and NHIES 
+Methodological Report.
+1.5 Consultation with stakeholders
+Consultations with major stakeholders and data consumers, including Directorate of 
+Development Planning of National Planning Commission Secretariat (NPCS), Ministries 
+of Health and Social Welfare, Agriculture, Water and Rural Development, Regional 
+and Local Government and Housing, Women and Child Welfare and Labour, as well as 
+organisations/agencies such as SIDA, NEPRU, UNAM, FAO and UNDP, among others, 
+took place in the form of workshops and meetings at which draft survey questionnaires were 
+explained, discussed and consensus reached on the information to be collected. However, 
+not all required information by the stakeholders could be incorporated in the questionnaires . 
+A major innovation in the survey, which emanated from the consultations, was to collect 
+weights and heights of household members (except of pregnant females) and quantities and 
+sources of foods consumed in the household. These results will be published separately.
+1.6 Questionnaires, contents and manuals
+The main survey instruments for data collection were the survey questionnaires and manuals. 
+Two questionnaires (Form 1 and Form 2) were developed for data collection in the survey. 
+Form 1, the household questionnaire collected individual information including age, sex, 
+education, etc. and household information, such as type of dwelling, assets, and details on 
+household expenditure and income. 
+Form 2, the Daily Record Book (DRB), was designed for recording, on a daily basis, all 
+households’ transactions during a survey round. Households were instructed to record 
+transactions, item by item, for all expenditures and receipts, including incomes and gifts 
+received or given out. 
+Manuals, which were prepared for the survey staff included the Interviewers’ Manual, 
+Listing Manual, Editing and Coding Manual and Supervisors’ and Field Administration 
+Manual. The Interviewers’ Manual, which was the main survey manual, explained survey 
+objectives, role of the interviewer, how to conduct the survey interview, how to handle 
+difﬁ cult situations and survey logistics. It also de ﬁ ned and explained key survey concepts 
+and gave instructions how to complete both Form 1 and Form 2 and how to check the 
+Forms in the ﬁ eld to ensure that correct data were collected.
+Copies of all the Manuals and Questionnaires are included in the Methodological Report
+1.7 Pilot survey
+A pilot survey was taken in August /September 2002. The aim of the pilot survey was to test 
+the survey instruments, survey logistics and to ﬁ nd out the acceptability and understanding 
+of survey questions by the households. The information collected in the Pilot Survey was 
+evaluated and amendments to the questionnaires and manuals were made. 
+1.8 Field organization
+Field organization of the main survey consisted of ﬁ eld teams operating within a region 
+under the regional supervisor/assistant regional supervisor. Each team consisted of a team 
+supervisor and 2 interviewers supported by a listing clerk for household listing. Listing 
+clerks also undertook editing and coding of the completed questionnaires in the regional 
+ofﬁ ce. Field personnel were recruited from their own areas since they were familiar with the 
+terrain/locality and to facilitate interviews in local languages. 

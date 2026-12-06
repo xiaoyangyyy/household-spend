@@ -1,0 +1,268 @@
+
+===== PDF 22 chars 5955 =====
+14 
+ 
+Table 16. Selected SDG Indicators by Urban-Rural Area and Province 
+ 
+SDG Indicator 
+National 
+% 
+Urban 
+% 
+Rural 
+% 
+Choiseul 
+Western 
+Isabel 
+Central 
+Rennell-Bellona 
+Guadalcanal 
+Malaita 
+Makira-Ulawa 
+Temotu 
+Honiara 
+2.1.2 Population in severe or moderate food insecurity, % 224,369 28.2 82,630 37.5 141,739 24.7 12.8 34.4 17.2 14.6 88.4 33.0 16.5 29.3 49.4 39.1 
+3.8.2 Catastrophic health spending (>10% of total expenditure), % 10,568 1.3 593 0.3 9,974 1.7 1.1 2.0 1.0 2.0 0.0 2.5 1.3 0.0 0.1 0.1 
+4.3.1 Participation rate of youth in formal & non-formal education (6-13 years), % 114,194 81.5 25,891 82.4 88,303 81.2 87.6 80.3 92.5 87.0 90.6 73.4 80.4 88.5 85.0 82.7 
+5.5.2 Women in managerial positions (15+ years), % 495 42.3 106 23.9 389 53.6 0.0 76.0 55.6 34.3 0.0 30.6 68.0 0.0 36.8 16.5 
+5.b.1 Mobile phone ownership (10+ years), % 269,301 43.3 116,528 64.6 152,773 34.6 34.3 38.7 50.1 31.3 47.8 43.4 33.3 33.1 31.0 67.6 
+6.1.1 *Population using an improved drinking water source, % 640,991 80.3 205,546 92.7 435,445 75.6 95.4 83.5 92.2 78.9 99.8 72.1 68.8 78.7 82.8 97.5 
+6.2.1 *Population using an improved sanitation facility, % 260,314 32.6 149,664 67.5 110,651 19.2 18.6 30.2 26.0 9.6 79.7 31.7 21.7 9.6 12.6 73.1 
+7.1.1 Population with electricity, % 197,795 24.8 144,223 65.0 53,572 9.3 11.4 16.9 25.5 4.6 7.5 18.6 11.9 6.1 5.5 75.3 
+8.3.1 Proportion of informal employment in non-agriculture employment (15+ years), % 83,216 65.5 35,158 53.3 48,057 78.7 83.8 70.0 66.1 71.9 57.7 74.3 76.6 71.6 70.9 50.5 
+8.5.2 Unemployment rate (15+ years), % 15,448 8.1 6,908 9.0 8,540 7.5 8.2 9.1 5.8 3.1 22.9 6.9 8.4 10.4 9.1 9.1 
+8.6.1 NEET (15-24), % 73,299 43.8 21,915 41.2 51,384 45.1 60.8 52.6 30.8 38.2 32.0 45.4 44.6 44.6 44.5 37.7 
+9.2.2 Manufacturing employment as % of total employment (15+ years), % 13,490 7.7 5,760 8.2 7,730 7.4 9.2 16.5 5.7 6.6 3.8 4.4 10.6 3.9 4.6 6.4 
+10.2.1 Proportion of people living below 50% of median income, % 261,721 32.8 20,613 9.3 241,109 41.9 42.8 40.6 27.8 45.6 17.1 26.0 50.9 29.9 36.0 7.8 
+17.8.1 Proportion of individuals using the internet (10+ years), % 213,930 34.4 106,256 58.9 107,674 24.4 22.6 27.8 33.1 17.5 41.1 30.4 23.1 42.8 19.1 63.9 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+SDG 2.1.2: Severe or moderate food insecurity is calculated as the percentage of the population experiencing 4 or more of the 8 FIES items; this uses the FAO-standard raw score calculation rather than UN scoring 
+SDG 3.8.2: Catastrophic health spending is calculated as out-of-pocket health spending which exceeds 10% of the total household expenditure 
+SDG 4.3.1: The participation rate of youth/adults in formal/non-formal education is calculated as those 6-13 years of age who are currently attending school 
+SDG 5.5.2: Women in managerial positions (15+ years) is the proportion of females in the total number of persons employed in managerial positions (working in ISCO major group 1 and sub-major group 11, 12, or 
+13; this excludes junior-level management (sub-major group 14) which may be overrepresented by women); this indicator uses the 19th ICLS definition of employment and is calculated of wage-earning individuals 
+SDG 5.b.1: Mobile phone ownership is calculated as any individual (10+ years) who owns a mobile phone; no further qualifications are made for either "use", "access" or quality of mobile phone 
+SDG 6.1.1: An improved drinking water source includes drinking water that is either piped into the dwelling, piped into the yard/plot, piped to neighbor, a public tap/standpipe, a tubewell/borehole, a protected 
+dugwell, a protected spring, rainwater collection, or bottled water; NOTE: this is not the direct equivalent of SDG indicator 6.1.1 which is “safely managed drinking services” and requires additional information on 
+availability and priority chemical contamination which were not collected in the 2024/25 HIES 
+SDG 6.2.1: An improved toilet facility includes flush toilet to piped sewage, flush to septic tank, flush to pit latrine, ventilated improved pit latrine, pit latrine with slab, or a composting toilet; NOTE: this is not the 
+direct equivalent of SDG 6.2.1 which is “safely managed sanitation services” and requires additional information on shared facilities and on the disposal of excreta which were not collected in the 2024/25 HIES  
+SDG 7.1.1: Access to electricity is calculated as access to any electricity, regardless of source 
+SDG 8.3.1: Employment in non-agricultural employment is calculated as individuals who are either (1) working for an employer who doesn't pay NPF, (2) in an unregistered own-business, or (3) in family work. 
+SDG 8.5.2: The unemployment rate is calculated as the share of persons who are unemployed as a percent of the labour force (19th ICLS); the unemployed comprise all persons of working age who were: a) without 
+work during the reference period, i.e. were not in paid employment or self-employment; b) currently available for work, i.e. were available for paid employment or self-employment during the reference period; and 
+c) seeking work, i.e. had taken specific steps in a specified recent period to seek paid employment or self-employment. The labour force is the sum of all persons of working age who are employed and unemployed 
+SDG 8.6.1: NEET (Not in Education, Employment or Training) calculates the proportion of those 15-24 years of age not currently attending school, not currently employed (using 19th ICLS), and not currently in 
+training; the 2024/25 HIES did not explicitly collect information on training so this component of the SDG indicator is not included 
+SDG 9.2.2: Manufacturing employment is defined as the proportion of those employed (using 19th ICLS) who are working in manufacturing jobs  
+SDG 10.2.1: Uses median per capita income 
+SDG 18.7.1: Calculated as the proportion of individuals reporting "access" to the internet, with no time period specified 
+===== PDF 23 chars 4632 =====
+15 
+ 
+3. Household Consumption  
+Total annual household consumption amounted to SBD 16.1 billion, with spending highly concentrated  in a 
+few categories. Food and non -alcoholic beverages accounted for the largest share of consumption at SBD 6.8 
+billion (42.2  percent), followed by housing at SBD  3.4 billion (20.8 percent).9 Together, these two categories 
+represented nearly two -thirds of total household consumption. Other major expenditure categories included 
+accommodation and food away from home ( SBD 1.6 billion; 10.0 percent), transport ( SBD 1.0 billion; 6.5 
+percent), and education ( SBD 952 million; 5.9 percent). In contrast, spending on recreation and culture and 
+miscellaneous goods and services was minimal, with each accounting fo r less than half a percent of total 
+consumption. Outlier detection and correction procedures applied to the underlying variables are described in 
+Annex B. 
+Consumption was primarily composed of cash expenditures , with the exception of food and housing . Food 
+consumption included substantial non- cash components – in particular, home production ( SBD 2.7 billion) and 
+gifts received ( SBD 277 million) – in addition to  large cash expenditures (SBD 3.8 billion). In contrast, housing  
+consumption was driven almost entirely by imputed rents ( SBD 3.3 billion)  rather than direct household 
+spending.10 Overall, cash expenditures ( SBD 9.9 billion) accounted for about 61  percent of total consumption, 
+while imputed rents (20  percent) and home production (17  percent) contributed significantly to household 
+welfare, highlighting the importance of non-monetary sources of consumption alongside direct purchases. 
+Table 17. Total Annual Household Consumption in COICOP Division by Source, $SBD  
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Total rural consumption (SBD 9.2 billion) is higher than total  urban consumption (SBD 6.9 billion), given the 
+large number of rural households in Solomon Islands. Around 74 percent of households in Solomon Islands are 
+located in rural areas, compared with 26 percent in urban areas, and that the country's population is 
+predominantly rural. This results in greater total spending across most categories  for rural areas compared to 
+urban areas, including food, clothing, housing, health, and transport. In urban areas, expenditure on alcohol & 
+tobacco, communication, education, and food away from home  was greater. Yet, aggregate rural totals do not 
+indicate higher rural spending per household; average household consumption (Table 20) shows that urban 
+households in fact spend more than twice as much as rural households on average.  Among provinces, Honiara 
+had the highest level of total household consumption (SBD 4.9 billion), followed by Guadalcanal (SBD 4.2 billion) 
+and Malaita ( SBD 2.6 billion), while Rennell -Bellona (SBD 0.57 billion) and Temotu ( SBD 0.35 billion) recorded 
+the lowest totals – expected, given the ir small population size s. Food and non- alcoholic beverages were the 
+ 
+9 The food share reported in this report differs from the food share in the total welfare aggregate (57.5 percent). This is bec ause the two 
+aggregates are constructed differently. The figure reported here reflects food and non- alcoholic beverages as a share of total household 
+consumption in nominal terms, valued at market prices and including cash, own-produced, and gift components. The welfare aggregate used 
+for poverty measurement is expressed at the real per -adult-equivalent level, uses only the sub- components of consumption that reflect 
+current household use of goods and services (excluding, for example, expenditures on investment, production inputs, or catastrophic health), 
+and adjusts for spatial and temporal price variation. These methodological differences also apply to the denominators used to compute the 
+shares, which further contribute to the observed gap. 
+10 Imputed rent is the value that owner-occupier households would pay if they were to rent their dwelling on the market. It is included in the 
+consumption aggregate to ensure that owner-occupier and renter households are treated consistently, since both benefit from the housing 
+services provided by the dwelling. Following standard practice, imputed rents in the 2024/25 HIES are based on the household's own reported 
+estimate of the amount they would pay in rent if the property were rented on the market. This is the approach recommended by the Pacific 
+Statistics Methods Board (PSMB) for Pacific Island countries where the rental market is small and geographically concentrated. 
+
+===== PDF 24 chars 2001 =====
+16 
+ 
+largest consumption component in every province, while housing expenditures were especially concentrated in 
+urban centres.  
+Table 18. Total Annual Household Consumption in COICOP Division by Urban- Rural Area and Province, $SBD 
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Average annual household consumption was  SBD 100,073. Table 19, Table 20, and Table 2 1 present average 
+annual household consumption in contrast to total  annual household consumption, in order  to highlight 
+household-level variations. As with the total annual household consumption, food and non-alcoholic beverages 
+accounted for the largest share of household consumption at SBD 42,237, followed by housing at SBD 20,783. 
+Consumption remained primarily composed of cash expenditures, with the exception of food & non -alcoholic 
+beverages and housing . Given the skewness of household expenditure distributions, median values often 
+provide a more representative picture of typical households than the mean. Table 22 presents median annual 
+household consumption in COICOP division by urban- rural area and province, alongside the mean values 
+reported in Table 21 for comparison. 
+An urban household spends more than twice as much as a rural household . Urban households are spending 
+more in every category than rural househol ds, consuming SBD 165,040 annually compared to just SBD 77,172 . 
+This is particularly evident at the provincial level, where households in Honiara spend the most of any other 
+province (SBD 184,899) – nearly 3 times more than households in Temotu, Malaita, and Western Provinces.  As 
+with total consumption, expenditure on alcohol, transportation, and food away from home is skewed towards 
+urban areas while food expenditure remains the largest category of spending regardless of province. 
+Table 19. Average Annual Household Consumption in COICOP Division by Source, $SBD  
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+
+===== PDF 25 chars 1102 =====
+17 
+ 
+Table 20. Average Annual Household Consumption in COICOP Division by Urban- Rural Area and Province, $SBD 
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Table 21. Average Annual Household Consumption in COICOP Division (incl. Sub- Division) by Urban-Rural Area 
+and Province, $SBD 
+ 
+1 Barter and unknown as sources of consumption expenditure were not explicitly collected by the questionnaire 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Table 22. Median Annual Household Consumption in COICOP Division (incl. Sub- Division) by Urban-Rural Area 
+and Province, $SBD 
+ 
+1 Barter and unknown as sources of consumption expenditure were not explicitly collected by the questionnaire 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Figure 2. Shares of Average Annual Household Consumption by Sources and Urban- Rural Area (%) 
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+ 
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+National
+Urban
+Rural Cash
+Gift Received
+Home Production
+Imputed Rents
+===== PDF 26 chars 2018 =====
+18 
+ 
+4. Food Consumption 
+Nationally, cereals, roots and tubers, fish and shellfish , fruits, and composite dishes are the most commonly  
+consumed food groups.  However, there are substantial differences in household food consumption across 
+urban and rural areas , and provinces. Urban households are  consuming considerably more  fish, meat, and 
+composite dishes than rural households, while rural households consume more roots and tubers and pulses. The 
+largest urban-rural disparities are observed for composite dishes (SBD 22,633 for urban households versus SBD 
+5,744), meat products (SBD 6,892 versus SBD 1,739), and beverages (SBD 5,021 versus SBD 1,698). 
+There is substantial geographic variation in diets, with urban areas exhibiting more diverse and processed 
+food consumption patterns and rural areas maintaining stronger consumption of traditional staples and fresh 
+foods. At the provincial level, consumption patterns vary widely. Choiseul  records exceptionally high 
+consumption of roots and tubers ( SBD 14,349), while Makira -Ulawa has the highest fruit consumption ( SBD 
+11,402). Honiara stands out for the high consumption of fish and shellfish ( SBD 10,004) and vegetables (SBD 
+5,129). The urban centres of Honiara  and Guadalcanal report comparatively high levels of composite dish 
+consumption, while Malaita , Makira-Ulawa, and Isabel report  greater reliance on traditional staples such as 
+roots, tubers, fruits, and fish. 
+Table 23. Average Annual Household Consumption of Food Groups by Urban- Rural Area and Province, $SBD 
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Diets are limited and household energy intake is concentrated in a relatively small number of staple foods.  
+The top 20 food items contribute nearly three -quarters of total dietary energy consumption, with the top 10 
+food items contributing half. Rice is the most common food item consumed in the Solomon Islands, followed by 
+cooking bananas, cassava, sweet potato, and fish. 
+
+===== PDF 27 chars 1092 =====
+19 
+ 
+Table 24. Top 20 Food Items by Contribution to Dietary Energy Consumption (%)  
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Nationally, households are consuming macronutrients consistent with WHO standards, though rural diets lag 
+in protein intake. Approximately 11 percent of diets in the Solomon Islands are made up of protein, while 26.3 
+percent is made up of fats and 60.8 percent of carbohydrates. While there is minimal variation at the urban -
+rural level – though urban households do tend to eat more protein –  there is larger disparity at the provincial 
+level. Households in Rennell-Bellona and Makira-Ulawa are not within the WHO thresholds for any of the three 
+macronutrients. Here, fats are making up 36-37 percent of diets while protein and carbohydrates each fall short. 
+The remaining provinces all meet at least two of the macronutrient requirements. 
+Table 25. Macronutrients Contribution to Dietary Energy Consumption by Urban- Rural Area and Province (%) 
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+
+===== PDF 28 chars 376 =====
+20 
+ 
+Figure 3. Shares of Contributions (in dietary energy) by Macronutrient Sources (%) 
+ 
+Note: The shaded bands on Figure 2 represent the WHO/FAO acceptable ranges for each corresponding macronutrient; i.e. the acceptable 
+range for protein is 10-15%, fats are 15-30% and carbohydrates are 55-75% 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+ 
+
+===== PDF 29 chars 3247 =====
+21 
+ 
+5. Household Income 
+The total annual household income in Solomon Islands is SBD 12.7 billion per year. Income from work – split 
+across wages and own -activities – dominates shares at 72 percent o f the total, while imputed rents contribute 
+22 percent (reflecting the high owner -occupancy rate of dwellings on customary land). Gift and remittances 
+income, property income, transfer income, and barter income are minor contributions.11 
+Guadalcanal and Honiara have the highest total annual incomes across provinces.  While the total annual 
+household income from rural households outweighs that of urban households, at the provincial level 
+Guadalcanal and Honiara have considerably higher total annual incomes than any other provinces (SBD 3.9 
+billion and SBD 3.5 billion). Rennell-Bellona, the smallest province by population size, has a total annual 
+household income of just 100 million. 
+Table 26. Total Annual Household Income by PACCOICOP Division by Source, $SBD  
+ 
+Note: 6 households with clear data-entry or implausibly large reported incomes were excluded from income tables.  
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+Table 27. Total Annual Household Income in PACCOICOP Division by Urban- Rural Area and Province, $SBD 
+ 
+Note: 6 households with clear data-entry or implausibly large reported incomes were excluded from income tables 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+ 
+The average annual income for a household in Solomon Islands is SBD 79,063 , with the urban average 
+approximately twice the rural average. At the provincial level, Honiara is again the highest  (SBD 134,173). 
+Rennell-Bellona, despite having the lowest total income, has the second highest average income. The lowest 
+average household incomes are found in Malaita and Western. Regardless of geographic location, income from 
+work dominates the composition of income in every province while imputed rents are the second largest 
+component. In contrast, transfer income is highly concentrated in Honiara  (SBD 1,367) – and therefore, urban 
+areas – consistent with pension and public-sector retirement income patterns.  
+ 
+ 
+11 Total annual household income (SBD 12.7 billion) is lower than total annual household consumption (SBD 16.1 billion reported in Section 
+3), a gap of approximately SBD 3.4 billion. This pattern is commonly observed in household income and expenditure surve ys and reflects 
+several factors, none of which points to an inconsistency in the data. First, income from self- employment and informal activities is typically 
+underreported in household surveys, whereas consumption of the goods and services produced by such activities is captured more completely. 
+Second, food consumed from own production is valued in the consumption aggregate at market prices but is not fully captured on the income 
+side. Third, imputed rents are included as consumption for owner-occupied households but do not have a corresponding rental income entry, 
+since these households do not pay themselves rent. Finally, households may draw on savings, transfers received, or dissaving to sustain a 
+level of consumption that exceeds their reported income in a given period. 
+
+===== PDF 30 chars 779 =====
+22 
+ 
+Table 28. Average Annual Household Income in PACCOICOP Division by Urban- Rural Area and Province, $SBD 
+ 
+Source: 2024/25 Solomon Islands Household Income and Expenditure Survey 
+ 
+It is observed that although, theoretically, total household income should approximately equal total household 
+expenditure in a survey such as the HIES, this is empirically not plausible. The main reasons, among others, 
+include income underreporting, conce ptual differences and treatments, and that certain detailed data such as 
+on savings and financial investments are not often collected in a HIES. The main focus is the household 
+consumption data that appears more robust and credible as proven by many other HIESs conducted previously 
+in the country, and throughout the world.  
+ 

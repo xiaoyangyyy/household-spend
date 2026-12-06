@@ -1,0 +1,1980 @@
+Household expenditure by COICOP division and class
+Table 88: National HH total expenditure, by COICOP division and class (TOP)
+                                                                                    Home
+                                                                                                Imputed      Income in
+                                            Cash         Subsistence Cash - gifts produced -                              Total
+                                                                                                  rents         kind
+                                                                                     gifts
+Food and non-alcoholic beverages
+Bread and cereals                           24,753,060       120,030      759,680     45,050                              25,677,810
+Meat                                        44,670,100     2,526,910    5,910,690   1,561,470                             54,669,160
+Fish and sea food                           15,417,890     2,312,190    1,940,720    766,250                              20,437,040
+Milk, cheese and eggs                        6,497,580        12,460      563,760      9,670                               7,083,460
+Oils and fats                                6,078,430           670      116,560     11,450                               6,207,110
+Fruit                                        4,734,560     5,705,460      382,630    820,560                              11,643,200
+Vegetables                                  14,796,510    18,292,230      798,380   2,658,170                             36,545,290
+Sugar, jam, honey, chocolate and confect     6,261,210         4,300      627,630     12,220                               6,905,350
+Food products N.E.C.                         2,531,250         1,040      218,810        160                               2,751,270
+Coffee, tea and cocoa                        1,033,790                     25,880                                          1,059,670
+Mineral water, soft drinks                   5,630,840        24,460      752,420                                          6,407,720
+Sub-total                                  132,405,220    28,999,730   12,097,140   5,884,990                            179,387,090
+
+Alcoholic beverages, tobacco
+Spirits                                      3,599,200                                                                     3,599,200
+Wine                                          519,510                                                                       519,510
+Beer                                         3,820,450                                                                     3,820,450
+Tobacco                                     16,797,220                      1,990                                         16,799,220
+Narcotics                                    6,266,400                                                                     6,266,400
+Sub-total                                   31,002,780                      1,990                                         31,004,780
+
+Clothing and footwear
+Clothing materials                             62,820                      18,240                                            81,060
+Garments                                     5,910,530                     54,980                                          5,965,510
+Other articles of clothing                    292,520                        220                                            292,740
+Cleaning, repair and hire of clothing         111,170                        860                                            112,030
+Shoes and other footwear                     1,018,260                      1,460                                          1,019,720
+Repair and hire of footwear                        380                                                                             380
+Sub-total                                    7,395,680                     75,760                                          7,471,440
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants               1,828,100                    303,510                                          2,131,610
+Other actual rentals                             5,720                                                                            5,720
+Imputed rentals of owner occupiers                                                              56,853,330                56,853,330
+Other imputed rentals                                                                           12,896,320                12,896,320
+Materials for the maintenance                6,402,460                     42,190                                          6,444,650
+Services for the maintenance                  806,430                      14,060                                           820,500
+Water supply                                 6,215,890                     18,550                                          6,234,440
+Refuse collection                            1,148,560                      6,030                                          1,154,590
+Sewer collection and disposal                  55,630                                                                        55,630
+Other services relating to the dwelling        58,680                      46,160                                           104,840
+Electricity                                 17,565,570                     42,370                                         17,607,940
+Gas                                          5,890,500                     16,120                                          5,906,620
+Liquid fuels                                  552,370                       9,070                                           561,440
+Solid fuels                                    75,000                        980                                             75,980
+Heat energy                                   283,050                      87,960                                           371,010
+Sub-total                                   40,887,960                    587,010               69,749,650               111,224,620
+
+
+                                                                                                                                    85
+Furnishings, HH equipment
+Furniture and furnishings                      1,546,570    14,800    1,561,370
+Carpets and other floor coverings               403,510      2,040     405,550
+Repair of furniture, furnishings                 10,090                 10,090
+Household textiles                              313,070      2,890     315,960
+Major HH appliances                            2,496,990    36,580    2,533,570
+Small electric HH appliances                     31,940       390       32,320
+Repair of HH appliances                          21,010       960       21,970
+Glassware, tableware and HH utensiles            34,260     11,190      45,450
+Major tools and equipment                       103,200                103,200
+Small tools and miscellaneous accessories       538,030      3,230     541,260
+Non-durable HH goods                           5,592,740   148,260    5,741,000
+Domestic services and HH services              1,048,990   124,810    1,173,800
+Sub-total                                     12,140,410   345,140   12,485,550
+
+Health
+Pharmaceutical products                         571,880      3,520     575,390
+Other medical products                             1,480                  1,480
+Therapeutic appliances and equipment             25,010                 25,010
+Medical services                                454,740      1,960     456,690
+Dental services                                  55,370                 55,370
+Paramedical services                             13,920                 13,920
+Hospital services                               165,740                165,740
+Sub-total                                      1,288,120     5,480    1,293,600
+
+Transport
+Motor cars                                    17,938,530             17,938,530
+Bicycles                                        170,370      2,160     172,540
+Spare parts and accessories for personal
+                                                260,610     11,820     272,420
+transport
+Fuels and lubricants for personal transport   30,597,560   100,670   30,698,220
+Maintenance and repair of personal
+                                               1,351,600    36,750    1,388,350
+transport
+Other services in respect of personal
+                                               3,285,910     6,190    3,292,100
+transport
+Passenger transport by road                    4,088,040    81,030    4,169,070
+Passenger transport by air                    12,947,810   293,340   13,241,160
+Passenger transport by sea                     1,452,960    59,700    1,512,650
+Other purchased transport services              623,210                623,210
+Sub-total                                     72,716,600   591,650   73,308,250
+
+Communication
+Postal services                                    3,160                  3,160
+Telephone and telefax equipment                 558,640                558,640
+Telephone and telefax services                21,736,550    26,000   21,762,540
+Sub-total                                     22,298,350    26,000   22,324,350
+
+Recreation and culture
+Equipment for sound and picture                 455,970     38,460     494,430
+Photographic and cinematographic
+                                                   5,180      150         5,330
+equipment
+Information processing equipment                566,780                566,780
+Recording media                                 262,630                262,630
+Repair of audio-visual, photographic                500                    500
+Musical instruments and major durables              120                    120
+
+86
+for indoor recreation
+Games, toys and hobbies                         35,790                       460                                           36,250
+Equipment for sport, camping and open air
+                                                14,610                                                                     14,610
+recreation
+Gardens, plants and flowers                    113,980                                                                    113,980
+Pets and related products                       42,910                                                                     42,910
+Veterinary services                                150                                                                        150
+Recreational and sporting services             119,800                                                                    119,800
+Cultural services                              302,010                      7,640                                         309,650
+Games of chance                                266,480                                                                    266,480
+Books                                          937,030                      8,150                                         945,180
+Newspapers and periodicals                      35,200                                                                     35,200
+Miscellaneous printed matter                    20,100                      2,950                                          23,060
+Stationery and drawing materials               854,480                      8,950                                         863,430
+Sub-total                                     4,033,700                   66,770                                         4,100,470
+
+Education
+Pre- primary and primary education             978,030                      9,330                                         987,350
+Secondary education                           3,131,010                   29,140                                         3,160,150
+Post- secondary Non-Tertiary education         870,380                    11,080                                          881,460
+Tertiary education                            2,107,270                   60,800                                         2,168,070
+Educational program for adults                1,235,400                     7,010                                        1,242,410
+Sub-total                                     8,322,080                  117,350                                         8,439,430
+
+Restaurants and hotels
+Restaurants, cafes and the like               9,269,270                  483,350     149,300                             9,901,920
+Accommodation services                        2,098,290                     1,070                                        2,099,360
+Sub-total                                    11,367,560                  484,420     149,300                            12,001,280
+
+Miscellaneous goods and services
+Hairdressing salons and personal grooming      422,830                                                                    422,830
+Electric appliances for personal care              270                                                                        270
+Other appliances, articles and products      12,946,670                  154,930                                        13,101,600
+Jewellery, clocks and watches                   88,530                      3,850                                          92,380
+Other personal effects                         276,750                      6,090                                         282,840
+Social protection                              103,030                    16,000                                          119,030
+Life insurance                                1,111,550                                                                  1,111,550
+Insurance connected with the dwelling          876,270                                                                    876,270
+Insurance connected with health                110,960                                                                    110,960
+Insurance connected with transport             337,040                                                                    337,040
+Other financial services N.E.C.                353,220                                                                    353,220
+Other services N.E.C.                         1,327,080                   14,500                                         1,341,580
+Income in kind from employer                                                                               1,013,410     1,013,410
+Sub-total                                    17,954,200                  195,360                           1,013,410    19,162,960
+
+Non-Consumption & investment
+expenditure
+Current transfers in cash                                              58,885,420                                       58,885,420
+Taxes and fines                                                         1,538,360                                        1,538,360
+HH investment - land and home                 6,907,420                                                                  6,907,420
+HH investment - equipment                      233,830                                                                    233,830
+Sub-total                                     7,141,260           0    60,423,770          0          0           0     67,565,030
+Total                                       368,953,920   28,999,730   75,017,830   6,034,280 69,749,650   1,013,410   549,768,820
+
+
+
+
+                                                                                                                               87
+Table 89: Urban HH total expenditure, by COICOP division and class (TOP)
+                                                                                         Home
+                                                                                                     Imputed Income in
+                                          Cash         Subsistence     Cash - gifts    produced -                        Total
+                                                                                                       rents    kind
+                                                                                          gifts
+Food and non-alcoholic beverages
+Bread and cereals                          5,615,100           3,430        219,150                                       5,837,680
+Meat                                      11,184,490         258,200        718,260        109,700                       12,270,650
+Fish and sea food                          4,160,970         147,700        286,750         22,730                        4,618,140
+Milk, cheese and eggs                      1,920,400          11,820        101,520          6,450                        2,040,180
+Oils and fats                              1,467,270                          34,830                                      1,502,100
+Fruit                                      1,663,740         350,320          91,010       122,860                        2,227,920
+Vegetables                                 4,750,390       1,086,510        131,550        210,820                        6,179,270
+Sugar, jam, honey, chocolate and
+                                           1,475,750                        224,200                                       1,699,950
+confect
+Food products N.E.C.                        764,620                           29,070                                       793,700
+Coffee, tea and cocoa                       267,750                            8,580                                       276,320
+Mineral water, soft drinks                 1,558,580                          75,260                                      1,633,850
+Sub-total                                 34,829,050       1,857,980      1,920,180        472,550                       39,079,760
+
+Alcoholic beverages, tobacco
+Spirits                                     612,500                                                                        612,500
+Wine                                        138,800                                                                        138,800
+Beer                                       1,307,430                                                                      1,307,430
+Tobacco                                    4,034,810                             390                                      4,035,190
+Narcotics                                   833,890                                                                        833,890
+Sub-total                                  6,927,420                             390                                      6,927,810
+
+Clothing and footwear
+Clothing materials                           22,870                                                                         22,870
+Garments                                   1,573,420                           1,940                                      1,575,360
+Other articles of clothing                   49,260                                                                         49,260
+Cleaning, repair and hire of clothing        25,680                                                                         25,680
+Shoes and other footwear                    179,000                                                                        179,000
+Sub-total                                  1,850,220                           1,940                                      1,852,160
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants             1,303,320                        157,020                                       1,460,340
+Imputed rentals of owner occupiers                                                                   14,571,760          14,571,760
+Other imputed rentals                                                                                 5,322,570           5,322,570
+Materials for the maintenance              2,808,370                          42,190                                      2,850,560
+Services for the maintenance                230,080                           14,060                                       244,140
+Water supply                               2,329,320                           3,050                                      2,332,370
+Refuse collection                           439,720                                                                        439,720
+Sewer collection and disposal                12,500                                                                         12,500
+Other services relating to the dwelling          890                          43,220                                        44,110
+Electricity                                5,387,520                                                                      5,387,520
+Gas                                        1,616,970                           2,580                                      1,619,550
+Liquid fuels                                 24,860                            9,070                                        33,930
+Solid fuels                                  38,290                                                                         38,290
+Heat energy                                 169,930                              140                                       170,060
+Sub-total                                 14,361,750                        271,340                  19,894,320          34,527,410
+
+
+
+
+88
+Furnishings, HH equipment
+Furniture and furnishings                 553,590                553,590
+Carpets and other floor coverings          71,170                 71,170
+Repair of furniture, furnishings             1,800                  1,800
+HH textiles                                40,710                 40,710
+Major HH appliances                       346,040                346,040
+Small electric HH appliances                 5,330      390         5,720
+Repair of HH appliances                      7,400     3,880      11,280
+Glassware, tableware and HH utensiles      49,680                 49,680
+Small tools and miscellaneous
+                                           67,480                 67,480
+accessories
+Non-durable HH goods                     1,261,760     8,290    1,270,050
+Domestic services and HH services         185,090                185,090
+Sub-total                                2,590,050    12,550    2,602,590
+
+Health
+Pharmaceutical products                   234,850      1,160     236,010
+Other medical products                        860                    860
+Therapeutic appliances and
+                                             1,520                  1,520
+equipment
+Medical services                          170,220       890      171,110
+Paramedical services                         6,120                  6,120
+Hospital services                          36,130                 36,130
+Sub-total                                 449,690      2,050     451,740
+
+Transport
+Motor cars                               3,135,010              3,135,010
+Bicycles                                     8,580                  8,580
+Spare parts and accessories for
+                                           82,130                 82,130
+personal transport
+Fuels and lubricants for personal
+                                         7,304,110    73,980    7,378,100
+transport
+Maintenance and repair of personal
+                                          336,610                336,610
+transport
+Other services in respect of personal
+                                          907,600      1,530     909,140
+transport
+Passenger transport by road               939,810     45,060     984,870
+Passenger transport by air               3,560,410    45,650    3,606,060
+Passenger transport by sea                250,650     12,430     263,080
+Other purchased transport services        340,750                340,750
+Sub-total                               16,865,660   178,650   17,044,310
+
+Communication
+Postal services                               400                    400
+Telephone and telefax equipment           146,290                146,290
+Telephone and telefax services           5,644,330     9,230    5,653,560
+Sub-total                                5,791,010     9,230    5,800,250
+
+Recreation and culture
+Equipment for sound and picture           148,890                148,890
+Photographic and cinematographic
+                                             2,350                  2,350
+equipment
+Information processing equipment          173,000                173,000
+Recording media                            73,400                 73,400
+Musical instruments and major
+                                               40                     40
+durables for indoor recreation
+Games, toys and hobbies                      6,240                  6,240
+
+                                                                      89
+Equipment for sport, camping and
+                                             1,040                                                               1,040
+open air recreation
+Gardens, plants and flowers                52,760                                                              52,760
+Recreational and sporting services         23,260                                                              23,260
+Cultural services                         101,620                                                             101,620
+Games of chance                            63,110                                                              63,110
+Books                                     196,800                     1,170                                   197,970
+Newspapers and periodicals                   9,910                                                               9,910
+Miscellaneous printed matter                 2,190                    2,950                                      5,140
+Stationery and drawing materials          250,110                      810                                    250,920
+Sub-total                                1,104,720                    4,930                                  1,109,650
+
+Education
+Pre- primary and primary education        318,220                                                             318,220
+Secondary education                       886,000                     3,870                                   889,860
+Post- secondary Non-Tertiary
+                                          445,010                                                             445,010
+education
+Tertiary education                       1,041,280                                                           1,041,280
+Educational program for adults            255,180                     1,620                                   256,790
+Sub-total                                2,945,670                    5,480                                  2,951,150
+
+Restaurants and hotels
+Restaurants, cafes and the like          3,444,600                 182,580                                   3,627,180
+Accommodation services                    696,370                     1,070                                   697,430
+Sub-total                                4,140,960                 183,650                                   4,324,610
+
+Miscellaneous goods and services
+Hairdressing salons and personal
+                                           93,740                                                              93,740
+grooming
+Other appliances, articles and
+                                         3,181,860                  44,990                                   3,226,850
+products
+Jewellery, clocks and watches              13,810                                                              13,810
+Other personal effects                    109,920                     2,290                                   112,210
+Life insurance                             99,940                                                              99,940
+Insurance connected with the dwelling     317,240                                                             317,240
+Insurance connected with health            24,440                                                              24,440
+Insurance connected with transport        146,710                                                             146,710
+Other financial services N.E.C.              4,200                                                               4,200
+Other services N.E.C.                     210,490                                                             210,490
+Income in kind from employer                                                                     371,040      371,040
+Sub-total                                4,202,350                  47,280                       371,040     4,620,670
+
+Non-Consumption & investment
+expenditure
+Current transfers in cash                                        12,563,690                                 12,563,690
+Taxes and fines                                                    118,370                                    118,370
+HH investment - land and home            2,610,920                                                           2,610,920
+HH investment - equipment                  61,430                                                              61,430
+Sub-total                                2,672,360               12,682,060                                 15,354,420
+Total                                   98,730,920   1,857,980   15,319,730   472,550 19,894,320 371,040   136,646,540
+
+
+
+
+90
+Table 90: Rural HH total expenditure, by COICOP division and class (TOP)
+                                                                                        Home
+                                                                                                    Imputed
+                                           Cash         Subsistence    Cash - gifts   produced -            Income in kind         Total
+                                                                                                      rents
+                                                                                         gifts
+Food and non-alcoholic beverages
+Bread and cereals                         19,137,960         116,600       540,520         45,050                             19,840,130
+Meat                                      33,485,610       2,268,710     5,192,420      1,451,770                             42,398,510
+Fish and sea food                         11,256,920       2,164,480     1,653,970        743,520                             15,818,900
+Milk, cheese and eggs                      4,577,180             640       462,240          3,220                              5,043,280
+Oils and fats                              4,611,160             670         81,720        11,450                              4,705,010
+Fruit                                      3,070,820       5,355,140       291,620        697,700                              9,415,280
+Vegetables                                10,046,130      17,205,720       666,830      2,447,350                             30,366,020
+Sugar, jam, honey, chocolate and
+                                           4,785,460           4,300       403,440         12,220                              5,205,410
+confect
+Food products N.E.C.                       1,766,630           1,040       189,740            160                              1,957,580
+Coffee, tea and cocoa                       766,050                          17,300                                             783,350
+Mineral water, soft drinks                 4,072,260          24,460       677,160                                             4,773,880
+Sub-total                                 97,576,170      27,141,760    10,176,960      5,412,440                            140,307,330
+
+Alcoholic beverages, tobacco
+Spirits                                    2,986,700                                                                           2,986,700
+Wine                                        380,710                                                                             380,710
+Beer                                       2,513,030                                                                           2,513,030
+Tobacco                                   12,762,420                          1,610                                           12,764,020
+Narcotics                                  5,432,510                                                                           5,432,510
+Sub-total                                 24,075,370                          1,610                                           24,076,970
+
+Clothing and footwear
+Clothing materials                           39,950                          18,240                                              58,190
+Garments                                   4,337,120                         53,040                                            4,390,160
+Other articles of clothing                  243,260                             220                                             243,480
+Cleaning, repair and hire of clothing        85,500                             860                                              86,350
+Shoes and other footwear                    839,250                           1,460                                             840,720
+Repair and hire of footwear                       380                                                                               380
+Sub-total                                  5,545,470                         73,820                                            5,619,280
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants              524,780                        146,490                                              671,270
+Other actual rentals                           5,720                                                                               5,720
+Imputed rentals of owner occupiers                                                                  42,281,570                42,281,570
+Other imputed rentals                                                                                7,573,750                 7,573,750
+Materials for the maintenance              3,594,090                                                                           3,594,090
+Services for the maintenance                576,350                                                                             576,350
+Water supply                               3,886,570                         15,510                                            3,902,080
+Refuse collection                           708,840                           6,030                                             714,870
+Sewer collection and disposal                43,120                                                                              43,120
+Other services relating to the dwelling      57,800                           2,930                                              60,730
+Electricity                               12,178,050                         42,370                                           12,220,420
+Gas                                        4,273,530                         13,540                                            4,287,070
+Liquid fuels                                527,510                                                                             527,510
+Solid fuels                                  36,720                             980                                              37,700
+Heat energy                                 113,130                          87,820                                             200,950
+Sub-total                                 26,526,210                       315,670                  49,855,330                76,697,200
+
+
+
+                                                                                                                                     91
+Furnishings, HH equipment
+Furniture and furnishings                    992,980     14,800    1,007,780
+Carpets and other floor coverings            332,340      2,040     334,380
+Repair of furniture, furnishings                8,290                  8,290
+Household textiles                           272,370      2,890     275,260
+Major HH appliances                         2,150,950    36,580    2,187,530
+Small electric HH appliances                  26,610                 26,610
+Repair of HH appliances                       21,010       960       21,970
+Glassware, tableware and HH utensiles         26,860      7,310      34,170
+Major tools and equipment                     53,530                 53,530
+Small tools and miscellaneous
+                                             470,550      3,230     473,780
+accessories
+Non-durable HH goods                        4,330,980   139,970    4,470,950
+Domestic services and HH services            863,900    124,810     988,710
+Sub-total                                   9,550,360   332,590    9,882,960
+
+Health
+Pharmaceutical products                      337,020      2,360     339,380
+Other medical products                           620                    620
+Therapeutic appliances and equipment          23,490                 23,490
+Medical services                             284,510      1,060     285,580
+Dental services                               55,370                 55,370
+Paramedical services                            7,800                  7,800
+Hospital services                            129,620                129,620
+Sub-total                                    838,430      3,420     841,860
+
+Transport
+Motor cars                                 14,803,520             14,803,520
+Bicycles                                     161,800      2,160     163,960
+Spare parts and accessories for personal
+                                             178,480     11,820     190,300
+transport
+Fuels and lubricants for personal
+                                           23,293,440    26,680   23,320,130
+transport
+Maintenance and repair of personal
+                                            1,014,990    36,750    1,051,750
+transport
+Other services in respect of personal
+                                            2,378,310     4,650    2,382,960
+transport
+Passenger transport by road                 3,148,230    35,970    3,184,190
+Passenger transport by air                  9,387,400   247,700    9,635,100
+Passenger transport by sea                  1,202,310    47,270    1,249,580
+Other purchased transport services           282,460                282,460
+Sub-total                                  55,850,940   413,000   56,263,940
+
+Communication
+Postal Services                                 2,770                  2,770
+Telephone and telefax equipment              412,350                412,350
+Telephone and telefax services             16,092,220    16,760   16,108,980
+Sub-total                                  16,507,340    16,760   16,524,100
+
+Recreation and culture
+Equipment for sound and picture              307,080     38,460     345,540
+Photographic and cinematographic
+                                                2,830      150         2,980
+equipment
+Information processing equipment             393,770                393,770
+Recording media                              189,230                189,230
+Repair of audio-visual, photographic             500                    500
+Musical instruments and major durables            80                     80
+92
+for indoor recreation
+Games, toys and hobbies                       29,540                       460                                        30,010
+Equipment for sport, camping and open
+                                              13,570                                                                  13,570
+air recreation
+Gardens, plants and flowers                   61,220                                                                  61,220
+Pets and related products                     42,910                                                                  42,910
+Veterinary services                              150                                                                     150
+Recreational and sporting services            96,540                                                                  96,540
+Cultural services                            200,380                      7,640                                      208,030
+Games of chance                              203,380                                                                 203,380
+Books                                        740,220                      6,990                                      747,210
+Newspapers and periodicals                    25,290                                                                  25,290
+Miscellaneous printed matter                  17,910                                                                  17,910
+Stationery and drawing materials             604,370                      8,150                                      612,510
+Sub-total                                   2,928,980                   61,840                                      2,990,820
+                                                                                                                       17,910
+Education
+Pre- primary and primary education           659,810                      9,330                                      669,140
+Secondary education                         2,245,020                   25,270                                      2,270,290
+Post- secondary Non-Tertiary education       425,370                    11,080                                       436,450
+Tertiary education                          1,065,990                   60,800                                      1,126,790
+Educational program for adults               980,220                      5,400                                      985,620
+Sub-total                                   5,376,410                  111,870                                      5,488,280
+
+Restaurants and hotels
+Restaurants, cafes and the like             5,824,670                  300,770     149,300                          6,274,740
+Accommodation services                      1,401,930                                                               1,401,930
+Sub-total                                   7,226,600                  300,770     149,300                          7,676,670
+
+Miscellaneous goods and services
+Hairdressing salons and personal
+                                             329,090                                                                 329,090
+grooming
+Electric appliances for personal care            270                                                                     270
+Other appliances, articles and products     9,764,810                  109,940                                      9,874,750
+Jewellery, clocks and watches                 74,720                      3,850                                       78,560
+Other personal effects                       166,820                      3,800                                      170,630
+Social protection                            103,030                    16,000                                       119,030
+Life insurance                              1,011,610                                                               1,011,610
+Insurance connected with the dwelling        559,030                                                                 559,030
+Insurance connected with health               86,520                                                                  86,520
+Insurance connected with transport           190,330                                                                 190,330
+Other financial services N.E.C.              349,020                                                                 349,020
+Other services N.E.C.                       1,116,590                   14,500                                      1,131,080
+Income in kind from employer                                                                             642,370     642,370
+Sub-total                                  13,751,840                  148,070                           642,370 14,542,290
+
+Non-Consumption & investment
+expenditure
+Current transfers in cash                                            46,321,720                                    46,321,720
+Taxes and fines                                                       1,419,990                                     1,419,990
+HH investment - land and home               4,296,500                                                               4,296,500
+HH investment - equipment                    172,400                                                                 172,400
+Sub-total                                   4,468,900                47,741,710                                    52,210,610
+Total                                     270,223,000   27,141,760   59,698,100   5,561,740 49,855,330   642,370 413,122,290
+
+
+                                                                                                                          93
+Table 91: Tongatapu HH total expenditure, by COICOP division and class (TOP)
+                                                                                         Home
+                                                                                                     Imputed      Income in
+                                         Cash         Subsistence     Cash - gifts     produced -                              Total
+                                                                                                       rents         kind
+                                                                                          gifts
+Food and non-alcoholic beverages
+Bread and cereals                        17,939,400          38,600         433,360                                            18,411,360
+Meat                                     33,554,230        994,070        2,974,310        543,480                             38,066,100
+Fish and sea food                        11,972,250        783,750        1,428,520        203,260                             14,387,780
+Milk, cheese and eggs                     5,260,510          11,820         236,920          6,450                              5,515,700
+Oils and fats                             4,686,350                          76,340                                             4,762,700
+Fruit                                     3,965,930       3,580,710         237,680        525,710                              8,310,020
+Vegetables                               12,023,520       9,057,580         404,520      1,587,070                             23,072,680
+Sugar, jam, honey, chocolate and
+                                          4,757,890                         397,090                                             5,154,980
+confect
+Food products N.E.C.                      1,966,440           1,040         114,540                                             2,082,020
+Coffee, tea and cocoa                      802,820                           22,240                                              825,060
+Mineral water, soft drinks                4,521,400          17,970         295,650                                             4,835,010
+Sub-total                               101,450,740      14,485,530       6,621,170      2,865,970                            125,423,410
+
+Alcoholic beverages, tobacco
+Spirits                                   2,964,170                                                                             2,964,170
+Wine                                       327,020                                                                               327,020
+Beer                                      2,927,300                                                                             2,927,300
+Tobacco                                  13,770,250                            1,680                                           13,771,930
+Narcotics                                 3,670,560                                                                             3,670,560
+Sub-total                                23,659,290                            1,680                                           23,660,970
+
+Clothing and footwear
+Clothing materials                          51,740                           18,240                                               69,980
+Garments                                  4,898,140                          50,210                                             4,948,340
+Other articles of clothing                 222,600                                                                               222,600
+Cleaning, repair and hire of clothing       70,090                                                                                70,090
+Shoes and other footwear                   751,370                               770                                             752,140
+Sub-total                                 5,993,940                          69,220                                             6,063,150
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants            1,619,240                         157,020                                             1,776,260
+Other actual rentals                          5,720                                                                                 5,720
+Imputed rentals of owner occupiers                                                                   42,243,850                42,243,850
+Other imputed rentals                                                                                 9,634,740                 9,634,740
+Materials for the maintenance             5,605,950                          42,190                                             5,648,150
+Services for the maintenance               788,780                           14,060                                              802,850
+Water supply                              4,656,840                          17,940                                             4,674,780
+Refuse collection                         1,122,910                            6,030                                            1,128,940
+Sewer collection and disposal               54,390                                                                                54,390
+Other services relating to the
+                                            12,040                           43,220                                               55,270
+dwelling
+Electricity                              14,235,740                          42,370                                            14,278,100
+Gas                                       4,545,310                            8,690                                            4,554,010
+Liquid fuels                                53,380                             9,070                                              62,450
+Solid fuels                                 38,770                                                                                38,770
+Heat energy                                241,730                               480                                             242,210
+Sub-total                                32,980,800                         341,080                  51,878,590                85,200,470
+
+
+Furnishings, HH equipment
+
+94
+Furniture and furnishings                1,037,510     3,340    1,040,840
+Carpets and other floor coverings         354,920      2,040     356,960
+Repair of furniture, furnishings             1,800                  1,800
+Household textiles                        253,040      2,530     255,570
+Major HH appliances                      1,799,170    27,430    1,826,600
+Small electric HH appliances               29,480       390       29,870
+Repair of HH appliances                    16,380                 16,380
+Glassware, tableware and HH
+                                           28,140      4,460      32,600
+utensiles
+Major tools and equipment                  82,550                 82,550
+Small tools and miscellaneous
+                                          441,790                441,790
+accessories
+Non-durable HH goods                     4,299,630    54,030    4,353,660
+Domestic services and HH services         997,010    124,810    1,121,820
+Sub-total                                9,341,410   219,020    9,560,430
+
+Health
+Pharmaceutical products                   523,690      2,390     526,080
+Other medical products                       1,480                  1,480
+Therapeutic appliances and
+                                           24,870                 24,870
+equipment
+Medical services                          440,450      1,960     442,400
+Dental services                            51,990                 51,990
+Paramedical services                       10,680                 10,680
+Hospital services                         149,800                149,800
+Sub-total                                1,202,950     4,350    1,207,300
+
+Transport
+Motor cars                              13,501,060             13,501,060
+Bicycles                                  105,430                105,430
+Spare parts and accessories for
+                                          258,430     11,820     270,250
+personal transport
+Fuels and lubricants for personal
+                                        25,142,620    73,980   25,216,600
+transport
+Maintenance and repair of personal
+                                         1,136,990    36,750    1,173,750
+transport
+Other services in respect of personal
+                                         2,992,700     3,670    2,996,370
+transport
+Passenger transport by road              3,605,980    58,360    3,664,330
+Passenger transport by air              10,166,290   121,610   10,287,900
+Passenger transport by sea                515,500     14,670     530,170
+Other purchased transport services        611,070                611,070
+Sub-total                               58,036,070   320,850   58,356,920
+
+Communication
+Postal services                              3,160                  3,160
+Telephone and telefax equipment           472,830                472,830
+Telephone and telefax services          17,397,000    21,780   17,418,780
+Sub-total                               17,873,000    21,780   17,894,780
+
+Recreation and culture
+Equipment for sound and picture           370,950     38,460     409,410
+Photographic and cinematographic
+                                             2,390      150         2,540
+equipment
+Information processing equipment          392,300                392,300
+Recording media                           208,650                208,650
+Repair of audio-visual, photographic          500                    500
+Musical instruments and major                  40                     40
+                                                                      95
+durables for indoor recreation
+Games, toys and hobbies                  29,700                       290                                         29,990
+Equipment for sport, camping and
+                                         12,920                                                                   12,920
+open air recreation
+Gardens, plants and flowers              92,610                                                                   92,610
+Pets and related products                42,910                                                                   42,910
+Veterinary services                         150                                                                      150
+Recreational and sporting services      103,340                                                                  103,340
+Cultural services                       157,020                                                                  157,020
+Games of chance                         169,540                                                                  169,540
+Books                                   638,010                      6,540                                       644,540
+Newspapers and periodicals               27,730                                                                   27,730
+Miscellaneous printed matter             20,100                      2,950                                        23,060
+Stationery and drawing materials        794,980                      4,670                                       799,650
+Sub-total                              3,063,830                   53,050                                       3,116,880
+
+Education
+Pre- primary and primary education      879,070                      9,330                                       888,400
+Secondary education                    2,512,840                   23,020                                       2,535,860
+Post- secondary Non-Tertiary
+                                        830,150                                                                  830,150
+education
+Tertiary education                     1,923,400                   37,400                                       1,960,800
+Educational program for adults          973,030                      6,800                                       979,830
+Sub-total                              7,118,480                   76,550                                       7,195,030
+
+Restaurants and hotels
+Restaurants, cafes and the like        8,597,190                  462,170      11,030                           9,070,380
+Accommodation services                 1,952,580                     1,070                                      1,953,640
+Sub-total                             10,549,760                  463,230      11,030                          11,024,020
+
+Miscellaneous goods and services
+Hairdressing salons and personal
+                                        402,600                                                                  402,600
+grooming
+Other appliances, articles and
+                                       9,800,000                  121,650                                       9,921,650
+products
+Jewellery, clocks and watches            42,600                       770                                         43,370
+Other personal effects                  228,050                      2,290                                       230,340
+Life insurance                          878,950                                                                  878,950
+Insurance connected with the
+                                        759,160                                                                  759,160
+dwelling
+Insurance connected with health          98,180                                                                   98,180
+Insurance connected with transport      320,550                                                                  320,550
+Other financial services N.E.C.         308,980                                                                  308,980
+Other services N.E.C.                  1,276,890                   14,500                                       1,291,380
+Income in kind from employer                                                                        898,830      898,830
+Sub-total                             14,115,960                  139,210                           898,830    15,154,000
+
+Non-Consumption & investment
+expenditure
+Current transfers in cash                                       39,560,120                                     39,560,120
+Taxes and fines                                                  1,532,660                                      1,532,660
+HH investment - land and home          5,064,570                                                                5,064,570
+HH investment - equipment                91,290                                                                   91,290
+Sub-total                              5,155,860                41,092,780                                     46,248,650
+Total                                290,542,090   14,485,530   49,423,970   2,876,990   51,878,590 898,830   410,105,990
+
+
+
+96
+Table 92: Tongatapu (urban) HH total expenditure, by COICOP division and class (TOP)
+                                                                               Home produced -    Imputed      Income in
+                                   Cash         Subsistence    Cash - gifts                                                 Total
+                                                                                    gifts           rents         kind
+Food and non-alcoholic beverages
+Bread and cereals                   5,615,100          3,430        219,150                                                 5,837,680
+Meat                               11,184,490        258,200        718,260             109,700                            12,270,650
+Fish and sea food                   4,160,970        147,700        286,750              22,730                             4,618,140
+Milk, cheese and eggs               1,920,400         11,820        101,520               6,450                             2,040,180
+Oils and fats                       1,467,270                        34,830                                                 1,502,100
+Fruit                               1,663,740        350,320         91,010             122,860                             2,227,920
+Vegetables                          4,750,390      1,086,510        131,550             210,820                             6,179,270
+Sugar, jam, honey, chocolate and
+                                    1,475,750                       224,200                                                 1,699,950
+confect
+Food products N.E.C.                 764,620                         29,070                                                  793,700
+Coffee, tea and cocoa                267,750                           8,580                                                 276,320
+Mineral water, soft drinks          1,558,580                        75,260                                                 1,633,850
+Sub-total                          34,829,050      1,857,980      1,920,180             472,550                            39,079,760
+
+Alcoholic beverages, tobacco
+Spirits                              612,500                                                                                 612,500
+Wine                                 138,800                                                                                 138,800
+Beer                                1,307,430                                                                               1,307,430
+Tobacco                             4,034,810                            390                                                4,035,190
+Narcotics                            833,890                                                                                 833,890
+Sub-total                           6,927,420                            390                                                6,927,810
+
+Clothing and footwear
+Clothing materials                    22,870                                                                                  22,870
+Garments                            1,573,420                          1,940                                                1,575,360
+Other articles of clothing            49,260                                                                                  49,260
+Cleaning, repair and hire of
+                                      25,680                                                                                  25,680
+clothing
+Shoes and other footwear             179,000                                                                                 179,000
+Sub-total                           1,850,220                          1,940                                                1,852,160
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants      1,303,320                       157,020                                                 1,460,340
+Other actual rentals                                                                              14,571,760               14,571,760
+Imputed rentals of owner
+                                                                                                   5,322,570                5,322,570
+occupiers
+Materials for the maintenance       2,808,370                        42,190                                                 2,850,560
+Services for the maintenance         230,080                         14,060                                                  244,140
+Water supply                        2,329,320                          3,050                                                2,332,370
+Refuse collection                    439,720                                                                                 439,720
+Sewer collection and disposal         12,500                                                                                  12,500
+Other services relating to the
+                                          890                        43,220                                                   44,110
+dwelling
+Electricity                         5,387,520                                                                               5,387,520
+Gas                                 1,616,970                          2,580                                                1,619,550
+Liquid fuels                          24,860                           9,070                                                  33,930
+Solid fuels                           38,290                                                                                  38,290
+Heat energy                          169,930                             140                                                 170,060
+Sub-total                          14,361,750                       271,340                       19,894,320               34,527,410
+
+
+Furnishings, HH equipment
+Furniture and furnishings            553,590                                                                                 553,590
+                                                                                                                                    97
+Carpets and other floor coverings      71,170                 71,170
+Repair of furniture, furnishings         1,800                  1,800
+Household textiles                     40,710                 40,710
+Major HH appliances                   346,040                346,040
+Small electric HH appliances             5,330      390         5,720
+Repair of HH appliances                  7,400     3,880      11,280
+Glassware, tableware and HH
+                                       49,680                 49,680
+utensiles
+Small tools and miscellaneous
+                                       67,480                 67,480
+accessories
+Non-durable HH goods                 1,261,760     8,290    1,270,050
+Domestic services and HH services     185,090                185,090
+Sub-total                            2,590,050    12,550    2,602,590
+
+Health
+Pharmaceutical products               234,850      1,160     236,010
+Other medical products                    860                    860
+Therapeutic appliances and
+                                         1,520                  1,520
+equipment
+Medical services                      170,220       890      171,110
+Paramedical services                     6,120                  6,120
+Hospital services                      36,130                 36,130
+Sub-total                             449,690      2,050     451,740
+
+Transport
+Motor cars                           3,135,010              3,135,010
+Bicycles                                 8,580                  8,580
+Spare parts and accessories for
+                                       82,130                 82,130
+personal transport
+Fuels and lubricants for personal
+                                     7,304,110    73,980    7,378,100
+transport
+Maintenance and repair of
+                                      336,610                336,610
+personal transport
+Other services in respect of
+                                      907,600      1,530     909,140
+personal transport
+Passenger transport by road           939,810     45,060     984,870
+Passenger transport by air           3,560,410    45,650    3,606,060
+Passenger transport by sea            250,650     12,430     263,080
+Other purchased transport
+                                      340,750                340,750
+services
+Sub-total                           16,865,660   178,650   17,044,310
+
+Communication
+Postal services                           400                    400
+Telephone and telefax equipment       146,290                146,290
+Telephone and telefax services       5,644,330     9,230    5,653,560
+Sub-total                            5,791,010     9,230    5,800,250
+
+Recreation and culture
+Equipment for sound and picture       148,890                148,890
+Photographic and
+                                         2,350                  2,350
+cinematographic equipment
+Information processing equipment      173,000                173,000
+Recording media                        73,400                 73,400
+Musical instruments and major
+                                           40                     40
+durables for indoor recreation
+Games, toys and hobbies                  6,240                  6,240
+Equipment for sport, camping and
+                                         1,040                  1,040
+open air recreation
+98
+Gardens, plants and flowers             52,760                                                                 52,760
+Recreational and sporting services      23,260                                                                 23,260
+Cultural services                      101,620                                                                101,620
+Games of chance                         63,110                                                                 63,110
+Books                                  196,800                     1,170                                      197,970
+Newspapers and periodicals                9,910                                                                  9,910
+Miscellaneous printed matter              2,190                    2,950                                         5,140
+Stationery and drawing materials       250,110                      810                                       250,920
+Sub-total                             1,104,720                    4,930                                     1,109,650
+
+Education
+Pre- primary and primary
+                                       318,220                                                                318,220
+education
+Secondary education                    886,000                     3,870                                      889,860
+Post- secondary Non-Tertiary
+                                       445,010                                                                445,010
+education
+Tertiary education                    1,041,280                                                              1,041,280
+Educational program for adults         255,180                     1,620                                      256,790
+Sub-total                             2,945,670                    5,480                                     2,951,150
+
+Restaurants and hotels
+Restaurants, cafes and the like       3,444,600                 182,580                                      3,627,180
+Accommodation services                 696,370                     1,070                                      697,430
+Sub-total                             4,140,960                 183,650                                      4,324,610
+
+Miscellaneous goods and services
+Hairdressing salons and personal
+                                        93,740                                                                 93,740
+grooming
+Other appliances, articles and
+                                      3,181,860                  44,990                                      3,226,850
+products
+Jewellery, clocks and watches           13,810                                                                 13,810
+Other personal effects                 109,920                     2,290                                      112,210
+Life insurance                          99,940                                                                 99,940
+Insurance connected with the
+                                       317,240                                                                317,240
+dwelling
+Insurance connected with health         24,440                                                                 24,440
+Insurance connected with
+                                       146,710                                                                146,710
+transport
+Other financial services N.E.C.           4,200                                                                  4,200
+Other services N.E.C.                  210,490                                                                210,490
+Income in kind from employer                                                                      371,040     371,040
+Sub-total                             4,202,350                  47,280                           371,040    4,620,670
+
+Non-Consumption & investment
+expenditure
+Current transfers in cash                                     12,563,690                                    12,563,690
+Taxes and fines                                                 118,370                                       118,370
+HH investment - land and home         2,610,920                                                              2,610,920
+HH investment - equipment               61,430                                                                 61,430
+Sub-total                             2,672,360               12,682,060                                    15,354,420
+Total                                98,730,920   1,857,980   15,319,730   472,550   19,894,320   371,040 136,646,540
+
+
+
+
+                                                                                                                   99
+Table 93: Tongatapu (rural) HH total expenditure, by COICOP division and class (TOP)
+                                                                                         Home
+                                                                                                      Imputed      Income in
+                                        Cash           Subsistence     Cash - gifts    produced -                               Total
+                                                                                                        rents         kind
+                                                                                          gifts
+Food and non-alcoholic beverages
+Bread and cereals                       12,324,300           35,170         214,210                                            12,573,670
+Meat                                    22,369,740          735,880       2,256,050        433,780                             25,795,450
+Fish and sea food                        7,811,280          636,040       1,141,780        180,540                              9,769,640
+Milk, cheese and eggs                    3,340,120                          135,400                                             3,475,510
+Oils and fats                            3,219,080                           41,510                                             3,260,600
+Fruit                                    2,302,190         3,230,390        146,670        402,850                              6,082,100
+Vegetables                               7,273,130         7,971,070        272,970       1,376,250                            16,893,410
+Sugar, jam, honey, chocolate and
+                                         3,282,140                          172,890                                             3,455,040
+confect
+Food products N.E.C.                     1,201,820             1,040         85,460                                             1,288,330
+Coffee, tea and cocoa                     535,080                            13,660                                              548,740
+Mineral water, soft drinks               2,962,810           17,970         220,380                                             3,201,170
+Sub-total                               66,621,690       12,627,550       4,700,990       2,393,420                            86,343,640
+
+Alcoholic beverages, tobacco
+Spirits                                  2,351,670                                                                              2,351,670
+Wine                                      188,220                                                                                188,220
+Beer                                     1,619,870                                                                              1,619,870
+Tobacco                                  9,735,450                             1,290                                            9,736,740
+Narcotics                                2,836,670                                                                              2,836,670
+Sub-total                               16,731,870                             1,290                                           16,733,160
+
+Clothing and footwear
+Clothing materials                         28,880                            18,240                                               47,120
+Garments                                 3,324,720                           48,260                                             3,372,990
+Other articles of clothing                173,340                                                                                173,340
+Cleaning, repair and hire of clothing      44,410                                                                                 44,410
+Shoes and other footwear                  572,370                                770                                             573,140
+Sub-total                                4,143,720                           67,280                                             4,210,990
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants            315,920                                                                                315,920
+Other actual rentals                           5,720                                                                                5,720
+Imputed rentals of owner occupiers                                                                    27,672,090               27,672,090
+Other imputed rentals                                                                                  4,312,170                4,312,170
+Materials for the maintenance            2,797,590                                                                              2,797,590
+Services for the maintenance              558,700                                                                                558,700
+Water supply                             2,327,520                           14,890                                             2,342,410
+Refuse collection                         683,190                              6,030                                             689,220
+Sewer collection and disposal              41,890                                                                                 41,890
+Other services relating to the
+                                           11,160                                                                                 11,160
+dwelling
+Electricity                              8,848,220                           42,370                                             8,890,590
+Gas                                      2,928,350                             6,110                                            2,934,460
+Liquid fuels                               28,520                                                                                 28,520
+Solid fuels                                     490                                                                                     490
+Heat energy                                71,800                                350                                              72,150
+Sub-total                               18,619,050                           69,740                   31,984,270               50,673,060
+
+
+
+
+100
+Furnishings, HH equipment
+Furniture and furnishings              483,920      3,340     487,260
+Carpets and other floor coverings      283,760      2,040     285,790
+Household textiles                     212,330      2,530     214,860
+Major HH appliances                   1,453,130    27,430    1,480,550
+Small electric HH appliances            24,150                 24,150
+Repair of HH appliances                 16,380                 16,380
+Glassware, tableware and HH
+                                        20,740       580       21,320
+utensiles
+Major tools and equipment               32,870                 32,870
+Small tools and miscellaneous
+                                       374,310                374,310
+accessories
+Non-durable HH goods                  3,037,860    45,750    3,083,610
+Domestic services and HH services      811,920    124,810     936,730
+Sub-total                             6,751,360   206,480    6,957,840
+
+Health
+Pharmaceutical products                288,830      1,230     290,060
+Other medical products                     620                    620
+Therapeutic appliances and
+                                        23,350                 23,350
+equipment
+Medical services                       270,230      1,060     271,290
+Dental services                         51,990                 51,990
+Paramedical services                      4,570                  4,570
+Hospital services                      113,670                113,670
+Sub-total                              753,260      2,300     755,550
+
+Transport
+Motor cars                           10,366,050             10,366,050
+Bicycles                                96,850                 96,850
+Spare parts and accessories for
+                                       176,310     11,820     188,120
+personal transport
+Fuels and lubricants for personal
+                                     17,838,510             17,838,510
+transport
+Maintenance and repair of
+                                       800,390     36,750     837,140
+personal transport
+Other services in respect of
+                                      2,085,100     2,130    2,087,230
+personal transport
+Passenger transport by road           2,666,170    13,290    2,679,460
+Passenger transport by air            6,605,880    75,960    6,681,840
+Passenger transport by sea             264,850      2,240     267,090
+Other purchased transport services     270,320                270,320
+Sub-total                            41,170,410   142,200   41,312,610
+
+Communication
+Postal services                           2,770                  2,770
+Telephone and telefax equipment        326,540                326,540
+Telephone and telefax services       11,752,670    12,550   11,765,220
+Sub-total                            12,081,980    12,550   12,094,530
+
+Recreation and culture
+Equipment for sound and picture        222,060     38,460     260,520
+Photographic and cinematographic
+                                            40       150          190
+equipment
+Information processing equipment       219,300                219,300
+Recording media                        135,250                135,250
+Repair of audio-visual,
+                                           500                    500
+photographic
+
+                                                                  101
+Games, toys and hobbies                  23,460                       290                                          23,750
+Equipment for sport, camping and
+                                         11,880                                                                    11,880
+open air recreation
+Gardens, plants and flowers              39,850                                                                    39,850
+Pets and related products                42,910                                                                    42,910
+Veterinary services                         150                                                                       150
+Recreational and sporting services       80,080                                                                    80,080
+Cultural services                        55,390                                                                    55,390
+Games of chance                         106,440                                                                   106,440
+Books                                   441,200                      5,370                                        446,570
+Newspapers and periodicals               17,820                                                                    17,820
+Miscellaneous printed matter             17,910                                                                    17,910
+Stationery and drawing materials        544,870                      3,860                                        548,730
+Sub-total                              1,959,110                   48,120                                        2,007,230
+
+Education
+Pre- primary and primary education      560,850                      9,330                                        570,180
+Secondary education                    1,626,850                   19,150                                        1,646,000
+Post- secondary Non-Tertiary
+                                        385,140                                                                   385,140
+education
+Tertiary education                      882,120                    37,400                                         919,520
+Educational program for adults          717,850                      5,180                                        723,040
+Sub-total                              4,172,810                   71,070                                        4,243,880
+
+Restaurants and hotels
+Restaurants, cafes and the like        5,152,590                  279,590      11,030                            5,443,200
+Accommodation services                 1,256,210                                                                 1,256,210
+Sub-total                              6,408,800                  279,590      11,030                            6,699,410
+
+Miscellaneous goods and services
+Hairdressing salons and personal
+                                        308,870                                                                   308,870
+grooming
+Other appliances, articles and
+                                       6,618,140                   76,650                                        6,694,790
+products
+Jewellery, clocks and watches            28,790                       770                                          29,560
+Other personal effects                  118,130                                                                   118,130
+Life insurance                          779,010                                                                   779,010
+Insurance connected with the
+                                        441,920                                                                   441,920
+dwelling
+Insurance connected with health          73,740                                                                    73,740
+Insurance connected with transport      173,850                                                                   173,850
+Other financial services N.E.C.         304,780                                                                   304,780
+Other services N.E.C.                  1,066,390                   14,500                                        1,080,890
+Income in kind from employer                                                                          527,790     527,790
+Sub-total                              9,913,610                   91,920                             527,790   10,533,320
+
+Non-Consumption & investment
+expenditure
+Current transfers in cash                                       26,996,430                                      26,996,430
+Taxes and fines                                                  1,414,300                                       1,414,300
+HH investment - land and home          2,453,650                                                                 2,453,650
+HH investment - equipment                29,860                                                                    29,860
+Sub-total                              2,483,510                28,410,730                                      30,894,230
+Total                                191,811,170   12,627,550   34,104,240   2,404,440   31,984,270   527,790 273,459,460
+
+
+
+
+102
+Table 94: Vava’u HH total expenditure, by COICOP division and class (TOP)
+                                                                                 Home produced -               Income in
+                                   Cash           Subsistence     Cash - gifts                   Imputed rents              Total
+                                                                                      gifts                       kind
+Food and non-alcoholic beverages
+Bread and cereals                   3,725,390             3,180        247,060             22,990                           3,998,620
+Meat                                5,949,740          968,560       2,371,030           734,730                           10,024,050
+Fish and sea food                   1,666,510          644,310         380,800           400,120                            3,091,740
+Milk, cheese and eggs                682,500                           304,040              3,220                            989,770
+Oils and fats                        813,310                            27,550             10,300                            851,150
+Fruit                                488,720           994,100         114,630           162,180                            1,759,630
+Vegetables                          1,697,500         4,814,390        315,130           686,320                            7,513,340
+Sugar, jam, honey, chocolate and
+                                     829,440                           200,830             12,130                           1,042,400
+confect
+Food products N.E.C.                 259,270                            79,730               160                             339,160
+Coffee, tea and cocoa                130,520                             3,640                                               134,160
+Mineral water, soft drinks           763,320                           411,880                                              1,175,190
+Sub-total                          17,006,220        7,424,520       4,456,310          2,032,150                          30,919,200
+
+Alcoholic beverages, tobacco
+Spirits                              126,960                                                                                 126,960
+Wine                                 181,460                                                                                 181,460
+Beer                                 745,640                                                                                 745,640
+Tobacco                             1,606,240                              320                                              1,606,550
+Narcotics                           1,314,510                                                                               1,314,510
+Sub-total                           3,974,810                              320                                              3,975,130
+
+Clothing and footwear
+Clothing materials                   654,560                             1,050                                               655,610
+Garments                              15,740                               220                                                15,960
+Other articles of clothing            40,910                               860                                                41,770
+Cleaning, repair and hire of
+                                     155,460                                                                                 155,460
+clothing
+Shoes and other footwear                   380                                                                                      380
+Sub-total                            867,050                             2,130                                               869,180
+
+Housing, water, electricity, gas
+Actual rentals paid by tenants       208,860                           146,490                                               355,350
+Other actual rentals                                                                                 8,113,990              8,113,990
+Imputed rentals of owner
+                                                                                                     2,085,960              2,085,960
+occupiers
+Other actual rentals                 550,640                                                                                 550,640
+Materials for the maintenance         12,920                                                                                  12,920
+Services for the maintenance         910,860                                                                                 910,860
+Water supply                          24,330                                                                                  24,330
+Refuse collection                         1,240                                                                                 1,240
+Sewer collection and disposal         43,830                             2,930                                                46,770
+Other services relating to the
+                                    1,954,000                                                                               1,954,000
+dwelling
+Electricity                          812,320                             6,590                                               818,910
+Gas                                   35,430                                                                                  35,430
+Liquid fuels                          18,010                               980                                                18,980
+Heat energy                           30,340                            87,480                                               117,810
+Sub-total                           4,602,780                          244,470                      10,199,950             15,047,200
+
+Furnishings, HH equipment
+Furniture and furnishings            187,110                                                                                 187,110
+
+                                                                                                                                    103
+Carpets and other floor coverings     23,320                23,320
+Repair of furniture, furnishings       7,500                 7,500
+HH textiles                           41,880       360      42,240
+Major HH appliances                  436,830               436,830
+Small electric HH appliances           2,070                 2,070
+Repair of HH appliances                4,630       960       5,590
+Glassware, tableware and HH
+                                       2,850      6,330      9,170
+utensiles
+Major tools and equipment              8,220                 8,220
+Small tools and miscellaneous
+                                      50,030      3,230     53,260
+accessories
+Non-durable HH goods                 757,140     80,050    837,190
+Domestic services and HH services     49,050                49,050
+Sub-total                           1,570,610    90,930   1,661,530
+
+Health
+Pharmaceutical products               24,120                24,120
+Therapeutic appliances and
+                                         140                   140
+equipment
+Medical services                       6,740                 6,740
+Dental services                        3,380                 3,380
+Paramedical services                   1,970                 1,970
+Hospital services                      7,720                 7,720
+Sub-total                             44,060                44,060
+
+Transport
+Motor cars                          2,064,250             2,064,250
+Bicycles                               1,430                 1,430
+Spare parts and accessories for
+                                       2,060                 2,060
+personal transport
+Fuels and lubricants for personal
+                                    3,085,990             3,085,990
+transport
+Maintenance and repair of
+                                     199,220               199,220
+personal transport
+Other services in respect of
+                                     180,650      1,660    182,310
+personal transport
+Passenger transport by road          258,170     19,800    277,970
+Passenger transport by air          1,533,340   131,670   1,665,010
+Passenger transport by sea           421,620     40,600    462,220
+Other purchased transport
+                                       1,170                 1,170
+services
+Sub-total                           7,747,910   193,720   7,941,630
+
+Communication
+Telephone and telefax equipment       33,660                33,660
+Telephone and telefax services      1,892,890             1,892,890
+Sub-total                           1,926,550             1,926,550
+
+Recreation and culture
+Equipment for sound and picture       41,660                41,660
+Photographic and
+                                       1,690                 1,690
+cinematographic equipment
+Information processing
+                                     132,010               132,010
+equipment
+Recording media                       53,320                53,320
+Musical instruments                       80                    80
+Games, toys and hobbies                4,850       170       5,020
+Equipment for sport, camping and
+                                         570                   570
+open air recreation
+104
+Gardens, plants and flowers               7,410                                                                   7,410
+Recreational and sporting services      15,600                                                                  15,600
+Cultural services                      119,860                     7,640                                       127,500
+Games of chance                           2,080                                                                   2,080
+Books                                  189,660                     1,120                                       190,770
+Newspapers and periodicals                6,910                                                                   6,910
+Stationery and drawing materials        52,160                     4,280                                        56,450
+Sub-total                              627,860                   13,210                                        641,070
+
+Education
+Pre- primary and primary
+                                        90,370                                                                  90,370
+education
+Secondary education                    402,820                     3,030                                       405,850
+Post- secondary Non-Tertiary
+                                        30,690                                                                  30,690
+education
+Tertiary education                     152,860                                                                 152,860
+Educational program for adults         168,210                      210                                        168,420
+Sub-total                              844,950                     3,240                                       848,190
+
+Restaurants and hotels
+Restaurants, cafes and the like        497,530                   17,350      77,940                            592,810
+Accommodation services                 114,550                                                                 114,550
+Sub-total                              612,070                   17,350      77,940                            707,360
+
+Miscellaneous goods and services
+Hairdressing salons and personal
+                                        15,080                                                                  15,080
+grooming
+Electric appliances for personal
+                                           270                                                                     270
+care
+Other appliances, articles and
+                                      1,906,490                    7,160                                      1,913,650
+products
+Jewellery, clocks and watches             4,830                    3,070                                          7,900
+Other personal effects                  29,230                     3,800                                        33,030
+Life insurance                          92,200                   16,000                                        108,190
+Insurance connected with the
+                                        32,760                                                                  32,760
+dwelling
+Insurance connected with health         29,830                                                                  29,830
+Insurance connected with
+                                          6,640                                                                   6,640
+transport
+Other financial services N.E.C.         14,950                                                                  14,950
+Other services N.E.C.                   22,000                                                                  22,000
+Income in kind from employer                                                                        56,400      56,400
+Sub-total                             2,154,270                  30,040                             56,400    2,240,700
+
+Non-Consumption & investment
+expenditure
+Taxes and fines                                                8,994,420                                      8,994,420
+HH investment - land and home         1,768,650                                                               1,768,650
+HH investment - equipment               22,640                                                                  22,640
+Sub-total                             1,791,290                8,994,420                                     10,785,710
+Total                                43,770,440   7,424,520   14,046,120   2,110,090   10,199,950   56,400   77,607,510
+
+
+
+
+                                                                                                                   105
+Table 95: Ha’apai HH total expenditure, by COICOP division and class (TOP)
+                                                                                      Home                       Income in
+                                   Cash           Subsistence     Cash - gifts                     Imputed rents             Total
+                                                                                  produced - gifts                  kind
+Food and non-alcoholic
+beverages
+Bread and cereals                  1,580,240             75,630          26,510           11,670                              1,694,050
+Meat                               2,737,250           516,170         275,070           152,560                              3,681,050
+Fish and sea food                  1,048,170           441,040           39,670           49,190                              1,578,080
+Milk, cheese and eggs                294,890                              2,420                                                297,300
+Oils and fats                        311,690               670            5,690            1,150                               319,200
+Fruit                                176,950           536,080            4,480           23,800                               741,310
+Vegetables                           794,450          1,809,580          62,850          124,860                              2,791,730
+Sugar, jam, honey, chocolate and
+                                     408,520                             21,760                                                430,270
+confect
+Food products N.E.C.                 175,240                             13,890                                                189,120
+Coffee, tea and cocoa                 74,150                                                                                    74,150
+Mineral water, soft drinks           176,670               150           29,000                                                205,830
+Sub-total                          7,778,210          3,379,320        481,320           363,230                             12,002,090
+
+Alcoholic beverages, tobacco
+Spirits                              320,170                                                                                   320,170
+Wine                                  11,040                                                                                    11,040
+Beer                                  58,720                                                                                    58,720
+Tobacco                              920,330                                                                                   920,330
+Narcotics                            851,050                                                                                   851,050
+Sub-total                          2,161,310                                                                                  2,161,310
+
+Clothing and footwear
+Garments                             258,820                              3,730                                                262,550
+Other articles of clothing            45,060                                                                                    45,060
+Shoes and other footwear              63,000                                690                                                 63,700
+Sub-total                            366,880                              4,420                                                371,300
+
+Housing, water, electricity, gas
+Imputed rentals of owner
+                                                                                                     2,935,460                2,935,460
+occupiers
+Other actual rentals                                                                                   560,090                 560,090
+Materials for the maintenance        169,400                                                                                   169,400
+Water supply                         300,140                                620                                                300,760
+Sewer collection and disposal             2,810                                                                                   2,810
+Other services relating to the
+                                     669,110                                                                                   669,110
+dwelling
+Electricity                          290,830                                                                                   290,830
+Gas                                  275,190                                                                                   275,190
+Liquid fuels                              7,110                                                                                   7,110
+Heat energy                                980                                                                                       980
+Sub-total                          1,715,570                                620                      3,495,550                5,211,730
+
+Furnishings, HH equipment
+Furniture and furnishings            199,270                             11,470                                                210,740
+Carpets and other floor
+                                      19,800                                                                                    19,800
+coverings
+Repair of furniture, furnishings           800                                                                                       800
+HH textiles                               2,710                                                                                   2,710
+Major HH appliances                  145,910                              9,150                                                155,060
+Small electric HH appliances               330                                                                                       330
+
+106
+Glassware, tableware and HH
+                                       2,280      400       2,690
+utensiles
+Major tools and equipment              3,090                3,090
+Small tools and miscellaneous
+                                      32,660               32,660
+accessories
+Non-durable HH goods                 268,990    11,430    280,420
+Domestic services and HH
+                                         780                  780
+services
+Sub-total                            676,620    32,450    709,070
+
+Health
+Pharmaceutical products               12,820               12,820
+Medical services                       6,680                6,680
+Hospital services                      5,570                5,570
+Sub-total                             25,060               25,060
+
+Transport
+Motor cars                           505,560              505,560
+Bicycles                              35,580               35,580
+Spare parts and accessories for
+                                          80                   80
+personal transport
+Fuels and lubricants for personal
+                                     987,750              987,750
+transport
+Maintenance and repair of
+                                       9,870                9,870
+personal transport
+Other services in respect of
+                                      30,400      860      31,250
+personal transport
+Passenger transport by road           63,470               63,470
+Passenger transport by air           986,180    40,070   1,026,250
+Passenger transport by sea           436,980     4,440    441,420
+Other purchased transport
+                                       8,050                8,050
+services
+Sub-total                           3,063,930   45,360   3,109,290
+
+Communication
+Telephone and telefax
+                                      35,460               35,460
+equipment
+Telephone and telefax services      1,154,370    4,220   1,158,590
+Sub-total                           1,189,830    4,220   1,194,050
+
+Recreation and culture
+Equipment for sound and picture       21,440               21,440
+Photographic and
+                                          40                   40
+cinematographic equipment
+Information processing
+                                      12,840               12,840
+equipment
+Recording media                          660                  660
+Games, toys and hobbies                    0                    0
+Equipment for sport, camping
+                                          60                   60
+and open air recreation
+Gardens, plants and flowers           13,960               13,960
+Recreational and sporting
+                                         440                  440
+services
+Cultural services                     23,940               23,940
+Books                                 75,630      500      76,130
+Newspapers and periodicals               570                  570
+Stationery and drawing materials       4,510                4,510
+Sub-total                            154,090      500     154,590
+
+
+
+                                                              107
+Education
+Pre- primary and primary
+                                        6,120                                                              6,120
+education
+Secondary education                  109,490                   3,090                                    112,580
+Post- secondary Non-Tertiary
+                                        7,020                 11,080                                     18,100
+education
+Tertiary education                    12,660                  23,400                                     36,060
+Educational program for adults        55,000                                                             55,000
+Sub-total                            190,290                  37,570                                    227,860
+
+Restaurants and hotels
+Restaurants, cafes and the like      112,400                   1,550      2,630                         116,580
+Accommodation services                16,930                                                             16,930
+Sub-total                            129,330                   1,550      2,630                         133,510
+
+Miscellaneous goods and
+services
+Hairdressing salons and personal
+                                        2,640                                                              2,640
+grooming
+Other appliances, articles and
+                                     555,920                  16,800                                    572,720
+products
+Jewellery, clocks and watches         34,030                                                             34,030
+Other personal effects                  2,270                                                              2,270
+Life insurance                       190,050                                                            190,050
+Insurance connected with the
+                                      83,360                                                             83,360
+dwelling
+Insurance connected with health         6,140                                                              6,140
+Insurance connected with
+                                      11,870                                                             11,870
+transport
+Other financial services N.E.C.         5,670                                                              5,670
+Other services N.E.C.                   3,090                                                              3,090
+Income in kind from employer                                                                  1,070        1,070
+Sub-total                            895,030                  16,800                          1,070     912,900
+
+Non-Consumption & investment
+expenditure
+Taxes and fines                                             6,645,000                                  6,645,000
+HH investment - land and home           2,870                                                              2,870
+HH investment - equipment             54,160                                                             54,160
+Sub-total                             57,030                6,645,000                                  6,702,030
+Total                              18,403,180   3,379,320   7,269,810   365,860   3,495,550   1,070   32,914,790
+
+
+
+
+108
+Table 96: ‘Eua HH total expenditure, by COICOP division and class (TOP)
+                                                                                      Home                         Income in
+                                   Cash           Subsistence     Cash - gifts                     Imputed rents               Total
+                                                                                  produced - gifts                    kind
+Food and non-alcoholic
+beverages
+Bread and cereals                  1,183,220              2,120          50,380            10,390                              1,246,110
+Meat                               2,081,000             47,210        268,360             96,250                              2,492,820
+Fish and sea food                    431,080            302,210          80,600          100,650                                 914,550
+Milk, cheese and eggs                226,860                             20,100                                                  246,960
+Oils and fats                        222,080                              6,980                                                  229,060
+Fruit                                102,470            383,350          25,850            95,550                                607,220
+Vegetables                           266,090          2,197,020          15,890          245,580                               2,724,570
+Sugar, jam, honey, chocolate
+                                     207,510              3,660           7,580                90                                218,840
+and confect
+Food products N.E.C.                 116,850                              9,890                                                  126,740
+Coffee, tea and cocoa                 24,580                                                                                      24,580
+Mineral water, soft drinks           146,410                             15,550                                                  161,960
+Sub-total                          5,008,130          2,935,570        501,180           548,510                               8,993,390
+
+Alcoholic beverages, tobacco
+Spirits                              178,350                                                                                     178,350
+Beer                                  33,120                                                                                      33,120
+Tobacco                              313,270                                                                                     313,270
+Narcotics                            219,060                                                                                     219,060
+Sub-total                            743,800                                                                                     743,800
+
+Clothing and footwear
+Clothing Materials                    10,970                                                                                      10,970
+Garments                              67,220                                                                                      67,220
+Other articles of clothing                9,010                                                                                    9,010
+Cleaning, Repair                           170                                                                                         170
+Shoes and other footwear              16,080                                                                                      16,080
+Sub-total                            103,450                                                                                     103,450
+
+Housing, water, electricity, gas
+Imputed rentals of owner
+                                                                                                      2,998,810                2,998,810
+occupiers
+Other actual rentals                                                                                    436,290                  436,290
+Materials for the maintenance         70,080                                                                                      70,080
+Services for the maintenance              4,730                                                                                    4,730
+Water supply                         282,560                                                                                     282,560
+Sewer collection and disposal             1,320                                                                                    1,320
+Other services relating to the
+                                     706,720                                                                                     706,720
+dwelling
+Electricity                          215,300                                840                                                  216,140
+Gas                                   40,010                                                                                      40,010
+Liquid fuels                          10,400                                                                                      10,400
+Heat energy                               2,810                                                                                    2,810
+Sub-total                          1,333,930                                840                       3,435,100                4,769,870
+
+Furnishings, HH equipment
+Furniture and furnishings            114,810                                                                                     114,810
+Carpets and other floor
+                                          4,610                                                                                    4,610
+coverings
+HH textiles                           15,140                                                                                      15,140
+Major HH appliances                   89,200                                                                                      89,200
+
+                                                                                                                                       109
+Small electric HH appliances           60                   60
+Glassware, tableware and HH
+                                      690                  690
+utensiles
+Major tools and equipment           9,350                9,350
+Small tools and miscellaneous
+                                    7,990                7,990
+accessories
+Non-durable HH goods              152,130     2,030    154,160
+Domestic services and HH
+                                      410                  410
+services
+Sub-total                         394,380     2,030    396,420
+
+Health
+Pharmaceutical products            11,260     1,130     12,390
+Medical services                      880                  880
+Paramedical services                1,270                1,270
+Hospital services                   2,650                2,650
+Sub-total                          16,050     1,130     17,180
+
+Transport
+Motor cars                       1,398,650            1,398,650
+Bicycles                            7,970     1,430      9,400
+Fuels and lubricants for
+                                 1,258,990   26,680   1,285,670
+personal transport
+Maintenance and repair of
+                                    5,230                5,230
+personal transport
+Other services in respect of
+                                   72,590               72,590
+personal transport
+Passenger transport by road       149,110      910     150,020
+Passenger transport by air        163,340              163,340
+Passenger transport by sea         32,150               32,150
+Other purchased transport
+                                    2,930                2,930
+services
+Sub-total                        3,090,960   29,020   3,119,980
+
+Communication
+Telephone and telefax
+                                   16,660               16,660
+equipment
+Telephone and telefax services   1,091,110            1,091,110
+Sub-total                        1,107,770            1,107,770
+
+Recreation and culture
+Equipment for sound and
+                                   16,980               16,980
+picture
+Information processing
+                                   28,650               28,650
+equipment
+Games, toys and hobbies             1,210                1,210
+Equipment for sport, camping
+                                       20                   20
+and open air recreation
+Recreational and sporting
+                                      410                  410
+services
+Cultural services                   1,200                1,200
+Games of chance                    94,860               94,860
+Books                              28,130               28,130
+Stationery and drawing
+                                    1,330                1,330
+materials
+Sub-total                         172,790              172,790
+
+Education
+Pre- primary and primary
+                                    2,210                2,210
+education
+110
+Secondary education                  87,560                                                              87,560
+Post- secondary Non-Tertiary
+                                       2,530                                                               2,530
+education
+Tertiary education                   18,350                                                              18,350
+Educational program for
+                                     38,800                                                              38,800
+adults
+Sub-total                           149,450                                                             149,450
+
+Restaurants and hotels
+Restaurants, cafes and the like      62,150                   2,290     56,900                          121,340
+Accommodation services               14,240                                                              14,240
+Sub-total                            76,390                   2,290     56,900                          135,580
+
+Miscellaneous goods and
+services
+Hairdressing salons and
+                                       2,510                                                               2,510
+personal grooming
+Other appliances, articles and
+                                    551,640                   7,610                                     559,250
+products
+Jewellery, clocks and watches          4,150                                                               4,150
+Other personal effects                 1,310                                                               1,310
+Life insurance                         9,800                                                               9,800
+Insurance connected with the
+                                       3,920                                                               3,920
+dwelling
+Other financial services N.E.C.      23,100                                                              23,100
+Other services N.E.C.                19,310                                                              19,310
+Income in kind from employer                                                                 20,550      20,550
+Sub-total                           615,740                   7,610                          20,550     643,890
+
+Non-Consumption &
+investment expenditure
+Current transfers in cash                                  2,779,710                                   2,779,710
+Taxes and fines                                               5,690                                        5,690
+HH investment - land and
+                                     70,960                                                              70,960
+home
+HH investment - equipment            29,160                                                              29,160
+Sub-total                           100,120                2,785,400                                   2,885,520
+Total                             12,912,960   2,935,570   3,329,490   605,420   3,435,100   20,550   23,239,090
+
+
+
+
+                                                                                                            111
+Table 97: Ongo Niua HH total expenditure, by COICOP division and class (TOP)
+                                                                               Home produced               Income in
+                               Cash           Subsistence     Cash - gifts                   Imputed rents             Total
+                                                                                  - gifts                     kind
+Food and non-alcoholic
+beverages
+Bread and cereals                324,810                510           2,360                                              327,680
+Meat                             347,880                900          21,920            34,440                            405,140
+Fish and sea food                299,870            140,880          11,120            13,030                            464,900
+Milk, cheese and eggs             32,820                640              290                                              33,740
+Oils and fats                     45,000                                                                                  45,000
+Fruit                                  490          211,220                            13,320                            225,030
+Vegetables                        14,960            413,670                            14,340                            442,970
+Sugar, jam, honey, chocolate
+                                  57,860                640              370                                              58,860
+and confect
+Food products N.E.C.              13,460                                 770                                              14,230
+Coffee, tea and cocoa                 1,730                                                                                    1,730
+Mineral water, soft drinks        23,050              6,330              350                                              29,720
+Sub-total                       1,161,920           774,790          37,160            75,130                          2,049,000
+
+Alcoholic beverages, tobacco
+Spirits                               9,540                                                                                    9,540
+Beer                              55,680                                                                                  55,680
+Tobacco                          187,140                                                                                 187,140
+Narcotics                        211,220                                                                                 211,220
+Sub-total                        463,580                                                                                 463,580
+
+Clothing and footwear
+Clothing Materials                     100                                                                                      100
+Garments                          31,790                                                                                  31,790
+Other articles of clothing             120                                                                                      120
+Shoes and other footwear          32,350                                                                                  32,350
+Sub-total                         64,360                                                                                  64,360
+
+Housing, water, electricity,
+gas
+Imputed rentals of owner
+                                                                                                  561,230                561,230
+occupiers
+Other actual rentals                                                                              179,240                179,240
+Materials for the
+                                      6,380                                                                                    6,380
+maintenance
+Water supply                      65,490                                                                                  65,490
+Gas                               26,730                                                                                  26,730
+Liquid fuels                     148,360                                                                                 148,360
+Solid fuels                            720                                                                                      720
+Heat energy                           7,200                                                                                    7,200
+Sub-total                        254,880                                                          740,470                995,350
+
+Furnishings, HH equipment
+Furniture and furnishings             7,860                                                                                    7,860
+Carpets and other floor
+                                       860                                                                                      860
+coverings
+HH textiles                            310                                                                                      310
+Major HH appliances               25,890                                                                                  25,890
+Glassware, tableware and
+                                       300                                                                                      300
+HH utensiles
+Small tools and
+                                      5,560                                                                                    5,560
+miscellaneous accessories
+Non-durable HH goods             114,860                                 710                                             115,570
+112
+Domestic services and HH
+                                 1,760                   1,760
+services
+Sub-total                      157,390    710          158,100
+
+Transport
+Motor cars                     469,010                 469,010
+Bicycles                        19,960    730           20,700
+Fuels and lubricants for
+                                   40                      40
+personal transport
+Maintenance and repair of
+                               122,200                 122,200
+personal transport
+Other services in respect of
+                                  280                     280
+personal transport
+Passenger transport by road      9,580                   9,580
+Passenger transport by air      11,300   1,960          13,270
+Passenger transport by sea      98,660                  98,660
+Other purchased transport
+                                46,700                  46,700
+services
+Sub-total                      777,730   2,700         780,430
+
+Communication
+Telephone and telefax
+                                   20                      20
+equipment
+Telephone and telefax
+                               201,180                 201,180
+services
+Sub-total                      201,200                 201,200
+
+Recreation and culture
+Equipment for sound and
+                                 4,940                   4,940
+picture
+Photographic and
+                                 1,060                   1,060
+cinematographic equipment
+Information processing
+                                  980                     980
+equipment
+Games, toys and hobbies            20                      20
+Equipment for sport,
+camping and open air             1,040                   1,040
+recreation
+Books                            5,610                   5,610
+Stationery and drawing
+                                 1,500                   1,500
+materials
+Sub-total                       15,140                  15,140
+
+Education
+Pre- primary and primary
+                                  260                     260
+education
+Secondary education             18,290                  18,290
+Educational program for
+                                  360                     360
+adults
+Sub-total                       18,910                  18,910
+
+Restaurants and hotels
+Restaurants, cafes and the
+                                                 800      800
+like
+Sub-total                                        800      800
+
+Miscellaneous goods and
+services
+Other appliances, articles
+                               132,620   1,710         134,330
+and products
+Jewellery, clocks and
+                                 2,930                   2,930
+watches
+Other personal effects          15,880                  15,880
+
+                                                          113
+Social protection             10,830                                                      10,830
+Insurance connected with
+                               4,620                                                       4,620
+the dwelling
+Other financial services
+                                 520                                                         520
+N.E.C.
+Other services N.E.C.          5,790                                                       5,790
+Income in kind from
+                                                                               36,560     36,560
+employer
+Sub-total                    173,200                1,710                      36,560    211,470
+
+Non-Consumption &
+investment expenditure
+Current transfers in cash                         906,170                                906,170
+HH investment - land and
+                                 370                                                         370
+home
+HH investment - equipment     36,580                                                      36,580
+Sub-total                     36,950              906,170                                943,120
+Total                       3,325,250   774,790   948,450   75,930   740,470   36,560   5,901,440
+
+
+
+
+114
+SECTION 5: HOUSEHOLD INCOME
+In this section, we provide a summary of the main components of HH income in Tonga. The first subsection highlights
+some of the important facts relating to HH income that might otherwise be lost in the tabulations – the second
+subsection. The tabulations provide a set of agreed regionally standardised income tables.
+
+
+       1. Household income summary
+This summary highlights the main elements of HH income and aims to present the main findings from the HIES. There is a
+multitude of opportunity for more in-depth analysis, including cross tabulation for more thematic studies, however it is
+beyond the scope of this report. Below we present the total, average and median annual HH and per capita income; the
+composition of HH income, by income category and type; and we provide a more in-depth analysis of the composition of
+main income categories.
+
+
+   2. Average and median income
+National average annual HH income amounts to around TOP 32,530 (Table 98). This ranges from a low of around TOP
+17,730 per HH per year in Ongo Niua up to 37,240 in Tongatapu (urban). To give a better understanding of the distribution
+of income among HHs, the median income – the income of the 50th percentile HH – is provided. The annual national
+median HH income is TOP 25,000, with a range of TOP 15,300 in Ongo Niua to TOP 29,800 in Tongatapu (urban). Outer
+island groups have lower average and median income than Tongatapu-based households and, in the case of Ongo Niua,
+around one-half lower.
+Per capita annual income averages around TOP 5,890 (TOP 4,010 in Ongo Niua up to TOP 6,710 in Tongatapu (urban)),
+with a national median of TOP 4,370.
+The difference between the average and the median is indicative of a degree of income inequality among the HHs, with
+higher earning HHs skewing the income distribution. This is discussed in more detail in Section 7.
+Table 98: Total, average and median annual HH and per capita income, by strata (TOP)
+                                        HH               Per capita
+                       Total
+                                  Average    Median   Average   Median
+Tongatapu - urban   152,920,970    37,240    29,800     6,710    4,820
+Tongatapu - rural   305,289,260    34,580    27,090     6,000    4,440
+Vava'u               74,171,150    27,190    21,140     5,420    4,080
+Ha’apai              27,515,240    23,010    19,420     4,440    3,050
+‘Eua                 21,230,680    24,070    21,470     4,410    3,950
+Ongo Niua             4,858,620    17,730    15,300     4,010    2,710
+Total               585,985,900    32,530    25,170     5,890    4,370
+
+
+Total HH income in Tonga amounts to around TOP 585 million per annum. Around three-quarters of total HH income is
+incurred by HHs on Tongatapu (26 and 52 percent in urban and rural Tongatapu, respectfully), with 13 percent from
+Vava’u, 5 percent from Ha’apai, 4 percent from ‘Eua and 1 percent from Ongo Niua.
+
+
+   3. Composition of household income
+HH income is made up of different categories and types of income.
+Income categories are broadly made up of: i) employment income; ii) capital income; iii) transfer income; iv) casual
+receipts; v) remittances and gifts; and vi) imputed rents. A detailed description of these income categories is provided in
+Appendix 1, however, they are briefly described below. The remittances mentioned in the HIES refer only to the cash
+remittances.
+Employment income consists of employee related income (wages and salaries, bonuses, overtime and in-kind employee
+income, such as housing allowances, electricity, food and clothing), income associated with ownership of a HH managed
+
+                                                                                                                       115
+business (e.g., profit sharing, or dividend), income from cash generating primary activities (agriculture, fisheries, livestock,
+handicrafts and selling home-processed foods) and income from the consumption of home produced and consumed
+goods (subsistence).
+Capital income relates to the generation of income from assets that the HH owns, which are categorised as home rental
+(receiving rent from dwellings that the HH owns) or land lease (receiving payments for the use of land that the HH owns)
+and other general capital income (interest on deposits or loans, and dividend from non-managed businesses).
+Transfer income refers to receipts through social security, pension, superannuation or provident funds, child support
+(alimony), grants or scholarships, insurance claims and other.
+Casual receipts refers to income from the sale of assets (e.g., motor vehicle), inheritance and gambling winnings.
+Remittances and gifts refer to the receipt of cash gifts from domestic or foreign HHs and the receipt of home-produced
+food items.
+Imputed rents mirror those that are reported in expenditure and are the income from the value of the services that an
+owner occupied HH derives.
+Income types include: i) cash; ii) in-kind; iii) subsistence; iv) home produced gift; and imputed rents.
+Cash income refers to income derived through a cash-based transition where cash is received by the HH. The cash could
+be in exchange for a good or service that the HH (or individuals within the HH) provides (e.g., wages and salaries), but it
+could be a cash receipt in exchange for no good or service (e.g., remittances). As long as the receipt is in the form of cash,
+the income type is cash.
+In-kind income refers to income where a good or service is acquired in exchange for employee related services. Examples
+of this refer to when an employee is provided transportation or communication facilities under their employment
+arrangement, or where they receive free lunch at work.
+Subsistence income is the net (as opposed to the gross, reported in expenditure) value of home produced and consumed
+goods. This is the value of the goods acquired (through harvest, catch, collection, etc.) and consumed by the HH less the
+intermediate expenses associated with their production.
+Home produced gifts refer to the value of items that are home produced and gifted to another HH. This balances on the
+expenditure aggregates.
+Imputed rents have already been defined above.
+Below, we provide a breakdown of the composition of HH income by category and type.
+
+Income category
+By broad income category, employment income makes up 65 percent of total HH income and this is fairly consistent
+across all strata (ranging from 64 to 76 percent of total HH income by strata). Following this, remittances and gifts, and
+imputed rents, make up the large remainder of HH income (20 and 12 percent respectfully). Capital, transfer and casual
+income make up a small proportion of total HH income, each accounting for around 1 percent.
+By income category, wages and salaries make up the large proportion of HH employment income category, accounting for
+64 percent of total income within this category (ranging from 40 percent in ‘Eua to 73 percent in Tongatapu – urban).
+Agricultural activities (cash income from the sale of agricultural produce) makes up the next highest proportion of
+employment income, accounting for 10 percent nationally (ranging from 20 percent in Vava’u to 5 percent in Tongatapu –
+urban). Income from non-subsistence businesses (8 percent), handicrafts (8 percent) and subsistence (6 percent) make up
+the large remainder of employment income at a national level. Subsistence income in Vava’u, Ha’apai, ‘Eua and Ongo Niua
+make up between 20 and 14 percent of income within the employment income category for these strata.
+Home rental accounts for 69 percent of national capital income, followed by land lease (23 percent). Capital income is only
+realised in Tongatapu (urban and rural), Vava’u and ‘Eua.
+Three-quarters of transfer income is derived from pension and social security at a national level (ranging from 92 percent
+in Ha’apai to 68 percent in Tongatapu – rural). Within this category, scholarship income accounts for 32 percent in
+Tongatapu (rural).
+
+116
+

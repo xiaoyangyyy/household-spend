@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v10.11.8.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF18707</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-12-02T19:07:31.7433369+01:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DSD_EGDNA_CONS_HHT@DF_CONS_HHT" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_CONS_HHT@DF_CONS_HHT/1.0">
+        <common:Name xml:lang="en">Household consumption in the National Accounts: distributions by household type</common:Name>
+        <common:Name xml:lang="fr">Consommation des ménages dans les Comptes Nationaux : distributions par type de ménage</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_CONS_INC@DF_CONS_INC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_CONS_INC@DF_CONS_INC/1.0">
+        <common:Name xml:lang="en">Household consumption in the National Accounts: distributions by income quintile</common:Name>
+        <common:Name xml:lang="fr">Consommation des ménages dans les Comptes Nationaux : distributions par quintile de revenu</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_CONS_MSI@DF_CONS_MSI" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_CONS_MSI@DF_CONS_MSI/1.0">
+        <common:Name xml:lang="en">Household consumption in the National Accounts: distributions by main source of income</common:Name>
+        <common:Name xml:lang="fr">Consommation des ménages dans les Comptes Nationaux : distributions par source principale de revenu</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_INC_HHT@DF_INC_HHT" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_INC_HHT@DF_INC_HHT/1.0">
+        <common:Name xml:lang="en">Household income and saving in the National Accounts: distributions by household type</common:Name>
+        <common:Name xml:lang="fr">Revenu et épargne des ménages dans les Comptes Nationaux : distributions par type de ménage</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_INC_INC@DF_INC_INC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_INC_INC@DF_INC_INC/1.0">
+        <common:Name xml:lang="en">Household income and saving in the National Accounts: distributions by income quintile</common:Name>
+        <common:Name xml:lang="fr">Revenu et épargne des ménages dans les Comptes Nationaux : distributions par quintile de revenu</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_INC_MSI@DF_INC_MSI" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_INC_MSI@DF_INC_MSI/1.0">
+        <common:Name xml:lang="en">Household income and saving in the National Accounts: distributions by main source of income</common:Name>
+        <common:Name xml:lang="fr">Revenu et épargne des ménages dans les Comptes Nationaux : distributions par source principale de revenu</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC/1.0">
+        <common:Name xml:lang="en">Annual Distributional National Accounts: Socio-demographic characteristics</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de sociodémographiques</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_AGE" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_AGE/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distribution of people in income quintiles by age</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de age</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_EDUCATION" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_EDUCATION/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distribution of people in income quintiles by educational attainment level</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par niveau de scolarité</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_GENDER" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_GENDER/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distribution of people in income quintiles by sex</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par sexe</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_HHGROUP" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_HHGROUP/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distributions by household type</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions par type de ménage</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_HHOWN" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_HHOWN/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distribution of households in income quintiles by home ownership status</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par statut de propriétaire du logement</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_HHTYPE" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_HHTYPE/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distribution of households in income quintiles by household type</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par yype de ménage</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_LABOUR" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_LABOUR/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distribution of people in income quintiles by labour market status</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par situation sur le marché du travail</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_MAININC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_MAININC/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distributions by main source of income</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions par source principale de revenu</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_MSI" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_MSI/1.0">
+        <common:Name xml:lang="en">Annual Distributional National Accounts: Socio-demographic characteristics: Disposable income group by main source of income</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par principale source de revenus</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_QUINTILES" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_EGDNA_SOCDEM@DF_SOCIODEMOGRAPHIC_QUINTILES/1.0">
+        <common:Name xml:lang="en">Population in the National Accounts: distributions of income quintiles by socio-demographic groups</common:Name>
+        <common:Name xml:lang="fr">Population dans les Comptes nationaux : distributions des quintiles de revenu par groupes sociodémographiques</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_7II_INDIC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_7II_INDIC/1.0">
+        <common:Name xml:lang="en">Institutional Investors' Indicators</common:Name>
+        <common:Name xml:lang="fr">Indicateurs des investisseurs institutionnels</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_FIN_DASH" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_FIN_DASH/1.0">
+        <common:Name xml:lang="en">Financial Dashboard</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_FIN_DASH_S1" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_FIN_DASH_S1/1.0">
+        <common:Name xml:lang="en">Financial indicators dashboard: Total economy</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord financier : Economie totale</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_FIN_DASH_S11" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_FIN_DASH_S11/1.0">
+        <common:Name xml:lang="en">Financial indicators dashboard: Non-financial corporations</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord financier : Sociétés non-financières</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_FIN_DASH_S12" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_FIN_DASH_S12/1.0">
+        <common:Name xml:lang="en">Financial indicators dashboard: Financial corporations</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord financier : Sociétés financières</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_FIN_DASH_S13" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_FIN_DASH_S13/1.0">
+        <common:Name xml:lang="en">Financial indicators dashboard: Government</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord financier : Gouvernement</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FIN_DASH@DF_FIN_DASH_S1M" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_FIN_DASH@DF_FIN_DASH_S1M/1.0">
+        <common:Name xml:lang="en">Financial indicators dashboard: Households and NPISH</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord financier : Ménages et ISBLSM</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_HHDASH@DF_HHDASH_CTRY" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_HHDASH@DF_HHDASH_CTRY/1.1">
+        <common:Name xml:lang="en">Household indicators dashboard – country view</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord sur les ménages – vue par pays</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_HHDASH@DF_HHDASH_INDIC" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_HHDASH@DF_HHDASH_INDIC/1.1">
+        <common:Name xml:lang="en">Household indicators dashboard – indicator view</common:Name>
+        <common:Name xml:lang="fr">Tableau de bord sur les ménages – vue par indicateur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG/1.0">
+        <common:Name xml:lang="en">NAAG</common:Name>
+        <common:Name xml:lang="fr">NAAG</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_I" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_I/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 1: GDP</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 1: PIB</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_II" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_II/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 2: Income</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 2: Revenus</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_III" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_III/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 3: Expenditure</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 3: Dépenses</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_III_CG" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_III_CG/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 3A: Components of aggregate demand</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 3A: Composantes de la demande globale</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_III_GFCF" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_III_GFCF/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 3B: Gross fixed capital formation by asset type</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 3B: Formation brute de capital fixe par type d'actifs</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_IX" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_IX/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 9: Reference Series</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 9: Séries de référence</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_V" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_V/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 5: Households</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 5: Ménages</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_VII" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_VII/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 7: Corporations</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 7: Sociétés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG@DF_NAAG_VIII" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG@DF_NAAG_VIII/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 8: Capital</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 8: Capital</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG_IV@DF_NAAG_IV" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG_IV@DF_NAAG_IV/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 4: Production</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 4: Production</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG_VI@DF_NAAG_EXP" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG_VI@DF_NAAG_EXP/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 6: Government</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 6: Administrations publiques</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG_VI@DF_NAAG_OTEF" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG_VI@DF_NAAG_OTEF/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 6A: Government expenditure by function</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 6A: Dépenses des administrations publiques par fonction</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAAG_VI@DF_NAAG_VI" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG_VI@DF_NAAG_VI/1.0">
+        <common:Name xml:lang="en">NAAG Chapter 6: General Government</common:Name>
+        <common:Name xml:lang="fr">NAAG Chapitre 6: Administrations publiques</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1/2.0">
+        <common:Name xml:lang="en">Annual GDP and components following the three approaches (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">PIB annuel et composantes selon les trois approches ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE/2.0">
+        <common:Name xml:lang="en">Annual GDP and components - expenditure approach</common:Name>
+        <common:Name xml:lang="fr">PIB annuel et ses composantes selon l'approche par les dépenses</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_CPC" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_CPC/2.0">
+        <common:Name xml:lang="en">Annual GDP and components - expenditure approach, US $, current prices, current PPPs, millions</common:Name>
+        <common:Name xml:lang="fr">PIB annuel et ses composantes - approche par les dépenses, $ É-U, prix courants, PPA courantes, millions</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_GFCF_ASSET" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_GFCF_ASSET/2.0">
+        <common:Name xml:lang="en">Annual GFCF by asset</common:Name>
+        <common:Name xml:lang="fr">Formation brute de capital fixe par type d'actif</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_GROWTH" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_GROWTH/2.0">
+        <common:Name xml:lang="en">Annual GDP and components - expenditure approach, growth rates</common:Name>
+        <common:Name xml:lang="fr">PIB annuel et ses composantes, approche par les dépenses, taux de croissance annuel</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_HCPC" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_HCPC/2.0">
+        <common:Name xml:lang="en">Annual GDP and consumption per capita, US $, current prices, current PPPs</common:Name>
+        <common:Name xml:lang="fr">PIB et consommation, annuel, par tête, $ É-U, prix courants, PPA courantes</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_HVPVOB" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_HVPVOB/2.0">
+        <common:Name xml:lang="en">Annual GDP and consumption per capita, US $, volume, constant PPPs, reference year 2020</common:Name>
+        <common:Name xml:lang="fr">PIB et consommation, annuel, par tête, $ É-U, prix constants, PPA constantes, année de référence 2020</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_VPVOB" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_VPVOB/2.0">
+        <common:Name xml:lang="en">Annual GDP and components - expenditure approach, US $, volume, constant PPPs, reference year 2020, millions</common:Name>
+        <common:Name xml:lang="fr">PIB et consommation, annuel, $ É-U, prix constants, PPA constantes, année de référence 2020, millions</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_INCOME" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_INCOME/2.0">
+        <common:Name xml:lang="en">Annual GDP and components - income approach</common:Name>
+        <common:Name xml:lang="fr">PIB annuel et ses composantes selon l'approche par les revenus</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_MULT_INDICES" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_MULT_INDICES/2.0">
+        <common:Name xml:lang="en">Annual GDP and consumption per capita  - multilateral indices</common:Name>
+        <common:Name xml:lang="fr">PIB et consommation, annuel, par tête, indice multilatéral</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE1_OUTPUT" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE1_OUTPUT/2.0">
+        <common:Name xml:lang="en">Annual GDP and components - output approach</common:Name>
+        <common:Name xml:lang="fr">PIB annuel et ses composantes selon l'approche par la production</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE2" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE2/2.0">
+        <common:Name xml:lang="en">Annual national disposable income, saving and net lending/net borrowing</common:Name>
+        <common:Name xml:lang="fr">Revenu disponible annuel, épargne et capacité (ou) besoin de financement</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE2_B5N_HCPC" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE2_B5N_HCPC/2.0">
+        <common:Name xml:lang="en">Annual net national income per capita, US $, current prices, current PPPs</common:Name>
+        <common:Name xml:lang="fr">Revenu national net annuel par tête $ É-U, prix courants, PPA courantes, millions</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE2_B5N_HVPVOB" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE2_B5N_HVPVOB/2.0">
+        <common:Name xml:lang="en">Annual net national income per capita, US $, volume, constant PPPs, reference year 2020</common:Name>
+        <common:Name xml:lang="fr">Revenu national net annuel par tête, $ É-U, prix constants, PPA constantes, année de référence 2020</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE2_B6_VPVOP" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE2_B6_VPVOP/2.0">
+        <common:Name xml:lang="en">Annual national disposable income, US $, volume, constant PPPs</common:Name>
+        <common:Name xml:lang="fr">Revenu disponible annuel, $ É-U, volume, PPA constantes</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE2_B9_CPC" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE2_B9_CPC/2.0">
+        <common:Name xml:lang="en">Annual national net lending/net borrowing, US $, current prices, current PPPs</common:Name>
+        <common:Name xml:lang="fr">Capacité/besoin de financement annuel, $ É-U, prix courants, PPA courantes</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE3" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE3/2.0">
+        <common:Name xml:lang="en">Annual employment and population (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Emploi annuel et population ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE3_EMPDC" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE3_EMPDC/2.0">
+        <common:Name xml:lang="en">Annual employment by economic activity, domestic concept</common:Name>
+        <common:Name xml:lang="fr">Emploi annuel par activité économique principale, concept intérieur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE3_EMP_SECTOR" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE3_EMP_SECTOR/2.0">
+        <common:Name xml:lang="en">Annual employment by institutional sector, domestic concept</common:Name>
+        <common:Name xml:lang="fr">Emploi annuel par secteur institutionel, concept intérieur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE3_POP_EMPNC" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE3_POP_EMPNC/2.0">
+        <common:Name xml:lang="en">Annual population and employment, national concept</common:Name>
+        <common:Name xml:lang="fr">Population annuelle et emploi selon le concept national</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE4" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE4/2.0">
+        <common:Name xml:lang="en">Annual Purchasing Power Parities and exchange rates</common:Name>
+        <common:Name xml:lang="fr">Parités de pouvoir d'achat annuelles et taux de change</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE4_PPP_P31S14" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE4_PPP_P31S14/1.0">
+        <common:Name xml:lang="en">Annual Purchasing Power Parities for households final consumption expenditure</common:Name>
+        <common:Name xml:lang="fr">Parités de pouvoir d'achat annuelles pour les dépenses de consommation finale des ménages</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE4_PPP_P41" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE4_PPP_P41/1.0">
+        <common:Name xml:lang="en">Annual Purchasing Power Parities for actual individual consumption</common:Name>
+        <common:Name xml:lang="fr">Parités de pouvoir d'achat annuelles pour la consommation individuelle effective</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5/1.0">
+        <common:Name xml:lang="en">Annual households final consumption expenditure (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5A_T117" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5A_T117/2.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure of durable goods and other goods and services (COICOP 2018)</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages pour les biens durables et autres biens et services (COICOP 2018)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5A_T500" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5A_T500/2.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure by purpose (COICOP 2018) (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages (COICOP 2018) ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5A_T501" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5A_T501/2.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure by purpose (COICOP 2018)</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages (COICOP 2018)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5A_T502" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5A_T502/2.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure on the territory and abroad (COICOP 2018)</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages sur le territoire et à l'étranger (COICOP 2018)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5_T117" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5_T117/1.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure of durable goods and other goods and services</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages pour les biens durables et autres biens et services</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5_T501" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5_T501/1.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure by purpose (COICOP)</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages (COICOP)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE5_T502" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE5_T502/1.0">
+        <common:Name xml:lang="en">Annual household final consumption expenditure on the territory and abroad</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles de consommation finale des ménages sur le territoire et à l'étranger</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE6" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE6/2.0">
+        <common:Name xml:lang="en">Annual value added and its components by economic activity</common:Name>
+        <common:Name xml:lang="fr">Valeur ajoutée annuelle et ses composantes par activité économique</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE7" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE7/2.0">
+        <common:Name xml:lang="en">Annual employment by detailed economic activity, domestic concept</common:Name>
+        <common:Name xml:lang="fr">Emploi annuel par activité économique détaillée, concept intérieur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE8" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE8/2.0">
+        <common:Name xml:lang="en">Annual capital formation by economic activity</common:Name>
+        <common:Name xml:lang="fr">Formation de capital annuelle par activité économique</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10@DF_TABLE9A" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10@DF_TABLE9A/2.0">
+        <common:Name xml:lang="en">Annual fixed assets by economic activity and by asset</common:Name>
+        <common:Name xml:lang="fr">Actifs fixes annuels par activité économique et par type d'actifs</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10_IDC@DF_TABLE5A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10_IDC@DF_TABLE5A_IDC/1.0">
+        <common:Name xml:lang="en">Annual final consumption expenditure of households International Transfer (COICOP 2018)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10_IDC@DF_TABLE5_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10_IDC@DF_TABLE5_IDC/1.0">
+        <common:Name xml:lang="en">Annual final consumption expenditure of households International Transfer</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10_IDC@DF_TABLE6A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10_IDC@DF_TABLE6A_IDC/1.0">
+        <common:Name xml:lang="en">Annual value added and its components by activity International Transfer</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10_IDC@DF_TABLE7A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10_IDC@DF_TABLE7A_IDC/1.0">
+        <common:Name xml:lang="en">Annual labour input by activity International Transfer</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10_IDC@DF_TABLE8A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10_IDC@DF_TABLE8A_IDC/1.0">
+        <common:Name xml:lang="en">Annual capital formation by activity International Transfer</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN10_IDC@DF_TABLE9A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN10_IDC@DF_TABLE9A_IDC/1.0">
+        <common:Name xml:lang="en">Annual fixed assets by activity and by asset International Transfer</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA/1.1">
+        <common:Name xml:lang="en">Quarterly National Accounts (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Comptes nationaux trimestriels ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_BY_ACTIVITY_COE" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_BY_ACTIVITY_COE/1.1">
+        <common:Name xml:lang="en">Quarterly compensation of employees by economic activity</common:Name>
+        <common:Name xml:lang="fr">Rémunération trimestrielle des salariés par activité économique</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_BY_ACTIVITY_EMPDC" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_BY_ACTIVITY_EMPDC/1.1">
+        <common:Name xml:lang="en">Quarterly employment by economic activity, domestic concept</common:Name>
+        <common:Name xml:lang="fr">Emploi trimestriel par activité économique, concept intérieur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_BY_ACTIVITY_OUTPUT" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_BY_ACTIVITY_OUTPUT/1.1">
+        <common:Name xml:lang="en">Quarterly GDP and components - output approach</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel et composantes - approche de la production</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_CAPITA" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_CAPITA/1.1">
+        <common:Name xml:lang="en">Quarterly GDP per capita</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel par tête</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_CONTRIB" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_CONTRIB/1.1">
+        <common:Name xml:lang="en">Quarterly GDP and components  - expenditure approach, real growth rates and contributions to real growth</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel et composantes - approche des dépenses, taux de croissance réelle et contributions à la croissance réelle</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_DURABILITY" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_DURABILITY/1.1">
+        <common:Name xml:lang="en">Quarterly household final consumption expenditure of durable goods and other goods and services</common:Name>
+        <common:Name xml:lang="fr">Dépenses trimestrielles de consommation finale des ménages pour les biens durables et autres biens et services</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_GFCF_ASSET" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_GFCF_ASSET/1.1">
+        <common:Name xml:lang="en">Quarterly GFCF by asset</common:Name>
+        <common:Name xml:lang="fr">FBCF trimestrielle par actif</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_GFCF_SECTOR" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_GFCF_SECTOR/1.1">
+        <common:Name xml:lang="en">Quarterly GFCF by institutional sector</common:Name>
+        <common:Name xml:lang="fr">FBCF trimestrielle par secteur institutionnel</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_G20" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_G20/1.1">
+        <common:Name xml:lang="en">Quarterly real GDP growth - G20 countries</common:Name>
+        <common:Name xml:lang="fr">Croissance trimestrielle réelle du PIB - pays du G20</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD/1.1">
+        <common:Name xml:lang="en">Quarterly real GDP growth - OECD countries</common:Name>
+        <common:Name xml:lang="fr">Croissance trimestrielle réelle du PIB - pays de l'OCDE</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_INDICES" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_INDICES/1.1">
+        <common:Name xml:lang="en">Quarterly GDP and components - expenditure approach -  volume and price indices</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel et composantes - approche par les dépenses, indices de volume et de prix</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_NATIO_CURR" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_NATIO_CURR/1.1">
+        <common:Name xml:lang="en">Quarterly GDP and components - expenditure approach, national currency</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel et composantes - approche des dépenses, monnaie nationale</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_EXPENDITURE_USD" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_EXPENDITURE_USD/1.1">
+        <common:Name xml:lang="en">Quarterly GDP and components - expenditure approach, US Dollars</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel - approche des dépenses, en dollars des Etats-Unis</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_INCOME" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_INCOME/1.1">
+        <common:Name xml:lang="en">Quarterly GDP and components - income approach</common:Name>
+        <common:Name xml:lang="fr">PIB trimestriel et composantes - approche des revenus</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_INC_SAV" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_INC_SAV/1.1">
+        <common:Name xml:lang="en">Quarterly disposable income, saving and net lending/net borrowing</common:Name>
+        <common:Name xml:lang="fr">Revenu trimestriel disponible, épargne et capacité/besoin de financement</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAMAIN1@DF_QNA_POP_EMPNC" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAMAIN1@DF_QNA_POP_EMPNC/1.1">
+        <common:Name xml:lang="en">Quarterly population and employment, national concept</common:Name>
+        <common:Name xml:lang="fr">Population et emploi trimestriels, concept national</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAPENS@DF_TABLE29" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAPENS@DF_TABLE29/1.0">
+        <common:Name xml:lang="en">Social insurance pensions</common:Name>
+        <common:Name xml:lang="fr">Regimes de pension d'assurance sociale</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NAPENS_IDC@DF_TABLE29_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAPENS_IDC@DF_TABLE29_IDC/1.0">
+        <common:Name xml:lang="en">Social insurance pensions International Transfer</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE10" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE10/1.1">
+        <common:Name xml:lang="en">Annual government taxes and social contributions receipts</common:Name>
+        <common:Name xml:lang="fr">Impôts et cotisations sociales annuels</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE11" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE11/1.1">
+        <common:Name xml:lang="en">Annual government expenditure by function (COFOG)</common:Name>
+        <common:Name xml:lang="fr">Dépenses annuelles des administrations publiques par fonction (COFOG)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE12" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12/1.1">
+        <common:Name xml:lang="en">Annual government non-financial accounts and key indicators (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers des administrations publiques et indicateurs principaux ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE12_BAL" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12_BAL/1.1">
+        <common:Name xml:lang="en">Annual government non-financial accounts and key indicators (Balancing items)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers des administrations publiques et indicateurs principaux (soldes comptables)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE12_EMPDC" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12_EMPDC/1.1">
+        <common:Name xml:lang="en">Annual employment by subsector of general government, domestic concept</common:Name>
+        <common:Name xml:lang="fr">Emploi annuel par sous-secteur de l'administration publique, concept intérieur.</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE12_EXP" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12_EXP/1.1">
+        <common:Name xml:lang="en">Annual government non-financial accounts and key indicators (Expenditure)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers des administrations publiques et indicateurs principaux (dépenses)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE12_REV" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12_REV/1.1">
+        <common:Name xml:lang="en">Annual government non-financial accounts and key indicators (Revenue)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers des administrations publiques et indicateurs principaux (recettes)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE13" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE13/1.1">
+        <common:Name xml:lang="en">Annual simplified non-financial accounts by institutional sector (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers simplifiés par secteur institutionnel ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE13_BAL" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE13_BAL/1.1">
+        <common:Name xml:lang="en">Annual simplified non-financial accounts by institutional sector (Balancing items)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers simplifiés par secteur institutionnel (soldes comptables)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE13_EXP" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE13_EXP/1.1">
+        <common:Name xml:lang="en">Annual simplified non-financial accounts by institutional sector (Expenditure)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers simplifiés par secteur institutionnel (dépenses)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE13_REV" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE13_REV/1.1">
+        <common:Name xml:lang="en">Annual simplified non-financial accounts by institutional sector (Revenue)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers simplifiés par secteur institutionnel (recettes)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE14" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE14/1.1">
+        <common:Name xml:lang="en">Annual non-financial accounts by institutional sector (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers par secteur institutionnel ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE14_EXP" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE14_EXP/1.1">
+        <common:Name xml:lang="en">Annual non-financial accounts by institutional sector (Expenditure)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers par secteur institutionnel (dépenses)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE14_GFCF" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE14_GFCF/1.1">
+        <common:Name xml:lang="en">Annual investment by asset and institutional sector</common:Name>
+        <common:Name xml:lang="fr">Investissement annuel par type d'actif et par secteur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE14_REV" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE14_REV/1.1">
+        <common:Name xml:lang="en">Annual non-financial accounts by institutional sector (Revenue)</common:Name>
+        <common:Name xml:lang="fr">Comptes annuels non financiers par secteur institutionnel (recettes)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10@DF_TABLE9B" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE9B/1.1">
+        <common:Name xml:lang="en">Annual balance sheets for non-financial assets</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine des actifs non financiers</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_PSD_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_PSD_IDC/1.0">
+        <common:Name xml:lang="en">Quarterly Public Sector Debt, consolidated, nominal value IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE10_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE10_IDC/1.0">
+        <common:Name xml:lang="en">Annual taxes and social contributions receipts IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE11_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE11_IDC/1.0">
+        <common:Name xml:lang="en">Annual government expenditure by function (COFOG) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE12_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE12_IDC/1.0">
+        <common:Name xml:lang="en">Annual government deficit/surplus, revenue, expenditure and main aggregates IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE14_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE14_IDC/1.0">
+        <common:Name xml:lang="en">Annual non-financial accounts by institutional sectors IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE610A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE610A_IDC/1.0">
+        <common:Name xml:lang="en">Annual Financial Accounts (flows), consolidated (Table T0610) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE610Q_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE610Q_IDC/1.0">
+        <common:Name xml:lang="en">Quarterly Financial Accounts (flows), consolidated (Table T0610) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE620A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE620A_IDC/1.0">
+        <common:Name xml:lang="en">Annual Financial Accounts (flows), non-consolidated (Table T0620) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE620Q_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE620Q_IDC/1.0">
+        <common:Name xml:lang="en">Quarterly Financial Accounts (flows), non-consolidated (Table T0620) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE710A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE710A_IDC/1.0">
+        <common:Name xml:lang="en">Annual Financial Balance Sheets (stocks), consolidated (Table T0710) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE710Q_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE710Q_IDC/1.0">
+        <common:Name xml:lang="en">Quarterly Financial Balance Sheets (stocks), consolidated (Table T0710) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE720A_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE720A_IDC/1.0">
+        <common:Name xml:lang="en">Annual Financial Balance Sheets (stocks), non-consolidated (Table T0720) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE720Q_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE720Q_IDC/1.0">
+        <common:Name xml:lang="en">Quarterly Financial Balance Sheets (stocks), non-consolidated (Table T0720) IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC10_IDC@DF_TABLE9B_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10_IDC@DF_TABLE9B_IDC/1.0">
+        <common:Name xml:lang="en">Annual balance sheets for non-financial assets IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC1@DF_QSA" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC1@DF_QSA/1.1">
+        <common:Name xml:lang="en">Quarterly Sector Accounts (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">Comptes trimestriels par secteur ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC1@DF_QSA_EMPLOYMENT" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC1@DF_QSA_EMPLOYMENT/1.1">
+        <common:Name xml:lang="en">Quarterly employment by institutional sector, domestic concept</common:Name>
+        <common:Name xml:lang="fr">Emploi trimestriel par secteur institutionnel, concept intérieur</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC1@DF_QSA_TRANSACTIONS_C" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC1@DF_QSA_TRANSACTIONS_C/1.1">
+        <common:Name xml:lang="en">Quarterly non-financial accounts by institutional sector (Revenue)</common:Name>
+        <common:Name xml:lang="fr">Comptes trimestriels non financiers par secteur institutionnel (Recettes)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC1@DF_QSA_TRANSACTIONS_D" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC1@DF_QSA_TRANSACTIONS_D/1.1">
+        <common:Name xml:lang="en">Quarterly non-financial accounts by institutional sector (Expenditure)</common:Name>
+        <common:Name xml:lang="fr">Comptes trimestriels non financiers par secteur institutionnel (Dépenses)</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC1_IDC@DF_TABLE801_IDC" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC1_IDC@DF_TABLE801_IDC/1.0">
+        <common:Name xml:lang="en">Quarterly non-financial accounts by institutional sectors IDC</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T610GOV_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T610GOV_A/1.1">
+        <common:Name xml:lang="en">Government Annual Financial Accounts (flows), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers annuels du gouvernement (flux), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T610GOV_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T610GOV_Q/1.1">
+        <common:Name xml:lang="en">Government Quarterly Financial Accounts (flows), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers trimestriels du gouvernement (flux), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T610R_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T610R_A/1.1">
+        <common:Name xml:lang="en">Annual Financial Accounts (flows), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers annuels (flux), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T610R_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T610R_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Financial Accounts (flows), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers trimestriels (flux), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T620GOV_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T620GOV_A/1.1">
+        <common:Name xml:lang="en">Government Annual Financial Accounts (flows), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers annuels du gouvernement (flux), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T620GOV_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T620GOV_Q/1.1">
+        <common:Name xml:lang="en">Government Quarterly Financial Accounts (flows), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers trimestriels du gouvernement (flux), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T620R_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T620R_A/1.1">
+        <common:Name xml:lang="en">Annual Financial Accounts (flows), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers annuels (flux), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T620R_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T620R_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Financial Accounts (flows), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers trimestriels (flux), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T625R_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T625R_A/1.1">
+        <common:Name xml:lang="en">Annual Financial Accounts (flows) - counterpart information</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers annuels par contrepartie (flux), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T625R_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T625R_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Financial Accounts (flows) - counterpart information</common:Name>
+        <common:Name xml:lang="fr">Comptes financiers trimestriels par contrepartie (flux), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T710GOV_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T710GOV_A/1.1">
+        <common:Name xml:lang="en">Government Annual Financial Balance Sheets (stocks), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier annuels du gouvernement (stocks), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T710GOV_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T710GOV_Q/1.1">
+        <common:Name xml:lang="en">Government Quarterly Financial Balance Sheets (stocks), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier trimestriels du gouvernement (stocks), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T710R_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T710R_A/1.1">
+        <common:Name xml:lang="en">Annual Financial Balance Sheets (stocks), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier annuels (stocks), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T710R_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T710R_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Financial Balance Sheets (stocks), consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier trimestriels (stocks), consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T720GOV_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T720GOV_A/1.1">
+        <common:Name xml:lang="en">Government Annual Financial Balance Sheets (stocks), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier annuels du gouvernement (stocks), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T720GOV_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T720GOV_Q/1.1">
+        <common:Name xml:lang="en">Government Quarterly Financial Balance Sheets (stocks), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier trimestriels du gouvernement (stocks), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T720R_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T720R_A/1.1">
+        <common:Name xml:lang="en">Annual Financial Balance Sheets (stocks), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier annuels (stocks), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T720R_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T720R_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Financial Balance Sheets (stocks), non-consolidated</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier trimestriels (stocks), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T725R_A" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T725R_A/1.1">
+        <common:Name xml:lang="en">Annual Financial Balance Sheets (stocks) - counterpart information</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier annuels par contrepartie (stocks), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T725R_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T725R_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Financial Balance Sheets (stocks) - counterpart information</common:Name>
+        <common:Name xml:lang="fr">Comptes de patrimoine financier trimestriels par contrepartie (stocks), non consolidés</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T7HH_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T7HH_Q/1.1">
+        <common:Name xml:lang="en">Households' Financial Assets and Liabilities</common:Name>
+        <common:Name xml:lang="fr">Actifs financiers et passifs des ménages</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T7II_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T7II_Q/1.1">
+        <common:Name xml:lang="en">Institutional Investors’ Assets and Liabilities</common:Name>
+        <common:Name xml:lang="fr">Actifs et passifs des investisseurs institutionnels</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASEC20@DF_T7PSD_Q" agencyID="OECD.SDD.NAD" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC20@DF_T7PSD_Q/1.1">
+        <common:Name xml:lang="en">Quarterly Public Sector Debt, consolidated</common:Name>
+        <common:Name xml:lang="fr">Dette trimestrielle du secteur public, consolidée</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR/2.0">
+        <common:Name xml:lang="en">SUT Indicators (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">TRE Indicateurs ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_D21X31_P3S14" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_D21X31_P3S14/2.0">
+        <common:Name xml:lang="en">SUT Taxes less subsidies on products as a share of final consumption expenditure by households</common:Name>
+        <common:Name xml:lang="fr">TRE Impôts moins subventions sur les produits en pourcentage de la consommation finale des ménages</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_OTTM_P3S14" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_OTTM_P3S14/2.0">
+        <common:Name xml:lang="en">SUT Trade and transport margins as a share of final consumption expenditure by households</common:Name>
+        <common:Name xml:lang="fr">TRE Marges commerciales et de transport en pourcentage de la consommation finale des ménages</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_OTTM_TS_O" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_OTTM_TS_O/2.0">
+        <common:Name xml:lang="en">SUT Trade and transport margins as a share of total supply at purchasers' prices</common:Name>
+        <common:Name xml:lang="fr">TRE Marges commerciales et de transport en pourcentage du total des ressources aux prix d'acquisition</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_P2_PRODUCT_SHARE_B" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_P2_PRODUCT_SHARE_B/2.0">
+        <common:Name xml:lang="en">SUT Intermediate consumption - share of products used by activity at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Consommation intermédiaire - part des produits utilisés par activité aux prix de base</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_P7_P2_B" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_P7_P2_B/2.0">
+        <common:Name xml:lang="en">SUT Share of imported products in intermediate consumption at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Part des produits importés dans la consommation intermediaire aux prix de base</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_P7_P3S14_B" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_P7_P3S14_B/2.0">
+        <common:Name xml:lang="en">SUT Share of imported products in final consumption of households at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Part des produits importés dans la consommation finale des ménages aux prix de base</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_P7_P51G_B" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_P7_P51G_B/2.0">
+        <common:Name xml:lang="en">SUT Share of imported products in GFCF at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Part des produits importés dans la FBCF aux prix de base</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_P7_P6_B" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_P7_P6_B/2.0">
+        <common:Name xml:lang="en">SUT Share of imported products in exports at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Part des produits importés dans les exportations aux prix de base</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_INDICATOR_P7_TS_O" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_INDICATOR_P7_TS_O/2.0">
+        <common:Name xml:lang="en">SUT Imports as a share of total supply at purchasers' prices</common:Name>
+        <common:Name xml:lang="fr">TRE Importations en pourcentage du total des ressources aux prix d'acquisition</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_SUPPLYP1_T1500" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_SUPPLYP1_T1500/2.0">
+        <common:Name xml:lang="en">SUT Supply by type of production</common:Name>
+        <common:Name xml:lang="fr">TRE Ressources par type de production</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_SUPPLY_T1500" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_SUPPLY_T1500/2.0">
+        <common:Name xml:lang="en">SUT Supply</common:Name>
+        <common:Name xml:lang="fr">TRE Ressources</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEBP" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEBP/2.0">
+        <common:Name xml:lang="en">SUT Use at basic prices (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix de base ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEBP_T1610" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEBP_T1610/2.0">
+        <common:Name xml:lang="en">SUT Use at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix de base</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEBP_T1611" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEBP_T1611/2.0">
+        <common:Name xml:lang="en">SUT Domestic Use at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix de base - production intérieure</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEBP_T1612" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEBP_T1612/2.0">
+        <common:Name xml:lang="en">SUT Import Use at basic prices</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix de base - importations</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEPP" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEPP/2.0">
+        <common:Name xml:lang="en">SUT Use at purchasers' prices (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix d'acquisition ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEPP_T1600" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEPP_T1600/2.0">
+        <common:Name xml:lang="en">SUT Use at purchasers' prices</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix d'acquisition</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEPP_T1601" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEPP_T1601/2.0">
+        <common:Name xml:lang="en">SUT Domestic Use at purchasers' prices</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix d’acquisition - production intérieure</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEPP_T1602" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEPP_T1602/2.0">
+        <common:Name xml:lang="en">SUT Import Use at purchasers' prices</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois aux prix d’acquisition - importations</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_USEVA_T1600" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_USEVA_T1600/2.0">
+        <common:Name xml:lang="en">SUT Use, Value added and its components by activity</common:Name>
+        <common:Name xml:lang="fr">TRE Emplois, Valeur ajoutée et ses composantes par activité</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION/2.0">
+        <common:Name xml:lang="en">SUT Valuation (for 'Developer API')</common:Name>
+        <common:Name xml:lang="fr">TRE Matrices d'évaluation ('API pour développeur')</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION_T1620" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION_T1620/2.0">
+        <common:Name xml:lang="en">SUT Trade and transport margins</common:Name>
+        <common:Name xml:lang="fr">TRE Marges commerciales et de transport</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION_T1630" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION_T1630/2.0">
+        <common:Name xml:lang="en">SUT Taxes less subsidies on products</common:Name>
+        <common:Name xml:lang="fr">TRE Impôts moins subventions sur les produits</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION_T1631" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION_T1631/2.0">
+        <common:Name xml:lang="en">SUT Taxes less subsidies on products excluding VAT</common:Name>
+        <common:Name xml:lang="fr">TRE Impôts moins subventions sur les produits à l'exception de la TVA</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION_T1632" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION_T1632/2.0">
+        <common:Name xml:lang="en">SUT VAT</common:Name>
+        <common:Name xml:lang="fr">TRE TVA</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION_T1633" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION_T1633/2.0">
+        <common:Name xml:lang="en">SUT Taxes on products</common:Name>
+        <common:Name xml:lang="fr">TRE Impôts sur les produits</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_NASU@DF_VALUATION_T1634" agencyID="OECD.SDD.NAD" version="2.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASU@DF_VALUATION_T1634/2.0">
+        <common:Name xml:lang="en">SUT Subsidies on products</common:Name>
+        <common:Name xml:lang="fr">TRE Subventions sur les produits</common:Name>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_PSD_D1D4@DF_PSD_D1D4" agencyID="OECD.SDD.NAD" version="1.0" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_PSD_D1D4@DF_PSD_D1D4/1.0">
+        <common:Name xml:lang="en">Government debt by instrument coverage</common:Name>
+        <common:Name xml:lang="fr">La dette du gouvernement selon la couverture instrumentale</common:Name>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

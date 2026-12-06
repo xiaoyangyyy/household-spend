@@ -1,0 +1,791 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	
+		
+	
+
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KOSIS KOrean Statistical Information Service</title>
+
+
+	<script src="/eng/ext/js/jquery-1.12.0.min.js"></script>
+	<script src="/eng/ext/js/plug/calendar/jquery-ui.js"></script>
+	<script src="/eng/ext/js/plug/jquery.nicescroll-3.7.6/jquery.nicescroll.min.js"></script>
+	<script src="/eng/ext/js/plug/lottie-player.js"></script>
+	<script src="/eng/ext/js/content.js"></script>
+	
+	<link rel="stylesheet" href="/eng/ext/font/gmarket/font.css" />
+	<link rel="stylesheet" href="/eng/ext/font/noto/font.css" />		    
+	
+	<link rel="stylesheet" href="/eng/ext/css/base.css" />
+	<link rel="stylesheet" href="/eng/ext/css/layout.css" />
+	<link rel="stylesheet" href="/eng/ext/css/component.css" />
+	<link rel="stylesheet" href="/eng/ext/css/content.css"/>	
+	<link rel="stylesheet" href="/eng/ext/js/plug/calendar/jquery-ui.css" />
+
+	<script src="/eng/ext/js/common/commScript.js" ></script>
+	<script src="/eng/ext/js/common/linkScript.js" ></script>
+	<script src="/eng/ext/js/common/utilScript.js" ></script>
+
+
+
+	<script>
+	
+		/* 전역 변수 */
+
+		var LoginServer  = "https://kosis.kr";
+				
+		var context      = "/eng";
+		
+		var contextPath = '/eng';		// 통합검색 사용
+		
+		$(document).ready(function() {
+			$("body").css("opacity", "1");
+			GNB_AC();	//상단 메인
+			$('[data-scroll="yes"]').niceScroll({autohidemode:false, cursorcolor: "grey", cursorwidth:'10px'});
+// 			main_visual_left_AC();
+// 			main_visual_right_AC();
+// 			main_miniboard_AC();
+// 			main_banner_AC();
+// 			countdown();
+// 			layout_scroll_AC();
+// 			footer_select_AC();
+// 			top_search_AC();
+// 			GNB_Mobile_AC();
+			
+// 			main_visual_left_AC();
+// 			main_visual_right_AC();
+			main_miniboard_AC();
+			main_banner_AC();
+			countdown();
+			layout_scroll_AC();
+			topOption_AC();
+			footer_select_AC();
+			top_search_AC();
+			GNB_Mobile_AC();
+			fileList_AC();
+			if ($("[data-skin='cal']").size() != 0) {
+				setTimeout(function(){
+					dataTime();
+				},100);
+			}
+			// 1레벨 메뉴명이 필요
+			$("#subTabNm").html($("#sitemap .menu .M_on > a span").html());
+		});
+		
+	</script>
+
+
+
+
+
+
+
+	
+
+
+
+	
+	
+	
+
+
+
+	
+	<script>
+	$(document).ready(function(){
+		
+		//Head.jsp의 title값을 DB에서 조회해서 바꿔줌.
+		
+		var vPathAObj = $("#Center p.Path").find("a");
+		var vTitle    = "";
+
+		if (vPathAObj.length == 0) {
+			
+			vTitle = "KOSIS ";
+		} else {
+			
+			var vPageTitle = $(vPathAObj[(vPathAObj.length - 1)]).html().replace("&amp;", "&");
+			
+
+			vTitle = vPageTitle + " | KOSIS KOrean Statistical Information Service";
+		}
+		
+// 		document.title = vTitle;
+	});
+	</script>
+
+	<script src="/eng/ext/js/statisTreeViewScript.js" ></script>
+	
+	<script>
+
+	
+		
+	
+	
+		/* 전역 변수 */
+		var vVwcd     = fnGetSpclStrCnvr("MT_ETITLE");
+		var vViewMode = "H";
+		
+		var vLinkId   = "";
+
+		$(document).ready(function(){
+			
+			var expdate = new Date();
+			expdate.setTime(expdate.getTime() + 1000 * 3600 * 24 * 365); // 365일
+			
+			setCookie("newKOSISEngStatisCtgrSettingCookie", "" , expdate);
+		});
+	</script>
+</head>
+
+<body data-layout="sub">
+    
+		
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+		<div id="skip">		
+			<a href="#gnb">상단메뉴 바로가기</a>
+			<!-- 국내통계, 국제, 북한통계 제외하고 본문 바로가기 contnet-group에 가도록 수정 -->              
+			<a href="#content">본문 바로가기</a>
+		</div>
+	
+	
+
+	<!--  For FileDownLoad Form  Start-->
+	<form id="fileDownForm" name="fileDownForm" action="/eng/cmm/fms/FileDown.do" >
+    	<input type="hidden" id="atchFileId" name="atchFileId" value=""/>
+    	<input type="hidden" id="sotreType" name="sotreType" value=""/>
+    	<input type="hidden" id="streFileNm" name="streFileNm" value="streFileNm"/>
+   	</form>
+   	<!--  For FileDownLoad Form  End-->
+   	
+   
+   	
+   	<div id="wrap" >
+	   	<div id="topbg">
+			<div class="bg"></div>
+			<div class="bg2"></div>
+		</div>   <!--  추가  -->
+	   	
+	   	<!-- Header S -->
+	   	<div id="header">
+			<div class="layout">
+				<h1><a href="/eng/"><img src="/eng/ext/img/common/logo.png " alt="KOSIS KOrean Statistical Information Service"></a></h1>
+				<div class="menu" id="gnb">
+					<ul>
+									<li class="M_on">
+				<a id="GNB.M_01" href="kosis.kr" onclick="javascript:fnGoUrl('/statisticsList/statisticsListIndex.do', '?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01'); return false;"><span>Statistical Database</span></a>
+				
+					<ul>
+					<li class="M_on"><a id="GNB.M_01_01" href="kosis.kr" onclick="javascript:fnGoUrl('/statisticsList/statisticsListIndex.do', '?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01'); return false;" class="M_on"><span>Statistical Database</span></a></li>
+					</ul>
+				
+			</li>
+			<li >
+				<a id="GNB.M_02" href="http://kosis.kr/eng/visualization/intro.do"><span>Visualization</span></a>
+				
+					<ul>
+					<li ><a id="GNB.M_02_01" href="kosis.kr" target="_blank" onclick="javascript:popupHomo(); return false;" ><span>Homo Statisticus</span></a></li>
+					<li ><a id="GNB.M_02_02" href="kosis.kr" target="_blank" onclick="javascript:popupBccEng(); return false;" ><span>Business Cycle Clock</span></a></li>
+					<li ><a id="GNB.M_02_03" href="kosis.kr" target="_blank" onclick="javascript:popupG20_eng(); return false;" ><span>Korea in the World</span></a></li>
+					<li ><a id="GNB.M_02_04" href="kosis.kr" target="_blank" onclick="javascript:popupTime_eng(); return false;" ><span>Time Travel with Statistics</span></a></li>
+					<li ><a id="GNB.M_02_05" href="kosis.kr" target="_blank" onclick="javascript:popupEconomic_eng(); return false;" ><span>Economic Dashboard</span></a></li>
+					<li ><a id="GNB.M_02_06" href="kosis.kr" target="_blank" onclick="javascript:popupCloser_eng(); return false;" ><span>Closer Look at National Life</span></a></li>
+					</ul>
+				
+			</li>
+			<li >
+				<a id="GNB.M_03" href="http://kosis.kr/eng/bulletinBoard/faqList.do"><span>Bulletin Board</span></a>
+				
+					<ul>
+					<li ><a id="GNB.M_03_02" href="http://kosis.kr/eng/bulletinBoard/faqList.do"><span>FAQ</span></a></li>
+					<li ><a id="GNB.M_03_03" href="http://kosis.kr/eng/bulletinBoard/qnaList.do"><span>Q&amp;A</span></a></li>
+					<li ><a id="GNB.M_03_01" href="kosis.kr" target="_blank" onclick="javascript:fnPressReleases(); return false;" ><span>Press Releases</span></a></li>
+					</ul>
+				
+			</li>
+			<li >
+				<a id="GNB.M_04" href="http://kosis.kr/eng/aboutKosis/Introduction.do"><span>About KOSIS</span></a>
+				
+					<ul>
+					<li ><a id="GNB.M_04_01" href="http://kosis.kr/eng/aboutKosis/Introduction.do"><span>Introduction</span></a></li>
+					<li ><a id="GNB.M_04_02" href="kosis.kr" target="_blank" onclick="javascript:popupOss_eng(); return false;" ><span>Official Statistics Status</span></a></li>
+					<li ><a id="GNB.M_04_03" href="http://kosis.kr/eng/aboutKosis/relatedSites.do"><span>Related Sites</span></a></li>
+					<li ><a id="GNB.M_04_05" href="http://kosis.kr/eng/aboutKosis/policyPublicData.do"><span>Policy for the use of public data</span></a></li>
+					<li ><a id="GNB.M_04_06" href="http://kosis.kr/eng/aboutKosis/kosisGuide.do"><span>KOSIS Guide</span></a></li>
+					</ul>
+				
+			</li>
+						
+						
+							<li class="search"><a href="javascript:void(0);" data-btn="search-top"><span>search</span></a></li>
+						
+					</ul> 
+				</div>
+				
+				
+					<a href="#" data-btn="search-top"><span>search</span></a>
+					<a href="#Quick3" data-btn="look" id="Quick3" class="quick_btn"><span>My History</span></a>
+					<div id="searchbox">
+						<div class="layout">
+							<div class="in">
+								<!-- 검색 S -->
+								<form id="globalSearchForm" name="globalSearchForm" action="/eng/search/searchList.do" method="POST">
+								
+										<input type="hidden" id="global_periodStartDate" class="globalSearchOption"  name="periodStartDate"  value="">
+										<input type="hidden" id="global_periodEndDate" class="globalSearchOption" name="periodEndDate"  value="">
+										<input type="hidden" id="global_periodValue" class="globalSearchOption" name="period" value="">
+										<input type="hidden" id="global_searchDomain" class="globalSearchOption" name="searchDomain" value="">
+										<input type="hidden" id="global_searchOrgNm" class="globalSearchOption" name="searchOrgNm" value="">
+										<input type="hidden" id="global_searchAdvancedOption" class="globalSearchOption" name="searchAdvancedOption" value="">
+										
+<!-- 										<input id="seSearchQuery" name="seSearchQuery" type="text" value=""  onKeypress="javascript:pressCheck((event), this);"  placeholder="search" title="search"/> -->
+<!-- 										<label for="seSearchQuery" class="Hidden">search</label> -->
+										<label for=globalSearchKeyword class="Hidden">search</label>
+										<input id="globalSearchKeyword" name="searchKeyword" type="text" class="" placeholder="search" title="search"/>
+										<input type="submit" value="검색" onclick="javascript:fn_search();return false;"/>
+<!-- 										<button id="btn_globalSearch" type="button" onclick="javascript:fn_search(); return false;">search</button>   class="clearable"-->
+								
+								</form>
+								<!-- 검색 S -->										
+								
+								<a href="#" class="close"><span>close</span></a>
+							</div>
+						</div>
+					</div>
+				
+				
+				<!-- search :s -->
+				<!-- search :e -->
+				<ul id="etc">
+					<li><a href="/eng/"><span>HOME</span></a></li>  
+					<li><a href="http://kosis.kr" target="_blank" title="new open"><span>KOREAN</span></a></li>
+				</ul>
+				<a href="#" data-btn="all"><span>ALL MENU</span></a>	
+			</div>
+		</div>
+	   	<!-- Header E -->
+	   	
+	   	<!-- 전체메뉴 :s -->
+		<div id="sitemap">
+			<div class="in">        	
+				<div class="head">
+					<strong>ALL MENU</strong>
+				</div>
+				<div class="midd">
+					<ul class="menu">
+										<li class="M_on"><a id="All.M_01" href="kosis.kr" onclick="javascript:fnGoUrl('/statisticsList/statisticsListIndex.do', '?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01'); return false;"><span>Statistical Database</span></a>
+					<ul data-scroll='yes'>
+						<li><a id="All.M_01_01" href="kosis.kr" onclick="javascript:fnGoUrl('/statisticsList/statisticsListIndex.do', '?menuId=M_01_01&vwcd=MT_ETITLE&parmTabId=M_01_01'); return false;"><span>Statistical Database</span></a></li>
+					</ul>
+				<li><a id="All.M_02" href="http://kosis.kr/eng/visualization/intro.do"><span>Visualization</span></a>
+					<ul data-scroll='yes'>
+						<li><a id="All.M_02_01" href="kosis.kr" target="_blank" onclick="javascript:popupHomo(); return false;"><span>Homo Statisticus</span></a></li>
+						<li><a id="All.M_02_02" href="kosis.kr" target="_blank" onclick="javascript:popupBccEng(); return false;"><span>Business Cycle Clock</span></a></li>
+						<li><a id="All.M_02_03" href="kosis.kr" target="_blank" onclick="javascript:popupG20_eng(); return false;"><span>Korea in the World</span></a></li>
+						<li><a id="All.M_02_04" href="kosis.kr" target="_blank" onclick="javascript:popupTime_eng(); return false;"><span>Time Travel with Statistics</span></a></li>
+						<li><a id="All.M_02_05" href="kosis.kr" target="_blank" onclick="javascript:popupEconomic_eng(); return false;"><span>Economic Dashboard</span></a></li>
+						<li><a id="All.M_02_06" href="kosis.kr" target="_blank" onclick="javascript:popupCloser_eng(); return false;"><span>Closer Look at National Life</span></a></li>
+					</ul>
+				<li><a id="All.M_03" href="http://kosis.kr/eng/bulletinBoard/faqList.do"><span>Bulletin Board</span></a>
+					<ul data-scroll='yes'>
+						<li><a id="All.M_03_02" href="http://kosis.kr/eng/bulletinBoard/faqList.do"><span>FAQ</span></a></li>
+						<li><a id="All.M_03_03" href="http://kosis.kr/eng/bulletinBoard/qnaList.do"><span>Q&amp;A</span></a></li>
+						<li><a id="All.M_03_01" href="kosis.kr" target="_blank" onclick="javascript:fnPressReleases(); return false;"><span>Press Releases</span></a></li>
+					</ul>
+				<li><a id="All.M_04" href="http://kosis.kr/eng/aboutKosis/Introduction.do"><span>About KOSIS</span></a>
+					<ul data-scroll='yes'>
+						<li><a id="All.M_04_01" href="http://kosis.kr/eng/aboutKosis/Introduction.do"><span>Introduction</span></a>
+							<ul data-scroll='yes'>
+								<li><a id="All.M_04_01_01" href="http://kosis.kr/eng/aboutKosis/Introduction.do"><span>What is KOSIS?</span></a></li>
+								<li><a id="All.M_04_01_02" href="http://kosis.kr/eng/aboutKosis/history.do"><span>KOSIS History</span></a></li>
+							</ul>
+						</li>
+						<li><a id="All.M_04_02" href="kosis.kr" target="_blank" onclick="javascript:popupOss_eng(); return false;"><span>Official Statistics Status</span></a></li>
+						<li><a id="All.M_04_03" href="http://kosis.kr/eng/aboutKosis/relatedSites.do"><span>Related Sites</span></a></li>
+						<li><a id="All.M_04_05" href="http://kosis.kr/eng/aboutKosis/policyPublicData.do"><span>Policy for the use of public data</span></a></li>
+						<li><a id="All.M_04_06" href="http://kosis.kr/eng/aboutKosis/kosisGuide.do"><span>KOSIS Guide</span></a></li>
+					</ul>
+
+					</ul>
+				</div>
+				<!-- 모바일 root 하단메뉴 S -->
+				<ul class="foot">
+					<li><a href="/eng/"><span>HOME</span></a></li>  
+					<li><a href="http://kosis.kr" target="_blank" title="new open"><span>KOREAN</span></a></li>
+				</ul>
+				<!-- 모바일 root 하단메뉴 E -->
+				<a href="#" class="close"><span>close</span></a>
+			</div>
+		</div>
+		<!-- 전체메뉴 :e -->
+		
+	<!-- 	퀵메뉴 내가본통계표  index s -->
+		
+	   	<!-- 	퀵메뉴 내가본통계표  index e -->
+	   	   			
+		<!-- Center S -->
+	    <!-- Path S -->
+		
+	
+<!-- 			<div id="searchbox"> -->
+<!-- 				<div class="layout"> -->
+<!-- 					<div class="in"> -->
+<!-- 						<input id="seSearchQuery" name="seSearchQuery" type="text" value=""  onKeypress="javascript:pressCheck((event), this);"  placeholder="search" title="search"/> -->
+<!-- 						<label for="seSearchQuery" class="Hidden">search</label> -->
+<!-- 						<input type="submit" value="검색" onclick="javascript:fn_search()"/> -->
+						
+<!-- 						<a href="#" class="close"><span>close</span></a> -->
+<!-- 					</div> -->
+<!-- 				</div> -->
+<!-- 			</div> -->
+			
+	    <!-- Path E -->
+	    	    
+			<div id="container">
+				<!-- title :s -->
+				<div id="title">
+					<div class="layout">
+						<h2 id="subTabNm">.</h2>
+					</div>
+<!-- 					<div id="contNm" class="hidden">What is KOSIS?</div>왜 있는지 모르겠음 -->
+				</div>
+				<div id="content-group">
+<!-- 					통계표 그룹 s -->
+					
+						<div class="top-option">
+							<div class="layout">
+								<div class="head" id='statisList'>
+									<a href="javascript:void(0)"><strong>Statistical list</strong></a>
+								</div>
+								<!--D:지표선택시 활성화 평상시 비활성 -->
+								<div class="midd">
+									<div class="move">
+										<ul id="statisTab">
+										</ul>
+									</div>
+									
+									<div class="control">
+										<!-- D: 좌우버튼 활성화 필요시 class에 type 적용  필요없을시 Hidden적용 -->
+										<a href="javascript:void(0);" name='btnStatisTableTabMove' id="btnStatisTableTabPrevMove" class="prev type"><span>before</span></a>
+										<a href="javascript:void(0);" name='btnStatisTableTabMove' id="btnStatisTableTabNextMove" class="next type"><span>next</span></a>
+										<!-- D: 좌우버튼 활성화 필요시 class에 type 적용 필요없을시 Hidden적용 -->				   
+									</div>
+								</div>
+								<!--D:지표선택시 활성화 평상시 비활성 -->
+							</div>
+						</div>
+					
+<!-- 					통계표 그룹 e -->
+
+					<!-- D: 통계표 목록시 display:none 적용, 목록 선택시 display:block 적용 -->
+					<div class="layout" id="framebox" style="display:none">
+						<!-- <iframe src="" title="클릭한 통계목록 화면"></iframe> -->
+					</div>
+					
+		    		<div class="layout">
+		   			<!-- 왼쪽메뉴 S -->
+		   			<!-- 서브페이지   통계목록제외 s -->
+					
+		   			<!-- 서브페이지   통계목록제외 e -->
+					
+					<!-- 통계목록 s -->
+					
+						
+						
+							<div id="remote">
+								<div class="menu" id="lnb">			
+									<ul id="statisLeftTab">
+										<li class="on"><a id="LTab.M_01_01" href="javascript:void(0)" onclick="javascript:fnStatisticsList('/statisticsList/statisticsListIndex.do', 'MT_ZTITLE', 'M_01_01', this); return false;" class="on"><span>Statistical Database</span></a></li>
+									</ul>                        	                        	
+								</div>
+								<!-- 범례 S -->
+								<div class="menu-etc" data-icon="3">
+									<div class="in">
+										<strong>Legend</strong>
+										<ul>
+											<li><img src="/eng/ext/img/sub/tree_icon_i1.png " alt=""><span>Information</span></li>
+											<li class="Legend2"><img src="/eng/ext/img/sub/tree_icon_file1.png " alt=""><span>Recommended</span></li>
+											<li><img src="/eng/ext/img/sub/tree_icon_file2.png " alt=""><span>Discontinued Time Series</span></li>
+										</ul>
+									</div>
+								</div>
+								<!-- 범례 E -->								
+									
+							<!-- 메뉴 타입이 SL일경우 end -->
+							</div>  
+											
+<!-- 						통계 목록  -->						
+					
+					<!-- 통계목록 e -->
+					<!-- 왼쪽메뉴 E -->  
+		
+		
+		
+		<!-- Cont S -->		
+	   	  <!-- resultUIType == 'HeaderUI' 조건 -->
+	
+		
+
+	
+	<div id="content">		
+		<div id="searchline">
+			<div class="head">
+				<div class="head">
+                 			<h3 class="h3">Statistical Database</h3>
+                			</div>
+				<div class="midd">
+					<ul>
+						<li class="se">
+							<div class="searchform">
+								<select id="searchCondition" title="검색조건을 선택해주세요">
+									<option value="list">Statistics List</option>
+									<option value="tbl">Statistics Table</option>
+								</select>
+								<input id="searchKeyword" type="text" title="searchkeyword">
+								<label for="searchKeyword" class="Hidden">searchkeyword</label>
+								<input id="btnStatisSearch" type="submit" value="search">
+							</div>
+						</li>
+						<li><a href="#" id="btnStatisListExcelDownload" data-skin="btn" data-color="2" data-icon="5"><span>List Download</span></a></li>
+						<li ><a href="#" id="btnStatisKoreanListExcelDownload" data-skin="btn" data-color="2" data-icon="5"><span>Download(Including Korean)</span></a>
+							<div data-skin="type-box-excel">
+								<div class="in">
+									<div class="head">
+										<strong>다운로드 받고싶은 주제를 선택하시면 통계목록이 다운로드됩니다.</strong>
+									</div>
+									
+									<div class="foot">
+										<div class="r">
+											<a href="javascript:void(0)" id="btnStatsExcelDownCancel" data-skin="btn" class="btn-close"><span>닫기</span></a>
+										</div>
+									 </div>
+								</div>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="midd">
+        		<div class="StatisLoading Hidden" id="dataLoadingDiv"><p>Processing. Please wait.</p></div>
+            			<!-- 2020.11.11 추가 :s -->
+				<div data-skin="search-list" id="SearchResultListDiv">
+<!-- 					검색 결과 리스트   -->
+				</div>
+				<!-- 2020.11.11 추가 :e -->	
+				<div class="file-list">
+          			<ul class='treeArea'>						
+						
+							<li data-icon="1" id="A.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Population">
+									<span> Population </span>									
+								</a>
+							</li>
+						
+							<li data-icon="2" id="B.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Society">
+									<span> Society </span>									
+								</a>
+							</li>
+						
+							<li data-icon="3" id="C.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Crime and Safety">
+									<span> Crime and Safety </span>									
+								</a>
+							</li>
+						
+							<li data-icon="4" id="D.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Labor">
+									<span> Labor </span>									
+								</a>
+							</li>
+						
+							<li data-icon="5" id="E.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Income, Consumption and Assets">
+									<span> Income, Consumption and Assets </span>									
+								</a>
+							</li>
+						
+							<li data-icon="6" id="F.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Health">
+									<span> Health </span>									
+								</a>
+							</li>
+						
+							<li data-icon="7" id="G.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Welfare">
+									<span> Welfare </span>									
+								</a>
+							</li>
+						
+							<li data-icon="8" id="H1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Education and Training">
+									<span> Education and Training </span>									
+								</a>
+							</li>
+						
+							<li data-icon="9" id="H2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Culture and Leisure">
+									<span> Culture and Leisure </span>									
+								</a>
+							</li>
+						
+							<li data-icon="10" id="I1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Housing">
+									<span> Housing </span>									
+								</a>
+							</li>
+						
+							<li data-icon="11" id="I2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Land Use">
+									<span> Land Use </span>									
+								</a>
+							</li>
+						
+							<li data-icon="12" id="J1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Economy and Market">
+									<span> Economy and Market </span>									
+								</a>
+							</li>
+						
+							<li data-icon="13" id="J2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Business Activities">
+									<span> Business Activities </span>									
+								</a>
+							</li>
+						
+							<li data-icon="14" id="K1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Agriculture and Forestry">
+									<span> Agriculture and Forestry </span>									
+								</a>
+							</li>
+						
+							<li data-icon="15" id="K2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Fishery">
+									<span> Fishery </span>									
+								</a>
+							</li>
+						
+							<li data-icon="16" id="L.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Mining and Manufacturing">
+									<span> Mining and Manufacturing </span>									
+								</a>
+							</li>
+						
+							<li data-icon="17" id="M1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Construction">
+									<span> Construction </span>									
+								</a>
+							</li>
+						
+							<li data-icon="18" id="M2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Transport and Traffic">
+									<span> Transport and Traffic </span>									
+								</a>
+							</li>
+						
+							<li data-icon="19" id="N1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Information and Communication ">
+									<span> Information and Communication  </span>									
+								</a>
+							</li>
+						
+							<li data-icon="20" id="N2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Science and Technology">
+									<span> Science and Technology </span>									
+								</a>
+							</li>
+						
+							<li data-icon="21" id="O.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Retail, Wholesale and Services">
+									<span> Retail, Wholesale and Services </span>									
+								</a>
+							</li>
+						
+							<li data-icon="22" id="P1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Wages and Salaries">
+									<span> Wages and Salaries </span>									
+								</a>
+							</li>
+						
+							<li data-icon="23" id="P2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Prices">
+									<span> Prices </span>									
+								</a>
+							</li>
+						
+							<li data-icon="24" id="Q.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="National Accounts">
+									<span> National Accounts </span>									
+								</a>
+							</li>
+						
+							<li data-icon="25" id="R.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Government Finance and Service">
+									<span> Government Finance and Service </span>									
+								</a>
+							</li>
+						
+							<li data-icon="26" id="S1.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Finance">
+									<span> Finance </span>									
+								</a>
+							</li>
+						
+							<li data-icon="27" id="S2.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Trade and Balance of Payment">
+									<span> Trade and Balance of Payment </span>									
+								</a>
+							</li>
+						
+							<li data-icon="28" id="T.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Environment">
+									<span> Environment </span>									
+								</a>
+							</li>
+						
+							<li data-icon="29" id="U.1">
+								<a href="#" onclick="fnTreeviewOpenClose(this); return false;" title="Energy">
+									<span> Energy </span>									
+								</a>
+							</li>
+						
+					</ul>
+				</div>
+			</div>
+		</div>
+		<form name="sgisHiddenForm" id="sgisHiddenForm" action="#" target="_blank">
+			<input type="hidden" name="kosis_org_id" />
+			<input type="hidden" name="kosis_tb_id" />
+			<input type="hidden" name="title" />
+			<input type="hidden" name="gis_se" />
+			<input type="hidden" name="param" value="kosis" /> 
+		</form>
+	</div>	
+			
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- resultUIType == 'HeaderUI' 조건 -->
+	
+				
+		<!-- Cont E -->
+				</div>		
+		
+			
+<!-- 			</div> -->
+<!-- 		</div> -->
+			<!-- 사이드 S -->
+			<div id="quick" class="quick_sub">
+				<!-- 내가 본 통계표 S -->
+				<ul>
+					<li><a href="#Quick3" data-btn="look" id="Quick3_1" class="quick_btn"><span>My History</span></a></li>
+				</ul>
+				<div id="look">
+					<div class="head">
+						<strong>My History</strong>
+						<span>10 statistical table(s) you have recently searched are saved.</span>
+					</div>
+					<div class="midd">
+						<ul id="MyStatsTableListUl">
+							<li>No Record.</li>							
+						</ul>
+					</div>
+					<a href="#" class="close"><span>close</span></a>
+				</div>
+				<!-- 내가 본 통계표 E -->
+				<a href="#header" class="top"><span>top</span></a>
+			</div>
+		</div>
+	</div>
+			<!-- 사이드 E -->
+		
+		
+		<!-- Center E -->
+		</div>
+				
+		<!-- Footer S -->
+		<div id="footer">
+			<div class="line_1">
+				<div data-js="select">
+					<a href="#"><strong>Related Site</strong></a>
+					<input type="hidden" id="hidGoSitePageid" name="hidGoSitePageid">
+					<ul id="goSiteUl" data-scroll="yes">
+						<li class = 'mods' ><a href="/eng/common/tech/gatePage.do" ><span>Ministry Of Data and Statistics</span></a></li>
+						<li class = 'kssc.mods'><a href="/eng/common/tech/gatePage.do" ><span>Statistical Standards</span></a></li> 					
+					</ul>
+				</div>
+			</div>
+			<div class="line_2">
+				<strong>Ministry Of Data and Statistics</strong>
+				<address>Government Complex-Daejeon, 189 Cheongsa-ro, Seo-gu, Daejeon 35208, Republic of Korea <span>TEL +82-2-2012-9114</span></address>
+				<p class="copy">Copyright Ministry of Data and Statistics. All rights reserved.</p>
+			</div>
+		</div>
+		<!-- Footer E -->
+	
+<!-- </div> -->
+
+
+</body>
+</html>

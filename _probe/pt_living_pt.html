@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do INE</title>
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+
+<style>
+    .highlight-section
+        {
+ 		   background-color: #f8f9fa;
+		    padding: 20px;
+		    border-radius: 8px;
+		    border: 2px solid #005b94;
+		    margin-top: 30px;
+		    margin-bottom: 30px;
+		    width: 80%;
+		    max-width: 1200px; /* Define uma largura mÃ¡xima */
+		    margin-left: auto;
+		    margin-right: auto;
+                    text-align: justify;
+	}
+
+
+        .highlight-section h3
+        {
+            font-size: 22px; /* TÃ­tulo maior */
+            color: #005b94; /* Azul institucional */
+            margin-bottom: 20px;
+        }
+        .highlight-section .index-list a {
+            font-size: 16px; /* Links maiores */
+            color: #005b94; /* Azul institucional */
+        }
+        .highlight-section .index-list a:hover {
+            text-decoration: underline;
+        }
+
+    .text-content p {
+    text-align: justify;
+    padding-right: 25px;  /* Adiciona 10px de padding apenas Ã  esquerda */
+}
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+</style>
+
+
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/bootstrap.min.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/bootstrap-datetimepicker.min.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/bootstrap-social.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/font-awesome.css">
+
+  <link href='https://fonts.googleapis.com/css?family=Roboto&amp;display=swap' rel='stylesheet'>
+        <style>
+           body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 14px;
+                 }
+        </style>
+
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/personal.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/menu_topo.css">
+      <link rel="stylesheet" href="/scripts/portal_2017/_v7/css/mainstyles.css">
+
+      <!-- Alinhamento do rodape: desktop com espacos iguais entre colunas; < 992px tudo centrado. -->
+      <style>
+        @media (min-width: 992px) {
+          #footer .rodape-col-esq { text-align: right; }
+          #footer .rodape-col-esq > ul,
+          #footer .rodape-col-dir > ul { display: inline-block; text-align: left; }
+        }
+        @media (max-width: 991px) {
+          #footer .rodape-col { text-align: center; }
+          #footer .list-unstyled { margin-bottom: 24px; }
+          #footer .rodape-centro .list-inline > li { padding-left: 2px; padding-right: 2px; }
+          .rodape-selos img { margin: 0 auto; }
+          .rodape-copyright { float: none !important; text-align: center; }
+        }
+        /* Ligacoes por baixo do conteudo: imagens centradas (substitui o antigo align="center") */
+        .inst-ligacoes img { margin: 0 auto; }
+      </style>
+
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+      <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+      <script src="/scripts/portal_2017/_v7/js/bootstrap-datetimepicker.js"></script>
+      <script src="/scripts/portal_2017/_v7/js/locales/bootstrap-datetimepicker.pt.js"></script>
+      <script src="/scripts/portal_2017/_v7/js/canvasjs.min.js"></script>
+      <script src="/scripts/portal_2017/_v7/js/myscript.js"></script>
+
+<!-- Slider Vertical (amazingcarousel + 2.Âº jQuery) retirado: o corpo deste modelo nao tem carrossel. -->
+
+
+<!-- cookies: consentimento partilhado por todo o portal. Sem defer/async: tem de correr antes do Matomo -->
+    <script src="/scripts/Cookies/ine-consent.js?v=20261030"></script>
+<!-- fim cookies -->
+
+      <!--START_EDIT_AREA_head-->
+        <link rel="STYLESHEET" href="xcache/_css/css_html349721903_any.css" type="text/css">
+        <link rel="STYLESHEET" href="xcache/_css/css_html351035568_any.css" type="text/css">
+        <link rel="STYLESHEET" href="xcache/_css/css_html349595735_any.css" type="text/css">
+	<link rel="STYLESHEET" href="xcache/_css/css_html349721731_any.css" type="text/css">
+	<link rel="STYLESHEET" href="xcache/_css/css_html13892924_any.css" type="text/css">
+
+<script>
+// FunÃ§Ã£o para obter parÃ¢metros da URL
+function getUrlParameter(name) {
+    const urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(name);
+}
+
+// Extrair o valor do parÃ¢metro tema_cod
+const tema = getUrlParameter('tema_cod');
+
+// Criar o novo tÃ­tulo com ou sem o valor do tema
+if (tema) {
+    document.title = "Portal INE - Tema " + tema;
+} else {
+    document.title = "Portal INE - Lista de Temas";
+}
+</script>
+
+ <!--END_EDIT_AREA_head-->
+   </head>
+   <body>
+      <!-- O destino #conteudo-principal fica no corpo do modelo (<main id="conteudo-principal">).
+           Nao usar #specific_content: varias paginas ja tem esse id no conteudo. -->
+      <a href="#conteudo-principal" class="skip-link">Saltar para o conte&uacute;do principal</a>
+      <header>
+	<h1 class="visually-hidden">Portal Oficial - Instituto Nacional de Estat&iacute;stica</h1>
+      <section class="topo">
+         <div class="container">
+            <div class="row">
+               <div class="col-sm-4" id="logotipo">
+               <a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_main"><img class="img-responsive"  alt="Portal Oficial - Instituto Nacional de Estat&iacute;stica" src="https://www.ine.pt/img/n_logotipo.gif"></a>
+               </div>
+               <!-- logotipo -->
+               <div class="col-sm-8">
+                 <nav class="navbar navbar-default" aria-label="Menu principal">
+  <div class="container-fluid">
+    <!-- Brand and toggle get grouped for better mobile display -->
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-controls="bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only" lang="en">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+    </div>
+
+    <!-- Collect the nav links, forms, and other content for toggling -->
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+
+        <!-- Estatisticas-->
+	<li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" title="Menu: Estat&iacute;sticas">Estat&iacute;sticas<span class="caret"></span></a>
+          <ul class="dropdown-menu multi-column columns-3"><li>
+                                 <div class="row">
+                                    <div class="col-sm-6">
+                                       <ul class="multi-column-dropdown">
+					  <li class="dropdown-header" title="Estat&iacute;sticas: Popula&ccedil;&atilde;o e sociedade">Popula&ccedil;&atilde;o e sociedade</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1110" title="Popula&ccedil;&atilde;o e sociedade: Condi&ccedil;&otilde;es de vida e cidadania">&nbsp;&nbsp;Condi&ccedil;&otilde;es de vida e cidadania</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1111" title="Popula&ccedil;&atilde;o e sociedade: Cultura, desporto e lazer">&nbsp;&nbsp;Cultura, desporto e lazer</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1112" title="Popula&ccedil;&atilde;o e sociedade: Educa&ccedil;&atilde;o, forma&ccedil;&atilde;o e aprendizagem">&nbsp;&nbsp;Educa&ccedil;&atilde;o, forma&ccedil;&atilde;o e aprendizagem</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1113" title="Popula&ccedil;&atilde;o e sociedade: Justi&ccedil;a">&nbsp;&nbsp;Justi&ccedil;a</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1114" title="Popula&ccedil;&atilde;o e sociedade: Mercado de trabalho">&nbsp;&nbsp;Mercado de trabalho</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1115" title="Popula&ccedil;&atilde;o e sociedade: Popula&ccedil;&atilde;o">&nbsp;&nbsp;Popula&ccedil;&atilde;o</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1116" title="Popula&ccedil;&atilde;o e sociedade: Protec&ccedil;&atilde;o social">&nbsp;&nbsp;Protec&ccedil;&atilde;o social</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1117" title="Popula&ccedil;&atilde;o e sociedade: Sa&uacute;de">&nbsp;&nbsp;Sa&uacute;de</a></li>
+                                          <li class="dropdown-header" title="Estat&iacute;sticas: Territ&oacute;rio e ambiente">Territ&oacute;rio e ambiente</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema_a&amp;tema_cod=1210">&nbsp;&nbsp;Ambiente</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema_t&amp;tema_cod=1211">&nbsp;&nbsp;Territ&oacute;rio</a></li>
+                                          <li class="dropdown-header" title="Estat&iacute;sticas: Economia e finan&ccedil;as">Economia e finan&ccedil;as</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1310" title="Economia e finan&ccedil;as: Administra&ccedil;&otilde;es p&uacute;blicas">&nbsp;&nbsp;Administra&ccedil;&otilde;es p&uacute;blicas</a></li>
+                                          <li><a title="Economia e finan&ccedil;as: Conjuntura" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema_c&amp;tema_cod=1311">&nbsp;&nbsp;Conjuntura</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1312" title="Economia e finan&ccedil;as: Contas nacionais e regionais">&nbsp;&nbsp;Contas nacionais e regionais</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1313" title="Economia e finan&ccedil;as: Empresas">&nbsp;&nbsp;Empresas</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1314" title="Economia e finan&ccedil;as: Pre&ccedil;os">&nbsp;&nbsp;Pre&ccedil;os</a></li>
+                                       </ul>
+				    </div>
+					<div class="col-sm-6">
+                                       <ul class="multi-column-dropdown">
+                                          <li class="dropdown-header" title="Menu:Com&eacute;rcio internacional">Com&eacute;rcio internacional</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1410" title="Com&eacute;rcio internacional:Com&eacute;rcio internacional">&nbsp;&nbsp;Com&eacute;rcio internacional</a></li>
+                                          <li class="dropdown-header" title="Menu:Agricultura, floresta e pescas">Agricultura, floresta e pescas</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema_b&amp;tema_cod=1510" title="Agricultura, floresta e pescas: Agricultura, floresta e pescas">&nbsp;&nbsp;Agricultura, floresta e pescas</a></li>
+                                          <li class="dropdown-header" title="Industria, energia e Constru&ccedil;&atilde;o">Industria, energia e Constru&ccedil;&atilde;o</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1610" title="Industria, energia e Constru&ccedil;&atilde;o:Constru&ccedil;&atilde;o e habita&ccedil;&atilde;o">&nbsp;&nbsp;Constru&ccedil;&atilde;o e habita&ccedil;&atilde;o</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1611" title="Industria, energia e Constru&ccedil;&atilde;o: Industria e energia">&nbsp;&nbsp;Industria e energia</a></li>
+                                          <li class="dropdown-header" title="Menu:Servi&ccedil;os">Servi&ccedil;os</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1710" title="Servi&ccedil;os: Com&eacute;rcio interno">&nbsp;&nbsp;Com&eacute;rcio interno</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1711" title="Servi&ccedil;os: Servi&ccedil;os &agrave;s empresas e outros">&nbsp;&nbsp;Servi&ccedil;os &agrave;s empresas e outros</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1712" title="Servi&ccedil;os: Transportes e comunica&ccedil;&otilde;es">&nbsp;&nbsp;Transportes e comunica&ccedil;&otilde;es</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1713" title="Servi&ccedil;os: Turismo">&nbsp;&nbsp;Turismo</a></li>
+                                          <li class="dropdown-header" title="Inova&ccedil;&atilde;o e conhecimento">Inova&ccedil;&atilde;o e conhecimento</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1810" title="Inova&ccedil;&atilde;o e conhecimento:Inova&ccedil;&atilde;o e conhecimento">&nbsp;&nbsp;Inova&ccedil;&atilde;o e conhecimento</a></li>
+                                       </ul>
+                                    </div>
+								</div>
+			</li></ul>
+        </li>
+	<!-- TERRITORIO -->
+		<li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" title="Menu: Territ&oacute;rio">Territ&oacute;rio<span class="caret"></span></a>
+          <ul class="dropdown-menu multi-column columns-3"><li>
+                                 <div class="row">
+                                    <div class="col-sm-12">
+                                       <ul class="multi-column-dropdown">
+					  <li><a title="Territ&oacute;rio: Infraestrutura de Informa&ccedil;&atilde;o Territorial" href="https://iit.ine.pt" ><strong>IIT - Infraestrutura de Informa&ccedil;&atilde;o Territorial</strong></a></li>
+                                         <li><a href="https://ce-sig.ine.pt/" title="Territ&oacute;rio: Carta de Equipamentos e Servi&ccedil;os de Interesse Geral"> &nbsp;&nbsp;&nbsp;&nbsp;CE-SIG - Carta de Equipamentos e Servi&ccedil;os</a></li>
+                                         <li><a href="https://iit.ine.pt/Search" title="Territ&oacute;rio: GeoPortal">&nbsp;&nbsp;&nbsp;&nbsp;GeoPortal IIT</a></li>
+                                         <li><a href="https://www.ine.pt/scripts/siou_2023.html" title="Territ&oacute;rio: SIOU">&nbsp;&nbsp;&nbsp;&nbsp;SIOU (Obras licenciadas e conclu&iacute;das)</a></li>
+                                         <li><a href="https://geoc2021.ine.pt/" title="Territ&oacute;rio: Geo Censos">&nbsp;&nbsp;&nbsp;&nbsp;GeoCensos</a></li>
+                                         <li><a href="https://geohab.ine.pt/index.html?locale=Pt-pt" title="Territ&oacute;rio: Geohab">&nbsp;&nbsp;&nbsp;&nbsp;Geohab (pre&ccedil;os de habita&ccedil;&atilde;o nas cidades)</a></li>
+                                         <li><a href="https://geoescolas.ine.pt/" title="Territ&oacute;rio: Geoescolas">&nbsp;&nbsp;&nbsp;&nbsp;Geoescolas</a></li>
+										</ul>
+									</div>
+
+								</div>
+			</li></ul>
+        </li>
+     <!-- PRODUTOS-->
+	  <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Produtos <span class="caret"></span></a>
+           <ul class="dropdown-menu multi-column columns-3"><li>
+                                 <div class="row">
+                                    <div class="col-sm-5">
+                                       <ul class="multi-column-dropdown">
+					  <li class="dropdown-header" title="Menu: Dados Estat&iacute;sticos">Dados Estat&iacute;sticos</li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_base_dados&amp;contexto=bd&amp;selTab=tab2" title="Dados Estat&iacute;sticos:Base de Dados">&nbsp;&nbsp;Base de Dados</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques" title="Dados Estat&iacute;sticos:Destaques">&nbsp;&nbsp;Destaques</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes" title="Dados Estat&iacute;sticos:Publica&ccedil;&otilde;es">&nbsp;&nbsp;Publica&ccedil;&otilde;es</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_estudos" title="Dados Estat&iacute;sticos:Estudos">&nbsp;&nbsp;Estudos</a></li>
+  					  <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_statslab" title="Dados Estat&iacute;sticos:STATSLAB">&nbsp;&nbsp;STATSLAB</a></li>
+                                          <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_qa_resumo" title="Dados Estat&iacute;sticos:Censos: Quadros de apuramento">&nbsp;&nbsp;Censos: Quadros de apuramento</a></li>
+					  <li><a href="https://mapas.ine.pt" title="Dados Estat&iacute;sticos:Geopackage - Censos">&nbsp;&nbsp;Geopackage - Censos</a></li>
+
+			          	  <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_pufs&amp;menuBOUI=13707095&amp;contexto=up&amp;selTab=tab5&amp;xlang=pt" title="Dados Estat&iacute;sticos:Microdados">&nbsp;&nbsp;Microdados</a></li>
+                                          <li><a href="https://biblioteca.ine.pt/" title="Dados Estat&iacute;sticos:Bibliotecal">&nbsp;&nbsp;Biblioteca</a></li>
+					  <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_infografias" title="Dados Estat&iacute;sticos:Infografias">&nbsp;&nbsp;Infografias</a></li>
+					  <li><a href="https://www.ine.pt/scripts/hvd/pt/home.html" title="Dados Estat&iacute;sticos:Conjunto de dados de elevado valor">&nbsp;&nbsp;Conjunto de dados de elevado valor (HVD)</a></li>
+
+
+					  <li class="dropdown-header" title="Menu:Metainforma&ccedil;&atilde;o">Metainforma&ccedil;&atilde;o</li>
+					  <li><a href="http://smi.ine.pt/" title="Metainforma&ccedil;&atilde;o:Dados Estat&iacute;sticos:Sistema de Metainforma&ccedil;&atilde;o">Sistema de Metainforma&ccedil;&atilde;o</a></li>
+
+					  <li class="dropdown-header" title="Menu:Aplica&ccedil;&otilde;es Interativas">Aplica&ccedil;&otilde;es Interativas</li>
+					  <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ipc" title="Aplica&ccedil;&otilde;es Interativas: IPC - Atualiza&ccedil;&atilde;o de Valores">&nbsp;&nbsp;IPC - Atualiza&ccedil;&atilde;o de Valores</a></li>
+                                          <li><a title="Aplica&ccedil;&otilde;es Interativas: &Iacute;ndice Sint&eacute;tico de Desenvolvimento Regional" target="_blank" rel="noopener" href="https://www.ine.pt/scripts/isdr/isdr.html">&nbsp;&nbsp;&Iacute;ndice Sint&eacute;tico de Desenvolvimento Regional<span class="sr-only"> (abre numa nova janela)</span></a></li>
+                                          <li><a title="Aplica&ccedil;&otilde;es Interativas: Indicadores de Conjuntura" target="_blank" rel="noopener" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_ind_conjuntura">&nbsp;&nbsp;Indicadores de Conjuntura<span class="sr-only"> (abre numa nova janela)</span></a></li>
+                                          <li><a href="https://www.ine.pt/scripts/balimentar/balimentar.html" title="Aplica&ccedil;&otilde;es Interativas: Balan&ccedil;a Alimentar">&nbsp;&nbsp;Balan&ccedil;a Alimentar</a></li>
+                                          <li><a href="https://www.ine.pt/scripts/ec/eco_cir.html" title="Aplica&ccedil;&otilde;es Interativas: Economia Circular">&nbsp;&nbsp;Economia Circular</a></li>
+                                          <li><a href="https://www.ine.pt/scripts/siou_2023.html" title="Aplica&ccedil;&otilde;es Interativass:Estat&iacute;sticas da Constru&ccedil;&atilde;o - Obras Licenciadas e Conclu&iacute;das">&nbsp;&nbsp;Estat&iacute;sticas da Constru&ccedil;&atilde;o - Obras Licenciadas e Conclu&iacute;das</a></li>
+                                          <li><a href="https://www.ine.pt/xportal/xmain?xpgid=ine_metro&xpid=INE" title="Aplica&ccedil;&otilde;es Interativas:Transporte por Metropolitano">&nbsp;&nbsp;Transporte por Metropolitano</a></li>
+                                          <li><a href="https://www.ine.pt/xportal/xmain?xpgid=ine_aereo&xpid=INE" title="Aplica&ccedil;&otilde;es Interativas:Transporte A&eacute;reo">&nbsp;&nbsp;Transporte A&eacute;reo</a></li>
+                                          <li><a href="https://geogrid.ine.pt" title="Aplica&ccedil;&otilde;es Interativas:CensosGRID 2011">&nbsp;&nbsp;CensosGRID 2011</a></li>
+					  <li><a href="https://censos.ine.pt/xportal/xmain?xpid=CENSOS21&amp;xpgid=censos21_dados_finais&amp;xlang=pt" title="Aplica&ccedil;&otilde;es Interativas:Plataforma de Divulga&ccedil;&atilde;o CENSOS 2021">&nbsp;&nbsp;Plataforma de Divulga&ccedil;&atilde;o CENSOS 2021</a></li>
+					  <li><a href="https://www.ine.pt/scripts/db_ra_2019.html" title="Aplica&ccedil;&otilde;es Interativas:Plataforma de Divulga&ccedil;&atilde;o RA2019">&nbsp;&nbsp;Plataforma de Divulga&ccedil;&atilde;o RA 2019</a></li>
+					  <li><a href="https://www.ine.pt/scripts/90_anos/index.html" title="Aplica&ccedil;&otilde;es Interativas:O que mudou em Portugal 1935-2025">&nbsp;&nbsp;O que mudou em Portugal 1935-2025</a></li>
+                                          </ul>
+                                    </div>
+                                    <div class="col-sm-7">
+                                       <ul class="multi-column-dropdown">
+
+					  <li class="dropdown-header" title="Menu:Dossi&ecirc;s Tem&aacute;ticos">Dossi&ecirc;s Tem&aacute;ticos</li>
+					     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_cnacionais" title="Dossi&ecirc;s Tem&aacute;ticos:Contas Nacionais">&nbsp;&nbsp;Contas Nacionais</a></li>
+                                             <li><a target="_blank" rel="noopener" href="https://censos.ine.pt" title="Dossi&ecirc;s Tem&aacute;ticos:CENSOS 2021">&nbsp;&nbsp;CENSOS 2021<span class="sr-only"> (abre numa nova janela)</span></a></li>
+                                             <li><a target="_blank" rel="noopener" href="https://ra2019.ine.pt" title="Dossi&ecirc;s Tem&aacute;ticos:RA 2019">&nbsp;&nbsp;RA 2019<span class="sr-only"> (abre numa nova janela)</span></a></li>
+					     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_perfterrindic" title="Dossi&ecirc;s Tem&aacute;ticos:Territ&oacute;rio">&nbsp;&nbsp;Territ&oacute;rio</a></li>
+   					     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_doc_municipios" title="Dossi&ecirc;s Tem&aacute;ticos:Munic&iacute;pios">&nbsp;&nbsp;Munic&iacute;pios</a></li>
+					     <li><a href="https://genero.ine.pt" title="Dossi&ecirc;s Tem&aacute;ticos:G&eacute;nero">&nbsp;&nbsp;G&eacute;nero</a></li>
+					     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indbemestar" title="Dossi&ecirc;s Tem&aacute;ticos:&Iacute;ndice de Bem-estar">&nbsp;&nbsp;&Iacute;ndice de Bem-estar</a></li>
+		  			     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_see_ieeuropeia"  title="Dossi&ecirc;s Tem&aacute;ticos:Informa&ccedil;&atilde;o Estat&iacute;stica Europeia">&nbsp;&nbsp;Informa&ccedil;&atilde;o Estat&iacute;stica Europeia</a></li>
+					     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indeuropa2020" title="Dossi&ecirc;s Tem&aacute;ticos:Indicadores Europa 2020">&nbsp;&nbsp;Indicadores Europa 2020</a></li>
+					     <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_perfpt2020" title="Dossi&ecirc;s Tem&aacute;ticos:Sistema de Indicadores do Portugal 2020">&nbsp;&nbsp;Sistema de Indicadores do Portugal 2020</a></li>
+                                             <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_perfsdg" title="Dossi&ecirc;s Tem&aacute;ticos:Objetivos de Desenvolvimento Sustent&aacute;vel">&nbsp;&nbsp;Objetivos de Desenvolvimento Sustent&aacute;vel</a></li>
+                                             <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_covid_dossier" title="Dossi&ecirc;s Tem&aacute;ticos:Especial INE Covid-19">&nbsp;&nbsp;Especial INE COVID-19</a></li>
+					     <li class="dropdown-header" title="Multim&eacute;dia">Multim&eacute;dia</li>
+					     <li><a href="https://fototeca.ine.pt/" title="Multim&eacute;dia:Fototeca - INE">&nbsp;&nbsp;Fototeca</a></li>
+                                             <li><a href="https://www.youtube.com/channel/UCDNaM16x_CTjzs_Hg0qrzLw" title="Multim&eacute;dia:V&iacute;deos&nbsp;[Youtube]">&nbsp;&nbsp;V&iacute;deos&nbsp;[Youtube]</a></li>
+
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </li></ul>
+        </li>
+
+	  <!-- -->
+
+		<li><a href="http://webinq.ine.pt/home.aspx" title="Webinq : Inqu&eacute;ritos On-Line" >WebInq</a></li>
+                <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_contactos&amp;ine_smenu.boui=13711615&amp;INST=56501" title="Contactos"><span class="fa fa-phone-square" style="font-size:23px" aria-hidden="true"></span><span class="sr-only">Contactos</span></a></li>
+		<li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_calendarios" title="Calend&aacute;rio"><span class="glyphicon glyphicon-calendar" style="font-size:20px" aria-hidden="true"></span><span class="sr-only">Calend&aacute;rio</span></a></li>
+		<li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ics_feeds&amp;xlang=PT" title="RSS"><span class="fa fa-rss-square" style="font-size:23px" aria-hidden="true"></span><span class="sr-only">RSS</span></a></li>
+                <li><a href="/xportal/xmain?xpid=INE&amp;xpgid=ine_autenticacao_login" title="Menu: &Aacute;rea de Utilizadores"><span class="glyphicon glyphicon-user" aria-hidden="true" style="font-size:20px"></span><span class="sr-only">&Aacute;rea de Utilizadores</span></a></li>
+                <li><a href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_tema&amp;tema_cod=1110&amp;xlang=en" lang="en" hreflang="en" title="L&iacute;ngua">EN</a></li>
+
+	 </ul>
+
+<!-- Inicio pesquisa-->
+
+
+
+
+
+
+    <div id='dpesquisa' class="input-group">
+
+      
+      <form id='frm_PesquisaSimples'
+            name='frm_PesquisaSimples'
+            action='/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa'
+            method='get'
+            onsubmit='return valida_pesquisa_simples(this);'
+            class='navbar-form navbar-right'
+            >
+
+       <div class="form-group">
+        <div class="input-group">
+
+
+         
+         <input type='hidden'  name='xpid'              value='INE' >
+         
+         <!-- <input type='hidden'  name='xpgid'             value='ine_tema' > -->
+         <input type='hidden'  name='xpgid'             value='ine_pesquisa' >
+
+         <input type='hidden'  name='frm_accao'         value='PESQUISAR' >
+
+         
+         <input type='hidden'  name='frm_show_page_num' value='1' >
+
+         <input type='hidden'  name='frm_modo_pesquisa' value='PESQUISA_SIMPLES' >
+
+         
+         <input type='hidden'  name='frm_modo_texto' value='MODO_TEXTO_ALL' >
+
+         
+         
+         <label for='frm_texto_simples' class='sr-only'>Pesquisar</label>
+         <input type='text' id='frm_texto_simples' name='frm_texto' 
+                value=''
+                maxlength='2000'
+                accesskey='1'
+                class='form-control input-sm'
+                placeholder='Pesquisa'
+                title='Palavra(s) a encontrar' >
+
+         <div class="input-group-btn">
+
+           
+          <button type="submit" id="frm_imgPesquisar1" name="frm_imgPesquisar" 
+                    class="btn btn-default btn-sm"
+                    title='Submeter a pesquisa'>
+            <span class="glyphicon glyphicon-search custom-glyph-color"></span>
+          </button>				
+
+          
+          <a id="apesquisa" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_pesquisa&amp;frm_modo_pesquisa=PESQUISA_AVANCADA'
+              class="btn btn-default btn-sm" 
+              role="button"
+              title='Pesquisa avan&ccedil;ada'>
+            <span class="glyphicon glyphicon-plus"></span>
+          </a>
+
+         </div>  
+
+        </div>  
+       </div>  
+
+      </form>
+      
+
+    </div>  
+
+
+    
+  
+  <script type='text/javascript'>
+    <!--  
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    function valida_pesquisa_simples( par_form ) {
+        
+      ret_val = true ;
+
+      if ( par_form.frm_texto.value == null ) {
+        ret_val = false ;
+      } else {
+
+        
+        
+        aux_regexp = "^\\s*$" ;
+        if ( par_form.frm_texto.value.search(aux_regexp) != -1 ) {
+          
+          ret_val = false ;
+        } 
+
+      } 
+
+        
+        
+      return ret_val ;
+
+    } 
+
+
+    
+    function valida_pesquisa_avancada( par_form ) {
+        
+      
+      ret_val = true ;
+
+      aux_frm_date_ini = par_form.frm_data_ini.value ;
+      aux_frm_date_fim = par_form.frm_data_fim.value ;
+
+      
+      aux_frm_date_ini = aux_frm_date_ini.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+      aux_frm_date_fim = aux_frm_date_fim.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+        
+
+
+      
+      aux_date_ini = null ;
+      if ( aux_frm_date_ini != "" ) {
+        aux_date_ini = cal_prs_date1( aux_frm_date_ini ) ;
+        if ( aux_date_ini == null ) {
+          ret_val = false ;
+        }
+      }
+
+      
+      aux_date_fim = null ;
+      if ( aux_frm_date_fim != "" ) {
+        aux_date_fim = cal_prs_date1( aux_frm_date_fim ) ;
+        if ( aux_date_fim == null ) {
+          ret_val = false ;
+        }
+      }
+
+        
+
+
+      
+      if ( aux_date_ini != null  &&  aux_date_fim != null ) {
+        aux_time_ini = aux_date_ini.getTime() ;
+        aux_time_fim = aux_date_fim.getTime() ;
+          
+
+        if ( aux_time_ini!=0  &&  aux_time_fim!=0 ) {
+          if ( aux_time_ini > aux_time_fim ) {
+            alert( "A data inicial deverá ser inferior à data final" ) ;
+            ret_val = false ;
+          }
+        }
+
+      } 
+
+        
+      return ret_val ;      
+    } 
+
+
+    
+    function valida_data( par_form_input ) {
+        
+
+      
+      aux_trim = par_form_input.value.replace( /^\s*/, "" ).replace( /\s*$/, "" ) ;
+
+      
+      aux_valid = cal_prs_date1( aux_trim );
+      if ( !aux_valid  &&  aux_valid != '' ) {
+        par_form_input.focus();		
+      } else {
+        
+        par_form_input.value = aux_trim ;
+      }
+
+    } 
+
+
+    //-->  
+  </script>
+  
+  
+  
+
+<!-- Fim pesquisa -->
+
+    </div><!-- /.navbar-collapse -->
+
+  </div><!-- /.container-fluid -->
+
+  </nav>
+               </div>
+            </div>
+         </div>
+      </section>
+      </header>
+
+<!-- User LogIn -->
+<div class="container">
+    
+
+
+
+<!--   <div align="right"> -->
+  
+<!--        <DIV id="menu_esq"> -->
+<!--     <UL id="umenu_esq"> -->
+<!-- <LI> -->
+
+<!-- <UL> -->
+
+
+<!-- </LI></UL></LI></UL> -->
+<!--     </div> -->
+<!--   </div>fim da div login -->
+
+</div>
+<!-- Fim User LogIn --><div id="specific_content"><!--START_EDIT_AREA_content-->
+<!--########################## P Indicadores ############################################# ---->
+      
+
+  <div class="container">
+   <div class="row">
+  <nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/xportal/xmain?xpid=INE&xpgid=ine_main">In&iacute;cio</a></li>
+    <li class="breadcrumb-item active">Estat&iacute;sticas</li>
+      <li class="breadcrumb-item active">Condições de vida e cidadania</li>  
+  </ol>
+</nav>
+</div></div>
+<div class="container">
+   <div class="row escaparate">
+	   
+         
+       <div class="col-md-2">
+         <a title="Taxa de privação material e social (%) por Local de residência (NUTS - 2024); Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014077&amp;selTab=tab0">
+            <div align="center">
+               
+               <h4>10,2 </a>
+              <!--  <span style="font-size:80%;"><a target="_Blank" title="Sinais convencionais (abre uma nova janela)" href="/bddXplorer/htdocs/sinais.jsp?lang=PT"></a></span></h4> -->
+               <h5><span>%</span>
+               
+              <br><br>
+               
+               <a title="Taxa de privação material e social (%) por Local de residência (NUTS - 2024); Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014077&amp;selTab=tab0" >Taxa de privação material e social (%)</a></h5><h6>2025</h6>
+            </div>
+      </div> 
+                            
+
+         
+       <div class="col-md-2">
+         <a title="Proporção da população residente em risco de pobreza ou exclusão social (Europa 2030) (%) por Local de residência (NUTS - 2024); Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014076&amp;selTab=tab0">
+            <div align="center">
+               
+               <h4>18,6 </a>
+              <!--  <span style="font-size:80%;"><a target="_Blank" title="Sinais convencionais (abre uma nova janela)" href="/bddXplorer/htdocs/sinais.jsp?lang=PT"></a></span></h4> -->
+               <h5><span>%</span>
+               
+              <br><br>
+               
+               <a title="Proporção da população residente em risco de pobreza ou exclusão social (Europa 2030) (%) por Local de residência (NUTS - 2024); Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014076&amp;selTab=tab0" >Proporção da população residente em risco de pobreza ou exclusão social (Europa 2030) (%)</a></h5><h6>2025</h6>
+            </div>
+      </div> 
+                            
+
+         
+       <div class="col-md-2">
+         <a title="Taxa de privação severa das condições da habitação (%) por Grupo etário; Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014430&amp;selTab=tab0">
+            <div align="center">
+               
+               <h4>6,1 </a>
+              <!--  <span style="font-size:80%;"><a target="_Blank" title="Sinais convencionais (abre uma nova janela)" href="/bddXplorer/htdocs/sinais.jsp?lang=PT"></a></span></h4> -->
+               <h5><span>%</span>
+               
+              <br><br>
+               
+               <a title="Taxa de privação severa das condições da habitação (%) por Grupo etário; Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014430&amp;selTab=tab0" >Taxa de privação severa das condições da habitação (%)</a></h5><h6>2025</h6>
+            </div>
+      </div> 
+                            
+
+         
+       <div class="col-md-2">
+         <a title="Taxa de sobrelotação da habitação (%) por Grupo etário; Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014429&amp;selTab=tab0">
+            <div align="center">
+               
+               <h4>12,7 </a>
+              <!--  <span style="font-size:80%;"><a target="_Blank" title="Sinais convencionais (abre uma nova janela)" href="/bddXplorer/htdocs/sinais.jsp?lang=PT"></a></span></h4> -->
+               <h5><span>%</span>
+               
+              <br><br>
+               
+               <a title="Taxa de sobrelotação da habitação (%) por Grupo etário; Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014429&amp;selTab=tab0" >Taxa de sobrelotação da habitação (%)</a></h5><h6>2025</h6>
+            </div>
+      </div> 
+                            
+
+         
+       <div class="col-md-2">
+         <a title="Carga mediana das despesas em habitação (%) por Local de residência (NUTS - 2024) e Tipologia de áreas urbanas; Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014473&amp;selTab=tab0">
+            <div align="center">
+               
+               <h4>11,4 </a>
+              <!--  <span style="font-size:80%;"><a target="_Blank" title="Sinais convencionais (abre uma nova janela)" href="/bddXplorer/htdocs/sinais.jsp?lang=PT"></a></span></h4> -->
+               <h5><span>%</span>
+               
+              <br><br>
+               
+               <a title="Carga mediana das despesas em habitação (%) por Local de residência (NUTS - 2024) e Tipologia de áreas urbanas; Anual - INE, Inquérito às condições de vida e rendimento" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014473&amp;selTab=tab0" >Carga mediana das despesas em habitação (%)</a></h5><h6>2025</h6>
+            </div>
+      </div> 
+                            
+
+         
+       <div class="col-md-2">
+         <a title="Poder de compra per capita por Localização geográfica (NUTS - 2024); Bienal - INE, Estudo sobre o poder de compra concelhio" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014580&amp;selTab=tab0">
+            <div align="center">
+               
+               <h4>100,00 </a>
+              <!--  <span style="font-size:80%;"><a target="_Blank" title="Sinais convencionais (abre uma nova janela)" href="/bddXplorer/htdocs/sinais.jsp?lang=PT"></a></span></h4> -->
+               <h5><span>-</span>
+               
+              <br><br>
+               
+               <a title="Poder de compra per capita por Localização geográfica (NUTS - 2024); Bienal - INE, Estudo sobre o poder de compra concelhio" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_indicadores&contecto=pi&amp;indOcorrCod=0014580&amp;selTab=tab0" >Poder de compra per capita</a></h5><h6>2023</h6>
+            </div>
+      </div> 
+                            
+ 
+   </div>
+</div>
+</div>
+<!-- Fim destaques -->
+<!-- Fim p_indicadores -->
+<!--#######################Destaques 12 col ####################################################-->
+<div class="container">
+   <div align="center" class="row escaparate">
+      
+
+
+    
+
+
+  <!-- fim da div hp_dest_header -->
+
+                     
+      <div class="col-md-2">
+              
+         <a title="Mais de metade da população dos 16 aos 74 anos utilizava inteligência artificial - 2026" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=770294261&amp;DESTAQUESmodo=2'>
+         <img class="img-responsive publicacoes_l"  alt="Mais de metade da população dos 16 aos 74 anos utilizava inteligência artificial - 2026" src="/ngt_server//attachfileu.jsp?look_parentBoui=829918589&amp;att_display=n&amp;att_download=y">
+           </a>
+          
+               
+            <h6>20 de novembro de 2026</h6>
+            <h5><a title="Mais de metade da população dos 16 aos 74 anos utilizava inteligência artificial - 2026 (Ver detalhe)" 
+        href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=770294261&amp;DESTAQUESmodo=2">Mais de metade da população dos 16 aos 74 anos utilizava inteligência artificial</a></h5>
+        
+        <h6>
+        <span>2026</span></h6>
+        </p>
+      </div>
+     
+
+                     
+      <div class="col-md-2">
+              
+         <a title="Balança Alimentar Portuguesa - Aplicação Interativa" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=821165295&amp;DESTAQUESmodo=2'>
+         <img class="img-responsive publicacoes_l"  alt="Balança Alimentar Portuguesa - Aplicação Interativa" src="/ngt_server//attachfileu.jsp?look_parentBoui=525367991&amp;att_display=n&amp;att_download=y">
+           </a>
+          
+               
+            <h6>16 de outubro de 2026</h6>
+            <h5><a title="Balança Alimentar Portuguesa - Aplicação Interativa (Ver detalhe)" 
+        href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=821165295&amp;DESTAQUESmodo=2">Balança Alimentar Portuguesa - Aplicação Interativa</a></h5>
+        </p>
+      </div>
+     
+
+                     
+      <div class="col-md-2">
+              
+         <a title="A riqueza das famílias em 2024" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=806921241&amp;DESTAQUESmodo=2'>
+         <img class="img-responsive publicacoes_l"  alt="A riqueza das famílias em 2024" src="/ngt_server//attachfileu.jsp?look_parentBoui=683785861&amp;att_display=n&amp;att_download=y">
+           </a>
+          
+               
+            <h6>05 de agosto de 2026</h6>
+            <h5><a title="A riqueza das famílias em 2024 (Ver detalhe)" 
+        href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=806921241&amp;DESTAQUESmodo=2">A riqueza das famílias em 2024</a></h5>
+        </p>
+      </div>
+     
+
+                     
+      <div class="col-md-2">
+              
+         <a title="74 municípios com valor mediano do rendimento superior ao do país - 2024" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=770298948&amp;DESTAQUESmodo=2'>
+         <img class="img-responsive publicacoes_l"  alt="74 municípios com valor mediano do rendimento superior ao do país - 2024" src="/ngt_server//attachfileu.jsp?look_parentBoui=739297898&amp;att_display=n&amp;att_download=y">
+           </a>
+          
+               
+            <h6>24 de julho de 2026</h6>
+            <h5><a title="74 municípios com valor mediano do rendimento superior ao do país - 2024 (Ver detalhe)" 
+        href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=770298948&amp;DESTAQUESmodo=2">74 municípios com valor mediano do rendimento superior ao do país</a></h5>
+        
+        <h6>
+        <span>2024</span></h6>
+        </p>
+      </div>
+     
+
+                     
+      <div class="col-md-2">
+              
+         <a title="Em três décadas a proporção de crianças (até aos 17 anos) na população total passou de 25% para 15% - 2026" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=795434760&amp;DESTAQUESmodo=2'>
+         <img class="img-responsive publicacoes_l"  alt="Em três décadas a proporção de crianças (até aos 17 anos) na população total passou de 25% para 15% - 2026" src="/ngt_server//attachfileu.jsp?look_parentBoui=795688151&amp;att_display=n&amp;att_download=y">
+           </a>
+          
+               
+            <h6>01 de junho de 2026</h6>
+            <h5><a title="Em três décadas a proporção de crianças (até aos 17 anos) na população total passou de 25% para 15% - 2026 (Ver detalhe)" 
+        href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=795434760&amp;DESTAQUESmodo=2">Em três décadas a proporção de crianças (até aos 17 anos) na população total passou de 25% para 15%</a></h5>
+        
+        <h6>
+        <span>2026</span></h6>
+        </p>
+      </div>
+     
+
+                     
+      <div class="col-md-2">
+              
+         <a title="A riqueza das famílias em 2024 (Estes dados foram corrigidos em 5 de agosto de 2026)" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=707497838&amp;DESTAQUESmodo=2'>
+         <img class="img-responsive publicacoes_l"  alt="A riqueza das famílias em 2024 (Estes dados foram corrigidos em 5 de agosto de 2026)" src="/ngt_server//attachfileu.jsp?look_parentBoui=683785861&amp;att_display=n&amp;att_download=y">
+           </a>
+          
+               
+            <h6>28 de maio de 2026</h6>
+            <h5><a title="A riqueza das famílias em 2024 (Estes dados foram corrigidos em 5 de agosto de 2026) (Ver detalhe)" 
+        href="/xportal/xmain?xpid=INE&amp;xpgid=ine_destaques&amp;DESTAQUESdest_boui=707497838&amp;DESTAQUESmodo=2">A riqueza das famílias em 2024 (Estes dados foram corrigidos em 5 de agosto de 2026)</a></h5>
+        </p>
+      </div>
+     
+
+  <div class="row">
+                             <div class="col-md-12">
+                              <div style="padding:5px;" align="right">
+                                     <button 
+                                     type="submit" 
+                                     value="Destaques" 
+                                     title="Destaques" 
+                                     class="btn btn-default btn-sm" 
+                                     onclick="location.href='/xportal/xmain?xpid=INE&xpgid=ine_destaques&&DESTAQUEStema=55565'">
+                                     <span class="glyphicon glyphicon-plus"></span>
+                                     </button>
+                              </div>
+                             </div>
+                         </div>
+  
+      
+  
+<!-- ## FIM PORTLET DESTAQUES ## -->
+<!-- INICIO ESTATISTICA INE -->
+<script type="text/javascript">
+  _XO = '';
+  _OI = '';
+  _U  = 'PUBLIC';
+  _L  = 'PT';
+  all_ok = 0;
+</script>
+<script type="text/javascript" src="/ine_stats/stats.js"></script>
+<script type="text/javascript">
+  if(all_ok == 1)
+  {
+    process('www.ine.pt', 1, 1);
+  }
+</script>
+<!-- FIM ESTATISTICA INE --> 
+
+    
+<script>
+if (document.getElementById('DESTAQUEStema') != null)
+{
+         document.getElementById("DESTAQUEStema").value='55565';
+}
+</script>    
+ 
+   </div>
+</div>
+<!-- Fim destaques -->
+<!--########################## PublicaÃ§Ãµes e Slider ######################################## ---->
+<div class="container">
+   <div class="row escaparate">
+      <div class="col-md-7" style="background-color:white;">
+        
+
+
+
+  
+
+   
+          <div class="media">
+          <br>
+              <a class="pull-left" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes&amp;PUBLICACOESpub_boui=441584616&amp;PUBLICACOESmodo=2'>
+               
+                    <img class="media-object"  title="Estatísticas do rendimento ao nível local" alt="Capa da publica&ccedil;&atilde;o" src="/ngt_server//attachfileu.jsp?look_parentBoui=805073377&amp;att_display=n&amp;att_download=y">
+                      </a>
+                                             &nbsp;
+                      
+                       <div class="media-body">
+                      <h5 class="media-heading"><a title="Estatísticas do rendimento ao nível local (Ver detalhe)" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes&amp;PUBLICACOESpub_boui=441584616&amp;PUBLICACOESmodo=2'><strong>Estat&iacute;sticas do rendimento ao n&iacute;vel local                 
+                                     
+                      
+                     <span class='dsg_subtitulo'> - Indicadores de rendimento declarado no IRS</span> 
+            
+                   - 2024
+                 </strong></a></h5>
+                <h5>
+                 O Instituto Nacional de Estat&iacute;stica divulga as Estat&iacute;sticas do Rendimento ao n&iacute;vel local com base em dados fiscais anonimizados da AT-Autoridade Tribut&aacute;ria e Aduaneira, obtidos no &acirc;mbito de um protocolo celebrado entre as duas entidades, relativos &agrave; nota de
+                 
+                  <a title="Ver detalhe" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes&amp;PUBLICACOESpub_boui=441584616&amp;PUBLICACOESmodo=2">...</a></p>
+      </h5> <h6>
+                 <p>Ano de Edi&ccedil;&atilde;o: 2026</p>
+                 </h6>   
+                 <hr class="style1">
+                </div>
+         </div>
+
+   
+          <div class="media">
+          <br>
+              <a class="pull-left" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes&amp;PUBLICACOESpub_boui=66626224&amp;PUBLICACOESmodo=2'>
+               
+                    <img class="media-object"  title="As Pessoas" alt="Capa da publica&ccedil;&atilde;o" src="/ngt_server//attachfileu.jsp?look_parentBoui=770105914&amp;att_display=n&amp;att_download=y">
+                      </a>
+                                             &nbsp;
+                      
+                       <div class="media-body">
+                      <h5 class="media-heading"><a title="As Pessoas (Ver detalhe)" href='/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes&amp;PUBLICACOESpub_boui=66626224&amp;PUBLICACOESmodo=2'><strong>As Pessoas                 
+                                     
+                      
+                      
+            
+                   - 2024
+                 </strong></a></h5>
+                <h5>
+                 Brochura de s&iacute;ntese de informa&ccedil;&atilde;o estat&iacute;stica relativa aos temas: Popula&ccedil;&atilde;o, Educa&ccedil;&atilde;o, Cultura e Desporto, Sa&uacute;de, Mercado de Trabalho, Prote&ccedil;&atilde;o Social e Rendimento e Condi&ccedil;&otilde;es de Vida.
+                 
+                  <a title="Ver detalhe" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_publicacoes&amp;PUBLICACOESpub_boui=66626224&amp;PUBLICACOESmodo=2">...</a></p>
+      </h5> <h6>
+                 <p>Ano de Edi&ccedil;&atilde;o: 2025</p>
+                 </h6>   
+                 <hr class="style1">
+                </div>
+         </div>
+
+    <div align="right">
+  <button type="submit" 
+   class="btn btn-default btn-sm" 
+   value="Publica&ccedil;&otilde;es" 
+   title="Publica&ccedil;&otilde;es" 
+  onclick="location.href='/xportal/xmain?xpid=INE&xpgid=ine_publicacoes&PUBLICACOESrevista=00&PUBLICACOEStema=55565';">
+     <span class="glyphicon glyphicon-plus"></span>
+  </button>
+</div> 
+
+       
+      </div>
+     
+      <div class="col-md-5" style="background-color:white;">
+         <!-- inicio indicadores-->	
+          
+<script>
+function mudaOrdem(atributo,ordenar)
+{
+  //  alert("atributo = " + atributo + "ordenar " + ordenar);
+    frmTemas.atributoordem.value=atributo;
+    frmTemas.atributoordenar.value=ordenar;
+   // alert("submeter");
+    frmTemas.submit();  
+}
+</script>
+
+<table cellpadding="0" cellspacing="1"  class="table table-borderless" summary="">
+<caption></caption>
+<thead>
+ <tr class="tb_ine_tr_even">
+    <th colspan="2"  title="Indicadores" width="70"><h6><strong>Indicadores</h6></stong>
+  </th>
+    <th  title="&Uacute;ltima atualiza&ccedil;&atilde;o"><h6><center><strong>&Uacute;ltima atualiza&ccedil;&atilde;o</center></h6></stong> 
+    </th>
+    <th title="N&iacute;vel geogr&aacute;fico, ou outro equivalente, mais baixo para o qual existem dados para o indicador"><h6><center><strong>Desagrega&ccedil;&atilde;o geogr&aacute;fica</center></h6></stong>
+    </th>
+  </tr>
+</thead>
+<tbody>
+
+
+  <tr class="tb_ine_tr_odd">
+   
+    <td class="tb_ine_td_pindic" colspan="2">
+
+      <a title="Proporção de agregados domésticos privados com ativos financeiros (%) por Tipo de ativo financeiro e Sexo do indivíduo de referência; Não periódica - INE, BdP, Inquérito à Situação Financeira das Famílias" href="/xportal/xmain?xpid=INE&xpgid=ine_indicadores&amp;indOcorrCod=0012999&amp;contexto=bd&amp;selTab=tab2">Proporção de agregados domésticos privados com ativos financeiros (%) por Tipo de ativo financeiro e Sexo do indivíduo de referência; Não periódica</a>
+    </td>
+     
+    <td class="tb_ine_td_blank"  nowrap>
+05-08-2026
+    </td>
+        
+    <td class="tb_ine_td_blank">
+Portugal
+    </td>
+  </tr>
+
+  <tr class="tb_ine_tr_even">
+   
+    <td class="tb_ine_td_pindic" colspan="2">
+
+      <a title="Distribuição da riqueza líquida (%) dos agregados domésticos privados por Sexo do indivíduo de referência; Não periódica - INE, BdP, Inquérito à Situação Financeira das Famílias" href="/xportal/xmain?xpid=INE&xpgid=ine_indicadores&amp;indOcorrCod=0012991&amp;contexto=bd&amp;selTab=tab2">Distribuição da riqueza líquida (%) dos agregados domésticos privados por Sexo do indivíduo de referência; Não periódica</a>
+    </td>
+     
+    <td class="tb_ine_td_blank"  nowrap>
+05-08-2026
+    </td>
+        
+    <td class="tb_ine_td_blank">
+Portugal
+    </td>
+  </tr>
+
+  <tr class="tb_ine_tr_odd">
+   
+    <td class="tb_ine_td_pindic" colspan="2">
+
+      <a title="Distribuição dos ativos (%) dos agregados domésticos privados por Tipo de ativo e Sexo do indivíduo de referência; Não periódica - INE, BdP, Inquérito à Situação Financeira das Famílias" href="/xportal/xmain?xpid=INE&xpgid=ine_indicadores&amp;indOcorrCod=0012994&amp;contexto=bd&amp;selTab=tab2">Distribuição dos ativos (%) dos agregados domésticos privados por Tipo de ativo e Sexo do indivíduo de referência; Não periódica</a>
+    </td>
+     
+    <td class="tb_ine_td_blank"  nowrap>
+05-08-2026
+    </td>
+        
+    <td class="tb_ine_td_blank">
+Portugal
+    </td>
+  </tr>
+
+  <tr class="tb_ine_tr_even">
+   
+    <td class="tb_ine_td_pindic" colspan="2">
+
+      <a title="Proporção de agregados domésticos privados com dívida (%) por Tipo de dívida e Sexo do indivíduo de referência; Não periódica - INE, BdP, Inquérito à Situação Financeira das Famílias" href="/xportal/xmain?xpid=INE&xpgid=ine_indicadores&amp;indOcorrCod=0013002&amp;contexto=bd&amp;selTab=tab2">Proporção de agregados domésticos privados com dívida (%) por Tipo de dívida e Sexo do indivíduo de referência; Não periódica</a>
+    </td>
+     
+    <td class="tb_ine_td_blank"  nowrap>
+05-08-2026
+    </td>
+        
+    <td class="tb_ine_td_blank">
+Portugal
+    </td>
+  </tr>
+
+  <tr class="tb_ine_tr_odd">
+   
+    <td class="tb_ine_td_pindic" colspan="2">
+
+      <a title="Distribuição do valor da dívida dos agregados domésticos privados (%) por Tipo de dívida e Sexo do indivíduo de referência; Não periódica - INE, BdP, Inquérito à Situação Financeira das Famílias" href="/xportal/xmain?xpid=INE&xpgid=ine_indicadores&amp;indOcorrCod=0013001&amp;contexto=bd&amp;selTab=tab2">Distribuição do valor da dívida dos agregados domésticos privados (%) por Tipo de dívida e Sexo do indivíduo de referência; Não periódica</a>
+    </td>
+     
+    <td class="tb_ine_td_blank"  nowrap>
+05-08-2026
+    </td>
+        
+    <td class="tb_ine_td_blank">
+Portugal
+    </td>
+  </tr>
+
+</table>
+<div align="right">
+          <div style="padding-top:17px;">
+            <button type="submit" 
+            class="btn btn-default btn-sm" 
+            value="Indicadores" 
+            title="Indicadores" 
+            onclick="location.href='/xportal/xmain?xpid=INE&xpgid=ine_base_dados&bdnivelgeo=00&contexto=bd&bdtemas=1110&bdfreetext=Palavra(s) a encontrar&bdind_por_pagina=15'">
+               <span class="glyphicon glyphicon-plus"></span> 
+            </button>
+			</div>
+		</div>
+ 
+         <!-- fim indicadores -->		
+      </div>
+   </div>
+</div>
+<!--- FIM AREA Publ. & Slider  ---------------->
+<!--- AREA VARIOS LINKS ---------------->
+<div class="container">
+<div align="center"> 
+    <div class="row escaparate">
+      
+			<div class="row">
+			
+			 <!-- pos1 -->
+	     <div class="col-md-2">
+	     <a href="http://webinq.ine.pt/home.aspx">
+	     <img style="padding:0px;" alt="WebInq" title="WebInq" class="img-responsive"  border="0" src="/img/1_WebInq_170x44.png">			  
+	     </a>
+	     </div>
+				
+			<!-- pos2 -->
+             <div class="col-md-2">
+             <a href="http://www.sicae.pt/">
+				<img style="padding:0px;" alt="SICAE" title="SICAE" class="img-responsive"  border="0" src="/img/sicae.gif">
+				</a>				
+				</div>
+      
+            <!-- pos3 -->
+              <div class="col-md-2">
+				<a href="/xportal/xmain?xpid=INE&xpgid=ipc">
+				<img style="padding:0px;" alt="Simulador - IPC" title="Simulador - IPC" class="img-responsive"  border="0" src="/img/5_IPC_170x44.png">			  
+				</a>
+				</div>
+            
+			<!-- pos4 -->	
+				<div class="col-md-2">
+             	<a href="/xportal/xmain?xpid=INE&xpgid=ine_perfsdg">
+				<img style="padding:0px;" alt="ODS" title="ODS" class="img-responsive"  border="0" src="/img/7_ODS_170x44.png">			  
+				</a>	
+			  </div>
+			
+      
+			<!-- pos5 --> 
+               <div class="col-md-2">
+				<a href="https://www.ine.pt/xportal/xmain?xpgid=IGenero_Main&xpid=IGEN&xlang=pt">
+				<img style="padding:0px;" alt="Sistema Estat&iacute;stico Nacional Sobre Igualdade de G&eacute;nero" title="Sistema Estat&iacute;stico Nacional Sobre Igualdade de G&eacute;nero" class="img-responsive"  border="0" src="/img/6_IgualdadeGenero_170x44.png">			  
+				</a>
+			  </div>            
+			  <!-- pos6 --> 
+                <div class="col-md-2">
+				<a href="/xportal/xmain?xpid=INE&xpgid=ine_cnacionais">
+				<img style="padding:0px;" class="img-responsive" alt="Contas Nacionais" title="Contas Nacionais"  border="0" src="/img/4_ContasNacionais_170x44.png">			  
+				</a>
+			    </div>
+			</div>
+			<div class="row">
+                            <div class="col-md-12">&nbsp;</div>
+                       </div>
+			<div class="row">
+			
+			<!-- pos1 -->
+			   <div class="col-md-2">
+				<a href="https://esc2026.ine.pt/">
+				<img style="padding:0px;" class="img-responsive" alt="ESC2026" title="ESC2026"  border="0" src="/img/esc2022_rodape.png">				  
+				</a>
+				</div>
+				
+			<!-- pos2 -->
+			   <div class="col-md-2">
+				<a href="https://posters-islp.ine.pt">
+                <img style="padding:0px;" class="img-responsive" alt="ISLP 2022/2023" title="ISLP 2022/2023"  border="0" src="/img/islp_170x44.png">			  
+				</a>
+				</div>
+      
+			<!-- pos3 -->
+			    <div class="col-md-2">
+				<a href="https://autenticacao.ine.pt/manutencao.html">
+                <img style="padding:0px;" class="img-responsive" alt="A&ccedil;&atilde;o Local de Estat&iacute;stica&nbsp; Aplicada - ALEA" title="A&ccedil;&atilde;o Local de Estat&iacute;stica&nbsp; Aplicada - ALEA"  border="0" src="/img/alea2018.jpg">			  
+				</a>
+				</div>
+            
+			<!-- pos4 -->
+				 <div class="col-md-2">
+				<a href="https://cse.ine.pt/xportal/xmain?xpgid=cse_home&xpid=CSE">
+                <img style="padding:0px;" class="img-responsive" alt="Conselho Superior de Estat&iacute;stica&nbsp; - CSE" title="Conselho Superior de Estat&iacute;stica&nbsp; - CSE"  border="0" src="/img/cse_rodape.png">			  
+				</a>
+				</div>
+                        
+      
+			<!-- pos5 --> 
+				<div class="col-md-2">
+				<a href="https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_inst_see&ine_smenu.boui=133216385">
+                <img style="padding:0px;" class="img-responsive" alt="Sistema Estat&iacute;stico&nbsp; Europeu - SEE" title="Sistema Estat&iacute;stico&nbsp; Europeu - SEE"  border="0" src="/img/see.png">			  
+				</a>
+				</div>
+			<!-- pos6 -->
+				<div class="col-md-2">
+				<a target="_Blank" href="https://censos.ine.pt/">
+				<img style="padding:0px;" class="img-responsive" alt="Censos 2021" title="Censos 2021"  border="0" src="/img/2_Censos_170x44.png">			  
+				</a>
+				</div>
+
+			</div>
+			
+			</div>	
+		
+</div>
+</div>
+
+<!-- $$$$ -->
+
+
+<!--END_EDIT_AREA_content--></div><footer role="contentinfo">
+   <div class="footer" id="footer">
+      <div class="container">
+         <div class="row">
+            <br>
+
+            <!-- Coluna esquerda -->
+            <nav class="col-md-4 col-lg-3 rodape-col rodape-col-esq" aria-label="Sobre o INE">
+               <ul class="list-unstyled">
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_sobre_o_ine" title="Menu: Sobre o INE">Sobre o INE</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=inews&amp;INST=80066558" title="Menu: INEWS ">INEWS (Newsletter do INE)</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_autenticacao_login" title="Menu: Utilizadores">&Aacute;rea de utilizadores</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_ped_informacao" title="Menu: Pedidos">Pedidos de Informa&ccedil;&atilde;o</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_captcha_elo_rec" title="Menu: Elogios, Sugest&otilde;es e Reclama&ccedil;&otilde;es">Elogios, Sugest&otilde;es e Reclama&ccedil;&otilde;es</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_denuncia" title="Menu: den&uacute;ncia">Canal de den&uacute;ncia</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_ligacoes&amp;INST=57965&amp;ine_smenu.boui=13711379&amp;xlang=pt" title="Menu: Liga&ccedil;&otilde;es">Liga&ccedil;&otilde;es</a></li>
+                  <li class="rodape_title"><a class="blue_n" target="_Blank" href="https://recrutamento.ine.pt/" title="Menu: Recrutamento">Recrutamento</a></li>
+               </ul>
+            </nav>
+
+            <!-- Coluna central -->
+            <div class="col-md-4 col-lg-6 text-center rodape-centro">
+               <ul class="list-inline">
+                  <li><a href="https://www.facebook.com/INEPORTUGAL/"><img alt="Facebook - INE" title="Facebook - INE" style="padding:3px;" src="https://www.ine.pt/img/face_s.png"></a></li>
+                  <li><a href="https://www.instagram.com/pt_ine/"><img alt="Instagram - INE" title="Instagram - INE" style="padding:3px;" src="https://www.ine.pt/img/instaicon.png"></a></li>
+                  <li><a href="https://open.spotify.com/show/2MkG7iIgazJkLsHIPvUSXH"><img alt="Spotify - INE" title="Spotify - INE" style="padding:3px;" src="https://www.ine.pt/img/Spotify_Primary_Logo_RGB_Green.png"></a></li>
+                  <li><a href="https://twitter.com/pt_ine"><img alt="twitter - INE" title="twitter - INE" style="padding:3px;" src="https://www.ine.pt/img/twee_s.png"></a></li>
+                  <li><a href="https://www.youtube.com/channel/UCDNaM16x_CTjzs_Hg0qrzLw"><img alt="Canal Youtube - INE" title="Canal Youtube - INE" style="padding:3px;" src="https://www.ine.pt/img/you_t_s.png"></a></li>
+                  <li><a href="https://pt.linkedin.com/company/ine"><img alt="Linkedin - INE" title="Linkedin - INE" style="padding:3px;" src="https://www.ine.pt/img/in_s.png"></a></li>
+               </ul>
+               <br>
+               <nav aria-label="Pol&iacute;ticas do INE">
+                  <ul class="list-unstyled">
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_pppdpessoais&amp;xlang=pt" title="Link: Pol&iacute;tica de Privacidade e Prote&ccedil;&atilde;o de Dados Pessoais">Pol&iacute;tica de Privacidade e Prote&ccedil;&atilde;o de Dados Pessoais</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_psinformacao" title="Link: Pol&iacute;tica de Seguran&ccedil;a da Informa&ccedil;&atilde;o">Pol&iacute;tica de Seguran&ccedil;a da Informa&ccedil;&atilde;o</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_pqualidade" title="Link:Pol&iacute;tica da Qualidade do INE">Pol&iacute;tica da Qualidade do INE</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_confestatistica" title="Link: Pol&iacute;tica de Confidencialidade">Pol&iacute;tica de Confidencialidade</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=ine_cookies" title="Link: Utiliza&ccedil;&atilde;o de Cookies">Utiliza&ccedil;&atilde;o de Cookies</a></li>
+                     <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_cookies" onclick="if (window.ineCookies) { return ineCookies.abrir(); }">Alterar prefer&ecirc;ncias de cookies</a></li>
+                  </ul>
+               </nav>
+               <!--<ul class="rodape">-->
+               <!--<li> <a href="#"> Biblioteca</a> </li>-->
+               <!--</ul>-->
+            </div>
+
+            <!-- Coluna direita -->
+            <nav class="col-md-4 col-lg-3 rodape-col rodape-col-dir" aria-label="Recursos">
+               <ul class="list-unstyled">
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ics_feeds&amp;ine_smenu.boui=357197120&amp;ine_smenu.selected=357197349" title="Servi&ccedil;os, Feeds e API&acute;s">Recursos (Servi&ccedil;os, Feeds e API&acute;s)</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/publicacoes/catalogo/index.html" title="Cat&aacute;logo&nbsp;">Cat&aacute;logo de Publica&ccedil;&otilde;es</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_statslab" title="STATSLAB - Portugal">STATSLAB</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="https://www.ine.pt/xportal/xmain?xpid=INE&amp;xpgid=prr_2023&amp;xlang=pt" title="Projetos PRR">Projetos PRR no INE</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="https://revstat.ine.pt" title="REVSTAT">REVSTAT - <span lang="en">Statistical Journal</span> </a></li>
+                  <li class="rodape_title"><a class="blue_n" target="_blank" rel="noopener" href="https://metrics.ine.pt" title="METRICS">METRICS - <span lang="en">Working Paper Series</span><span class="sr-only"> (abre numa nova janela)</span></a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_sem_lista" title="Lista Eventos">Eventos</a></li>
+                  <li class="rodape_title"><a class="blue_n" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_faqs" title="Ajuda e Perguntas Frequentes">Ajuda/Perguntas Frequentes</a></li>
+               </ul>
+            </nav>
+
+         </div>
+         <!--/.row-->
+      </div>
+      <!--/.container-->
+   </div>
+   <!--/.footer-->
+
+   <div class="footer-bottom">
+      <div class="container">
+         <ul class="row list-unstyled rodape-selos">
+            <li class="col-md-2 col-sm-3 col-xs-6">
+               <a title="Menu: Distin&ccedil;&atilde;o &ndash; Healthy Workplaces Award 2024 &ndash; Locais de Trabalho Saud&aacute;veis" href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_hwadistincao"><img class="img-responsive" style="padding:15px;" alt="Distin&ccedil;&atilde;o &ndash; Healthy Workplaces Award 2024 &ndash; Locais de Trabalho Saud&aacute;veis" title="Menu: Distin&ccedil;&atilde;o &ndash; Healthy Workplaces Award 2024 &ndash; Locais de Trabalho Saud&aacute;veis" src="https://www.ine.pt/img/OPP_HWA24_Selos_Horizontal_RGB_policromatico_2.png"></a>
+            </li>
+            <li class="col-md-2 col-sm-3 col-xs-6">
+               <a href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_segpremio"><img class="img-responsive" style="padding:15px;" alt="Pr&eacute;mios de Seguran&ccedil;a 2024 - Security Magazine" title="Manu: Pr&eacute;mios de Seguran&ccedil;a 2024 - Security Magazine" src="https://www.ine.pt/img/premio_sem%20_fundo.png"></a>
+            </li>
+            <li class="col-md-2 col-md-offset-4 col-sm-3 col-xs-6">
+               <a href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_sgicertificacao"><img class="img-responsive" style="padding:15px;" alt="Certifica&ccedil;&atilde;o pela ISO/IEC 27001:2022 do Sistema de Gest&atilde;o de Seguran&ccedil;a de Informa&ccedil;&atilde;o do INE" title="Menu: Certifica&ccedil;&atilde;o pela ISO/IEC 27001:2022 do Sistema de Gest&atilde;o de Seguran&ccedil;a de Informa&ccedil;&atilde;o do INE" src="https://www.ine.pt/img/apcer.png"></a>
+            </li>
+            <li class="col-md-2 col-sm-3 col-xs-6">
+               <a href="/xportal/xmain?&amp;xpid=INE&amp;xpgid=ine_inst_sgicertificacao"><img class="img-responsive" style="padding:15px;" alt="Sistema de Gest&atilde;o Integrado do INE - Certifica&ccedil;&atilde;o ISO 9001 e 27001" title="Menu: Sistema de Gest&atilde;o Integrado do INE - Certifica&ccedil;&atilde;o ISO 9001 e 27001" src="https://www.ine.pt/img/ISO_9001_IQNET_COR.png"></a>
+            </li>
+         </ul>
+      </div>
+
+      <div class="container">
+ <!-- <div align="center">
+	<a target="_Blank" href="https://eportugal.gov.pt/"><img alt="ePortugal" title="ePortugal" class="img-responsive" src="/img/banner_eportugal.png" title="ePortugal"></a>
+ </div>   -->
+         <br>
+         <p class="pull-right rodape-copyright"><a title="Declara&ccedil;&atilde;o de Acessibilidade e Usabilidade" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_inst_acess_usabilidade">Acessibilidade</a> | <a title="Copyright &copy;" href="/xportal/xmain?xpid=INE&amp;xpgid=ine_cont_inst&amp;INST=3585857">Copyright &copy; Instituto Nacional de Estat&iacute;stica</a></p>
+      </div>
+   </div>
+   <!--/.footer-bottom-->
+</footer>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://matomo.ine.pt/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '2']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<noscript><p><img referrerpolicy="no-referrer-when-downgrade" src="https://matomo.ine.pt/matomo.php?idsite=2&amp;rec=1" style="border:0;" alt="" /></p></noscript>
+<!-- End Matomo Code -->
+</body>
+</html>

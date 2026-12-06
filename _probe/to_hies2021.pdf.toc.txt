@@ -1,0 +1,456 @@
+
+===== to_hies2021.pdf 0 =====
+TONGA 2021 
+HOUSEHOLD INCOME 
+AND EXPENDITURE 
+SURVEY REPORT 
+TONGA STATISTICS DEPARTMENT
+GOVERNMENT OF TONGA
+Kingdom of Tonga
+===== to_hies2021.pdf 1 =====
+
+===== to_hies2021.pdf 2 =====
+TONGA 2021 
+HOUSEHOLD INCOME 
+AND EXPENDITURE 
+SURVEY REPORT 
+TONGA STATISTICS DEPARTMENT
+GOVERNMENT OF TONGA
+ 
+Noumea, New Caledonia
+January 2023
+Authored by: Olivier Menaouer and Michael Sharp, Pacific Community (SPC)
+===== to_hies2021.pdf 3 =====
+© Pacific Community (SPC), the Tonga Statistics Department (TSD) 2022
+All rights for commercial/for profit reproduction or translation, in any form, reserved. SPC and TSD 
+authorise the partial reproduction or translation of this material for scientific, educational or research 
+purposes, provided that SPC and TSD, and the source document are properly acknowledged. 
+Permission to reproduce the document and/or translate in whole, in any form, whether for 
+commercial/for profit or non-profit purposes, must be requested in writing. Original SPC and TSD 
+artwork may not be altered or separately published without permission.
+Disclaimer: While efforts have been made to ensure the accuracy and reliability of the material contained in 
+this report, SPC and TSD cannot guarantee that the information is free from errors and omissions, and does 
+not accept any liability, contractual or otherwise, for the content of this report or any consequences arising 
+from its use.
+Original text: English
+Pacific Community Cataloguing-in-publication data
+Menaouer, Olivier
+Tonga 2021 household income and expenditure survey report / authored by Olivier Menaouer and 
+Michael Sharp
+1. Households – Tonga – Statistics.
+2. Income – Tonga – Statistics.
+3. Household surveys – Tonga – Statistics.
+4. Cost and standard of living – Tonga – Statistics.
+5. Consumption (Economics) – Tonga – Statistics.
+I. Menaouer, Olivier II. Sharp, Michael III. Title IV. Pacific Community V. Tonga. Statistics Department
+339.4099612                            AACR2
+                                                                                                                
+ISBN: 978-982-00-1476-3
+Design and layout by Gaëlle Le Gall-Queguineur
+Photo cover credit: Flickr, Robin Ducker
+Prepared for publication at SPC’s Headquarters, 
+B.P . D5, 98 848, Noumea Cedex, New Caledonia
+===== to_hies2021.pdf 4 =====
+iii
+TONGA 2021 HIES REPORT
+CONTENTS
+ACRONYMS ..................................................................................................................................................................IV
+ACKNOWLEDGMENTS ...................................................................................................................................................X
+EXECUTIVE SUMMARY  .................................................................................................................................................XI
+Population...........................................................................................................................................................................................xi
+Household expenditure ................................................................................................................................................................xii
+Household income .......................................................................................................................................................................xiv
+1.  POPULATION AND HOUSEHOLD PROFILE ..................................................................................................................1
+1.1.  Population profile ....................................................................................................................................................................1
+1.2.  Household characteristics ..................................................................................................................................................17
+2.  HOUSEHOLD EXPENDITURE ....................................................................................................................................31
+2.1.  Total household expenditure ............................................................................................................................................31
+2.2.  Average and median household expenditure ...........................................................................................................34
+2.3.  Composition of household expenditure ......................................................................................................................34
+2.4.  Main expenditure items  .....................................................................................................................................................39
+3.  HOUSEHOLD INCOME .............................................................................................................................................46
+3.1.  Total household income .....................................................................................................................................................46
+3.2.  Average and median income ...........................................................................................................................................48
+3.3.  Composition of household income ...............................................................................................................................49
+3.4.  Main income items ...............................................................................................................................................................51
+4.  ADDITIONAL ANALYSES ..........................................................................................................................................56
+4.1.  Comparing indicators from the 2015 and 2021 HIES ................................................................................................56
+APPENDIX 1: SAMPLING ERRORS ................................................................................................................................64
+Relative sampling errors for expenditure aggregates ......................................................................................................64
+Relative sampling errors for income aggregates ...............................................................................................................68
+APPENDIX 2: POPULATION TABLES ..............................................................................................................................71
+APPENDIX 3: HOUSEHOLD TABLES ..............................................................................................................................79
+APPENDIX 4: EXPENDITURE TABLES ............................................................................................................................84
+APPENDIX 5: INCOME TABLES....................................................................................................................................105
+CONTACT ....................................................................................................................................................................121
+===== to_hies2021.pdf 5 =====
+iv
+TONGA 2021 HIES REPORT
+ACRONYMS
+COICOP Classification of individual consumption according to purpose
+CPI Consumer price index
+CAPI Computer assisted personal interview
+GDP Gross domestic product
+HH Household
+HIES Household income and expenditure survey
+ISCO International standard classification of occupations
+ISIC International standard industrial classification of all economic 
+activities
+NA National accounts
+NEC Not elsewhere classified
+NGO Non-Government Organisations
+NSO National Statistical Office
+OA Own account
+OO Owner occupied
+PACCOI Pacific classification of income
+PAPI Paper-based personal interview
+PHC Population and housing census
+PICTs Pacific Island countries and territories
+PPS Probability proportional to size
+PSU Primary sampling unit
+RSE Relative sampling error
+SE Standard error
+SPC Pacific Community
+SDG Sustainable Development Goals
+SWP Seasonal Worker Programme
+TA Technical assistance
+TOP Tongan Pa’anga
+UN United Nations
+===== to_hies2021.pdf 6 =====
+v
+TONGA 2021 HIES REPORT
+LIST OF TABLES
+Table 1.  Average annual household expenditure (TOP) by COICOP Division .........................................................xv
+Table 2.  Average annual household income (TOP) by PACCOI Division ..................................................................xvi
+Table 3.  2021 estimated population of Tonga (persons), by strata, broad age group and sex...........................1
+Table 4.  Demographic characteristics of the population .................................................................................................3
+Table 5.  Number of private travel events reported as being undertaken by households in the last 
+12-months .........................................................................................................................................................................................21
+Table 6.  Percentage of households providing different types of financial support .............................................21
+Table 7 .  Annual number of remittances received by households ...............................................................................23
+Table 8.  Total annual household expenditure, by population group and expenditure source (TOP) ...........32
+Table 9.  Total annual household expenditure, by population group and COICOP division (TOP)..................33
+Table 10.  Total annual household income, by population group and income source ........................................47
+Table 1 1.  Total annual household income by population group and PACCOI division .......................................47
+Table 12.  Comparison of households involved in primary activities between 2015-2021 .................................56
+Table 13.  Comparison of income between 2015 and 2021 by PACCOI division .....................................................58
+Table 14.  Total monthly intermediate expenditure on primary activities ................................................................60
+Table 15.  Gini coefficient .............................................................................................................................................................63
+Table 16.  Average household expenditure and RSE by COICOP division .................................................................64
+Table 17 .  Average household expenditure and RSE by COICOP group .....................................................................65
+Table 18.  Average household expenditure and RSE by COICOP class .......................................................................66
+Table 19.  Average household income and RSE by PACCOI division ...........................................................................69
+Table 20.  Average household income and RSE by PACCOI group ..............................................................................69
+Table 21.  Average household income and RSE by PACCOI class ..................................................................................70
+Table 22.  Reason for never attending school (number of persons aged 3+) ..........................................................71
+Table 23.  People with illness who were prevented from undertaking their usual activities (number of 
+persons) .............................................................................................................................................................................................72
+Table 24.  People with illness who suffered loss of earning (number of persons)..................................................73
+Table 25.  Individuals aged 5+ having functional challenges, by domain, and following Washington Group 
+cut-off thresholds ...........................................................................................................................................................................74
+Table 26.  Location of Internet access (internet users aged 10+ reported up to 3 locations) ............................75
+Table 27 .  Industry of main employment activity (number of persons aged 15+) .................................................76
+Table 28.  Occupation of main employment activity (number of persons aged 15+) ..........................................78
+Table 29.  Household using at least one of the following energy sources (number of HHs)..............................79
+Table 30.  Main drinking source (number of HHs) ..............................................................................................................80
+Table 31.  Main sanitation facility (number of HHs) ............................................................................................................81
+Table 32.  Nearest health facility (number of HHs) .............................................................................................................82
+Table 33.  Mode of transport to nearest health facility (number of HHs) ..................................................................83
+Table 34.  Total monthly household expenditure (incl. transfers; TOP), by COICOP division .............................84
+Table 35.  Average monthly household expenditure by source of expenditure (TOP) ........................................85
+===== to_hies2021.pdf 7 =====
+vi
+TONGA 2021 HIES REPORT
+Table 36.  Average monthly household expenditure by COICOP division (TOP) ...................................................86
+Table 37 .  Average annual per capita expenditure, by source of expenditure (TOP) ............................................87
+Table 38.  Average annual per capita expenditure by COICOP division (TOP) ........................................................88
+Table 39.  Total annual household expenditure, by COICOP Class (TOP) ...................................................................89
+Table 40.  Total annual household expenditure, by COICOP Class (TOP , cont’) ......................................................93
+Table 41.  Households incurring expenditure by COICOP class (% of HH).................................................................97
+Table 42.  Households incurring expenditure by COICOP class (% of HH, cont’) ..................................................101
+Table 43.  Total monthly household income, by PACCOI division (TOP) ..................................................................105
+Table 44.  Average monthly household income, by source of income (TOP) ........................................................106
+Table 45.  Average monthly household income, by PACCOI division (TOP) ...........................................................107
+Table 46.  Average annual per capita income by income source (TOP) ...................................................................108
+Table 47 .  Average annual per capita income by PACCOI division (TOP) .................................................................109
+Table 48.  Total annual household income, by PACCOI (TOP) ......................................................................................110
+Table 49.  Total annual household income), by PACCOI (TOP) (cont’) .......................................................................113
+Table 50.  Households incurring income by PACCOI (% of HH) ...................................................................................116
+Table 51.  Households incurring income by PACCOI (% of HH) (cont’) .....................................................................119
+===== to_hies2021.pdf 8 =====
+vii
+TONGA 2021 HIES REPORT
+LIST OF FIGURES
+Figure 1.  Distribution of the population by age, sex and strata ....................................................................................2
+Figure 2.  Percentage of the population who ever attended school ............................................................................4
+Figure 3.  Distribution of population by highest level of school attendance ............................................................4
+Figure 4.  Percentage of the population currently attending school ...........................................................................5
+Figure 5.  Percentage of the population that paid education-related expenses .....................................................5
+Figure 6.  Percentage of individuals (aged 15+) that received a scholarship .............................................................6
+Figure 7 .  Percentage of individuals with chronic health issues ......................................................................................6
+Figure 8.  Percentage of individuals with other types of health problems .................................................................7
+Figure 9.  Distribution of population by BMI categories ....................................................................................................7
+Figure 10.  Percent of individuals that paid health-related expenses ...........................................................................8
+Figure 1 1.  Distribution of population by disability status ................................................................................................8
+Figure 12.  Percentage of individuals that access the internet ........................................................................................9
+Figure 13.  Percentage of individuals using a mobile phone in the last 30 days ......................................................9
+Figure 14.  Percent of individuals owning a mobile phone ............................................................................................10
+Figure 15.  Percent of individuals owning a digital tablet ...............................................................................................10
+Figure 16.  Percent of individuals owning a laptop ...........................................................................................................10
+Figure 17 .  Consumed alcohol in the last 7 days ..................................................................................................................11
+Figure 18.  Consumed kava in the last 7 days .......................................................................................................................11
+Figure 19.  Percent of individuals having smoked tobacco in the last 7 days ...........................................................11
+Figure 20.  Distribution of population by main activity in the last 7-days ................................................................12
+Figure 21.  Distribution of population mainly undertaking primary actives in the last 7-days, by primary 
+activity ................................................................................................................................................................................................13
+Figure 22.  Individuals aged 15+ participating in fishing activities..............................................................................13
+Figure 23.  Percentage of individuals aged 15+, by fishing method in the last seven days................................14
+Figure 24.  Percentage of individuals aged 15+, by fishing location in the last 7 days  ........................................14
+Figure 25.  Percentage of individuals aged 15+, by fish class caught in the last 7 days .......................................15
+Figure 26.  Distribution of individuals (aged 15+) engaged in fishing activities selling their  ...........................15
+Figure 27 .  Individuals (aged 15+) participating in the production of handicraft ...................................................15
+Figure 28.  Percentage of individuals (aged 15+) producing handicrafts ..................................................................16
+Figure 29.  Percentage of individuals (aged 15+) engaged in handicraft production that are selling their 
+products ............................................................................................................................................................................................16
+Figure 30.  Distribution of tenure status of the dwelling in which the household resides .................................17
+Figure 31.  Distribution of kitchen location...........................................................................................................................18
+Figure 32.  Main source of lighting ...........................................................................................................................................18
+Figure 33.  Main source of cooking energy ...........................................................................................................................19
+Figure 34.  Percentage of households with access to an improved source of drinking water ..........................19
+===== to_hies2021.pdf 9 =====
+viii
+TONGA 2021 HIES REPORT
+Figure 35.  Percentage of households with access to a handwash basin with clean water and soap ............20
+Figure 36.  Percentage of households owning vehicle, by vehicle type ....................................................................20
+Figure 37 .  Percentage of households receiving remittances in the last 12-months .............................................22
+Figure 38.  Distribution of origin of total remittances received ....................................................................................22
+Figure 39.  Distribution of the relationship of the sender of remittances to the household head ..................24
+Figure 40.  Percentage of households participating in livestock activities ...............................................................24
+Figure 41.  Percentage of live stock participating households rearing different classes of livestock..............25
+Figure 42.  Percentage of livestock-raising households selling their livestock products ....................................25
+Figure 43.  Percentage of households participating in agricultural activities..........................................................26
+Figure 44.  Tenure status of agricultural land .......................................................................................................................26
+Figure 45.  Percentage of households harvesting vegetables / percentage of harvesting-households that 
+sell vegetables .................................................................................................................................................................................27
+Figure 46.  Main vegetables harvested during the last 30 days by households .....................................................27
+Figure 47 .  Percentage of households harvesting root crops / percentage of harvesting-households that 
+sell root crops ..................................................................................................................................................................................28
+Figure 48.  Distribution of root crops harvested during the last 30 days by households ...................................28
+Figure 49.  Percentage of households harvesting fruit / percentage of harvesting-households that sell fruit  
+  .....................................................................................................................................................................................................29
+Figure 50.  Distribution of  fruit harvested during the last 30 days by households ...............................................29
+Figure 51.  Percentage of households harvesting other plants / percentage of harvesting-households that 
+sell other plants ...............................................................................................................................................................................30
+Figure 52.  Distribution of main other plants harvested during the last 30 days by households ....................30
+Figure 53.  Total monthly household expenditure (million TOP) by population group .......................................34
+Figure 54.  Average and median monthly household expenditure ............................................................................34
+Figure 55.  Composition of household expenditure, by COICOP divisions 1 to 12 and cash transfers ...........35
+Figure 56.  Composition of expenditure, by expenditure source ................................................................................36
+Figure 57 .  Percentage of total household expenditure, by COICOP divisions and expenditure source .......38
+Figure 58.  Average and median monthly household expenditure on food and non-alcoholic beverages 39
+Figure 59.  Composition of household expenditure on food and non-alcoholic beverages, by COICOP class  
+  .....................................................................................................................................................................................................39
+Figure 60.  Composition of household expenditure on food and non-alcoholic beverages, by COICOP class 
+and source ........................................................................................................................................................................................41
+Figure 61.  Average and median monthly household expenditure on housing, water and energy ...............42
+Figure 62.  Composition of household expenditure on housing, water and energy (COICOP division 4) ....42
+Figure 63.  Percentage of households reporting expenditure on transportatio (COICOP division 7) ............43
+Figure 64.  Average and median monthly household expenditure on transportation (COICOP division 7) 43
+Figure 65.  Composition of household expenditure on transportation (COICOP division 7) ............................44
+Figure 66.  Percentage of households reporting expenditure on alcohol, tobacco and kava (COICOP 
+division 2) ..........................................................................................................................................................................................44
+===== to_hies2021.pdf 10 =====
+ix
+TONGA 2021 HIES REPORT
+Figure 67 .  Average and median monthly household expenditure on alcohol, tobacco and kava (COICOP 
+division 2) ..........................................................................................................................................................................................45
+Figure 68.  Composition of household expenditure on alcohol, tobacco and kava (COICOP division 2) .....45
+Figure 69.  Total monthly household income (million TOP) by population group ................................................48
+Figure 70.  Average and median monthly household income ......................................................................................49
+Figure 71.  Distribution of household income, by PACCOI division .............................................................................50
+Figure 72.  Distribution of household income, by PACCOI group ................................................................................50
+Figure 73.  Percentage of total household income, by PACCOI group and income source ................................51
+Figure 74.  Percentage of household receiving income from employee benefits .................................................51
+Figure 75.  Average and median monthly household income from employee benefits ....................................52
+Figure 76.  Distribution of household income from employee benefits, by PACCOI ............................................52
+Figure 77 .  Percentage of household receiving income from primary activities ....................................................53
+Figure 78.  Average and median monthly household income from primary activities .......................................53
+Figure 79.  Distribution of household income from primary activities, by PACCOI ...............................................54
+Figure 80.  Distribution of source of primary income .......................................................................................................54
+Figure 81.  Percentage of household receiving income from businesses .................................................................55
+Figure 82.  Comparison of source of expenditure between 2015 and 2021 .............................................................56
+Figure 83.  Comparison of expenditure between 2015 and 2021 by COICOP division ........................................57
+Figure 84.  Comparison of food expenditure distribution between 2015 and 2021 by COICOP class ...........57
+Figure 85.  Comparison of cash income distribution between 2015 and 2021, by primary activity................58
+Figure 86.  Average household monthly estimates of actual and imputed rents, by population group ......59
+Figure 87 .  Percentage of households reporting incurring intermediate expenditure ........................................59
+Figure 88.  Composition of non-consumption expenditure, by COICOP Group ....................................................60
+Figure 89.  Distribution of population by national expenditure quintile ..................................................................62
+Figure 90.  Lorenz curve ...............................................................................................................................................................63
+===== to_hies2021.pdf 11 =====
+x
+TONGA 2021 HIES REPORT
+ACKNOWLEDGMENTS
+I am delighted to present you the analytical report of the 2021 Household Income and Expenditure 
+Survey (HIES) of Tonga.
+This is the fourth HIES that was undertaken by Tonga Statistics Department (TSD). The previous 
+HIES took place in 2001, 2009, and 2015. The survey was carried out for eleven months starting from 
+January 2021 to November of the same year to cover seasonality of income and expenditure. 2,130 
+households were nationally surveyed.
+The main objective of this survey is the assess the level, structure and trends in the economic 
+well-being of Tongan households as well as to evaluate the impact and achievement of the 
+Government’s social and economic policies that are in place. In addition to that, the new HIES data 
+will provide sturdy guidelines that will inform the Government’s current and future development 
+policies for Tonga. Finally, HIES data will be used to update crucial information such as expenditure 
+and income patterns as well as Consumer Price Index (CPI) and National Accounts. It is thus hoped 
+that this publication will provide key information for policymakers, planners, and the general public. 
+Conducting a survey of this complexity posed immense challenges for the department. From 
+Headquarters in Statistics Nuku’alofa Office, Telekaki Latavao, Principal Statistician (HIES Manager) 
+coordinated all HIES activities with the support and guidance provided by the Pacific Community 
+(SPC). Former Government Statistician for his leadership, and guidance in the success of the survey 
+operation.
+I am grateful to all permanent and temporary staffs who participated in this survey. Sincere, thanks go 
+out to the field supervisors and enumerators who worked tirelessly to ensure that the data collected 
+was timely and of very good quality.
+My appreciation is extended to the World Bank, through the International Development Association 
+project P169122, for the Statistical and Capacity Building in Tonga Project, including full financing of 
+HIES 2021.
+I also wish to acknowledge the contribution made by SPC. Their post-enumeration input was jointly 
+financed by the Australian Government, through Australian Centre for International Agricultural
+Research project FIS 2018/155. Many thanks to them and to the International Labour Organization 
+(ILO) and the Food and Agriculture Organization (FAO) for their precious technical assistance.
+Last but not least, I would like to sincerely thank the household members from those 2,130 successfully 
+surveyed households for their patience and cooperation that provided the detailed information 
+needed in this survey. Without their full cooperation, the survey would not have been a success.
+  
+.......................     
+Sione Lolohea 
+Acting Government Statistician 
+
+===== to_hies2021.pdf 12 =====
+xi
+TONGA 2021 HIES REPORT
+SURVEY METHODOLOGY 
+HIES collects a wealth of information on household expenditure, income, own-account production 
+and consumption.
+HIES also collects information on sectoral and thematic areas, such as gender, education, health, labour, 
+primary activities, transport, information and communication and cash transfers and remittances. 
+The HIES data will be used to:
+	derive expenditure weights for the revision of the Consumer Price Index (CPI);
+	supplement the data available for use in compiling official estimates of various components 
+in the System of National Accounts; and
+	gather information on welfare and food security in Tonga.
+The data will inform indicators under the United Nations Sustainable Development Goals (SDGs) and 
+to guide social and economic policy.
+The HIES was implemented over an 1 1-month period, from January to November 2021. The survey 
+was implemented over such a long period to capture seasonal fluctuations in income, expenditure, 
+consumption and production patterns.
+The survey scope was all occupied private households in Tonga.
+The sampling approach was two stage stratified sampling. The sample was designed for the 
+reporting of expenditure and income aggregates at national level, urban/rural level and strata level 
+(6 geographical domains). The sample frame used was the 2016 population census.
+Fieldwork was carried out by 7 enumeration teams under the management of Tonga Statistics 
+Department. The questionnaire was administered via face-to-face interviews with data entry using 
+Survey Solutions Computer Assisted Personal Interview (CAPI) software. The questionnaire was 
+divided into 26 main modules as follows:
+1. Household ID
+2. Demographic characteristics
+3. Education
+4. Health
+5. Functionality
+6. Communication
+7. Alcohol and tobacco
+8. Other individual expenses
+9. Labour force
+10. Fisheries 
+11. Handicraft and home processed food
+12. Dwelling characteristics
+13. Assets
+14. Home maintenance
+15. Vehicle
+16. International trips
+17. Domestic trips
+18. Household services
+19. Financial support
+20. Other household expenditure
+21. Ceremonies
+22. Remittances
+23. Food insecurity
+===== to_hies2021.pdf 13 =====
+xii
+TONGA 2021 HIES REPORT
+24. Livestock & aquaculture
+25. Agriculture 
+26. Legal services.
+Household food consumption was collected via 7-day food consumption recall. Only a sub sample 
+of the selected HIES sample was asked to fill a 2-week diary (in addition to the core recall HIES 
+questionnaire). But only the recall sections are used to compute the HIES outputs and aggregates as 
+the results from the diary were made for research purposes.
+For more detailed information regarding survey methodology (such as information on sample frame, 
+weighting, data collection as well as data processing), the questionnaire and technical documents 
+(e.g., classifications), please refer to the following documentation on the Pacific Data Hub – Microdata 
+Library: https://microdata.pacificdata.org/index.php/catalog/865.
+===== to_hies2021.pdf 14 =====
+xiii
+TONGA 2021 HIES REPORT
+EXECUTIVE SUMMARY 
+This Section provides a brief summary of the 2021 Household Income and Expenditure Survey (HIES), 
+which is followed by presentation of the results of the analysis of the 2021 HIES, in relation to:
+	Population and household profile 
+	Household expenditure 
+	Household income
+	Additional analysis
+The analysis aims to present the patterns of HH income, expenditure, consumption, production, and 
+economic activity by population groups. This section also includes a series of statistical tables and 
+appendices.
+This report presents information, such as HH income and expenditure, by the following population 
+groups:
+i. Strata: geographic domain for each of the six sampling clusters of Tonga. This allows us to 
+understand the characteristics of HHs in the different islands of Tonga.
+ii. Urban-rural: geographic domain of areas defined as urban (Kolofo’ou, Ma’ufanga and 
+Kolomotu’a) and those defined as rural (rest of Tongatapu and other islands).
+iii. Sex of main respondent:  the gender of the ‘reference person’, or the person identified  by the 
+respondent(s) to be the HH head and the person listed first on the HH listing.
+iv. Age of main respondent: the age group from which the ‘reference person’ belongs to.
+v. Household with person with disability : HHs that have at least one HH member with a 
+disability as defined by the Washington Group1. 
+vi. Household expenditure quintile: HHs ranked by their per capita expenditure (consumption 
+expenditure and transfers are included while intermediate and non-consumption expenditure is 
+excluded) and put into five groups with group 1 having the lowest expenditure and group 5 
+having the highest expenditure.
+This summary provides an overview of Tonga’s population structure and distribution and HH 
+expenditure and income. All income and expenditure estimates are reported in Tongan Pa’anga 
+(TOP), unless otherwise specified. Through the application of sampling weights, all reported results 
+are extrapolated to be representative the total population.
+Population
+Based on the 2021 Population and Housing Census figures, Tonga has a total of 18,847 occupied 
+private HHs with a population of 100,179 persons. 
+As per the 2021 HIES, the average HH size is 5.3 persons and Tonga has a sex ratio of 94, meaning that 
+there are 94 males for every 100 females. The median age of the population is 22 and 35% of the 
+population is aged less than 15 years old. Tonga’s dependency ratio is estimated to be 74, meaning 
+that for every 100 working-aged persons, there are 74 dependents.
+The main activity in the past 7 days for the population aged 15+ was “Taking care of the HH and 
+family”, with 32% of persons reporting this as their main activity. Following this, 31% reported 
+undertaking employment-related activities, 15% were students while another 9% reported working 
+1  https://www.washingtongroup-disability.com/
+===== to_hies2021.pdf 15 =====
+xiv
+TONGA 2021 HIES REPORT
+in farming and raising animals. 
+Around 80% of HHs were participating in primary activities: 63% participated in agricultural activities, 
+10% in fisheries, 64% in livestock. Another 37% of HHs participated in handicraft/home-processed 
+food production. 
+Household expenditure
+Total annual HH expenditure in Tonga is estimated to be TOP1,059 million (average of TOP56,149 and 
+a median of TOP48,032). 87% of HH expenditure is consumption expenditure, with the remaining 13% 
+being classified as transfers. 
+In terms of consumption source, 69% is cash based (cash purchased goods and services), 16% is gifts, 
+9% is rents (actual and imputed), 5% is own account production (home production for subsistence 
+purposes) and 0.1% is exchange (barter).
+Consumption expenditure is mainly dedicated to food and non-alcoholic beverages which represents 
+one third of the total consumption expenditure. Housing accounts for 14% of total HH expenditure, 
+Transfers account for another 13%. The lowest share of total HH expenditure was on Education and 
+Health which respectively represent 1.1% and 0.2%. 
+The distribution of HH expenditure is not even and there’s a degree of inequality – in terms of total HH 
+expenditure – among different population groups of Tonga. More than 50% of total HH expenditure 
+in Tonga is accounted for by 40% of the population.

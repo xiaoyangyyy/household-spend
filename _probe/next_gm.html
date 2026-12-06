@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
+<!--[if IE 9 ]><html class="ie ie9" lang="en"> <![endif]-->
+<html lang="en">
+<!--<![endif]--><head>
+
+<!-- Basic Page Needs -->
+<meta charset="utf-8">
+<title>GBoS - Disseminating Impartial, Timely and Accurate Statistics Data</title>
+<meta name="description" content="GBoS - Disseminating Impartial, Timely and Accurate Statistics Data">
+<!-- Favicons-->
+<link rel="shortcut icon" href="/img/favicon.png" type="image/x-icon"/>
+<link rel="apple-touch-icon" type="image/x-icon" href="/img/favicon-57x57.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="/img/favicon.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="/img/favicon.png">
+<link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="/img/favicon.png">
+
+<!-- Mobile Specific Metas -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- CSS -->
+<link href="/vendor/bootstrap-3.3.7/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/vendor/font-awesome/css/font-awesome.css" rel="stylesheet" />
+<link href="/vendor/material-design-iconic-font/css/material-design-iconic-font.min.css" rel="stylesheet" />
+<link href="/vendor/fancybox/source/jquery.fancybox.css?v=2.1.4" rel="stylesheet" />
+<link href="/css/megamenu.css" rel="stylesheet" />
+
+<!-- REVOLUTION BANNER CSS SETTINGS -->
+<link href="/css/fullwidth.css" rel="stylesheet" media="screen" />
+<link href="/vendor/rs-plugin/css/settings.css" rel="stylesheet" media="screen" />
+
+<link href="/map/map.css" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Pragati+Narrow" rel="stylesheet"> 
+
+<!--[if lt IE 9]>
+<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+
+<!-- Jquery -->
+<script src="/js/jquery.js"></script>
+<!-- Support media queries for IE8 -->
+<script src="/js/respond.min.js"></script>
+
+<!-- HTML5 and CSS3-in older browsers-->
+<script src="/js/modernizr.custom.17475.js"></script>
+
+<!--[if IE 7]>
+  <link rel="stylesheet" href="font-awesome/css/font-awesome-ie7.min.css">
+<![endif]-->
+
+
+<link href="/src/jquery-sticklr-1.4-light-color.css" rel="stylesheet" type="text/css" media="screen,projection" >
+
+<link type="text/css" href="/src/css/helvetica.css" rel="stylesheet" media="all">
+
+
+<link href="/vendor/bootstrap-dialog/css/bootstrap-dialog.min.css" rel="stylesheet" />
+<link href="/vendor/bootstrap-select-1.12.4/css/bootstrap-select.min.css" rel="stylesheet" />
+<link href="/vendor/awesome-bootstrap-checkbox/awesome-bootstrap-checkbox.css" rel="stylesheet" type="text/css" />
+
+<link href="/css/style.css" rel="stylesheet" />
+<link href="/css/ticker.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/css/comment.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/css/default.css?v=20230319" rel="stylesheet" type="text/css" media="all" />
+
+
+
+<style type="text/css">
+.p-0 {
+	padding: 0;
+}
+.bg-black {
+	background-color: #000;
+}
+.marquee {
+	width: 100%;
+	font-size:16px;
+	margin: 0 auto;
+	padding:10px 0px;
+	overflow: hidden;
+	white-space: nowrap;
+	box-sizing: border-box;
+}
+.marquee a {
+	display: inline-block;
+	padding:0 20px;
+}
+.marquee span {
+	display: inline-block;
+	padding:0 5px;
+}
+.marquee span:nth-child(2){
+	color:#fff;
+}
+.marquee  a img {
+	padding:0px 10px;
+}
+.marquee a:hover {
+	background: #699bf4;
+	color: #fff;
+}
+.marquee:hover {
+    animation-play-state: paused
+}
+</style>
+<link
+rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+/>
+<style type="text/css">
+.kpi {
+    position: relative;
+    margin:10px;
+    padding:10px;
+    background:#fff;
+    border-radius:5px;
+    border:2px solid #ccc;
+}
+.kpi-text {
+    margin:0 80px 0 0;
+}
+.kpi-value {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff7700;
+}
+.kpi-unit {
+}
+.sparkline-chart {
+    height: 100px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+.swiper-wrapper {
+    padding-bottom: 20px;
+}
+</style>
+</head>
+
+<body>
+<!--[if !IE]><!--><script>if(/*@cc_on!@*/false){document.documentElement.className+=' ie10';}</script><!--<![endif]--> <!-- Border radius fixed IE10-->
+
+<header>
+	<div class="container">
+   	  <div class="row">
+    	<div class="col-md-4 col-sm-4" id="logo"><a href="/"><img src="/img/logo-gbos.png" alt="GBoS Logo"></a></div>
+        <div class="col-md-8 col-sm-8">
+        
+        	<div id="phone" class="hidden-xs"><strong>(+220) 4377847</strong>Customer Support</div>
+            
+            <div id="menu-top">
+            	<ul>
+								<li><a href="/about-us">About GBoS</a></li>
+								<li><i class="fa fa-envelope"></i> <a href="/contact-us">Contact Us</a></li>
+								
+								<li><i class="fa fa-unlock"></i> <a href="" class="btn-login">Login</a></li>
+								<li><i class="fa fa-user"></i> <a href="" class="btn-signup">Signup</a></li>              </ul>
+							<div class="search-box">
+								<form action="/search" method="get">
+								<div class="input-group">
+									<input type="text" name="kw" class="form-control kw" placeholder="Search &hellip;" />
+									<div class="input-group-btn">
+										<button type="submit" class="btn btn-primary"><i class="fa fa-search"></i></button>
+									</div>
+								</div>
+								</form>
+           		</div>
+            </div>
+
+        </div><!-- End col-md-8-->
+        </div><!-- End row-->
+    </div><!-- End container-->
+</header><!-- End Header-->
+
+<div class="nav-block">
+	<nav>
+			<div class="megamenu_container">
+			<a id="megamenu-button-mobile" href="#">Menu</a><!-- Menu button responsive-->
+				
+				<!-- Begin Mega Menu Container -->
+				<ul class="megamenu">
+					
+					<li><a href="/" class="nodrop-down">Home</a></li>
+					<li class="drop-normal"><a href="javascript:void(0)" class="drop-down">About Us</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/about-gbos" target="">About GBoS</a></li><li><a href="/management" target="">Management</a></li><li><a href="/contact-us" target="">Contact Us</a></li></ul>
+					</div></li><li class=""><a href="javascript:void(0)" class="drop-down">Data Categories</a>
+					<div id="icon-menu" class="drop-down-container">					
+						<div class="row">
+							<div class="col-sm-12">
+								<ul class="tabs-content">			
+									<li class="active" id="section-1">
+										<div class="indicator-menu">
+											<div class="row"><div class="col-sm-4"><a href="/data/1-macroeconomic-and-financial-data" title="Macroeconomic And Financial Data"><i class="fa fa-money"></i>Macroeconomic And Financial Data</a></div><div class="col-sm-4"><a href="/data/2-education" title="Education"><i class="fa fa-graduation-cap"></i>Education</a></div><div class="col-sm-4"><a href="/data/3-health" title="Health"><i class="fa fa-ambulance"></i>Health</a></div><div class="col-sm-4"><a href="/data/4-demographic-and-socio-economic" title="Demographic And Socio-Economic"><i class="fa fa-users"></i>Demographic And Socio-Economic</a></div><div class="col-sm-4"><a href="/data/5-tourism" title="Tourism"><i class="fa fa-suitcase"></i>Tourism</a></div><div class="col-sm-4"><a href="/data/6-agriculture-nutrition-and-food-insecurity" title="Agriculture, Nutrition, and Food Insecurity"><i class="fa fa-tree"></i>Agriculture, Nutrition, and Food Insecurity</a></div>
+											</div>
+										</div>
+									</li>			
+								</ul>
+					  		</div>			
+						</div>
+					</div></li><li class="drop-normal"><a href="javascript:void(0)" class="drop-down">Opportunities</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/jobs" target="">Jobs</a></li></ul>
+					</div></li><li class="drop-normal"><a href="javascript:void(0)" class="drop-down">Media</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/news" target="">News</a></li><li><a href="/data-stories" target="">Data Stories</a></li></ul>
+					</div></li><li class="drop-normal"><a href="javascript:void(0)" class="drop-down">Publications</a><div class="drop-down-container normal">
+						<ul class="list-menu-1"><li><a href="/downloads" target="">Downloads</a></li></ul>
+					</div></li><li><a href="https://gambia.opendataforafrica.org/bmgyepe/national-summary-data-page-nsdp" target="_blank" class="nodrop-down">Gambia Data Portal</a></li><li><a href="///microdata.gbosdata.org/index.php/home" target="" class="nodrop-down">GBoS Microdata Catalog</a></li>
+				</ul>
+			</div>
+		</nav></div>
+
+
+
+<div class="ticker-wrap">
+	<ul class="ticker"><li><i class=""></i> POVERTY RATE (Urban, 2020):  35.4%</li><li><i class=""></i> Nominal GDP 2024: GMD 169.0  billion</li><li><i class=""></i> GDP Per Capita 2024: USD 1,030</li><li><i class=""></i> Inflation Rate (September 2026):  6.1%</li><li><i class=""></i> POVERTY RATE (National, 2020):  53.4%</li><li><i class=""></i> Overall CPI (September 2026) , (January 2020=100):  186.21</li><li><i class=""></i> GDP Per Capita 2024: GMD 69,787</li><li><i class=""></i> Agriculture growth 2025 Quarter 4:  5.1%</li><li><i class=""></i> GDP Growth 2025 Quarter 4:  1.5 %</li><li><i class=""></i> Services Contribution to GDP 2023: 59.1%</li><li><i class=""></i> Industry Growth 2024: 0.9%</li><li><i class=""></i> Services Growth 2025 Quarter 4:  6.8%</li><li><i class=""></i> Food and Non-Alcoholic Beverages Index (September 2026):  208.06</li><li><i class=""></i> Services Growth 2024: 6.6%</li><li><i class=""></i> Non-Food Products and Services Index (September 2026):  161.58</li><li><i class=""></i> Agriculture Contribution to GDP 2024: 23.0%</li><li><i class=""></i> Industry Growth 2025 Quarter 4: 19.9%</li><li><i class=""></i> Agriculture Growth 2024: 8.8%</li><li><i class=""></i> PRODUCER PRICE INDEX (QUARTER 1) 2025: 163.52</li><li><i class=""></i> Industry Contribution to GDP 2024: 17.9%</li><li><i class=""></i> POVERTY RATE (Rural, 2020):  64.6%</li><li><i class=""></i> GDP Growth 2024: 6.0%</li><li><i class=""></i> PREVALENCE OF FOOD  INSECURITY (National, 2024):  24%</li><li><i class=""></i> Real GDP  2024: GMD 77.4 billion </li>
+	</ul>
+</div><div class="widget-1">
+				<section class="slider" style="overflow:hidden;">
+				   <div class="fullwidthbanner-container">
+								<div class="fullwidthbanner">
+									<ul>
+					<li data-transition="flyin" data-slotamount="1" data-masterspeed="300"  data-thumb="/media/slide/md/img-584863d3aa4625c40.jpg" data-delay="8000" >
+								<img src="/media/slide/img-584863d3aa4625c40.jpg" alt="Education">
+
+									 <div class="caption big_white lfl stl"
+									 data-x="right"
+									 data-y="380"
+									 data-speed="300"
+									 data-start="500"
+									 data-easing="easeOutExpo" data-end="8800" data-endspeed="300" data-endeasing="easeInSine">Welcome</div>
+									 
+						   <div class="caption lfb stl"
+									 data-x="right"
+									 data-y="450"
+									 data-speed="300"
+									 data-start="500"
+									 data-easing="easeOutExpo" data-end="8800" data-endspeed="300" data-endeasing="easeInSine" ><a href="/about-us" class="button_large">Learn More</a></div>
+						</li></ul></div></div></section></div><div class="widget-2"><div class="container-fluid p-0">   
+			<div class="bg-black">
+				<div class="marquee">
+					<div class="marquee-frame">
+						<span style="color:#fff;">KPIs</span><a href="/data/41-budgetary-central-government/1730-excise-duties-on-imported-goods"><span style="color:#ccc;">Excise Duties On Imported Goods (Gambian Dalasi): </span><span>28.56</span><span class="text-yellow p-lr5">Dec 2022 <span style="font-size:12px;color:#c690b3"><i class="fa fa-down-up"></i> -37.15%</span></span></a><a href="/data/13-national-accounts/193-public-administration-and-defence-compulsory-s"><span style="color:#ccc;">Public Administration And Defence; Compulsory Social Security (Gambian Dalasi): </span><span>1,964.00</span><span class="text-yellow p-lr5">2021 <span style="font-size:12px;color:#90c6bd"><i class="fa fa-arrow-up"></i> 5.69%</span></span></a><a href="/data/13-national-accounts/190-real-estate-activities"><span style="color:#ccc;">Real Estate Activities (Gambian Dalasi): </span><span>1,404.18</span><span class="text-yellow p-lr5">2021 <span style="font-size:12px;color:#90c6bd"><i class="fa fa-arrow-up"></i> 1.02%</span></span></a><a href="/data/13-national-accounts/177-fishing-and-aquaculture-current"><span style="color:#ccc;">Fishing And Aquaculture, Current (Gambian Dalasi): </span><span>11,357.01</span><span class="text-yellow p-lr5">2021 <span style="font-size:12px;color:#90c6bd"><i class="fa fa-arrow-up"></i> 22.84%</span></span></a><a href="/data/41-budgetary-central-government/1707-program"><span style="color:#ccc;">Program (Gambian Dalasi): </span><span>162.91</span><span class="text-yellow p-lr5">Dec 2021 <span style="font-size:12px;color:#c690b3"><i class="fa fa-down-up"></i> -109.89%</span></span></a>
+					 </div>
+				</div>
+			</div>
+		</div></div><div class="widget-4"><div class="container">
+<h3>&nbsp;</h3>
+
+<h3>Data Categories</h3>
+<div class="row">
+	<div class="col-md-4 col-sm-4">
+		<div class="box-style-2 green text-center" style="border-radius:5px;background-image:url(/media/indicator_category/economy63ce9c375d17e.jpg);background-size:cover;background-position:center bottom;">
+			<a href="/data/1-macroeconomic-and-financial-data" title="Macroeconomic And Financial Data" style="background:rgba(9, 154, 209, 0);border:4px solid rgba(9, 154, 209, 1);border-radius:5px;display:block;position:relative;min-height:120px;width:100%;padding:0;"><h4 style="background:#099ad1;position:absolute;bottom:0;right:0;left:0;padding:10px;margin:0;">Macroeconomic And Financial Data</h4></a>
+		</div>
+	</div>
+	
+	<div class="col-md-4 col-sm-4">
+		<div class="box-style-2 green text-center" style="border-radius:5px;background-image:url(/media/indicator_category/education.jpg);background-size:cover;background-position:center bottom;">
+			<a href="/data/2-education" title="Education" style="background:rgba(9, 154, 209, 0);border:4px solid rgba(9, 154, 209, 1);border-radius:5px;display:block;position:relative;min-height:120px;width:100%;padding:0;"><h4 style="background:#099ad1;position:absolute;bottom:0;right:0;left:0;padding:10px;margin:0;">Education</h4></a>
+		</div>
+	</div>
+	
+	<div class="col-md-4 col-sm-4">
+		<div class="box-style-2 green text-center" style="border-radius:5px;background-image:url(/media/indicator_category/health-and-nutrition.jpg);background-size:cover;background-position:center bottom;">
+			<a href="/data/3-health" title="Health" style="background:rgba(9, 154, 209, 0);border:4px solid rgba(9, 154, 209, 1);border-radius:5px;display:block;position:relative;min-height:120px;width:100%;padding:0;"><h4 style="background:#099ad1;position:absolute;bottom:0;right:0;left:0;padding:10px;margin:0;">Health</h4></a>
+		</div>
+	</div>
+	
+	<div class="col-md-4 col-sm-4">
+		<div class="box-style-2 green text-center" style="border-radius:5px;background-image:url(/media/indicator_category/population-and-demographics.jpg);background-size:cover;background-position:center bottom;">
+			<a href="/data/4-demographic-and-socio-economic" title="Demographic And Socio-Economic" style="background:rgba(9, 154, 209, 0);border:4px solid rgba(9, 154, 209, 1);border-radius:5px;display:block;position:relative;min-height:120px;width:100%;padding:0;"><h4 style="background:#099ad1;position:absolute;bottom:0;right:0;left:0;padding:10px;margin:0;">Demographic And Socio-Economic</h4></a>
+		</div>
+	</div>
+	
+	<div class="col-md-4 col-sm-4">
+		<div class="box-style-2 green text-center" style="border-radius:5px;background-image:url(/media/indicator_category/tourism63cea1d61a397.jpg);background-size:cover;background-position:center bottom;">
+			<a href="/data/5-tourism" title="Tourism" style="background:rgba(9, 154, 209, 0);border:4px solid rgba(9, 154, 209, 1);border-radius:5px;display:block;position:relative;min-height:120px;width:100%;padding:0;"><h4 style="background:#099ad1;position:absolute;bottom:0;right:0;left:0;padding:10px;margin:0;">Tourism</h4></a>
+		</div>
+	</div>
+	
+	<div class="col-md-4 col-sm-4">
+		<div class="box-style-2 green text-center" style="border-radius:5px;background-image:url(/media/indicator_category/agriculture.jpg);background-size:cover;background-position:center bottom;">
+			<a href="/data/6-agriculture-nutrition-and-food-insecurity" title="Agriculture, Nutrition, and Food Insecurity" style="background:rgba(9, 154, 209, 0);border:4px solid rgba(9, 154, 209, 1);border-radius:5px;display:block;position:relative;min-height:120px;width:100%;padding:0;"><h4 style="background:#099ad1;position:absolute;bottom:0;right:0;left:0;padding:10px;margin:0;">Agriculture, Nutrition, and Food Insecurity</h4></a>
+		</div>
+	</div>
+	</div></div>
+</div><div class="widget-3"><div class="container">
+<h3>&nbsp;</h3>
+
+<h3><strong>Key Performance Indicators</strong></h3>
+
+				<div class="swiper kpis">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+					<div class="box-style-1 ribbon-1 borders-1 kpi-1" style="padding: 10px;border: 4px solid rgba(9, 154, 209, 1)">
+            
+            <div class="kpi-text">
+				<div class="kpi-value">28.56</div>
+							<div class="kpi-unit"> Gambian Dalasi
+							 (Millions)</div>
+       		  	<div><a href="/data/41-budgetary-central-government/1730-excise-duties-on-imported-goods">Excise Duties On Imported Goods</a> (Dec 2022)</div>
+            </div><div class="sparkline-chart" data-values="58.78,40.17,26.33,48.77,32.73,33.00,31.53,37.98,39.18,28.56"></div>
+					</div></div>
+					<div class="swiper-slide">
+					<div class="box-style-1 ribbon-1 borders-1 kpi-1" style="padding: 10px;border: 4px solid rgba(9, 154, 209, 1)">
+            
+            <div class="kpi-text">
+				<div class="kpi-value">1,964.00</div>
+							<div class="kpi-unit"> Gambian Dalasi
+							 (Millions)</div>
+       		  	<div><a href="/data/13-national-accounts/193-public-administration-and-defence-compulsory-s">Public Administration And Defence; Compulsory Social Security</a> (2021)</div>
+            </div><div class="sparkline-chart" data-values="1614.43,1727.44,1503.49,1531.32,1360.72,1292.97,1428.46,1718.40,1852.26,1964.00"></div>
+					</div></div>
+					<div class="swiper-slide">
+					<div class="box-style-1 ribbon-1 borders-1 kpi-1" style="padding: 10px;border: 4px solid rgba(9, 154, 209, 1)">
+            
+            <div class="kpi-text">
+				<div class="kpi-value">1,404.18</div>
+							<div class="kpi-unit"> Gambian Dalasi
+							 (Millions)</div>
+       		  	<div><a href="/data/13-national-accounts/190-real-estate-activities">Real Estate Activities</a> (2021)</div>
+            </div><div class="sparkline-chart" data-values="1046.43,1119.59,1238.84,1251.17,1253.13,1286.27,1323.58,1345.70,1389.89,1404.18"></div>
+					</div></div>
+					<div class="swiper-slide">
+					<div class="box-style-1 ribbon-1 borders-1 kpi-1" style="padding: 10px;border: 4px solid rgba(9, 154, 209, 1)">
+            
+            <div class="kpi-text">
+				<div class="kpi-value">135.68</div>
+							<div class="kpi-unit"> Index
+							 (Units)</div>
+       		  	<div><a href="/data/8-disabled-category/101-alcoholic-beverages">Alcoholic Beverages</a> (2022M9)</div>
+            </div><div class="sparkline-chart" data-values="134.96,132.30,132.29,132.29,132.29,131.92,135.18,135.20,135.68,135.68"></div>
+					</div></div>
+					<div class="swiper-slide">
+					<div class="box-style-1 ribbon-1 borders-1 kpi-1" style="padding: 10px;border: 4px solid rgba(9, 154, 209, 1)">
+            
+            <div class="kpi-text">
+				<div class="kpi-value">11,357.01</div>
+							<div class="kpi-unit"> Gambian Dalasi
+							 (Millions)</div>
+       		  	<div><a href="/data/13-national-accounts/177-fishing-and-aquaculture-current">Fishing And Aquaculture, Current</a> (2021)</div>
+            </div><div class="sparkline-chart" data-values="2306.56,2513.47,2027.61,2759.50,3407.55,4682.87,5851.06,8237.67,8762.59,11357.01"></div>
+					</div></div>
+					<div class="swiper-slide">
+					<div class="box-style-1 ribbon-1 borders-1 kpi-1" style="padding: 10px;border: 4px solid rgba(9, 154, 209, 1)">
+            
+            <div class="kpi-text">
+				<div class="kpi-value">1,272.46</div>
+							<div class="kpi-unit"> Gambian Dalasi
+							 (Millions)</div>
+       		  	<div><a href="/data/41-budgetary-central-government/1707-program">Program</a> (Dec 2022)</div>
+            </div><div class="sparkline-chart" data-values="1975.70,765.00,1764.93,65.70,1410.60,341.93,705.30,162.91,1027.95,1272.46"></div>
+					</div></div>
+				</div>
+				<div class="swiper-pagination"></div>
+			  </div></div>
+</div><div class="widget-6"><div class="container">&nbsp;
+<h3><strong>Key Indicator of The Month</strong></h3>
+</div>
+
+<div class="container"><div class="row">
+			<div class="col-md-9">
+			<div class="col-right">
+			<div id="i_chart" style="display:block;"><div id="chart" style="width:100%;height:480px;"></div>
+			</div>
+			</div>
+
+			</div>
+			<div class="col-md-3">
+
+			<div class="col-right" style="padding:10px;margin-bottom:10px;">
+			<h5><a href="/data/35-vaccination/1613-children-12-23-months-who-received-all-basic-">Children 12-23 months who received all basic vaccinations - National</a></h5>
+			<div class="description"><p style="text-align: justify; text-justify: inter-word;">All <strong>basic vaccinations</strong> coverage: Percentage of children who received specific vaccines at any time before the survey (according to a vaccination card or the mother&#39;s report). To have received all basic vaccinations, a child must receive at least:</p>
+
+<ol style="margin-left: 3em" type="I">
+	<li style="text-align: justify;">I.&nbsp; One dose of BCG vaccine, which protects against tuberculosis;</li>
+	<li style="text-align: justify;">II. Three doses of DPT-containing vaccine (given as pentavalent), which protects against diphtheria, pertussis (whooping cough), and tetanus;</li>
+	<li style="text-align: justify;">III. Three doses of the polio vaccine, which protects against poliomyelitis; and</li>
+	<li style="text-align: justify;">IV. One dose of measles-containing vaccine (given as measles or measles/rubella), which protects against measles.</li>
+</ol>
+&nbsp;
+
+<p>Sample is living children aged 12-23 months or age 24-35 months.</p>
+</div>
+			<div style="margin-top:10px;"><a href="/data/35-vaccination/1613-children-12-23-months-who-received-all-basic-" class="btn btn-block btn-default"><b>View Details ...</b></a></div>
+			</div>
+
+			<div class="col-right" style="padding:10px;margin-bottom:10px;">
+	
+			<div><b>FREQUENCY:</b> Not Periodic</div>
+				<div><b>DATE RANGE:</b> </div>
+				<div><b>SOURCE:</b> Gambia Bureau of Statistics (GBoS)</div>
+			</div>
+				<!--
+			<div class="col-right" style="padding:10px;">
+				<b>Download tables for this topic:</b>
+				<div style="margin-top:10px;"><a href="/data/35-vaccination/1613-children-12-23-months-who-received-all-basic-/pdf" target="_blank" class="btn btn-block btn-default"><img src="/img/pdf.png" alt="Children 12-23 months who received all basic vaccinations - National" height="20" /> Download PDF</a></div>
+				<div style="margin-top:10px;"><a href="/data/35-vaccination/1613-children-12-23-months-who-received-all-basic-/xlsx" target="_blank" class="btn btn-block btn-default"><img src="/img/xls.png" alt="Children 12-23 months who received all basic vaccinations - National" height="20" /> Download Excel</a></div>
+				<div style="margin-top:10px;"><a href="/data/35-vaccination/1613-children-12-23-months-who-received-all-basic-/csv" target="_blank" class="btn btn-block btn-default"><img src="/img/csv.png" alt="Children 12-23 months who received all basic vaccinations - National" height="20" /> Download CSV</a></div>
+			</div>
+			-->
+		</div>
+		</div>
+		</div>
+
+			</div>
+			</div>
+			</div>
+			</div>
+</div><div class="widget-5"><div class="container">
+<div class="row">
+<div class="col-md-4">
+<div id="fb-root">&nbsp;</div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v15.0" nonce="gv5P6W4f"></script>
+
+<div class="fb-page" data-adapt-container-width="true" data-height="" data-hide-cover="true" data-href="https://www.facebook.com/GambiaBureauofStatistics" data-show-facepile="true" data-small-header="true" data-tabs="timeline" data-width="500">
+<blockquote cite="https://www.facebook.com/GambiaBureauofStatistics" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/GambiaBureauofStatistics">Gambia Bureau of Statistics</a></blockquote>
+</div>
+</div>
+
+<div class="col-md-8">
+<div class="col-right">
+<h3>Recent News</h3>
+
+<hr /><div class="row">
+			<div class="col-md-4 col-sm-6 col-xs-12">
+				<p><a href="/news/15-gbos-announces-final-stage-of-2026-mics7-fieldw"><img src="/media/news/md/sg-picture6a903d207a96c.jpeg" alt="GBoS Announces Final Stage of 2026 MICS7 Fieldwork as Data Processing Begins" class="img-thumbnail" /></a></p>
+				<h4><a href="/news/15-gbos-announces-final-stage-of-2026-mics7-fieldw">GBoS Announces Final Stage of 2026 MICS7 Fieldwork as Data Processing Begins</a></h4>
+			<p>Fieldwork for The Gambia’s MICS7 nears completion, with data processing and quality assurance already&hellip;</p>
+				<ul class="data-lessons">
+					<li><i class="fa fa-clock-o"></i>: August 27, 2026</li>
+				</ul>
+			</div>
+			<div class="col-md-4 col-sm-6 col-xs-12">
+				<p><a href="/news/14-2026-gambia-multiple-indicator-cluster-survey-m"><img src="/media/news/md/sg6a2060833fdc5.jpeg" alt="2026 Gambia Multiple Indicator Cluster Survey (MICS) Main Fieldwork Commences" class="img-thumbnail" /></a></p>
+				<h4><a href="/news/14-2026-gambia-multiple-indicator-cluster-survey-m">2026 Gambia Multiple Indicator Cluster Survey (MICS) Main Fieldwork Commences</a></h4>
+			<p>GBoS, in collaboration with sector ministries, UNICEF, UNFPA and the World Bank, has officially commenced&hellip;</p>
+				<ul class="data-lessons">
+					<li><i class="fa fa-clock-o"></i>: June 3, 2026</li>
+				</ul>
+			</div>
+			<div class="col-md-4 col-sm-6 col-xs-12">
+				<p><a href="/news/13-recruitment-of-interviewers-and-supervisors-for"><img src="/media/news/md/img-20240403-wa0025-1-660dbc12d4ccf6610e5755fe68.jpg" alt="RECRUITMENT OF INTERVIEWERS AND SUPERVISORS FOR THE 2024 POPULATION AND HOUSING CENSUS" class="img-thumbnail" /></a></p>
+				<h4><a href="/news/13-recruitment-of-interviewers-and-supervisors-for">RECRUITMENT OF INTERVIEWERS AND SUPERVISORS FOR THE 2024 POPULATION AND HOUSING CENSUS</a></h4>
+			<p>RECRUITMENT OF INTERVIEWERS AND SUPERVISORS FOR THE 2024 POPULATION AND HOUSING CENSUS</p>
+				<ul class="data-lessons">
+					<li><i class="fa fa-clock-o"></i>: April 6, 2024</li>
+				</ul>
+			</div><div class="clearfix" style="margin-bottom:20px;"></div></div></div>
+</div>
+</div>
+</div>
+</div>
+ 
+
+ <footer>
+  <div class="container">
+  	<div class="row">
+    	<div class="col-md-4 col-sm-4" id="brand-footer">
+   	    	<p><img src="/img/logo-gbos-footer.png" alt="GBoS Logo"></p>
+            <p>Copyright © 2026</p>
+            <div class="fb"><a href="https://www.facebook.com/GambiaBureauofStatistics">Follow on Facebook</a></div> <div class="twitter"><a href="http://www.twitter.com/">Follow on Twitter</a></div>         </div>
+        <div class="col-md-4 col-sm-4" id="contacts-footer">
+        	<h4>Contacts</h4>
+            <ul>
+								<li><i class="fa fa-home"></i> Kanifing Institutional Layout,<br />
+The Gambia</li>
+								<li><i class="fa fa-phone"></i> Telephone: (+220) 4377847</li>
+                <li><i class="fa fa-envelope"></i> Email: <a href="/contact-us">Info@gbosgov.org</a></li>
+            </ul>
+                    	</div>
+        <div class="col-md-4 col-sm-4" id="quick-links">
+        	<h4>Quick links</h4>
+            <ul>
+            	<li><a href="/data/1-macroeconomic-and-financial-data">Macroeconomic And Financial Data</a></li>
+								<li><a href="/data/2-education">Education</a></li>
+								<li><a href="/data/3-health">Health</a></li>
+								<li><a href="/data/4-demographic-and-socio-economic">Demographic And Socio-Economic</a></li>
+								<li><a href="/data/5-tourism">Tourism</a></li>
+								<li><a href="/data/6-agriculture-nutrition-and-food-insecurity">Agriculture, Nutrition, and Food Insecurity</a></li>
+								<li><a href="/data/42-sdg">SDG</a></li>
+								            </ul>
+        </div>
+        
+    </div>
+  </div>
+  </footer><!-- End footer-->
+
+<div id="toTop">Back to Top</div>
+
+
+
+<script type="text/javascript" src="//platform-api.sharethis.com/js/sharethis.js#property=59ee3a8395f7b200121c2acf&product=sticky-share-buttons"></script>
+
+<!-- MEGAMENU --> 
+<script src="/js/jquery.easing.js" type="text/javascript"></script>
+<script src="/js/megamenu.js" type="text/javascript"></script>
+
+<!-- OTHER JS -->    
+<script src="/vendor/bootstrap-3.3.7/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/js/functions.js" type="text/javascript"></script>
+<script src="/assets/validate.js" type="text/javascript"></script> 
+
+<!-- FANCYBOX -->
+<script src="/vendor/fancybox/source/jquery.fancybox.pack.js?v=2.1.4" type="text/javascript"></script> 
+<script src="/vendor/fancybox/source/helpers/jquery.fancybox-media.js?v=1.0.5" type="text/javascript"></script> 
+<script src="/js/fancy_func.js" type="text/javascript"></script> 
+
+ <!-- REVOLUTION SLIDER -->
+ <script src="/vendor/rs-plugin/js/jquery.themepunch.plugins.min.js" type="text/javascript"></script>
+ <script src="/vendor/rs-plugin/js/jquery.themepunch.revolution.min.js" type="text/javascript"></script>
+ <script src="/vendor/vticker/jquery.vticker.min.js" type="text/javascript"></script>
+
+ <script src="/js/revolutio-slider-func.js?v=20170920" type="text/javascript"></script>
+
+<script src="/vendor/bootstrap-dialog/js/bootstrap-dialog.min.js" type="text/javascript"></script>
+<script src="/vendor/bootstrap-select-1.12.4/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+<script type="text/javascript" src="/src/fswit.js"></script>
+<script type="text/javascript" src="/js/default.js"></script>
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109738706-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-109738706-1');
+</script>
+
+
+
+<script src="//code.highcharts.com/highcharts.js"></script>
+<script src="//code.highcharts.com/highcharts-3d.js"></script>
+<script src="//code.highcharts.com/modules/exporting.js"></script>
+<script src="//code.highcharts.com/modules/drilldown.js"></script>
+<script src="//code.highcharts.com/highcharts-more.js"></script>
+<script src="//code.highcharts.com/modules/accessibility.js"></script>
+<script>
+
+	$(document).ready(function(e) {
+		$('.chart-date-start, .chart-date-end').on('change', function(e) {
+			var $card = $(this).closest('.card');
+			var $start = $card.find('.chart-date-start');
+			var $end = $card.find('.chart-date-end');
+			$.getJSON('/ajax/analytics', {start: $start .val(), end: $end .val(), id: $start.data('chart')}, function(data) {
+				eval('_' + $start.data('chart')).update({
+            		categories: data[0].categories,
+					series: data[0].series,
+				});
+			});
+    	});
+	});
+
+Highcharts.setOptions({
+    lang: {
+        thousandsSep: ','
+    }
+});
+</script> 
+<script>
+	let _charts = [];
+	let _chart
+		_chart = Highcharts.chart('chart',{"chart":{"type":"line","plotBackgroundColor":null,"plotBackgroundImage":null,"plotBorderWidth":0,"plotShadow":false,"options3d":{"enabled":"line","alpha":10,"beta":5,"depth":100,"viewDistance":25}},"title":{"text":"Vaccination"},"subtitle":{"text":"Children 12-23 months who received all basic vaccinations - National"},"xAxis":{"categories":["2000","2006","2010","2013","2018","2019","2020"],"crosshair":true,"type":"category"},"pane":{"startAngle":-150,"endAngle":150,"background":[{"backgroundColor":{"linearGradient":{"x1":0,"y1":0,"x2":0,"y2":1},"stops":[[0,"#FFF"],[1,"#333"]]},"borderWidth":0,"outerRadius":"109%"},{"backgroundColor":{"linearGradient":{"x1":0,"y1":0,"x2":0,"y2":1},"stops":[[0,"#333"],[1,"#FFF"]]},"borderWidth":1,"outerRadius":"107%"},[],{"backgroundColor":"#DDD","borderWidth":0,"outerRadius":"105%","innerRadius":"103%"}]},"yAxis":{"title":{"text":"Children per woman"}},"legend":{"enabled":true},"plotOptions":{"columns":{"pointPadding":0.2,"borderWidth":1},"series":{"stacking":0,"borderWidth":0,"dataLabels":{"enabled":false,"format":"{point.y:,.0f}"}},"pie":{"allowPointSelect":true,"depth":50,"cursor":"pointer","dataLabels":{"enabled":true,"format":"<b>{point.name}<\/b>: {point.percentage:.1f} %"}}},"series":[{"name":"Children 12-23 months who received all basic vaccinations - National","id":1613,"data":[{"y":61.9},{"y":74.5},{"y":87.4},{"y":76},{"y":83.2},{"y":84.6},{"y":84.6}],"showInLegend":true,"visible":true}],"drilldown":[],"credits":{"enabled":false}});
+		_charts['chart'] = _chart;</script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/jquery.marquee/1.4.0/jquery.marquee.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+<script src="/vendor/jquery-sparkline/jquery.sparkline.min.js"></script>
+
+<script type="text/javascript">
+$(document).ready(function() {
+  var swiper = new Swiper(".kpis", {
+    slidesPerView: 3,
+    spaceBetween: 30,
+    freeMode: true,
+    breakpoints: {  
+        '320': {
+          slidesPerView: 1,
+          spaceBetween: 0,},
+        '480': {
+          slidesPerView: 2,
+          spaceBetween: 20,},
+        '640': {
+          slidesPerView: 4,
+          spaceBetween: 30,}
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: true,
+    },
+  });
+    $(".marquee").marquee({duration: 50000, delayBeforeStart: 0,});
+    handleDashboardSparkline();
+});
+var COLOR_RED = "#FF0000";
+var COLOR_BLUE = "#00FF00";
+var COLOR_ORANGE = "#FFFF00";
+var COLOR_GREEN = "#0000FF";
+var COLOR_GREY = "#CCCCCC";
+var COLOR_BLACK = "#000000";
+var handleDashboardSparkline = function() {
+	"use strict";
+	var options = {
+        type: "bar",
+		height: "30px",
+		width: "100%",
+		fillColor: "transparent",
+        lineColor: COLOR_RED,
+        highlightLineColor: COLOR_RED,
+        highlightSpotColor: COLOR_RED,
+		lineWidth: 2,
+		spotRadius: "4",
+		highlightLineColor: COLOR_BLUE,
+		highlightSpotColor: COLOR_BLUE,
+		spotColor: false,
+		minSpotColor: false,
+		maxSpotColor: false
+	};
+	function renderDashboardSparkline() {
+		var value = [];
+        $(".sparkline-chart").each(function() {
+            value = $(this).data("values").toString().split(",");
+    
+            $(this).sparkline(value, options);
+        });
+
+	}
+    
+	renderDashboardSparkline();
+
+	$(window).on("resize", function() {
+		$(".sparkline-chart").empty();
+		renderDashboardSparkline();
+	});
+};
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109738706-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-109738706-1');
+</script>
+</body>
+</html>

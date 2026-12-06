@@ -1,0 +1,552 @@
+
+
+===== PAGE 1 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ 
+  
+RÉPUBLIQUE DU NIGER 
+Fraternité - Travail - Progrès 
+MINISTÈRE DE L'ECONOMIE ET DES FINANCES  
+======================================= 
+INSTITUT NATIONAL DE LA STATISTIQUE 
+DIRECTION DES ENQUETES ET DES RECENSEMENTS 
+ 
+ ENQUETE HARMONISEE SUR LES 
+CONDITIONS DE VIE DES MENAGES 
+2021/2022 
+RAPPORT D’ANALYSE 
+ 
+JUILLET 2023 
+ 
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS 
+SOCIAUX  
+ 
+ 
+     
+ 
+
+
+===== PAGE 2 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ii 
+  
+ 
+FIGURE 1 : DIVISION ADMINISTRATIVE DU NIGER 
+ 
+ 
+ 
+  
+
+
+===== PAGE 3 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ i 
+ 
+ 
+TABLE DES MATIERES 
+LISTE DES TABLEAUX ................................ ................................ ................................ .................... V 
+LISTE DES GRAPHIQUES ................................ ................................ ................................ ................ X 
+AVANT PROPOS : ................................ ................................ ................................ ....................... XVI 
+PRINCIPAUX INDICATEURS ................................ ................................ ................................ ...... XVIII 
+INTRODUCTION ................................ ................................ ................................ ............................  1 
+CHAPITRE1 : CONTEXTE ET METHODOLOGIE DE L’ENQUETE ................................ ...........................  3 
+CHAPITRE 2 : PRINCIPALES CARACTERISTIQUES DES MENAGES ET DE LA POPULATION ................... 6 
+2.1 PRINCIPALES CARACTERISTIQUES DES MENAGES ............................................................................... 6 
+2.1.1 Répartition des ménages par milieu et région de résidence ................................................ 6 
+2.1.2 Répartition des ménages selon la taille, par milieu et région de résidence ........................ 6 
+2.1.3 Répartition des ménages par statut de pauvreté................................................................. 8 
+2.1.4 Répartition des ménages par quintile de bien-être du ménage selon le milieu et région de 
+résidence ......................................................................................................................................... 8 
+2.2 PRINCIPALES CARACTERISTIQUES SOCIODEMOGRAPHIQUES ET ECONOMIQUES DES CHEFS DE MENAGE ... 10 
+2.2.1 Sexe des chefs des ménages ................................................................................................ 10 
+2.2.2 Répartition des ménages par statut matrimonial du chef de ménage selon le milieu et 
+région de résidence ....................................................................................................................... 10 
+2.2.3 Répartition des ménages par niveau d'instruction du chef de ménage selon le milieu et 
+région de résidence ....................................................................................................................... 12 
+2.2.4 Répartition des ménages par branche d'activité du chef de ménage selon le milieu et 
+région de résidence ....................................................................................................................... 13 
+2.2.5 Répartition des ménages par secteur institutionnel du chef de ménage selon le milieu et 
+région de résidence ....................................................................................................................... 15 
+2.3 PRINCIPALES CARACTERISTIQUES DEMOGRAPHIQUES DE LA POPULATION ........................................... 15 
+CHAPITRE 3 : CARACTERISTIQUES DU LOGEMENT ................................ ................................ ........ 17 
+3.1. STATUT D’OCCUPATION DU LOGEMENT .............................................................................................. 17 
+3.2 CARACTERISTIQUES PHYSIQUES DU LOGEMENT ..................................................................................... 19 
+3.2.1 Type de logement actuel ..................................................................................................... 19 
+3.2.2 Nature des murs, toits et sols du logement ........................................................................ 20 
+3.3 COMMODITES DU LOGEMENT ............................................................................................................ 24 
+3.3.1 Hygiène et assainissement .................................................................................................. 24 
+3.3.2 Source d’approvisionnement en eau................................................................................... 30 
+3.3.3 Sources d’énergie ................................................................................................................. 34 
+CHAPITRE 4 : ACTIFS DU MENAGE ET ACCESSIBILITES AUX SERVICES SOCIAUX .............................  38 
+4.1 CHAMPS ET BÉTAIL DÉTENUS ............................................................................................................. 38 
+4.1.1   Champs possédés et exploités ........................................................................................... 38 
+4.1.2  Possession de Bétail ......................................................................................................... 40 
+4.2    POSSESSION DE BIENS DURABLES ..................................................................................................... 43 
+4.2.1 Possession de biens d’ameublement et d’électroménagers .............................................. 43 
+4.2.2 Possession de moyens de locomotion et de terrains non bâtis .......................................... 45 
+4.3   ACCÈS AUX INFRASTRUCTURES SOCIALES DE BASE ................................................................................ 46 
+4.3.1 : Accès à l’éducation, au centre de formation professionnelle et au centre 
+d’alphabétisation .......................................................................................................................... 47 
+
+===== PAGE 4 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ii 
+  
+ 
+4.3.2. Accès aux services de santé ................................................................................................ 47 
+4.3.3. Accès aux autres infrastructures de base .......................................................................... 48 
+4.4 TRANSFERTS SOCIAUX ...................................................................................................................... 51 
+CHAPITRE 5 : EDUCATION ................................ ................................ ................................ ........... 53 
+5.1 ALPHABÉTISATION ..................................................................................................................... 53 
+5.1.1 Taux d’alphabétisation en 2021 .......................................................................................... 53 
+5.1.2 Evolution du taux d’alphabétisation ................................................................................... 54 
+5.2 UTILISATION DES SERVICES D’ÉDUCATION ...................................................................................... 55 
+5.2.1 Fréquentation d’une école formelle .................................................................................... 55 
+5.2.2 Raisons de non fréquentation d’une école formelle ........................................................... 56 
+5.2.3 Fréquentations scolaires par niveau scolaire ..................................................................... 58 
+5.2.4 Raisons de non fréquentation en 2020-2021 ...................................................................... 61 
+5.3 SATISFACTION DES SERVICES D’ÉDUCATION.................................................................................... 62 
+5.3.1 Problèmes scolaires en 2020-2021 ...................................................................................... 62 
+5.3.2 Satisfaction subjective de l’enseignement reçu .................................................................. 63 
+5.3.3 Accès aux infrastructures scolaires en 2021 ....................................................................... 65 
+5.4 CHOIX DE FILIÈRES ET DIPLÔMES ................................................................................................... 66 
+5.4.1 Niveau d’étude atteint en 2021 .......................................................................................... 66 
+5.4.2 Choix de filières pour le niveau secondaire et plus ............................................................. 67 
+5.4.3 Diplôme le plus élevé obtenu .............................................................................................. 68 
+5.4.4 Gestion des écoles................................................................................................................ 69 
+5.4.5 Dépenses par tête d’éducation ........................................................................................... 72 
+5.5 ACCÈS AUX TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION (TIC) .............................. 75 
+5.5.1 Possession de téléphone portable ....................................................................................... 75 
+5.5.2 Utilisation individuelle du téléphone portable ................................................................... 76 
+5.5.3 Possession de tablettes et ordinateurs ............................................................................... 77 
+5.5.4 Accès individuel à l’internet ............................................................................................. 79 
+CHAPITRE 6 : SANTE ................................ ................................ ................................ ................... 81 
+6.1 ETAT SANITAIRE DE LA POPULATION ................................................................................................... 81 
+6.1.1. Problème de santé .............................................................................................................. 81 
+6.1.2. Prise en charge des soins de santé ..................................................................................... 86 
+6.1.3. Utilisation de moustiquaires .............................................................................................. 90 
+6.2. FREQUENTATION DES CENTRES DE SANTE ........................................................................................... 92 
+6.2.1. Accessibilité physique des centres de santé ...................................................................... 92 
+6.2.2. Consultations des centres de santé ou de guérisseur traditionnel au cours des trente (30) 
+derniers jours ................................................................................................................................ 92 
+6.2.3. Raison principale de non consultation ............................................................................... 93 
+6.2.4. Premier lieu de consultation .............................................................................................. 94 
+6.2.5. Premier recours aux soins .................................................................................................. 95 
+6.2.6 Lieu d’hospitalisation lors du dernier problème de santé ayant entrainé une 
+hospitalisation .............................................................................................................................. 95 
+6.3. SATISFACTION DES USAGERS DES SERVICES DE SANTE ........................................................................... 96 
+6.3.1. Satisfaction du service reçu lors de la première consultation ........................................... 96 
+6.3.2. Problème de propreté de l’établissement ......................................................................... 97 
+6.3.3. Problèmes liés au non-respect des mesures COVID19 ....................................................... 98 
+
+===== PAGE 5 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ 
+ iii 
+ 
+ 
+6.3.4. Obstacles liés à l’attente et au mauvais accueil ................................................................ 99 
+6.3.5. Problèmes liés au personnel soignant ............................................................................. 100 
+6.3.6. Problèmes liés à la prestation du service durant la visite ............................................... 101 
+6.4. SITUATION DE HANDICAP ............................................................................................................... 102 
+CHAPITRE 7 : SITUATION DE L’EMPLOI ET DU CHOMAGE ................................ ............................  103 
+7.1 SITUATION DE L’EMPLOI.................................................................................................................. 104 
+7.1.1. Population en âge de travailler ou population potentiellement active : ....................... 104 
+7.1.2 Population active ............................................................................................................... 105 
+7.1.3 Population active occupée ................................................................................................ 106 
+7.1.4 Population active non occupée ......................................................................................... 111 
+7.2 SITUATION DES ENFANTS ECONOMIQUEMENT OCCUPES ....................................................................... 112 
+7.2.1. Ampleur et taux d'activité des enfants économiquement occupés ................................ 112 
+7.2.2 Branche d'activité des enfants économiquement occupés .............................................. 113 
+7.2.3 Secteur institutionnel des enfants économiquement occupés ......................................... 114 
+7.2.4 Catégorie socioprofessionnelle des enfants économiquement occupés .......................... 115 
+7.3 SITUATION DE CHOMAGE ................................................................................................................ 116 
+CHAPITRE 8 : INCLUSION FINANCIERE ................................ ................................ ........................  118 
+8.1 ACCES AUX SERVICES FINANCIERS ..................................................................................................... 118 
+8.2 ACCES AUX CREDITS ....................................................................................................................... 119 
+8.3 TRANSFERTS D’ARGENT REÇUS : ....................................................................................................... 120 
+CHAPITRE 9 :  DEPENSES DE CONSOMMATION DES MENAGES ................................ .................... 122 
+9.1. STRUCTURE DES DEPENSES DE CONSOMMATION ................................................................................ 122 
+9.2 DEPENSES ALIMENTAIRES ................................................................................................................ 123 
+9.2.1 Structure des dépenses alimentaires ................................................................................ 123 
+9.2.2. Consommation alimentaire selon les postes de produits alimentaires en 2021/202 .... 124 
+9.3 DEPENSES NON ALIMENTAIRES EN 2021/2022 ........................................................................... 126 
+9.3.1 Logement, eau, électricité, gaz et autres combustibles ................................................... 126 
+9.3.2 Transport ............................................................................................................................ 126 
+9.3.3 Habillement et chaussures ................................................................................................ 126 
+9.3.4 Biens et services divers ...................................................................................................... 126 
+9.3.5 Santé .................................................................................................................................. 126 
+9.3.6 Education ........................................................................................................................... 127 
+9.3.7 Communication .................................................................................................................. 127 
+9.3.8 Meubles, équipements ménagers et entretien courant du foyer .................................... 127 
+9.3.9 Loisirs et culture ................................................................................................................. 127 
+9.3.10 Boissons alcoolisées, tabac ............................................................................................. 127 
+9.3.11 Restaurants et Hôtels ...................................................................................................... 127 
+CHAPITRE 10 : ENTREPRENARIAT DES JEUNES ET DE FEMMES ................................ ..................... 128 
+10.1 CARACTERISTIQUES DES ENTREPRENEURS ........................................................................................ 128 
+10.1.1 Caractéristiques des jeunes entrepreneurs ..................................................................... 128 
+10.1.2 Caractéristiques des femmes entrepreneures ................................................................ 129 
+10.2.1 Création d’entreprises ..................................................................................................... 131 
+10.2.2 Sources de financement .................................................................................................. 132 
+
+===== PAGE 6 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+iv 
+  
+ 
+10.2.3 Difficultés rencontrées par les femmes et jeunes entrepreneurs................................... 134 
+10.3 ACCES DES ENTREPRENEURS AUX SERVICES FINANCIERS ..................................................................... 136 
+10.3.1 Jeunes et femmes entrepreneurs possédant d'un compte ............................................. 136 
+10.3.2 Jeunes et Femmes entrepreneures ayant demandé un crédit dans une institution 
+financière, une tontine ou une association ................................................................................ 137 
+10.4 ENTREPRENEURIAT ET PAUVRETE ................................................................................................... 140 
+10.4.1 Jeunes et pauvreté ........................................................................................................... 140 
+10.4.2 Femmes entrepreneures et pauvreté .............................................................................. 141 
+CONCLUSION ................................ ................................ ................................ .............................  142 
+ANNEXE  
+  
+
+===== PAGE 7 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ 
+ v 
+ 
+ 
+LISTE DES TABLEAUX 
+TABLEAU 1: REPARTITION DE L'ECHANTILLON PAR REGION ET MILIEU DE RESIDENCE ............................................. 5 
+TABLEAU 2: REPARTITION (%) DES MENAGES PAR MILIEU ET REGION DE RESIDENCE .............................................. 6 
+TABLEAU 3:REPARTITION DES MENAGES SELON LA TAILLE PAR MILIEU ET REGION DE RESIDENCE ......................... 7 
+TABLEAU 4:  EVOLUTION DE LA TAILLE MOYENNE DES MENAGES ........................................................................... 7 
+TABLEAU 5:REPARTITION DES MENAGES PAR STATUT DE PAUVRETE ....................................................................... 8 
+TABLEAU 6:REPARTITION DES MENAGES PAR QUINTILE DE BIEN-ETRE DU MENAGE SELON LE MILIEU ET REGION DE 
+RESIDENCE ...................................................................................................................................................... 9 
+TABLEAU 7:REPARTITION DES MENAGES PAR SEXE DU CHEF DE MENAGE SELON LE MILIEU ET REGION DE 
+RESIDENCE .................................................................................................................................................... 10 
+TABLEAU 8:REPARTITION DES MENAGES PAR STATUT MATRIMONIAL DU CHEF DE MENAGE SELON LE MILIEU ET 
+REGION DE RESIDENCE .................................................................................................................................. 12 
+TABLEAU 9:REPARTITION DES MENAGES PAR NIVEAU D'INSTRUCTION DU CHEF DE MENAGE SELON LE MILIEU ET 
+REGION DE RESIDENCE .................................................................................................................................. 13 
+TABLEAU 10:REPARTITION DES MENAGES PAR BRANCHE D'ACTIVITE DU CHEF DE MENAGE SELON LE MILIEU ET 
+REGION DE RESIDENCE .................................................................................................................................. 14 
+TABLEAU 11:REPARTITION DES MENAGES PAR SECTEUR INSTITUTIONNEL DU CHEF DE MENAGE SELON LE MILIEU 
+ET REGION DE RESIDENCE .............................................................................................................................. 15 
+TABLEAU 12: REPARTITION (%) DE LA POPULATION PAR CLASSE D’AGE SELON LE SEXE, LE MILIEU DE RESIDENCE 
+ET LA REGION ................................................................................................................................................ 16 
+TABLEAU 13: REPARTITION (EN %) DES MENAGES PAR MILIEU, REGION DE RESIDENCE ET PAR BRANCHE 
+D’ACTIVITE SELON LE STATUT D’OCCUPATION DU LOGEMENT ...................................................................... 18 
+TABLEAU 14: REPARTITION PROPORTIONNELLE DES MENAGES, SELON LE MILIEU ET LA REGION DE RESIDENCE DU 
+CHEF DE MENAGE EN FONCTION DU TYPE DE LOGEMENT ACTUELLEMENT OCCUPE. ...................................... 20 
+TABLEAU 15 : REPARTITION (EN %) DES MENAGES SELON LES CONDITIONS DE LOGEMENT .................................. 21 
+TABLEAU 16: REPARTITION (EN %) DES MENAGES PAR MILIEU ET REGION DE RESIDENCE SELON LE PRINCIPAL 
+MATERIAU DU TOIT........................................................................................................................................ 22 
+TABLEAU 17: REPARTITION (EN %) DES MENAGES PAR MILIEU ET REGION DE RESIDENCE SELON LE PRINCIPAL 
+MATERIAU DU TOIT........................................................................................................................................ 23 
+TABLEAU 18: REPARTITION (EN %) DES MENAGES PAR MILIEU ET REGION DE RESIDENCE SELON LE PRINCIPAL 
+MATERIAU DE REVETEMENT DU SOL .............................................................................................................. 24 
+TABLEAU 19: REPARTITION (EN %) DES MENAGES PAR MILIEU ET REGION DE RESIDENCE SELON LE TYPE DE 
+SANITAIRES ................................................................................................................................................... 25 
+TABLEAU 20: REPARTITION (%) DES MENAGES PAR LA REGION ET LA TAILLE DU MENAGE SELON LES MODES 
+D’EVACUATION ET DE TRAITEMENT DES ORDURES MENAGERES .................................................................... 28 
+TABLEAU 21: REPARTITION (%) DES MENAGES PAR LA REGION ET LE MILIEU DE RESIDENCE SELON LES MODES 
+D’EVACUATION DES EXCREMENTS HUMAINS ................................................................................................. 29 
+TABLEAU 22: REPARTITION (%) DES MENAGES PAR LA REGION, LE MILIEU DE RESIDENCE ET LA TAILLE DU MENAGE 
+SELON LE MODE D’EVACUATION DES EAUX USEES......................................................................................... 30 
+TABLEAU 23:REPARTITION(%) DES MENAGES SELON LES PRINCIPALES SOURCE APPROVISIONNEMENT EN EAU DE 
+BOISSON DU MENAGE SELON LES SAISONS ..................................................................................................... 31 
+TABLEAU 24:REPARTITION(%) DES MENAGES SELON LES PRINCIPALES SOURCES APPROVISIONNEMENT EN EAU DE 
+BOISSON ........................................................................................................................................................ 32 
+TABLEAU 26: REPARTITION (EN %) DES MENAGES SELON LA PRINCIPALE SOURCE D’ENERGIE POUR LA CUISSON . 34 
+TABLEAU 27 : REPARTITION DES MENAGES SELON LA PRINCIPALE SOURCE D'ECLAIRAGE DU LOGEMENT ............. 35 
+TABLEAU 28: REPARTITION (EN %) DES MENAGES SELON L'ACCES AU RESEAU ELECTRIQUE ET LES PRINCIPALES 
+SOURCES D’ECLAIRAGE ................................................................................................................................. 37 
+TABLEAU 29: PROPORTION DES MENAGES (%) POSSEDANT OU EXPLOITANT DES CHAMPS ..................................... 39 
+TABLEAU 30: NOMBRE MOYEN DE CHAMPS POSSEDES ET EXPLOITES PAR LES MENAGES ....................................... 40 
+
+===== PAGE 8 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+vi 
+  
+ 
+TABLEAU 31: PROPORTION DES MENAGES PRATIQUANT L'ELEVAGE (%) ............................................................... 41 
+TABLEAU 32: PROPORTION DES MENAGES PRATIQUANT L’ELEVAGE DES GROS ET PETITS RUMINANTS ET DES 
+VOLAILLES .................................................................................................................................................... 42 
+TABLEAU 33: NOMBRE MOYEN DE GROS ET PETITS RUMINANTS ET DES VOLAILLES DETENUS PAR LES MENAGES 
+PRATIQUANT L’ELEVAGE ............................................................................................................................... 42 
+TABLEAU 34: REPARTITION DES MENAGES (%) SELON LE TYPE DE MEUBLE .......................................................... 43 
+TABLEAU 35: REPARTITION DES MENAGES (%) SELON LE TYPE D’ELECTROMENAGERS ......................................... 44 
+TABLEAU 36: REPARTITION (%) DES MENAGES SELON LA POSSESSION DE BIENS DURABLES ................................. 44 
+TABLEAU 37: REPARTITION DES MENAGES SELON LA POSSESSION DE MOYENS DE LOCOMOTION ET DE TERRAINS 
+NON BATIS ..................................................................................................................................................... 46 
+TABLEAU 38: ACCES DES MENAGES AUX INFRASTRUCTURES D'EDUCATION SELON LES CARACTERISTIQUES DE 
+MENAGES ...................................................................................................................................................... 47 
+TABLEAU 39: ACCES DES MENAGES AUX INFRASTRUCTURES DE SANTE SELON LES CARACTERISTIQUES DE 
+MENAGES ...................................................................................................................................................... 48 
+TABLEAU 40: ACCES DES MENAGES AUX INFRASTRUCTURES ECONOMIQUES SELON LES CARACTERISTIQUES DE 
+MENAGES ...................................................................................................................................................... 50 
+TABLEAU 41:REPARTITION (%) DES MENAGES SELON L’ACCES A CERTAINES INFRASTRUCTURES SOCIALES ......... 51 
+TABLEAU 42: TAUX D’ALPHABETISATION EN 2021 ................................................................................................ 53 
+TABLEAU 43:EVOLUTION TAUX D'ALPHABETISATION ENTRE 2018 ET 2021 ........................................................... 55 
+TABLEAU 44::FREQUENTATION DES ECOLES FORMELLES DE LA POPULATION AGEE DE 7 ANS ET PLUS .................. 56 
+TABLEAU 45:RAISONS DE NON FREQUENTATION D’ECOLES FORMELLES DES INDIVIDUS AGES DE 7 ANS OU PLUS 
+SELON LA REGION .......................................................................................................................................... 57 
+TABLEAU 46: RAISONS DE NON FREQUENTATION D’ECOLES FORMELLES SELON LE MILIEU DE RESIDENCE ET LE 
+SEXE DE LA POPULATION DE 7 ANS ET PLUS. .................................................................................................. 57 
+TABLEAU 47: TAUX DE SCOLARISATION (NET ET BRUT) AU NIVEAU PRIMAIRE PAR MILIEU DE RESIDENCE, REGION 
+DE RESIDENCE ET LE SEXE. ............................................................................................................................ 59 
+TABLEAU 48:TAUX DE SCOLARISATION (NET ET BRUT) AU NIVEAU SECONDAIRE PREMIER CYCLE PAR MILIEU DE 
+RESIDENCE, REGION DE RESIDENCE ET LE SEXE ............................................................................................. 60 
+TABLEAU 49:TAUX DE SCOLARISATION (NET ET BRUT) AU NIVEAU SECONDAIRE SECOND CYCLE PAR MILIEU DE 
+RESIDENCE, REGION DE RESIDENCE ET LE SEXE ............................................................................................. 61 
+TABLEAU 50: REPARTITION DES INDIVIDUS AGES DE 6 ANS ET PLUS PAR RAISONS DE NON FREQUENTATION 
+SCOLAIRE EN 2020-2021 SELON LA REGION, LE MILIEU DE RESIDENCE ET LE SEXE. ...................................... 62 
+TABLEAU 51:REPARTITION (%) DES ELEVES SELON LES PROBLEMES SCOLAIRES RENCONTRES PAR NIVEAU 
+D’ENSEIGNEMENT 2020-2021 ........................................................................................................................ 63 
+TABLEAU 52:PROPORTION DES INDIVIDUS PAR DEGRE DE SATISFACTION DANS L'ENSEIGNEMENT REÇU EN 2020-
+2021 AU PRIMAIRE ........................................................................................................................................ 64 
+TABLEAU 53:REPARTITION DES INDIVIDUS PAR DEGRE DE SATISFACTION DANS L'ENSEIGNEMENT REÇU EN 2020-
+2021 AU SECONDAIRE SELON LA REGION, LE MILIEU DE RESIDENCE ET LE SEXE. ........................................... 65 
+TABLEAU 54: PROPORTION (%) DES ELEVES DU PRIMAIRE ET DU SECONDAIRE AYANT ACCES AUX 
+INFRASTRUCTURES SCOLAIRES SELON LA REGION, LE MILIEU DE RESIDENCE, LE SEXE DU CHEF DE MENAGE ET 
+LA BRANCHE D’ACTIVITE. ............................................................................................................................. 66 
+TABLEAU 55:PROPORTION DES INDIVIDUS PAR NIVEAU D'ETUDE SUIVI EN 2020-2021 .......................................... 67 
+TABLEAU 56:PROPORTION DES INDIVIDUS PAR FILIERES FREQUENTEES POUR LE NIVEAU SECONDAIRE ET PLUS EN 
+2020/2021 ..................................................................................................................................................... 68 
+TABLEAU 57:REPARTITION (EN%) DES INDIVIDUS PAR DIPLOME D'ETUDE LE PLUS ELEVE ATTEINT POUR LE 
+SECONDAIRE OU PLUS EN 2020-2021 ............................................................................................................. 69 
+TABLEAU 58:PROPORTION DES INDIVIDUS PAR TYPE DE GESTION DE L'ECOLE PRIMAIRE FREQUENTEE EN 2020/2021
+ ...................................................................................................................................................................... 70 
+TABLEAU 59: PROPORTION DES INDIVIDUS PAR TYPE DE GESTION AU SECONDAIRE 1 FREQUENTEE EN 2020/2021 71 
+TABLEAU 60: PROPORTION DES INDIVIDUS PAR TYPE DE GESTION DE L’ECOLE DU SECONDAIRE SECOND CYCLE 
+FREQUENTEE EN 2020/2021 .......................................................................................................................... 72 
+TABLEAU 61:REPARTITION DES DEPENSES MOYENNES PAR ELEVE EFFECTUEES EN 2020-2021 AU PRIMAIRE ........ 73 
+TABLEAU 62:REPARTITION DES DEPENSES MOYENNES PAR ELEVE DU NIVEAU SECONDAIRE 1 PAR ELEVE............. 74 
+
+===== PAGE 9 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ 
+ vii 
+ 
+ 
+TABLEAU 63:REPARTITION DES DEPENSES D'EDUCATION DU SECONDAIRE 2 PAR ELEVE EN 2020-2021 ................ 75 
+TABLEAU 64 : PROPORTION DES INDIVIDUS AGES DE 15 ANS ET PLUS POSSEDANT UN PORTABLE SELON LA REGION, 
+LE MILIEU, LE GENRE ET LA BRANCHE D’ACTIVITE ........................................................................................ 76 
+TABLEAU 65: PROPORTION DES INDIVIDUS DE 15 ANS ET PLUS AYANT UTILISE UN TELEPHONE PORTABLE AU COURS 
+DES 7 DERNIERS PRECEDENT L’ENQUETE ....................................................................................................... 77 
+TABLEAU 66:PROPORTION DES MENAGES POSSEDANT DE TABLETTE SELON LA REGION, LE MILIEU, LE GENRE ET LA 
+BRANCHE D’ACTIVITE DU CHEF DE MENAGE. ................................................................................................. 78 
+TABLEAU 67:PROPORTION DES MENAGES POSSEDANT D’ORDINATEUR SELON LA REGION, LE MILIEU, LE GENRE ET 
+LA BRANCHE D’ACTIVITE DU CHEF DE MENAGE. ............................................................................................ 79 
+TABLEAU 68:PROPORTION DES INDIVIDUS AGES DE 15 ANS ET PLUS POSSEDANT AYANT ACCES A INTERNET SELON 
+LA REGION, LE MILIEU, LE GENRE ET LA BRANCHE D’ACTIVITE ..................................................................... 80 
+TABLEAU 69 : REPARTITION (EN %) DE LA POPULATION SELON LE PRINCIPAL PROBLEME DE SANTE SURVENU AU 
+COURS DES TRENTE DERNIERS JOURS............................................................................................................. 82 
+TABLEAU 70 : REPARTITION (EN %) DE LA POPULATION AYANT CONNU UN PROBLEME DE SANTE SANS 
+HOSPITALISATION AU COURS DES 30 DERNIERS JOURS ET AVEC HOSPITALISATION AU COURS DES 12 DERNIERS 
+MOIS .............................................................................................................................................................. 83 
+TABLEAU 71 : REPARTITION (EN %) DE LA POPULATION AYANT CONNU UN PROBLEME DE SANTE SUIVI D’UNE 
+HOSPITALISATION .......................................................................................................................................... 84 
+TABLEAU 72 : REPARTITION (EN %) DE LA POPULATION AYANT CONNU UN PROBLEME DE SANTE QUI A ENTRAINE 
+UN ARRET D’ACTIVITE QUOTIDIENNE SUIVANT LA DUREE D’ARRET D’ACTIVITE ........................................... 84 
+TABLEAU 73 : REPARTITION (EN %) DE LA POPULATION AYANT PAYE DES FRAIS THERAPEUTIQUES ET DES FRAIS DE 
+VACCINATION, CIRCONCISION OU BILAN DE SANTE SELON LA REGION ET LE MILIEU DE RESIDENCE .............. 87 
+TABLEAU 74 : REPARTITION (EN %) DE LA POPULATION POSSEDANT UNE COUVERTURE MALADIE PAR REGION ET 
+MILIEU DE RESIDENCE ................................................................................................................................... 88 
+TABLEAU 75 : REPARTITION (EN %) DE LA POPULATION POSSEDANT UNE ASSURANCE MALADIE SELON LA SOURCE 
+DE FINANCEMENT .......................................................................................................................................... 89 
+TABLEAU 76 : REPARTITION (EN %) DE LA POPULATION POSSEDANT UNE ASSURANCE MEDICALE PAR MODE DE 
+REMBOURSEMENT DE L’ASSURANCE MALADIE .............................................................................................. 89 
+TABLEAU 77 : REPARTITION (EN %) DE LA POPULATION AYANT DORMI SOUS MOUSTIQUAIRE LA NUIT PRECEDANT 
+L’ENQUETE .................................................................................................................................................... 91 
+TABLEAU 78 : REPARTITION (EN %) DE LA POPULATION SUIVANT LES AUTRES MOYENS DE LUTTE CONTRE LE 
+PALUDISME UTILISES ..................................................................................................................................... 91 
+TABLEAU 79 : REPARTITION (EN %) DE LA POPULATION SELON LEUR ELOIGNEMENT PAR RAPPORT AUX CENTRES 
+DE SANTE ...................................................................................................................................................... 92 
+TABLEAU 80 : POURCENTAGE DE LA POPULATION AYANT CONSULTE LES CENTRES DE SANTE OU GUERISSEURS AU 
+COURS DES 30 DERNIERS JOURS ..................................................................................................................... 93 
+TABLEAU 81 : REPARTITION DE LA POPULATION N’AYANT CONSULTE LES CENTRES DE SANTE OU GUERISSEURS AU 
+COURS DES 30 DERNIERS JOURS SELON LA RAISON EVOQUEE ........................................................................ 94 
+TABLEAU 82 : REPARTITION (EN %) DES PERSONNES HOSPITALISEES LORS DU DERNIER PROBLEME DE SANTE 
+SELON CERTAINES CARACTERISTIQUES SOCIODEMOGRAPHIQUES .................................................................. 96 
+TABLEAU 83 : REPARTITION (EN %) DES USAGERS SELON LEUR NIVEAU DE SATISFACTION DES SERVICES REÇUS 
+LORS DE LA PREMIERE CONSULTATION .......................................................................................................... 97 
+TABLEAU 84 : PROPORTION DES USAGERS AYANT NOTE UN RESPECT DES MESURES BARRIERES LIEES A LA 
+COVID19 ..................................................................................................................................................... 99 
+TABLEAU 85 : PROPORTION DES USAGERS DES SERVICES DE SANTE AYANT NOTE DES PROBLEMES ..................... 100 
+TABLEAU 86 : PROPORTION DES USAGERS DES SERVICES DE SANTE AYANT DECLARE DES PROBLEMES LIES A LA 
+PRESTATION REÇUE ..................................................................................................................................... 101 
+TABLEAU 87 : PROPORTION DE LA POPULATION PRESENTANT UN HANDICAP PAR CARACTERISTIQUE 
+SOCIODEMOGRAPHIQUE .............................................................................................................................. 102 
+TABLEAU 88 : REPARTITION (EN %) DE LA POPULATION EN AGE DE TRAVAILLER SELON CERTAINES 
+CARACTERISTIQUES SOCIODEMOGRAPHIQUES ............................................................................................. 105 
+
+===== PAGE 10 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+viii 
+  
+ 
+TABLEAU 89 : REPARTITION (EN %) DE LA POPULATION ACTIVE SELON CERTAINES CARACTERISTIQUES 
+SOCIODEMOGRAPHIQUES ............................................................................................................................. 106 
+TABLEAU 90 : REPARTITION (EN %) DE LA POPULATION ACTIVE OCCUPEE SELON CERTAINES CARACTERISTIQUES 
+SOCIODEMOGRAPHIQUES ............................................................................................................................. 107 
+TABLEAU 91 : REPARTITION (EN %) DE LA POPULATION OCCUPEE PAR BRANCHE D’ACTIVITE .................................................... 108 
+TABLEAU 92 : REPARTITION (EN %) DE LA POPULATION OCCUPEE PAR SECTEUR INSTITUTIONNEL DE L’EMPLOI 
+PRINCIPAL ................................................................................................................................................... 110 
+TABLEAU 93 : REPARTITION (EN %) DE LA POPULATION OCCUPEE PAR CATEGORIE SOCIOPROFESSIONNELLE ..... 111 
+TABLEAU 94 : REPARTITION (EN %) DE LA POPULATION ACTIVE NON OCCUPEE PAR REGION, PAR MILIEU DE 
+RESIDENCE, PAR SEXE ET PAR NIVEAU D’INSTRUCTION ............................................................................... 112 
+TABLEAU 95 : AMPLEUR ET TAUX D'ACTIVITE DES ENFANTS ECONOMIQUEMENT OCCUPES ................................. 113 
+TABLEAU 96 : REPARTITION (EN %) DES ENFANTS ECONOMIQUEMENT OCCUPES PAR BRANCHE D’ACTIVITE ...... 114 
+TABLEAU 97 : REPARTITION (EN %) DES ENFANTS ECONOMIQUEMENT OCCUPES PAR SECTEUR INSTITUTIONNEL 115 
+TABLEAU 98 : REPARTITION (EN %) DES ENFANTS ECONOMIQUEMENT OCCUPES PAR CATEGORIE 
+SOCIOPROFESSIONNELLE ............................................................................................................................. 116 
+TABLEAU 99 : TAUX DE CHOMAGE SELON CERTAINES CARACTERISTIQUES SOCIODEMOGRAPHIQUES ................. 117 
+TABLEAU 100: COEFFICIENTS BUDGETAIRES DE 2014 A 2022 (%) ....................................................................... 122 
+TABLEAU 101: PART DES DEPENSES ALIMENTAIRES DANS LES DEPENSES TOTALES DE MENAGES (%) ................. 124 
+TABLEAU 102 : PROPORTION DES JEUNES ENTREPRENEURS SELON LA REGION, LE MILIEU DE RESIDENCE, LE SEXE, 
+LE NIVEAU D’EDUCATION ET PAR BRANCHE D’ACTIVITES ........................................................................... 129 
+TABLEAU 103 : PROPORTION DES ENTREPRENEURS SELON LA REGION DE RESIDENCE ......................................... 129 
+TABLEAU 104 : PROPORTION DES FEMMES ENTREPRENEURES ET LES BRANCHES D’ACTIVITES EXERCEES SELON LE 
+MILIEU DE RESIDENCE ET LE NIVEAU D’EDUCATION .................................................................................... 130 
+TABLEAU 105 : REPARTITION DES JEUNES ENTREPRENEURS PAR SOURCE DE FINANCEMENT. .............................. 133 
+TABLEAU 106 : PROPORTION DES JEUNES ENTREPRENEURS PAR SOURCES DE FINANCEMENT AU DEMARRAGE DE 
+LEURS ENTREPRISES SELON LA REGION ET LE MILIEU DE RESIDENCE. .......................................................... 134 
+TABLEAU 107: PROPORTION DES JEUNES ET DES FEMMES RENCONTRANT DES PROBLEMES DANS LEURS ACTIVITES
+ .................................................................................................................................................................... 135 
+TABLEAU 108: PROPORTION DES FEMMES ET JEUNES ENTREPRENEURS PAR RAISON DE NON FONCTIONNEMENT DE 
+LEURS ENTREPRISES DURANT LES 12 DERNIERS MOIS. ................................................................................. 136 
+TABLEAU 109 : JEUNES ET FEMMES ENTREPRENEURS DISPOSANT D'UN COMPTE .................................................. 137 
+TABLEAU 110 : LES RAISONS DE NON DEMANDE DE CREDIT ................................................................................. 139 
+TABLEAU 111 : PROPORTION DES JEUNES ENTREPRENEURS SELON LE STATUT DE PAUVRETE ET LE MILIEU DE 
+RESIDENCE .................................................................................................................................................. 141 
+TABLEAU 112 : PROPORTION DES FEMMES ENTREPRENEURES SELON LE STATUT DE PAUVRETE .......................... 141 
+TABLEAU 113:REPARTITION PROPORTIONNELLE DES MENAGES, SELON LE MILIEU ET LA REGION DE RESIDENCE, LA 
+BRANCHE D’ACTIVITE DE L’EMPLOYEUR PRINCIPAL DU CHEF DE MENAGE ET LE SEXE DU CHEF DE MENAGE EN 
+FONCTION DU TYPE DE LOGEMENT ACTUELLEMENT OCCUPE. ...................................................................... 145 
+TABLEAU 114: REPARTITION (%) DES MENAGES PAR LA NATURE DES MURS EXTERIEURS DU LOGEMENT SELON LA 
+BRANCHE D’ACTIVITE ET LE SEXE DU CM ................................................................................................... 146 
+TABLEAU 115: REPARTITION (EN %) DES MENAGES PAR BRANCHE D’ACTIVITE ET SEXE DU CM SELON PRINCIPAL 
+MATERIAU DE REVETEMENT DU SOL DU LOGEMENT .................................................................................... 147 
+TABLEAU 116:REPARTITION DES MENAGES SELON LA SOURCE D’ENERGIE POUR LA CUISSON ............................. 149 
+TABLEAU 117: REPARTITION DES MENAGES SELON L’UTILISATION DE L’ELECTRICITE, LA LAMPE ET AUTRES ..... 150 
+TABLEAU 118: REPARTITION (EN%) DES MENAGES DONT AU MOINS UN MEMBRE A FAIT UNE DEMANDE POUR UN 
+PROGRAMME ............................................................................................................................................... 154 
+TABLEAU 119: REPARTITION (EN %) DES MENAGES DONT AU MOINS UN MEMBRE A BENEFICIE D'UN PROGRAMME
+ .................................................................................................................................................................... 155 
+TABLEAU 120: REPARTITION (EN %) DES INDIVIDUS AGES DE 15 ANS OU PLUS SELON L'ACCES AU CREDIT AU 
+COURS DES 12 DERNIERS MOIS .................................................................................................................... 157 
+TABLEAU 121: REPARTITION (EN %) DES INDIVIDUS AGES DE 15 ANS OU PLUS SELON LES RAISONS DE NON 
+DEMANDE DE CREDIT................................................................................................................................... 159 
+
+===== PAGE 11 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+ 
+ ix 
+ 
+ 
+TABLEAU 122: REPARTITION (EN %) DES INDIVIDUS AGES DE 15 ANS OU PLUS SELON LA PRINCIPALE UTILISATION 
+DU CREDIT ................................................................................................................................................... 161 
+TABLEAU 123: REPARTITION (EN %) DES INDIVIDUS AGES DE 15 ANS OU PLUS QUI ONT CONTRACTE DES CREDITS 
+SELON LA SOURCE ....................................................................................................................................... 163 
+TABLEAU 124: CARACTERISTIQUES DES MENAGES BENEFICIAIRES DE TRANSFERTS D’ARGENT EN 2021 ............. 164 
+TABLEAU 125: REPARTITION (EN%) DES MENAGES SELON LES CARACTERISTIQUES DE L'EXPEDITEUR DES 
+TRANSFERTS REÇUS PAR LES MENAGES EN 2021 ......................................................................................... 167 
+TABLEAU 126: REPARTITION (EN%) DES MENAGES SELON LA PROFESSION DE L'EXPEDITEUR DES TRANSFERTS 
+REÇUS PAR LES MENAGES EN 2021 .............................................................................................................. 170 
+TABLEAU 127: REPARTITION (EN%) DES MENAGES SELON LA PROVENANCE DES TRANSFERTS REÇUS PAR LES 
+MENAGES EN 2021 ....................................................................................................................................... 172 
+TABLEAU 128: REPARTITION (EN%) DES MENAGES SELON LE PRINCIPAL MOTIF DES TRANSFERTS REÇUS PAR LES 
+MENAGES EN 2021 ....................................................................................................................................... 174 
+TABLEAU 129: REPARTITION (EN %) DES INDIVIDUS AGES DE 15 ANS OU PLUS SELON L’ACCES ET L’UTILISATION 
+DES SERVICES FINANCIERS .......................................................................................................................... 176 
+TABLEAU 130: MONTANT (EN FCFA) DES TRANSFERTS REÇUS PAR LES MENAGES EN 2021 ................................ 178 
+TABLEAU 131: REPARTITION (EN %) DES MENAGES SELON LE PRINCIPAL MODE DE TRANSFERTS D'ARGENT UTILISE
+ .................................................................................................................................................................... 180 
+TABLEAU 132: PART DES GROUPES D’ALIMENTS DANS LES DEPENSES ALIMENTAIRES DES MENAGES EN 
+2021/2022(%) ............................................................................................................................................. 182 
+TABLEAU 133: PART DES DEPENSES NON ALIMENTAIRES DANS LES DEPENSES TOTALES DES MENAGES EN 
+2021/2022(%) ............................................................................................................................................. 183 
+ 
+  
+
+===== PAGE 12 =====
+ 
+ 
+ 
+RAPPORT SUR LES INDICATEURS SOCIAUX 
+ 
+x 
+  
+ 
+LISTE DES GRAPHIQUES 
+GRAPHIQUE 1:REPARTITION DES MENAGES PAR CSP DU CHEF DE MENAGE SELON LE MILIEU ET REGION DE RESIDENCE14 
+GRAPHIQUE 2:PYRAMIDE DES AGES POUR L'ENSEMBLE DE LA POPULATION ....................................................... 17 
+GRAPHIQUE 3: UTILISATION DU GAZ COMME SOURCE D'ENERGIE POUR LA CUISSON ........................................... 35 
+GRAPHIQUE 4 : PROPORTION (EN %) DE LA POPULATION AYANT UNE PRISE EN CHARGE MEDICALE PARTICULIERE PAR 
+REGION ET MILIEU DE RESIDENCE ............................................................................................................. 90 
+GRAPHIQUE 5 : REPARTITION (%) DE LA POPULATION SELON LE PRINCIPAL LIEU VISITE LORS DE LA PREMIERE 
+CONSULTATION .................................................................................................................................... 94 
+GRAPHIQUE 6 : REPARTITION (%) DE LA POPULATION SELON LE PERSONNEL SOIGNANT CONSULTE ........................ 95 
+GRAPHIQUE 7 : PROPORTION (%) DE LA POPULATION AYANT REMARQUE UN PROBLEME DE PROPRETE DANS LE CENTRE 
+DE SANTE ........................................................................................................................................... 98 
+GRAPHIQUE 8 : PROPORTION DES USAGERS DES SERVICES DE SANTE AYANT DECLARE UN PROBLEME LIE AU PERSONNEL 
+SOIGNANT ........................................................................................................................................ 101 
+GRAPHIQUE 9 : PART DES GROUPES D’ALIMENTS DANS LES DEPENSES ALIMENTAIRES DES MENAGES EN 2021/2022 
+(%) ................................................................................................................................................. 125 
+GRAPHIQUE 10: EVOLUTION DE LA CREATION D'ENTREPRISES NON AGRICOLES PAR LES JEUNES ........................... 131 
+GRAPHIQUE 11 : EVOLUTION DE LA CREATION D’ENTREPRISES PAR LES FEMMES. ............................................. 132 
+GRAPHIQUE 12: PROPORTION DES FEMMES ET DES JEUNES SELON QUE L’ENTREPRISE A FONCTIONNE OU NON DURANT 
+TOUS LES 12 DERNIERS MOIS PRECEDANT LE PASSAGE DE L’ENQUETEUR. ........................................................ 135 
+GRAPHIQUE 13 :  LES JEUNES ET LES FEMMES ENTREPRENEURS AYANT DEMANDE UN CREDIT .............................. 138 
+GRAPHIQUE 14 : PROPORTION DES ENTREPRENEURS AYANT OBTENU UN CREDIT ............................................. 138 
+GRAPHIQUE 15 : PRINCIPALES RAISONS DE NON OBTENTION DE CREDIT ......................................................... 139 
+GRAPHIQUE 16 :PROPORTION DES JEUNES, FEMMES ET HOMMES ENTREPRENEURS APPARTENANT A UNE TONTINE OU 
+ASSOCIATION ...................................................................................................................................   140 
+ 
+  

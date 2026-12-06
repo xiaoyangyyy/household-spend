@@ -1,0 +1,978 @@
+
+
+===== PAGE 1 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                   
+ 
+           
+REPUBLIQUE DU MALI 
+Un Peuple - Un But - Une Foi 
+******************* 
+MINISTERE DE L’ECONOMIE ET DES FINANCES 
+INSTITUT NATIONAL DE LA STATISTIQUE (INSTAT) 
+ 
+ENQUETE MODULAIRE ET PERMANENTE AUPRES 
+DES MENAGES (EMOP) 
+ 
+ 
+ 
+R 
+A 
+P 
+P 
+O 
+R 
+T 
+ 
+A 
+N 
+N 
+U 
+E 
+L 
+ 
+E 
+M 
+O 
+P 
+ 
+2 
+0 
+2 
+5 
+CONSOMMATION, PAUVRETE ET 
+BIEN-ETRE DES MENAGES  
+ 
+RAPPORT ANNUEL 
+PASSAGES 1 - 4 (Janvier-Décembre 2025) 
+Mai 2026 
+
+
+===== PAGE 2 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+i 
+
+===== PAGE 3 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+I 
+TABLES DES MATIERES 
+TABLES DES MATIERES .................................................................................................................................................. I 
+LISTE DES TABLEAUX .................................................................................................................................................... II 
+LISTE DES FIGURES ...................................................................................................................................................... IV 
+SIGLES ET ABREVIATIONS ........................................................................................................................................... VI 
+PERSONNELS DE COORDINATION ET DE CONCEPTION DE L'EMOP-2025 ........................................................... VII 
+PERSONNEL RESPONSABLE DE LA COLLECTE PAR REGION ................................................................................ IX 
+AVANT PROPOS .......................................................................................................................................................... XIV 
+RESUME SYNOPTIQUE DES PRINCIPAUX INDICATEURS....................................................................................... XV 
+RESUME ....................................................................................................................................................................... XIX 
+INTRODUCTION............................................................................................................................................................... 1 
+BREF APERÇU DE LA METHODOLOGIE DE L’EMOP .................................................................................................. 4 
+EVALUATION DE LA QUALITE DES DONNEES ............................................................................................................ 5 
+DEFINITION DES CONCEPTS CLES .............................................................................................................................. 6 
+1. DEPENSES DE CONSOMMATION DES MENAGES ............................................................................................ 9 
+1.1. Consommation des ménages ........................................................................................... 9 
+1.2. Allocation des dépenses selon les fonctions de consommation .................................... 11 
+1.3. Poids des principaux produits alimentaires consommés ............................................... 13 
+2. MESURE ET ANALYSE DE LA PAUVRETE ........................................................................................................ 16 
+2.1. Concepts et mesures de la pauvreté ............................................................................... 16 
+2.2. Détermination des seuils de pauvreté ............................................................................ 16 
+2.3. Unité d’analyse .............................................................................................................. 18 
+3. CARACTERISATION DE LA PAUVRETE ............................................................................................................ 19 
+3.1. Analyse régionale et spatiale de la pauvreté ................................................................. 19 
+3.2. Effort d’investissement.................................................................................................. 21 
+3.3. Caractéristiques sociodémographiques et pauvreté ....................................................... 22 
+3.4. Caractéristiques socioculturelles et pauvreté ................................................................ 23 
+3.5. Pauvreté et part de consommation alimentaire .............................................................. 27 
+3.6. Distribution des ménages selon les dépenses par tête ................................................... 31 
+4. ETAT SANITAIRE DE LA POPULATION, ACTIVITÉ ET PAUVRETÉ ................................................................. 32 
+4.1. Santé et pauvreté ........................................................................................................... 32 
+4.2. Pauvreté selon le secteur d’activité ............................................................................... 33 
+4.3. Occupation non rémunérée des chefs de ménages pauvres ........................................... 35 
+5. AUTRES ASPECTS DU BIEN-ETRE ................................................................................................................... 37 
+5.1. Dynamique de la possession des biens durables ........................................................... 37 
+5.2. Accès aux services sociaux de base .............................................................................. 44 
+5.3. Distance et temps mis pour atteindre les services ou infrastructures sociales de base . 52 
+6. ANALYSE DE L’INEGALITE ................................................................................................................................. 65 
+CONCLUSION ................................................................................................................................................................ 67 
+ANNEXES .......................................................................................................................................................................... I 
+ANNEXE 1 : METHODOLOGIE .......................................................................................... I 
+ANNEXE 2 : BILAN DES QUATRE PASSAGES POUR UN FICHIER CONSOLIDE 
+SUR LES DEPENSES ................................................................................... VI 
+ANNEXE 3 : TABLEAUX DE CONSOMMATION ET D’ANALYSE DE PAUVRETE
+ ..................................................................................................................... VIII 
+ANNEXE 4 : DEPENSES DE CONSOMMATION DES MENAGES PENDANT 
+L’ANNEE 2025 ........................................................................................... XVI 
+ANNEXE 5 : MIGRATIONS ET TRANSFERTS DES MENAGES PENDANT l’ANNEE 
+2025 ............................................................................................................... XX 
+REFERENCES............................................................................................................................................................ XXIII 
+ 
+
+===== PAGE 4 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+II 
+LISTE DES TABLEAUX 
+Tableau 0.1 : Quelques indicateurs des objectifs de développement durable (ODD) suivis 
+dans l’EMOP en lien avec la Stratégie Nationale pour l’Emergence et le 
+Développement durable (SNEDD) ........................................................................ XV 
+Tableau 0.2 : Evolution de quelques indicateurs économiques clés (en %) ............................... 2 
+Tableau 0.3 : Structure de l’échantillon avant et après l’enquête ................................................. 5 
+ 
+Tableau 1.1 : Dépenses annuelles de consommation par type de ménage (FCFA) ................. 9 
+Tableau 1.2 : Structure de la consommation annuelle moyenne des ménages par quintile (%)
+ ..................................................................................................................................... 10 
+Tableau 1.3 : Part des dépenses par fonction de consommation selon la région (%) ............ 11 
+Tableau 1.4 : Part des dépenses par fonction de consommation selon le niveau de pauvreté 
+des ménages (%) ...................................................................................................... 12 
+Tableau 1.5 : Part des dépenses de consommation par fonction selon le niveau d’instruction 
+du chef du ménage (%) ............................................................................................ 12 
+Tableau 1.6 : Part des dépenses par fonction de consommation selon la taille de 
+ménage (%) ............................................................................................................... 13 
+Tableau 1.7 : Poids des principaux produits alimentaires consommés par ordre d’importance
+ ..................................................................................................................................... 14 
+Tableau 1.8 : Les dix produits non-alimentaires les plus achetés par milieu ............................ 15 
+Tableau 2.1 : Evolution des seuils et incidences de pauvreté ..................................................... 18 
+Tableau 3.1 : Indices de pauvreté par région (%) ......................................................................... 20 
+Tableau 3.2 : Evolution de l’incidence de la pauvreté selon le milieu de résidence (%) ......... 21 
+Tableau 3.3 : Effort d’investissement par région et par milieu de résidence ............................. 22 
+Tableau 3.4 : Indices de pauvreté selon le sexe du chef du ménage (%) ................................. 23 
+Tableau 3.5 : Evolution du taux d’alphabétisation des personnes de 15 ans et plus par sexe 
+du CM (%) .................................................................................................................. 24 
+Tableau 3.6 : Taux d’alphabétisation des 15 ans ou plus par région selon le niveau de 
+pauvreté (%) .............................................................................................................. 25 
+Tableau 3.7 : Alphabétisation parmi les personnes âgées de 15 à 24 ans, par sexe du CM et 
+selon le niveau de pauvreté et le milieu (%) ......................................................... 27 
+Tableau 4.1 : Les activités non rémunérées des chefs de ménages pauvres selon le 
+milieu (%) ................................................................................................................... 36 
+Tableau 5.1 : Proportion des ménages selon la distance et le temps pour atteindre la source 
+d'eau potable la plus proche (%) ............................................................................ 54 
+Tableau 5.2 : Proportion des ménages selon la distance et le temps pour atteindre le marché 
+de produits alimentaires (%).................................................................................... 55 
+Tableau 5.3 : Proportion des ménages selon la distance et le temps pour atteindre le premier 
+cycle fondamental le plus proche (%) .................................................................... 57 
+Tableau 5.4 : Proportion des ménages selon la distance et le temps pour atteindre la 
+maternité la plus proche (%) ................................................................................... 58 
+Tableau 5.5 : Proportion des ménages selon la distance et le temps pour atteindre la banque 
+de céréales la plus proche (%) ............................................................................... 60 
+Tableau 5.6 : Proportion des ménages selon la distance et le temps pour atteindre le centre 
+de santé communautaire le plus proche (%) ........................................................ 61 
+Tableau 6.1 : Coefficient de Gini selon la région, le milieu de résidence et le sexe ................ 65 
+ 
+Tableau A2 1: Répartition de l’échantillon entre les strates ......................................................... VI 
+Tableau A2 2: Répartition des ménages selon la présence au passage................................... VI 
+Tableau A2 3: Participation des ménages selon le nombre passage ........................................ VI 
+Tableau A2 4: Répartition de l’échantillon consolidé des ménages .......................................... VII 
+ 
+
+===== PAGE 5 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+III 
+Tableau A3 1: Structure de la consommation annuelle moyenne des ménages par région (%)
+ .................................................................................................................................. VIII 
+Tableau A3 2: Structure de la consommation annuelle moyenne des ménages par milieu VIII 
+Tableau A3 3: Indicateurs de pauvreté selon le sexe du CM, niveau d’instruction, taille et 
+milieu (%) ................................................................................................................... IX 
+Tableau A3 4: Evolution de la possession de télévision par sexe du CM, quintile et milieu (%)
+ ..................................................................................................................................... IX 
+Tableau A3 5: Evolution de la possession du téléphone mobile par sexe du CM, quintile et 
+milieu (%) .................................................................................................................... X 
+Tableau A3 6: Evolution de la possession de moto par sexe du CM, quintile et milieu (%) .... X 
+Tableau A3 7: Evolution de l’accès à l’eau potable sexe du CM, quintile et milieu (%) ........... X 
+Tableau A3 8: Evolution de l’accès à l’électricité par sexe du CM, quintile et milieu (%) ....... XI 
+Tableau A3 9: Evolution de l’usage d’aisance type chasse/fosse/latrine par sexe du CM, 
+niveau d’instruction, quintile et milieu (%) ............................................................. XI 
+Tableau A3 10: Evolution de l’utilisation de bois (ou du charbon) comme source d’énergie 
+pour la cuisson par sexe du CM, quintile et milieu (%) ....................................... XI 
+Tableau A3 11 : Evolution de l’alphabétisation (%) ...................................................................... XII 
+Tableau A3 12: Alphabétisation par situation de pauvreté et milieu (%) .................................. XII 
+Tableau A3 13: Alphabétisation par sexe du CM et quintile (%) ................................................ XII 
+Tableau A3 14 : Evolution de l’inégalité entre 2001 et 2025 mesurée par l’indice de Gini .... XII 
+Tableau A3 15: Montant des dépenses par fonction de consommation selon la région et 
+niveau national (en milliards de FCFA) .............................................................. XIII 
+Tableau A3 16 : Montant des dépenses par fonction de consommation selon le niveau de 
+pauvreté des ménages (FCFA) ........................................................................... XIII 
+Tableau A3 17 : Montant des dépenses par fonction de consommation selon le niveau 
+d’instruction du chef du ménage (en million de FCFA) .................................... XIV 
+Tableau A3 18: Montant des dépenses par fonction de consommation selon la taille des 
+ménages (en million de FCFA) ............................................................................ XIV 
+Tableau A3 19 : Le poids des principaux produits alimentaires consommés .......................... XV 
+ 
+Tableau A4 1 : Répartition des dépenses trimestrielles sans les biens durables, sur les 
+fonctions de consommation (milliards de FCFA, %) ........................................ XVI 
+Tableau A4 2: Dépenses par ménage, par tête et par équivalent adulte (FCFA) ................. XVI 
+Tableau A4 3 : Structure de la consommation trimestrielle des ménages maliens 
+d’octobre à décembre 2024 selon le mode d’acquisition (milliards de 
+FCFA, %) ................................................................................................................. XVI 
+Tableau A4 4 : Part budgétaire des fonctions de consommation d’octobre à décembre 2023 
+selon le milieu de résidence (milliards de FCFA, %) ....................................... XVII 
+Tableau A4 5: Répartition des dépenses de consommation par région et par fonction 
+(milliards de FCFA, %)2 ...................................................................................... XVIII 
+Tableau A4 6 : Dépenses trimestrielles des ménages par fonction de consommation selon 
+les quintiles (milliards de FCFA, %) .................................................................... XIX 
+Tableau A4 7: Résultat des interviews des ménages par passage ......................................... XIX 
+ 
+Tableau A5 1 : La situation migratoire des ménages par région et milieu de résidence ........ XX 
+Tableau A5 2 : Proportion des ménages ayant reçu du transfert d’argent au cours des 12 
+derniers mois par région et milieu (%) ................................................................ XXI 
+Tableau A5 4: Allocation des transferts (interne et externe) reçus par région et milieu de 
+résidence (%) ......................................................................................................... XXII 
+  
+ 
+  
+
+===== PAGE 6 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+IV 
+LISTE DES FIGURES 
+Figure 1.1 : Répartition des parts alimentaires et non alimentaires selon le quintile (%) .......10 
+Figure 3.1 : Indices de pauvreté selon le milieu de résidence (%) ................................ ........19 
+Figure 3.2 : Incidence de la pauvreté selon la région (%) ................................ .....................20 
+Figure 3.3 : Indices de pauvreté selon la taille du ménage (%) ................................ .............23 
+Figure 3.4 : Indices de pauvreté selon le niveau d’instruction du chef du ménage (%) .........24 
+Figure 3.5 : Taux d’alphabétisation des 15 ans ou plus par milieu selon le niveau de 
+pauvreté (%) ................................ ................................ ................................ ..26 
+Figure 3.6 : Taux d’alphabétisation (en %) des 15 ans ou plus le quintile et le sexe du CM .26 
+Figure 3.7 : Part alimentaire et incidence de la pauvreté de 2011 et 2025 (%) .....................29 
+Figure 3.8 : Distribution des dépenses par tête des ménages au niveau national et à Bamako 
+(FCFA) ................................ ................................ ................................ ...........31 
+Figure 3.9 : Distribution des dépenses par tête des ménages ruraux et des autres villes 
+(FCFA) ................................ ................................ ................................ ...........31 
+Figure 4.1 : Incidence de la pauvreté selon le statut de morbidité sur les 4 passages (%) ....32 
+Figure 4.2 : Répartition de la population pauvre sur les types de prestataire de service de 
+santé consultés (%) ................................ ................................ .......................32 
+Figure 4.3 : Les types de problèmes rencontrés au service de santé par la population 
+pauvre (%) ................................ ................................ ................................ .....33 
+Figure 4.4 : Répartition (en %) de la population active selon le secteur d'activité et le statut 
+de pauvreté ................................ ................................ ................................ ...33 
+Figure 4.5 : Taux de pauvreté des groupes socioéconomiques des individus par rapport à 
+l’activité actuelle (%) ................................ ................................ ......................34 
+Figure 4.6 : Taux de pauvreté selon le secteur institutionnel (%) ................................ ..........34 
+Figure 4.7 : Les activités non rémunérées réalisées par les chefs de ménage pauvres (%) .35 
+Figure 5.1 : Possession de téléphone mobile par niveau de pauvreté selon le milieu de 
+résidence (%) ................................ ................................ ................................ 38 
+Figure 5.2 : Evolution de la possession de téléphone mobile de 2001 à 2024 (%) ................38 
+Figure 5.3 : Evolution de la possession de téléphone mobile selon les quintiles (%) ............39 
+Figure 5.4 : Evolution de la possession de certains biens possédés par le ménage (%) .......39 
+Figure 5.5 : Possession de téléviseur par niveau de pauvreté selon le milieu de 
+résidence (%) ................................ ................................ ................................ 40 
+Figure 5.6 : Proportion de la possession de téléviseur selon la région (%) ...........................40 
+Figure 5.7 : Evolution de la possession de téléviseur selon la région (%) .............................41 
+Figure 5.8 : Evolution de la possession de télévision selon les quintiles (%) ........................41 
+Figure 5.9 : Possession de moto par niveau de pauvreté selon le milieu de résidence (%) ..42 
+Figure 5.10 : Proportion de la possession de moto selon la région (%) ................................ 42 
+Figure 5.11 : Evolution de la possession de moto entre 2001 et 2025 (%)............................43 
+Figure 5.12 : Evolution de la possession de moto par quintile selon les années (%) ............43 
+Figure 5.13 : Evolution de l’accès aux services de base (%) ................................ ................44 
+Figure 5.14 : Accès des ménages à l’eau potable par niveau de pauvreté selon le milieu de 
+résidence (%) ................................ ................................ ................................ 45 
+Figure 5.15 : Proportion des ménages ayant accès à l’eau potable selon la région (%) ........45 
+Figure 5.16 : Evolution de l’accès des ménages à l’eau potable entre 2001 et 2025 (%) ......46 
+Figure 5.17 : Evolution de l’accès des ménages à l’eau potable selon les quintiles (%) ........46 
+Figure 5.18 : Accès à l’électricité par niveau de pauvreté selon le milieu de résidence (%) ..47 
+Figure 5.19 : Proportion des ménages ayant accès à l’électricité selon les régions (%) ........47 
+Figure 5.20 : Evolution de l’accès à l’électricité entre 2001 et 2025 (%) ............................... 48 
+Figure 5.21 : Evolution de l’accès à l’électricité par quintile (%) ................................ ............48 
+Figure 5.22 : Proportion de ménages utilisant la chasse/latrine selon le niveau de pauvreté 
+par milieu (%) ................................ ................................ ................................ 49 
+Figure 5.23 : Proportion de ménages utilisant la chasse/fosse/latrine selon la région (%) ....49 
+
+===== PAGE 7 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+V 
+Figure 5.24 : Proportion de ménages disposant de l’usage de la chasse/latrine entre 2001 et 
+2024 (%) ................................ ................................ ................................ ........50 
+Figure 5.25 : Evolution de l’usage de la chasse/latrine par quintile (%) ................................ 50 
+Figure 5.26 : Proportion (en %) des ménages utilisant le bois ou le charbon comme source 
+d’énergie pour la cuisson par niveau de pauvreté selon le milieu de résidence
+ ................................ ................................ ................................ ......................51 
+Figure 5.27 : Proportion des ménages utilisant du bois ou du charbon comme source 
+d’énergie pour la cuisson selon les régions (%) ................................ .............51 
+Figure 5.28 : Evolution (en %) de l’utilisation de bois comme source d’énergie pour la 
+cuisson entre 2001 et 2025 ................................ ................................ ............52 
+Figure 5.29 : Evolution de l’utilisation de bois comme source d’énergie pour la cuisson selon 
+le quintile (%) ................................ ................................ ................................ .52 
+Figure 5.30 : Proportion (%) des ménages selon la distance et le temps pour atteindre la 
+source d'eau potable la plus proche................................ ............................... 53 
+Figure 5.31 : Proportion (en %) des ménages par milieu selon la distance et le temps pour 
+atteindre la source d'eau potable la plus proche ................................ ............53 
+Figure 5.32 : Proportion des ménages selon la distance et le temps pour atteindre le marché 
+de produits alimentaires (%) ................................ ................................ ..........55 
+Figure 5.33 : Proportion des ménages selon la distance et le temps pour atteindre le premier 
+cycle fondamental le plus proche (%) ................................ ............................56 
+Figure 5.34 : Proportion des ménages selon la distance et le temps pour atteindre la 
+maternité la plus proche (%) ................................ ................................ ..........58 
+Figure 5.35 : Proportion des ménages selon la distance et le temps pour atteindre la banque 
+de céréales la plus proche (%) ................................ ................................ ......59 
+Figure 5.36 : Proportion des ménages selon la distance et le temps pour atteindre le centre 
+de santé communautaire le plus proche (%) ................................ ..................61 
+Figure 5.37 : Aspects du bien-être 2025 ................................ ................................ ...............63 
+Figure 6.1 : Evolution de l’inégalité entre 2006 et 2024 – coefficient de Gini ........................66 
+Figure 6.2 : Courbe de Lorenz pour la distribution des dépenses par tête selon le sexe .......66 
+ 
+ 
+
+===== PAGE 8 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+VI 
+SIGLES ET ABREVIATIONS 
+Sigles Définitions 
+AFRISTAT Observatoire Economique et Statistique d’Afrique Subsaharienne 
+ANPE Agence Nationale Pour l’Emploi 
+BM Banque Mondiale 
+CM Chef de Ménage 
+COVID19 Maladie à Coronavirus 2019 
+CREDD Cadre stratégique pour la Relance Economique et le Développement Durable 
+CSLP Cadre Stratégique de Lutte contre la Pauvreté 
+CSCRP Cadre Stratégique pour la Croissance et la Réduction de la Pauvreté 
+CSPRO Census and Survey Processing System 
+DRPSIAP Direction Régionale de la Planification, de la Statistique et de l’Informatique, 
+de l’Aménagement du Territoire et de la Population 
+ELIM Enquête Légère Intégrée auprès des Ménages 
+EMEP Enquête Malienne sur l’Evaluation de la Pauvreté 
+EMOP Enquête modulaire et permanente auprès des ménages 
+EPAM Enquête Permanente Auprès des Ménages 
+FBCF Formation Brute de Capital Fixe 
+FGT Foster, Greer et Thorbecke 
+GPS Gouvernance, Paix et Sécurité 
+IHPC Indice Harmonisé des Prix à la Consommation 
+INSTAT Institut National de la Statistique 
+IRD Institut de Recherche pour le Développement 
+MICS-ELIM Enquête par Grappe à Indicateurs Multiples intégrée aux dépenses de 
+consommation des ménages 
+PHASAOC Projet d'Harmonisation et d'Amélioration des Statistiques en Afrique de l'Ouest 
+et du Centre 
+PIB Produit Intérieur Brut 
+ODD Objectifs du Développement Durable  
+ORTM Office de Radiodiffusion Télévision du Mali 
+SPSS Statistical Package for Social Sciences 
+SGS Strengthening Gender Statistics 
+UP Unité Primaire  
+UEMOA Union Economique et Monétaire Ouest-Africaine 
+VA Valeur Ajoutée 
+ 
+  
+
+===== PAGE 9 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+VII 
+PERSONNELS DE COORDINATION ET DE CONCEPTION DE 
+L'EMOP-2025 
+Prénoms et Nom Titre 
+1. Management 
+Dr Arouna SOUGANE Directeur Général de l'INSTAT, Chef du projet 
+Dr Issa BOUARE Directeur Général Adjoint de l'INSTAT, Assistant au Chef du 
+projet 
+Bouerima KANTE Agent Comptable de l'INSTAT, Gestionnaire 
+Abdrahamane 
+OUATTARA Comptable INSTAT, Comptable 
+Adama FOFANA Comptable INSTAT, Assistant comptable 
+Bintou TOGOLA Agent administratif 
+Coumba FOFANA Régisseur 
+                                    2. Encadrement Technique 
+Dr Siaka CISSE Chef de Département Recherche, Normalisation et Enquêtes 
+Statistiques, Directeur Technique 
+Aminata COULIBALY Chef de Division des Enquêtes, Responsable Technique 
+Sira TRAORE 
+Chef de Division des Applications et des Bases de Données, 
+Responsable de la conception des applications et de l’édition 
+des données 
+Amadou KONE Chef de Division de la Recherche et de la Normalisation, 
+Responsable de la méthodologie de l’enquête 
+Ankoundia Gaston 
+SODIO 
+Chargé d’Enquêtes, Appui à l’élaboration des outils et à 
+l’analyse des résultats. 
+Salah Mahamane 
+DIALLO 
+Chargé d’Enquêtes, Appui à l’élaboration des outils et à 
+l’analyse des résultats. 
+Abdoul Karim 
+DIAWARA Chef de Division Cartographie et SIG 
+Modibo BA Chargé des dossiers, agent d’édition 
+Mohamed FOFANA Chargé des dossiers, agent d’édition 
+Roland DIARRA Chargé des dossiers, agent d’édition 
+                      3. Coordination régionale 
+Moussa DEMBELE 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Kayes 
+Amadou DIAWARA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Koulikoro 
+Mahamadou Hamada 
+MAIGA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Sikasso 
+Tahibou SISSOKO 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Ségou 
+Amadou NIARE 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Mopti 
+Seydou Makan KEITA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Gao 
+
+===== PAGE 10 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+VIII 
+Prénoms et Nom Titre 
+Halidou MAIGA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Ménaka 
+Oumar TRAORE 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Taoudenni 
+Elmehdy ag 
+HAMAHADY 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Tombouctou 
+Abdoulaye DIARRA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Kidal 
+Amadou DIARRA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Dioïla 
+Boureima SISSOKO 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de San 
+Nouhoum Sékou 
+SIMPARA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Koutiala 
+Sékou HAIDARA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Douentza 
+Ibrahim Nafa MAIGA 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Bandiagara 
+Youssouf KANOUTE 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Bougouni 
+Demba DIALLO 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Nioro 
+Eliza TANGARA 
+Directrice Régionale de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Bamako 
+Zoumana SANGARE 
+Directeur Régional de la Planification, de la Statistique, de 
+l'Informatique de l'Aménagement du Territoire et de la 
+Population (DRPSIAP) de la région de Nara 
+  
+
+===== PAGE 11 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+IX 
+PERSONNEL RESPONSABLE DE LA COLLECTE PAR REGION 
+REGION PRENOMS NOM STATUT 
+Mopti Namory TRAORE Superviseur Régional 
+Mopti Boubou KONATE Contrôleur  
+Mopti Aramata SAGARA Enquêtrice 
+Mopti Fatoumata KANOUTE Enquêtrice 
+Mopti MoumIni TRAORE Enquêteur 
+Mopti Badra Alou TRAORE Contrôleur  
+Mopti Sékou COULIBALY Enquêteur 
+Mopti Moussa TOURE Enquêteur 
+Mopti Dianguiné COULIBALY Contrôleur  
+Mopti Amadou DIALLO Enquêteur 
+Mopti Oumar BAH Enquêteur 
+Bandiagara Boukary TRAORE Superviseur Régional 
+Bandiagara Moussa TRAORE Contrôleur  
+Bandiagara Boureima SANGHO Enquêteur 
+Bandiagara Ousmane TAPILY Enquêteur 
+Bandiagara Amadou YALCOUE Enquêteur 
+Bandiagara Alassane BAMBA Contrôleur  
+Bandiagara Soumaila GUINDO Enquêteur 
+Bandiagara Biba SAGARA Enquêtrice 
+Bandiagara Sayon DIALLO Enquêtrice 
+Bandiagara Yaya METE Enquêteur 
+Douentza Abdoulaye DAO Superviseur Régional 
+Douentza Yacouba SIDIBE Contrôleur  
+Douentza Hamadoun CISSE Enquêteur 
+Douentza Ahmed KANENTA Enquêteur 
+Douentza Aissata DICKO Enquêtrice 
+Douentza Aly TIMBINE Contrôleur  
+Douentza Bokary GUINDO Enquêteur 
+Douentza Bandiougou MINTA Enquêteur 
+Douentza Oumar MAIGA Enquêteur 
+Koulikoro Sidi  CISSE Superviseur Régional 
+Koulikoro Bourama Y KONATE Contrôleur  
+Koulikoro Ibrahim  KONE Contrôleur  
+Koulikoro Lassina  TRAORE Contrôleur  
+Koulikoro Eli  MAGASSOUBA Enquêteur 
+Koulikoro Dramane  CISSOUMA Enquêteur 
+Koulikoro Soumaila  MARIKO Enquêteur 
+Koulikoro Souleymane  MAÏGA Enquêteur  
+Koulikoro Sinimory  KEÏTA Enquêteur 
+Koulikoro Balla  FANE Enquêteur 
+Koulikoro Alou  COULIBALY Enquêteur  
+Koulikoro Sékou  SAO Enquêteur  
+
+===== PAGE 12 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+X 
+REGION PRENOMS NOM STATUT 
+Koulikoro Biby KEÏTA Enquêtrice 
+Nara Ibrahima Samba MAIGA Superviseur Régional 
+Nara Aboubacar S.O. TOURE Contrôleur  
+Nara Mamoutou SANGARE Contrôleur  
+Nara Issa SOUMARE Enquêteur 
+Nara Tiamba MAGASSOUBA Enquêteur 
+Nara Amadou M. KANE Enquêteur 
+Nara Idrissa SOW Enquêteur  
+Nara Abdoulaye SANGARE Enquêteur 
+Nara Amadou TOURE Enquêteur  
+Dioïla Abdoulaye COULIBALY Superviseur Régional 
+Dioïla Idrissa  DEMBELE  Contrôleur  
+Dioïla Kassim MARIKO Contrôleur  
+Dioïla Yacouba SOUGANE Enquêteur 
+Dioïla Adama TRAORE Enquêteur 
+Dioïla Gaoussou FOFANA Enquêteur 
+Dioïla Moussa SIDIBE Enquêteur 
+Dioïla Issa COULIBALY Enquêteur 
+Dioïla Bina TANGARA Enquêteur 
+Kita Amadou Dit M'bara DIALLO Superviseur Régional 
+Kita Hamadoun MAIGA Contrôleur  
+Kita Ousmane TOURE Contrôleur  
+Kita Moussa DIALLO Enquêteur 
+Kita Zoumana COULIBALY Enquêteur 
+Kita Seydou DOUMBIA Enquêteur  
+Kita Mohamed BAMIA Enquêteur 
+Kita Mamourou KAMISSOKO Enquêteur  
+Kita Amadou Gagny KANTE Enquêteur 
+Nioro Seydou COULIBALY Superviseur 
+Nioro Harouna N'DIAYE Contrôleur 
+Nioro Lafia CISSE Contrôleur 
+Nioro Hamed GOUNDOUROU Enquêteur 
+Nioro Sadio KANTE Enquêteur 
+Nioro Mahamadou BATHE Enquêteur 
+Nioro Souleymane KEITA Enquêteur 
+Nioro Souleymane COULIBALY Enquêteur 
+Nioro Madigatta DIALLO Enquêteur 
+Kayes Boubacrine TRAORE Superviseur Régional 
+Kayes Abdoulaye SIBY Contrôleur  
+Kayes Moctar TRAORE Contrôleur  
+Kayes Bourama DIARRA Contrôleur  
+Kayes Drissa SAMAKE Enquêteur 
+Kayes Hamidou KONATE Enquêteur  
+Kayes Harouna MOUNKORO Enquêteur 
+
+===== PAGE 13 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+XI 
+REGION PRENOMS NOM STATUT 
+Kayes Issiaka NIARE Enquêteur 
+Kayes Fantji TOGOLA Enquêtrice 
+Kayes Demba COULIBALY Enquêteur  
+Kayes Moussa DIALLO Enquêteur  
+Kayes Bourama COULIBALY Enquêteur  
+Kayes Christine DABOU Enquêtrice 
+Gao Amadou SOGOBA Superviseur Régional 
+Gao Issa FANE Contrôleur  
+Gao Youssouf Mohamed AHIMIDI Contrôleur  
+Gao Aboubacar Soumana DIALLO Enquêteur  
+Gao Lassine COULIBALY Enquêteur  
+Gao Alassane Abdoulaye TOURE Enquêteur  
+Gao David GUINDO Enquêteur  
+Gao Yacouba OUMAROU Enquêteur  
+Gao Idrissa MAHALADOU Enquêteur  
+Tombouctou Hama  TEMBINE Superviseur Régional 
+Tombouctou Oumar SIDIBE Contrôleur  
+Tombouctou Ibrahim  BAGNA Contrôleur  
+Tombouctou Oumar  BABA Enquêteur 
+Tombouctou Harber  BOUYA Enquêteur  
+Tombouctou Mahalmoudou  MAÏGA Enquêteur 
+Tombouctou Mohamed  Ould OUMAR Enquêteur  
+Tombouctou Aboubacrine  TRAORE Enquêteur  
+Tombouctou Fadimata  ISSACKA Enquêtrice 
+Tombouctou Belco  MEME Enquêteur 
+Tombouctou Mohamadoune  TRAORE Enquêteur  
+Taoudenni Hafizou YATTARA Superviseur Régional 
+Taoudenni Arafa COULIBALY Contrôleur  
+Taoudenni Mahamane ALASSANE Enquêteur  
+Taoudenni Abdoulaye O CISSE Enquêteur  
+Taoudenni Moulaye Mohamed  HAIDARA Enquêteur  
+Menaka Habiboulah HAMA Superviseur Régional 
+Menaka Hamma Ag ALKLININE  Contrôleur  
+Menaka Agaly Ag AMIKWAL Enquêteur  
+Menaka Bilal Ould BAYDARI Enquêteur 
+Menaka Miyarata Ag ALMOSTAPHA Enquêtrice 
+Menaka Salamata TOURE Enquêteur  
+Menaka Allaye Ould MOHAMED  Enquêteur  
+Bamako Harouna BAMBA Superviseur Régional 
+Bamako Abdramane TRAORE Contrôleur  
+Bamako Lassana Zani COULIBALY Contrôleur  
+Bamako Yacouba TRAORE Contrôleur  
+Bamako Mahamadou COULIBALY Contrôleur  
+
+===== PAGE 14 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+XII 
+REGION PRENOMS NOM STATUT 
+Bamako Minata BIBA Enquêtrice 
+Bamako Fanta DIARRA Enquêtrice 
+Bamako Boureima GOITA Enquêteur  
+Bamako Faboula Pierre SYLLA Enquêteur  
+Bamako Daouda SANGARE Enquêteur  
+Bamako Adama CISSE Enquêteur  
+Bamako Mory KONE Enquêteur  
+Bamako Bakary SAMAKE Enquêteur  
+Bamako Moussa Mamadou KONE Enquêteur  
+Bamako Ousmane TRAORE Enquêteur 
+Bamako Oumou CISSE Enquêtrice 
+Bamako Bourama DIARRA Enquêteur 
+Sikasso Mahamadou Ismaïla KONE Superviseur Régional 
+Sikasso Manzourou SANOGO Contrôleur  
+Sikasso Nana COULIBALY Enquêtrice 
+Sikasso Aliou Mohamed MAIGA Enquêteur  
+Sikasso Alfousseyni N’Golo OUATTARA Enquêteur  
+Sikasso Aboubacar SANOGO Contrôleur  
+Sikasso Ouara dit Bréhima DIARRA Enquêteur  
+Sikasso Boubacar TRAORE Enquêteur 
+Sikasso Djenebou KANTE Enquêtrice 
+Sikasso Mamoutou NIARE Contrôleur  
+Sikasso Seydou Alassane BERTHE Enquêteur 
+Sikasso Yaya  KONATE Enquêteur  
+Sikasso Bamory OUATTARA Enquêteur  
+Bougouni Sincé  KEITA Superviseur Régional 
+Bougouni Mamadou DIARRA Contrôleur  
+Bougouni Noumouke DIALLO Enquêteur  
+Bougouni Pathé DICKO Enquêteur  
+Bougouni Facrou dit Aly COULIBALY Enquêteur  
+Bougouni Fatoumata N’Famissa KONE Enquêtrice 
+Bougouni Oumar BALLO Contrôleur  
+Bougouni Mohamed SOUGANE Enquêteur  
+Bougouni Aly ADAMA Enquêteur  
+Bougouni Idrissa TRAORE Enquêteur  
+Bougouni Adama SOGOBA Contrôleur  
+Bougouni Abdou Wahab BERTHE Enquêteur 
+Bougouni Kadiatou SOUMAHORO Enquêtrice 
+Bougouni Mamadou TOUMAGNON Enquêteur  
+Bougouni Sibiri Ibrahim KONE Enquêteur  
+Segou Issiaka TRAORE Superviseur Régional 
+Segou Amadou CISSE Contrôleur  
+Segou Abdoulaye SISSOKO Enquêteur  
+Segou Ely BALLO Enquêteur 
+
+===== PAGE 15 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+XIII 
+REGION PRENOMS NOM STATUT 
+Segou Bintou F SOW Enquêtrice 
+Segou Abdoulaye TRAORE Contrôleur  
+Segou Souleymane DIALLO Enquêteur  
+Segou Djigui KONATE Enquêteur  
+Segou Ahmadou SAMASSA Enquêteur  
+Segou Zoumana DRAME Contrôleur  
+Segou Ousmane W W TANGARA Enquêteur  
+Segou Zakha DEMBELE Enquêteur  
+San Emile Ibrahim  CAMARA Superviseur Régional 
+San Nangassou KONE Contrôleur  
+San Yafar COULIBALY Enquêteur  
+San Mamadou  KONE Enquêteur  
+San Aly  COULIBALY Enquêteur  
+San Modibo  TRAORE Enquêteur  
+San Ousmane  CISSE Contrôleur  
+San Bagni  SAMATE Enquêteur  
+San Gaoussou  NIARE Enquêteur  
+San Modibo   SOUARE Enquêteur  
+Koutiala Moussa  BOUARE Superviseur Régional 
+Koutiala Amadou TRAORE Contrôleur  
+Koutiala Lacine DIALLO Contrôleur  
+Koutiala Hamidou HAIDARA Enquêteur 
+Koutiala Sitapha DIALLO Enquêteur 
+Koutiala Abdoulaye SOW Enquêteur  
+Koutiala Kalifa COULIBALY Enquêteur  
+Koutiala Jean COULIBALY Enquêteur  
+Koutiala Abdrahamane SYLLA Enquêteur  
+Koutiala Issa DIAMOUTENE Enquêteur  
+Koutiala Issa Nya DAOU Enquêteur  
+Kidal Ismaïla Niomby    DIANE Superviseur Régional 
+Kidal Idrissa  CISSE Contrôleur  
+Kidal Ismael  SIBI Enquêteur  
+Kidal Eriad  AMARA Enquêteur  
+Kidal Rhaly  AG ASSALECK Enquêteur  
+Kidal Mohamed  OULD MATALA Enquêteur 
+   
+
+===== PAGE 16 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+XIV 
+AVANT PROPOS 
+L’édition 2025 de l’Enquête Modulaire et Permanente auprès des Ménages (EMOP) a été réalisée par l’Institut 
+National de la Statistique (INSTAT), en collaboration avec la Banque mondiale. Elle répond au besoin de disposer 
+d’informations fiables et actualisées pour la formulation, la mise en œuvre et l’évaluation des politiques publiques, 
+notamment la Stratégie Nationale pour l’Émergence et le Développement Durable (SNEDD) 2024 -2033, qui 
+succède au Cadre Stratégique pour la Relance Économique et le Développem ent Durable (CREDD) en 
+modernisant ses approches et en contribuant à l’opérationnalisation de la vision de long terme, en particulier la 
+Vision Mali 2063. Par ailleurs, cette enquête permet également de renseigner les indicateurs des Objectifs de 
+Développement Durable (ODD) ainsi que ceux des différents programmes et politiques sectoriels. 
+L’objectif principal de cette enquête est de fournir, dans des délais relativement courts, des indicateurs permettant 
+de suivre de manière régulière les conditions de vie des populations et des ménages. 
+L’EMOP couvre l’ensemble du territoire national. Ses résultats sont représentatifs aux niveaux national, urbain et 
+rural, ainsi que pour chacune des 19 régions et le District de Bamako. Elle est réalisée chaque année en quatre 
+passages, chacun d’une durée de trois mois. Le questionnaire de base comprend des modules fixes et des modules 
+rotatifs, offrant la possibilité d’intégrer de nouvelles thématiques issues des départements sectoriels, des 
+partenaires techniques et financiers, ainsi que d’autres utilisateurs de données. 
+Au total, cette édition a concerné 15 438 ménages échantillonnés et mobilisé 20 8 agents de collecte, dont 14 3 
+enquêteurs, 45 contrôleurs et 20 superviseurs régionaux, en plus d’une dizaine de cadres de l’INSTAT impliqués 
+dans la formation, la supervision, le traitement, l’analyse des données et la production des rapports de passage 
+ainsi que du rapport annuel. 
+Le présent rapport annuel est issu de l’analyse des données consolidées sur les dépenses de consommation des 
+ménages, collectées lors des quatre passages de l’EMOP. Il met en évidence les principaux indicateurs de pauvreté 
+aux niveaux national, régional et  selon les milieux de résidence (urbain et rural). Par ailleurs, les indicateurs 
+sectoriels relatifs à l’éducation, à l’emploi, à la santé, entre autres, sont croisés avec les variables de pauvreté afin 
+d’affiner l’analyse du profil de pauvreté au Mali. 
+Je me félicite de la régularité et de la qualité des publications issues de l’EMOP, qui témoignent d’une collaboration 
+fructueuse entre l’INSTAT et ses partenaires. Je tiens à adresser mes remerciements à la Banque mondiale, 
+notamment à travers le PHASAOC, pour son appui financier, ainsi qu’aux Directions Régionales de la Planification, 
+de la Statistique et de l’Informatique, de l’Aménagement du territoire et de la Population (DRPSIAP) pour leur suivi 
+rigoureux des opérations de collecte. 
+J’exprime également ma profonde gratitude à la population malienne pour sa collaboration, en particulier aux 
+ménages ayant accepté de participer à l’enquête. Mes remerciements s’adressent aussi à l’ensemble du personnel 
+de collecte, notamment les enquêteur s les contrôleurs et les superviseurs pour leur engagement et les efforts 
+consentis. Je félicite enfin mes collaborateurs pour leur professionnalisme et leur attachement à la qualité du travail. 
+L’Institut National de la Statistique reste attentif aux observations et suggestions des utilisateurs afin d’améliorer 
+continuellement ses publications. 
+Je vous remercie et vous souhaite une excellente lecture. 
+LE DIRECTEUR GENERAL  
+ 
+ 
+ 
+Dr. Arouna SOUGANE 
+   Chevalier de l’Ordre National  
+
+===== PAGE 17 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+RESUME SYNOPTIQUE DES PRINCIPAUX INDICATEURS 
+Tableau 0.1 : Quelques indicateurs des objectifs de développement durable (ODD) suivis dans l’EMOP en lien avec la Stratégie 
+Nationale pour l’Emergence et le Développement durable (SNEDD) 
+ Indicateurs Cible EMOP2025 (%) 
+   Renforcement de la souveraineté, paix et sécurité 
+Sécurité 
+ODD 16.1.4 : proportion de la 
+population qui se sent en sécurité en 
+marchant seule dans son quartier ou 
+lieu de résidence 
+Réduire nettement toutes les formes de violence et les 
+taux de mortalité qui y sont associés. 
+Proportion de personne qui 
+sentit en sécurités quand ils 
+marchent seuls à pied 
+86,3 
+Bamako 87,5 
+Autres villes urbaines 92,6 
+Rural 84,5 
+2️⃣ Refondation de la gouvernance 
+Inclusion financière 
+ODD 8.10.2 : proportion d'adultes 
+possédant un compte dans une 
+banque, une autre institution financière 
+ou un service de monnaie mobile. 
+Renforcer la capacité des institutions financières 
+nationales à encourager et généraliser l’accès de tous 
+aux services bancaires, d’assurance et financiers. 
+Proportion d’adultes (15 ans ou 
+plus) possédant un compte 
+dans une banque ou un autre 
+établissement financier ou 
+faisant appel à des services 
+monétaires mobiles. 
+43,0 
+Proportion d’adultes (15 ans ou 
+plus) possédant un compte 
+dans une banque classique ou 
+une carte prépayée 
+4,3 
+Proportion d’adultes (15 ans ou 
+plus) possédant un compte 
+mobile money 
+41,6 
+3️⃣ Transformation structurelle de l’économie et croissance 
+Emploi ODD 8.3.1 : Part de l’emploi informel 
+Promouvoir des politiques axées sur le développement 
+qui soutiennent la création d’emplois décents, 
+l’entrepreneuriat et la formalisation et la croissance des 
+micros, petites et moyennes entreprises. 
+Proportion d’emplois informels 
+dans l’emploi total 91,8 
+TIC ODD 9.c.1 : Accès aux technologies de 
+l’information 
+D’ici 2030, augmenter significativement l’accès aux 
+technologies de l’information et de la communication et 
+fournir un accès universel et abordable à Internet dans 
+les pays les moins avancés. 
+Proportion de la population 
+ayant accès à Internet pour les 
+10 ans et plus 
+2
+7
+,
+6 
+
+===== PAGE 18 =====
+__________________________________________________________________________________________ 
+Résultats annuels de l’EMOP 2025 
+ Indicateurs Cible EMOP2025 (%) 
+4️⃣ Capital humain et territoires résilients 
+Pauvreté 
+ODD1.2.1 Proportion de la population 
+vivant en dessous du seuil national de 
+pauvreté, ventilée par sexe, âge, 
+situation dans l'emploi et lieu de 
+résidence (zone urbaine/zone rurale). 
+D’ici à 2030, réduire de moitié au moins la proportion 
+d’hommes, de femmes et d’enfants de tout âge qui vivent 
+dans la pauvreté sous tous ses aspects, telle que définie 
+par chaque pays et quelles qu’en soient les formes 
+Incidence de pauvreté 44,6 
+Chef de ménage homme 46,0 
+Chef de ménage femme 24,1 
+Emploi ODD 8.5.2 : Taux de chômage 
+D’ici 2030, parvenir au plein emploi productif et garantir 
+un travail décent pour tous les hommes et les femmes, y 
+compris les jeunes et les personnes handicapées, avec 
+un salaire égal pour un travail de valeur égale. 
+Taux de chômage 6,0 
+Homme 3,3 
+Femme 10,0 
+Jeunes ODD 8.6.1 : Proportion des jeunes 
+NEET 
+D’ici 2030, réduire considérablement la proportion de 
+jeunes qui ne sont ni en emploi, ni en éducation, ni en 
+formation. 
+Proportion de jeunes 
+(généralement 15–24 ans) qui 
+ne sont ni en emploi, ni en 
+éducation, ni en formation. 
+27,7 
+Homme 12,7 
+Femme 39,9 
+Jeunes 
+ODD 8.7.1: Proportion et le nombre 
+d’enfants âgés de 5 à 17 ans engagés 
+dans le travail des enfants 
+Prendre des mesures immédiates et efficaces pour 
+éliminer le travail forcé, mettre fin à l’esclavage moderne 
+et au travail des enfants sous toutes ses formes d’ici 
+2030. 
+Proportion des 5 à 17 ans qui 
+ont un emploi 9,5 
+Homme 11,2 
+Femme 7,5 
+Conditions de vie 
+des ménages 
+ODD 1.4.1 : Proportion de la population 
+vivant dans des ménages ayant accès 
+aux services de base 
+D’ici à 2030, faire en sorte que tous les hommes et les 
+femmes, en particulier les pauvres et les personnes 
+vulnérables, aient les mêmes droits aux ressources 
+économiques, ainsi qu’à l’accès aux services de base, à 
+la propriété et au contrôle des terres et à d’autres formes 
+de propriété, à l’héritage, aux ressources naturelles, à 
+des technologies appropriées et à des services 
+financiers, y compris la microfinance. 
+Accès aux services sociaux de 
+bases 82,3 
+Égalité de genre et 
+autonomisation des 
+femmes 
+ODD 5.4.1 Proportion de temps 
+consacré aux travaux domestiques et 
+aux soins non rémunérés 
+Reconnaître et valoriser les soins et travaux domestiques 
+non rémunérés en les réduisant et en les redistribuant 
+plus équitablement entre les hommes et les femmes. 
+Ensemble 52,2 
+Homme 32,0 
+Femme 71,5 
+Accès aux TIC et 
+inclusion numérique 
+ODD 5.b.1 Proportion de la population 
+possédant un téléphone portable, 
+ventilée par sexe. 
+Renforcer l’utilisation des technologies habilitantes, en 
+particulier les technologies de l’information et de la 
+communication, pour promouvoir l’autonomisation des 
+femmes. 
+Ensemble 88,1 
+Homme 89,0 
+Femme 78,5 

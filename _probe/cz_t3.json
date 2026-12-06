@@ -1,0 +1,127 @@
+{
+  "version" : "2.0",
+  "class" : "dataset",
+  "href" : "https://data.csu.gov.cz/api/dotaz/v1/data/vybery/uzivatelske/e38f442a-de2b-4e9a-835f-f360576cc6d6",
+  "label" : "ZUR02T03_Spotřební výdaje domácností důchodců celkem",
+  "source" : "DataStat – databáze ČSÚ",
+  "note" : [ "Uživatelem nastavený výběr.", null ],
+  "id" : [ "IndicatorType", "EKAKTIOCD1", "Uz0", "CZCOICOPRU", "CasR" ],
+  "size" : [ 1, 1, 1, 14, 3 ],
+  "role" : {
+    "geo" : [ "Uz0" ],
+    "metric" : [ "IndicatorType" ],
+    "time" : [ "CasR" ]
+  },
+  "dimension" : {
+    "IndicatorType" : {
+      "label" : "Ukazatel",
+      "note" : [ "" ],
+      "category" : {
+        "index" : {
+          "9781RU" : 0
+        },
+        "label" : {
+          "9781RU" : "Průměrné spotřební výdaje domácností"
+        },
+        "unit" : {
+          "9781RU" : {
+            "decimals" : 0,
+            "label" : "koruna česká",
+            "symbol" : "Kč"
+          }
+        }
+      }
+    },
+    "EKAKTIOCD1" : {
+      "label" : "Ekonomická aktivita osoby v čele domácnosti",
+      "category" : {
+        "index" : {
+          "14" : 0
+        },
+        "label" : {
+          "14" : "Důchodci"
+        }
+      }
+    },
+    "Uz0" : {
+      "label" : "Území",
+      "category" : {
+        "index" : {
+          "CZ" : 0
+        },
+        "label" : {
+          "CZ" : "Česko"
+        }
+      }
+    },
+    "CZCOICOPRU" : {
+      "label" : "Spotřební výdaje (CZ-COICOP)",
+      "category" : {
+        "index" : {
+          "0" : 0,
+          "01" : 1,
+          "02" : 2,
+          "03" : 3,
+          "04" : 4,
+          "05" : 5,
+          "06" : 6,
+          "07" : 7,
+          "08" : 8,
+          "09" : 9,
+          "10" : 10,
+          "11" : 11,
+          "12" : 12,
+          "13" : 13
+        },
+        "label" : {
+          "0" : "Celkem",
+          "01" : "01 Potraviny a nealkoholické nápoje",
+          "02" : "02 Alkoholické nápoje, tabák ",
+          "03" : "03 Odívání a obuv",
+          "04" : "04 Bydlení, voda, energie, paliva",
+          "05" : "05 Vybavení, zařízení a služby pro domácnost",
+          "06" : "06 Zdraví",
+          "07" : "07 Doprava",
+          "08" : "08 Informace a telekomunikace",
+          "09" : "09 Rekreace, sport a kultura",
+          "10" : "10 Služby v oblasti vzdělávání",
+          "11" : "11 Stravovací a ubytovací služby",
+          "12" : "12 Pojištění a finanční služby",
+          "13" : "13 Osobní a sociální péče, různé zboží a služby"
+        }
+      }
+    },
+    "CasR" : {
+      "label" : "Roky",
+      "category" : {
+        "index" : {
+          "2023" : 0,
+          "2024" : 1,
+          "2025" : 2
+        },
+        "label" : {
+          "2023" : "2023",
+          "2024" : "2024",
+          "2025" : "2025"
+        }
+      }
+    }
+  },
+"value":[
+195810.0, 198673.0, 201002.0, 43374.0, 42936.0, 44629.0, 6999.0, 7208.0, 7066.0, 4637.0, 4831.0, 4582.0, 67751.0, 66999.0, 65917.0, 11546.0, 11940.0, 12201.0, 8886.0, 8342.0, 9062.0, 10857.0, 9942.0, 10200.0, 9902.0, 10738.0, 11266.0, 11585.0, 13857.0, 14095.0, 336.0, 142.0, 156.0, 7418.0, 8363.0, 8713.0, 5048.0, 5971.0, 5532.0, 7470.0, 7401.0, 7582.0],
+"status":{
+  },
+"extension":{
+"published":
+[1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 2],
+"publishedCode":{
+     "1" : "2025-08-29T07:00Z",
+     "2" : "2026-07-31T07:00Z"
+  },
+"status":{
+    "label":{
+    }
+  }
+},
+"updated":"2026-07-31T07:00Z"
+}

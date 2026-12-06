@@ -1,0 +1,365 @@
+
+
+===== PAGE 12 =====
+ 
+Table  No 
+ 
+Part B: Household Consumption and Expenditure 
+Estimates 
+ 
+ 
+Page 
+ 
+Table B6.3: Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Employment 
+Sector (Industry) of Household Head and Household 
+Expenditure Quintile – COUNTRY- RURAL 
+ 
+160 
+Table B7.1 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+TOTAL 
+ 
+162 
+Table B7.2 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+163 
+Table B7.3 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+RURAL 
+ 
+164 
+Table B7.1 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+TOTAL 
+ 
+165 
+Table B7.2 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Expenditure Type 
+and  Household Expenditure Quintile – COUNTRY- 
+URBAN 
+ 
+166 
+Table B7.3 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by  Household 
+Expenditure Type and  Household Expenditure 
+Quintile – COUNTRY- RURAL 
+ 
+167 
+Table B8.1 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household  Expenditure by Source of 
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- TOTAL 
+ 
+168 
+Table B8.2 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household  Expenditure by Source of 
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- URBAN 
+ 
+171 
+Table B8.3 (a): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure by Source of  
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- RURAL 
+ 
+174 
+Table B8.1 (b): Per Household (PHh) and Per Person (PP) Distribution 
+of Total Household Expenditure in Cash by Source of  
+Expenditure and  Household Expenditure Quintile – 
+COUNTRY- TOTAL 
+ 
+ 
+177 
+
+===== PAGE 171 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Table B7.1(a): Per Household (PHh) and Per Person (PP) Distribution of Total Household Expenditure by Expenditure 
+                Type and Household Expenditure Quintile - COUNTRY - TOTAL 
+-------------------------------------------------------------------------------------------------------------------- 
+                               H O U S E H O L D    E X P E N D I T U R E  Q U I N T I L E (BIRR) 
+ Expenditure             ------------------------------------------------------------------------------------------- 
+  Type        Indicator         1              2              3              4               5           Total 
+-------------------------------------------------------------------------------------------------------------------- 
+ Cash             PHh          3,695.84       6,714.41       9,516.16      13,439.41      27,796.72      12,232.62 
+                  PP           1,071.60       1,584.80       1,976.11       2,527.35       4,633.11       2,567.89 
+                  %               43.50          49.40          52.47          55.80          66.18          57.53 
+ 
+ In-Kind          PHh          4,800.30       6,878.51       8,619.45      10,647.66      14,203.59       9,029.91 
+                  PP           1,391.84       1,623.54       1,789.90       2,002.35       2,367.43       1,895.57 
+                  %               56.50          50.60          47.53          44.20          33.82          42.47 
+ 
+  Not Stated      PHh                 -              -              -              -              -              - 
+                  PP                  -              -              -              -              -              - 
+                  %                   -              -              -              -              -              - 
+-------------------------------------------------------------------------------------------------------------------- 
+ Total            PHh          8,496.14      13,592.92      18,135.61      24,087.07      42,000.30      21,262.53 
+                  PP           2,463.44       3,208.34       3,766.01       4,529.69       7,000.54       4,463.47 
+                  %              100.00         100.00         100.00         100.00         100.00         100.00 
+-------------------------------------------------------------------------------------------------------------------- 
+ 
+  
+
+===== PAGE 172 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Table B7.2(a): Per Household (PHh) and Per Person (PP) Distribution of Total Household Expenditure by Expenditure 
+                Type and Household Expenditure Quintile - COUNTRY - URBAN 
+-------------------------------------------------------------------------------------------------------------------- 
+                               H O U S E H O L D    E X P E N D I T U R E  Q U I N T I L E (BIRR) 
+ Expenditure             ------------------------------------------------------------------------------------------- 
+  Type        Indicator         1              2              3              4               5           Total 
+-------------------------------------------------------------------------------------------------------------------- 
+ Cash             PHh          6,617.34      10,132.82      13,694.36      18,929.08      38,004.06      23,363.27 
+                  PP           3,251.51       3,802.87       4,454.52       5,378.88       8,066.28       6,346.66 
+                  %               74.59          73.83          75.19          78.05          82.45          80.11 
+ 
+ In-Kind          PHh          2,254.25       3,591.91       4,519.03       5,324.58       8,091.21       5,800.57 
+                  PP           1,107.65       1,348.05       1,469.95       1,513.03       1,717.34       1,575.73 
+                  %               25.41          26.17          24.81          21.95          17.55          19.89 
+ 
+  Not Stated      PHh                 -              -              -              -              -              - 
+                  PP                  -              -              -              -              -              - 
+                  %                   -              -              -              -              -              - 
+-------------------------------------------------------------------------------------------------------------------- 
+ Total            PHh          8,871.59      13,724.73      18,213.39      24,253.66      46,095.27      29,163.83 
+                  PP           4,359.16       5,150.92       5,924.47       6,891.91       9,783.63       7,922.39 
+                  %              100.00         100.00         100.00         100.00         100.00         100.00 
+-------------------------------------------------------------------------------------------------------------------- 
+ 
+  
+
+===== PAGE 173 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Table B7.3(a): Per Household (PHh) and Per Person (PP) Distribution of Total Household Expenditure by Expenditure 
+                Type and Household Expenditure Quintile - COUNTRY - RURAL 
+-------------------------------------------------------------------------------------------------------------------- 
+                               H O U S E H O L D    E X P E N D I T U R E  Q U I N T I L E (BIRR) 
+ Expenditure             ------------------------------------------------------------------------------------------- 
+  Type        Indicator         1              2              3              4               5           Total 
+-------------------------------------------------------------------------------------------------------------------- 
+ Cash             PHh          3,430.52       6,158.25       8,589.60      11,604.33      20,483.78       9,192.65 
+                  PP             958.98       1,370.77       1,651.29       1,960.60       2,959.04       1,816.97 
+                  %               40.54          45.38          47.41          48.29          52.43          48.12 
+ 
+ In-Kind          PHh          5,031.52       7,413.23       9,528.77      12,427.05      18,582.73       9,911.90 
+                  PP           1,406.52       1,650.12       1,831.83       2,099.60       2,684.42       1,959.13 
+                  %               59.46          54.62          52.59          51.71          47.57          51.88 
+ 
+  Not Stated      PHh                 -              -              -              -              -              - 
+                  PP                  -              -              -              -              -              - 
+                  %                   -              -              -              -              -              - 
+-------------------------------------------------------------------------------------------------------------------- 
+ Total            PHh          8,462.04      13,571.47      18,118.37      24,031.38      39,066.51      19,104.55 
+                  PP           2,365.50       3,020.89       3,483.12       4,060.20       5,643.47       3,776.11 
+                  %              100.00         100.00         100.00         100.00         100.00         100.00 
+-------------------------------------------------------------------------------------------------------------------- 
+ 
+  
+
+===== PAGE 174 =====
+ 
+ 
+ 
+ 
+Table B7.1(b) Per Household(PHh) and Per Capita (Pc) Distribution of Total Household Expenditure by Expenditure 
+              Type and Household Expenditure Quintile - COUNTRY - TOTAL 
+-------------------------------------------------------------------------------------------------------------------- 
+                               H O U S E H O L D    E X P E N D I T U R E  Q U I N T I L E (BIRR) 
+ Expenditure             ------------------------------------------------------------------------------------------- 
+  Type        Indicator         1              2              3              4               5           Total 
+-------------------------------------------------------------------------------------------------------------------- 
+ Cash             PHh          3,695.84       6,714.41       9,516.16      13,439.41      27,796.72      12,232.62 
+                  Pc           1,071.60       1,584.80       1,976.11       2,527.35       4,633.11       2,567.89 
+                  %               43.50          49.40          52.47          55.80          66.18          57.53 
+ 
+ In-Kind          PHh          4,800.30       6,878.51       8,619.45      10,647.66      14,203.59       9,029.91 
+                  Pc           1,391.84       1,623.54       1,789.90       2,002.35       2,367.43       1,895.57 
+                  %               56.50          50.60          47.53          44.20          33.82          42.47 
+ 
+  Not Stated      PHh                 -              -              -              -              -              - 
+                  Pc                  -              -              -              -              -              - 
+                  %                   -              -              -              -              -              - 
+------------------------------------------------------------------------------------------------------------------- 
+ Total            PHh          8,496.14      13,592.92      18,135.61      24,087.07      42,000.30      21,262.53 
+                  Pc           2,463.44       3,208.34       3,766.01       4,529.69       7,000.54       4,463.47 
+                  %              100.00         100.00         100.00         100.00         100.00         100.00 
+------------------------------------------------------------------------------------------------------------------- 
+  
+
+===== PAGE 175 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ Table B7.2(b) Per Household(PHh) and Per Capita (Pc) Distribution of Total Household Expenditure by Expenditure 
+               Type and Household Expenditure Quintile - COUNTRY - URBAN 
+-------------------------------------------------------------------------------------------------------------------- 
+                               H O U S E H O L D    E X P E N D I T U R E  Q U I N T I L E (BIRR) 
+ Expenditure             ------------------------------------------------------------------------------------------- 
+  Type        Indicator         1              2              3              4               5           Total 
+-------------------------------------------------------------------------------------------------------------------- 
+ Cash             PHh          6,617.34      10,132.82      13,694.36      18,929.08      38,004.06      23,363.27 
+                  Pc           3,251.51       3,802.87       4,454.52       5,378.88       8,066.28       6,346.66 
+                  %               74.59          73.83          75.19          78.05          82.45          80.11 
+ 
+ In-Kind          PHh          2,254.25       3,591.91       4,519.03       5,324.58       8,091.21       5,800.57 
+                  Pc           1,107.65       1,348.05       1,469.95       1,513.03       1,717.34       1,575.73 
+                  %               25.41          26.17          24.81          21.95          17.55          19.89 
+ 
+  Not Stated      PHh                 -              -              -              -              -              - 
+                  Pc                  -              -              -              -              -              - 
+                  %                   -              -              -              -              -              - 
+------------------------------------------------------------------------------------------------------------------- 
+ Total            PHh          8,871.59      13,724.73      18,213.39      24,253.66      46,095.27      29,163.83 
+                  Pc           4,359.16       5,150.92       5,924.47       6,891.91       9,783.63       7,922.39 
+                  %              100.00         100.00         100.00         100.00         100.00         100.00 
+------------------------------------------------------------------------------------------------------------------- 
+  
+
+===== PAGE 176 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ Table B7.3(b) Per Household(PHh) and Per Capita (Pc) Distribution of Total Household Expenditure by Expenditure 
+               Type and Household Expenditure Quintile - COUNTRY - RURAL 
+-------------------------------------------------------------------------------------------------------------------- 
+                               H O U S E H O L D    E X P E N D I T U R E  Q U I N T I L E (BIRR) 
+ Expenditure             ------------------------------------------------------------------------------------------- 
+  Type        Indicator         1              2              3              4               5           Total 
+-------------------------------------------------------------------------------------------------------------------- 
+ Cash             PHh          3,430.52       6,158.25       8,589.60      11,604.33      20,483.78       9,192.65 
+                  Pc             958.98       1,370.77       1,651.29       1,960.60       2,959.04       1,816.97 
+                  %               40.54          45.38          47.41          48.29          52.43          48.12 
+ 
+ In-Kind          PHh          5,031.52       7,413.23       9,528.77      12,427.05      18,582.73       9,911.90 
+                  Pc           1,406.52       1,650.12       1,831.83       2,099.60       2,684.42       1,959.13 
+                  %               59.46          54.62          52.59          51.71          47.57          51.88 
+ 
+  Not Stated      PHh                 -              -              -              -              -              - 
+                  Pc                  -              -              -              -              -              - 
+                  %                   -              -              -              -              -              - 
+------------------------------------------------------------------------------------------------------------------- 
+ Total            PHh          8,462.04      13,571.47      18,118.37      24,031.38      39,066.51      19,104.55 
+                  Pc           2,365.50       3,020.89       3,483.12       4,060.20       5,643.47       3,776.11 
+                  %              100.00         100.00         100.00         100.00         100.00         100.00 
+------------------------------------------------------------------------------------------------------------------- 
+  
+
+===== PAGE 248 =====
+     
+ 
+ 
+ 
+HCE-FORM 2A
+Beginning Time            Ending Time
+204 209 210
+TYPE NAME
+0 1 1
+0 2 1
+0 3 1
+0 4 1
+0 5 1
+0 6 1
+0 7 1
+0 8 1
+0 9 1
+1 0 1
+1 1 1
+1 2 1
+1 3 1
+1 4 1
+1 5 1
+1 6 1
+PAGE 1 OF 2 PAGES
+1 Q 204 Expenditure Type: 1- Cash      2 = In kind 2. Q205 Expenditure Source: See Front Page
+3 4. Q 209  Price used: 1= Price of whole Grain 2= Price of Flour 3= No need
+Kebele EA
+Data collection    Date
+Wereda Town Hh Size
+FORM 2A: CONSUMPTION OF FOOD, BEVERAGES AND TOBACCO  OVER PAST 3 DAYS (CODES 00001 - 02498)                                                                                        
+205
+FOOD, BEVERAGES AND TOBACCO
+Reg Zone
+CODECOMODITY TYPE SOURCE
+202 203
+Sub-city
+208
+EXPENDITURE UNIT
+206 207
+V ALUE IN
+201
+QUANTITY
+AHh ID HhSSO
+Line 
+No
+Price 
+used
+Q 206 Unit code: See Front Page 
+VisitCODE CBIRR
+Beginning Time            Ending Time
+204 209 210
+TYPE NAME
+0 1 2
+0 2 2
+0 3 2
+0 4 2
+0 5 2
+0 6 2
+0 7 2
+0 8 2
+0 9 2
+1 0 2
+1 1 2
+1 2 2
+1 3 2
+1 4 2
+1 5 2
+1 6 2
+1 Q 204 Expenditure Type: 1- Cash      2 = In kind 2. Q205 Expenditure Source: See Front Page PAGE 1 OF 2 PAGES
+3 4. Q 209  Price used: 1= Price of whole Grain 2= Price of Flour 3= No need
+HhSSO
+205201 202 203
+EA
+Q 206 Unit code: See Front Page of 2A 
+Line 
+No Price usedCODECOMODITY TYPE
+Data collection    Date
+FORM 2B: CONSUMPTION OF FOOD,BEVERAGES AND TOBACCO OVER PAST 4 DAYS (00001-02498)
+AHh ID Reg Zone Wereda Town Sub-city Kebele Hh Size
+VisitBIRR C
+QUANTITY V ALUE INFOOD, BEVERAGES AND TOBACCO
+208207
+SOURCE
+EXPENDITURE
+206
+UNIT
+CODE

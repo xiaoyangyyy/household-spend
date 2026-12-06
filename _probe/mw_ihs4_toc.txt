@@ -1,0 +1,609 @@
+
+
+===== PAGE 1 =====
+i
+REPUBLIC OF MALAWI
+INTEGRATED HOUSEHOLD SURVEY
+2016-2017
+HOUSEHOLD SOCIO-ECONOMIC CHARACTERISCTICS
+REPORT
+NOVEMBER 2017
+
+
+===== PAGE 2 =====
+ii
+For More Information, please contact:
+The Commissioner of Statistics
+National Statistical Office
+Chimbiya Road,
+P.O. Box 333,
+Zomba. Malawi
+Tel: +265 (0) 1 524 377/111
+Fax: +265 (0) 1 525 130
+email : ihs@statistics.gov.mw
+enquiries@statistics.gov.mw
+website: www.nsomalawi.mw
+
+===== PAGE 3 =====
+iii
+Preface
+I am full of gratitude to release the findings of the fourth Integrated
+Household Survey (IHS4) conducted by the National Statistical Office
+(NSO) over a period of April 2016 to April 2017. The survey is a multi-
+topic data collection instrument that is conducted once in every five years.
+The main objective of the survey is to provide timely and reliable
+information on welfare and socio -economic indicators. It also provides
+data needs for the review of the country’s development strategies which have been
+implemented for the last five years.
+Of particular importance of the IHS4 has been the updating of the MGDS I to MGDS II that run
+from 2011 to 2016. The survey also provides researchers with dataset that would allow further
+analysis to inform policy making proce ss. The survey further highlights an understanding of
+the living conditions of the population, while at the same time serving the needs of planning
+and monitoring progress towards attainment of development goals at country and at the
+international level, t he Sustainable Development Goals. Among other crucial indicators, the
+information includes poverty and income equality, demographic characteristics, health,
+education, labour force participation, credit and loan, household enterprises, consumption and
+asset ownershi p, agriculture, housing infrastructure and asset ownership , food security and
+mortality indicators.
+Special thanks should go to the National Statistical Office, particularly the Co mmissioner of
+Statistics and her team, for their dedication towards production of the IHS4 report.
+Finally, I would also like to thank the Go vernment of Malawi, World Bank and Millennium
+Challenge Account (MCA) for their financial and technical support over the implementation of
+the fourth Integrated Household Survey.
+Hon Goodall Gondwe
+MINISTER OF FINANCE, ECONOMIC PLANNING AND DEVELOPMENT
+
+===== PAGE 4 =====
+iv
+Foreword and Acknowledgement
+This is the fifth report of a series of the integrated household Surveys
+conducted by the National Statistical Office. Through the Integrated
+Household Survey Program, the NSO conducts Integrated Household
+every five years. The first such survey was conducted in 1990 and was
+referred to as the Household Expenditure and Small Scale Economic
+Activities (HESSEA). This was followed by the 1997/98 Integrated
+Household Survey which is commonly referred to as IHS1. The second was conducted in
+2004/05 and is referred to as IHS2. The third was conducted in 2010/11 and is referred to as
+IHS3. The current survey was conducted over the period April 2016 to April 2017 and is being
+referred to as IHS4.
+The main objective of the Integrated Household Surveys is to provide and update information
+on various aspects of welfare and socio -economic status of the population of Malawi and are
+presented at v arious levels such as national; urban -rural; region and districts as well as
+disaggregated by sex.
+The Integrated Household Survey is a detailed survey that collects information on
+consumption patterns of households both in terms of food and non -food over a one year
+period. This enables further analysis of the survey results to produce poverty profile of the
+country which feeds into the programming and evaluation of the country’s medium
+development framework, the Malawi Growth and Development Strategy (MGDS). Specifically
+the survey collected information on poverty and income equality, demographic
+characteristics, health, education, labour force participation, credit and loan, household
+enterprises, agriculture, housing infrastructure and asset ownership, food security and
+mortality indicators.
+I also recognize the important role that members of staff from the National Statistical Office
+played in making this survey a success particularly, Jameson Ndawala (Deputy Commissioner
+of Statistics), Lizzie Chikoti (Assistant Commissioner of Statistics, Economics); Bright Mvula;
+Lameck Million; Imran Chiosa; Twikaleghe Mwalwanda; Sautso Wachepa; Glory Mshali;
+Dama Kaipa, Charles Chakanza; Charles Mbewe; Steve Pakundikana and Henderson Chilenje.
+Many thanks are also d ue to survey members who were involved in various stages of data
+collection and processing.
+Finally, I would like to thank the Govern ment of Malawi , the World Bank, Millennium
+Challenge Account (MCA) and respondents for supporting the implementation of t he fourth
+Integrated Household Survey.
+Mercy Kanyuka
+COMMISSIONER OF STATISTICS
+
+
+===== PAGE 5 =====
+v
+Abbreviations
+CAPI Computer Assisted Personal Interviews
+CHAM Christian Hospital Association of Malawi
+CPI Consumer Price Index
+EA Enumeration Area
+GER                 Gross Enrolment Rate
+GPS                  Geographical Positioning System
+HESSEA Household Expenditure and Small Scale Economic Activities
+ISA Integrated Surveys on Agriculture
+IHS1 First Integrated Household Survey, 1998
+IHS2 Second Integrated Household Survey, 2005
+IHS3 Third Integrated Household Survey, 2011
+IHS4                Fourth Integrated Household Survey, 2016
+IFPRI International Food Policy Research Institute
+LSMS Living Standards Measurement Surveys
+LSMS-ISA Living Standards Measurement Surveys – Integrated Surveys on
+Agriculture
+MCA Millennium Challenge Account
+MFEPD Ministry of Finance, Economic Planning and Development
+MGDS Malawi Growth and Development Strategy
+NER                 Net Enrolment Rate
+NSO National Statistical Office
+PSU Primary Sampling Unit
+SDGs                Sustainable Development Goals
+WB                   World Bank
+
+===== PAGE 6 =====
+vi
+Table of Contents
+Preface iii
+Foreword and Acknowledgement iv
+Abbreviations v
+Table of Contents vi
+List of Tables xi
+List of Figures xvi
+INTRODUCTION 1
+1.0 Background..................................................................................................................................................1
+1.1: Objectives of the survey ............................................................................................................................2
+1.2: Sampling Design ........................................................................................................................................2
+1.3 Questionnaires.............................................................................................................................................4
+1.4 Organization of the survey ........................................................................................................................5
+1.4.1 Training .....................................................................................................................................................5
+1.4.2 Fieldwork ..................................................................................................................................................5
+1.5 Data processing ...........................................................................................................................................5
+1.6 Sample results..............................................................................................................................................6
+1.7 Organization of this report ........................................................................................................................6
+Chapter 2 9
+DEMOGRAPHIC CHARACTERISTICS 9
+2.0 Introduction .................................................................................................................................................9
+2.1 Age and sex distribution............................................................................................................................9
+2.2 Household size ..........................................................................................................................................10
+2.3 Households by sex of household head...................................................................................................12
+2.4 Dependency ratio ......................................................................................................................................14
+2.5 Orphanhood...............................................................................................................................................16
+2.5 Migration....................................................................................................................................................18
+Chapter 3 23
+EDUCATION 23
+3.0 Introduction ...............................................................................................................................................23
+3.1 Literacy status (population aged 15 years and above).........................................................................23
+3.2 Proportion that never attended school...................................................................................................24
+3.3 Reasons for never attending school........................................................................................................25
+3.4 Highest qualification acquired (population aged 15 years and above).............................................27
+3.6 Enrolment rates in primary and secondary school ...............................................................................30
+
+===== PAGE 7 =====
+vii
+3.7 School attendance by type of school being attended Primary school education.............................34
+3.8 School participation of the population aged between 6 and 24 years...............................................36
+Chapter 4 42
+HEALTH 42
+4.0Introduction................................................................................................................................................42
+4.1 Incidence of sickness.................................................................................................................................42
+4.1.1  Major types of illnesses.........................................................................................................................43
+4.1.2 Action taken in the face of illness or injury........................................................................................45
+4.2  Incidence of chronic Illness.....................................................................................................................47
+4.2.1  Diagnosis of chronic Illnesses..............................................................................................................49
+4.3  Reproductive health.................................................................................................................................52
+4.3.1  Place of delivery ....................................................................................................................................52
+4.3.2 Type of assistance during delivery......................................................................................................54
+4.4 Malaria and Use of bed nets ....................................................................................................................56
+Chapter 5 59
+CREDIT AND LOANS 59
+5.0 Introduction ...............................................................................................................................................59
+5.1 Proportion of households that had some interaction with the credit market..................................59
+5.2 Proportion of households that obtained loans......................................................................................60
+5.3 Purpose of loan..........................................................................................................................................60
+5.4 Sources of loan...........................................................................................................................................63
+5.5 Reasons for not applying for a loan........................................................................................................66
+Chapter 6 68
+HOUSEHOLD ENTERPRISES 68
+6.0 Introduction ...............................................................................................................................................68
+6.1 Proportion of households operating non-farm enterprises.................................................................68
+6.2 Distribution of enterprises by industrial classification........................................................................70
+6.3 Ownership structure of enterprises........................................................................................................74
+6.4 Source of start-up capital .........................................................................................................................77
+6.5 Business operating premises ...................................................................................................................77
+6.6 Primary market of products and services..............................................................................................80
+6.7 Formal registration status of enterprises ...............................................................................................82
+6.8 Enterprises engaged in sales of forest based products ........................................................................85
+6.9 Profile of employment in household enterprises..................................................................................88
+
+===== PAGE 8 =====
+viii
+6.10 Household members engaged in enterprise........................................................................................88
+6.11 Non-household members engaged in enterprise ...............................................................................90
+6.12 Expenses of operating household non-farm enterprises...................................................................93
+6.13 Income generating activities..................................................................................................................95
+6.14 Domestic activities ..................................................................................................................................97
+Chapter 7 100
+HOUSING INFRASTRUCTURE AND ASSET OWNERSHIP 100
+7.0 Introduction .............................................................................................................................................100
+7.1 Tenure.......................................................................................................................................................100
+7.2 Type of structure .....................................................................................................................................102
+7.3 Room occupancy rate and overcrowding............................................................................................104
+7.4 Access to safe drinking water................................................................................................................106
+7.5 Source of Fuels used for Cooking .........................................................................................................108
+7.6 Source of fuels used for lighting ...........................................................................................................111
+7.7 Access to electricity and phones ...........................................................................................................113
+7.8 Access to proper sanitation....................................................................................................................114
+7.9 Use of disposal facilities.........................................................................................................................116
+7.10 Household Assets..................................................................................................................................118
+7.10.1 Proportion of households owning durable goods and appliances.............................................119
+7.10.2 Proportion of households owning agricultural tools and equipment........................................121
+Chapter 8 123
+AGRICULTURE 123
+8.0 Introduction .............................................................................................................................................123
+8.1 Households engaged in agricultural activities ...................................................................................123
+8.2 Cultivated area ........................................................................................................................................125
+8.3 Household means of plot acquisition...................................................................................................127
+8.4 Ownership of plots..................................................................................................................................129
+8.5 Proportion of plots that used fertilisers, herbicides and any irrigation type..................................131
+8.6 Use of labour inputs on plot cultivation..............................................................................................133
+8.7 Cropping patterns...................................................................................................................................135
+8.8 Types of crops cultivated .......................................................................................................................136
+Chapter 9 140
+WELFARE 140
+9.0 Introduction .............................................................................................................................................140
+
+===== PAGE 9 =====
+ix
+9.1 Welfare in terms of basic needs.............................................................................................................140
+9.2 Perception of household current economic well-being .....................................................................144
+9.3 Use of current income.............................................................................................................................146
+9.4 Welfare in terms of changes of clothing and types of sleeping materials.......................................148
+9.5 Welfare in terms of sleeping materials used in cold and hot season...............................................150
+9.6 Recent shocks to the household ............................................................................................................153
+9.7 Response against shocks ........................................................................................................................156
+9.8 Social safety nets......................................................................................................................................158
+9.8.1 Benefits from food related programmes...........................................................................................158
+9.8.2 Benefits from education related programme ...................................................................................176
+9.8.3 Benefits from cash transfer programmes..........................................................................................178
+9.9 Nutritional and under five clinic programmes...................................................................................180
+9.9.1 Nutritional programmes .....................................................................................................................180
+9.9.2 Under five clinic participation............................................................................................................180
+9.10 Duration of benefits from social safety nets.......................................................................................182
+Chapter 10 185
+FOOD SECURITY 185
+10.0 Introduction ...........................................................................................................................................185
+10.1 Definitions..............................................................................................................................................185
+10.2 Food security assessment.....................................................................................................................186
+10.3 Food security and livelihood strategies.............................................................................................188
+10.3.1 Rely on less expensive or less preferred food................................................................................188
+10.3.2 Limit portion size at meal times.......................................................................................................188
+10.3.3 Reduce number of meals...................................................................................................................189
+10.3.4 Restrict consumption by adults........................................................................................................189
+10.3.5 Borrowed food or relied on help from others ................................................................................190
+10.4 Household food consumption profile................................................................................................191
+10.4.1 Frequency of meals consumed by adults........................................................................................192
+10.4.2 Frequency of meals consumed by children under 5 years of age ...............................................192
+10.5  Households reporting that they did not have enough food..........................................................194
+10.6 Underlying causes for households not having enough food..........................................................195
+10.7 Food shortage during the 12 months preceding the survey ...........................................................197
+
+===== PAGE 10 =====
+x
+Chapter 11 200
+DEATHS IN THE HOUSEHOLDS 200
+11.0 Introduction ...........................................................................................................................................200
+11.1 Proportion of deaths .............................................................................................................................200
+11.1.1Major causes of deaths that were reported .....................................................................................200
+11.1.2 Diagnosis of Illness of the deceased ................................................................................................203
+11.2   Property loss due to death of household member .........................................................................205
+Appendix 207
+I. Data analysis Team ..................................................................................................................................207
+
+===== PAGE 11 =====
+xi
+List of Tables
+Table 1.1 Distribution of Sample EAs and Households for IHS4 by District.................................. 3
+Table 1.2 Reasons for household replacement from the original sample........................................ 6
+Table 2.1 Percentage distribution of population by five-year age groups according to sex and
+residence, Malawi 2016/17..................................................................................................................... 9
+Table 2.2 Mean household size and percentage distribution of households by household size
+by background characteristics, Malawi 2016/17............................................................................... 11
+Table 2.3 Percentage distribution of households by age and sex of household head according to
+background characteristics, Malawi 2016/17.................................................................................... 13
+Table 2.4 Dependency ratio by background characteristics, Malawi 2016/17.............................. 14
+Table 2.5 Proportion of orphans and percentage distributions of orphans who are aged 18 years
+and less by type of orphanage according to background characteristics, Malawi 2016/17........ 17
+Table 2.6 Proportion of migrants according to background characteristics, Malawi  2016/17.. 19
+Table 2.7 Proportion of migrants by movement pattern of migration according to background
+characteristics,  Malawi  2016/17......................................................................................................... 22
+Table 3. 1a Literacy rate for population aged 15 years and above by background characteristics,
+Malawi 2016/17 ..................................................................................................................................... 25
+Table 3. 1b Proportion never attended school and reasons for not attending school for
+population aged 15  years and above by background characteristics,  Malawi 2016/17 ............ 27
+Table 3. 2 Proportion of highest education qualification acquired by population aged 15 years
+and above according to background characteristics......................................................................... 29
+Table 3. 3 Enrolment rates at primary school by background characteristics, Malawi 2016/17 32
+Table 3. 4 Enrolment rates at secondary school by background characteristics, Malawi 2016/17
+.................................................................................................................................................................. 34
+Table 3. 5 Type of school attended by pupils according to background characteristics, Malawi
+2016/17.................................................................................................................................................... 36
+Table 3. 6 Proportion of school participation by age group, Malawi  2016/17............................. 38
+Table 3.7a Dropout and reasons for dropout at primary school, Malawi 2016/17...................... 40
+Table 3.7b Dropout and reasons for dropout at secondary school, Malawi 20116/17................ 41
+Table 4.1 Proportion of persons reporting illness/injury and percentage distribution of  top
+most reported diseases in Malawi 2016/17........................................................................................ 44
+Table 4.2 Actions taken in face of  illness/injury by background characteristics Malawi 2016/17
+.................................................................................................................................................................. 46
+Table 4.3 Proportion of reported chronic illness and its distribution  by background
+characteristics, Malawi 2016/17........................................................................................................... 48
+
+===== PAGE 12 =====
+xii
+Table 4.4 Distribution of those who diagnosed chronic illnesses by background characteristics,
+Malawi 2016/2017.................................................................................................................................. 51
+Table 4.5 Proportion by place of delivery for women aged 12-49 by background characteristics,
+Malawi 2016/17 ..................................................................................................................................... 53
+Table 4.6 Proportion of births assisted by skilled health personnel by background
+characteristics, Malawi 2016/17........................................................................................................... 55
+Table 4. 7 Proportion of households with members sleeping under a bed net, Malawi 2016/17
+.................................................................................................................................................................. 58
+Table 5. 1 Proportion of households where at least one member obtained a loan and reasons for
+obtaining the loan by background characteristics, Malawi 2016/17.............................................. 62
+Table 5.2 Percentage distribution of sources of loans by background characteristics, Malawi
+2016/17.................................................................................................................................................... 64
+Table 5. 3 Proportion of persons who never applied for a loan and reason for not applying for a
+loan by background characteristics,     Malawi,  2016/17................................................................ 67
+Table 6.1 Proportion and distribution of households that operated non- farm enterprises by
+industry according to background characteristics,  Malawi  2016/17........................................... 69
+Table 6.2 Proportion of non- farm enterprises owned by sole proprietors by industry according
+to background characteristics, Malawi  2016/17............................................................................... 72
+Table 6.3 Percentage distribution of no- farm enterprises by sort of start-up capital by
+background characteristics................................................................................................................... 75
+Table 6.4 Percentage distribution of non- farm enterprises by place of operation according to
+background characteristics, Malawi  2016/17................................................................................... 78
+Table 6.5 Percentage distribution of non-farm enterprises by market for their products or
+services according to background characteristics............................................................................. 81
+Table 6.6 Proportion of registered enterprises and owners by registration agencies and
+background characteristics, Malawi 2016........................................................................................... 84
+Table 6.7 Proportion of enterprises that sell forest based products and source of the products
+according to background characteristics............................................................................................ 86
+Table 6.8 Distribution of enterprises by number of household members engaged in the
+enterprise according to background characteristics ......................................................................... 89
+Table 6.9  Distribution of enterprises by number of non-household members engaged in the
+enterprise according to background characteristics , Malawi 2016/17.......................................... 91
+Table 6.10 Distribution of enterprise total expenditure by item according to background
+characteristics, Malawi 2016/17........................................................................................................... 94
+
+===== PAGE 13 =====
+xiii
+Table 6. 11 Proportion of persons aged between 15 and 64 years doing different types of  tasks
+past 7 days and average weekly hours worked by background characteristics Malawi  2016/17
+.................................................................................................................................................................. 96
+Table 6. 12 Proportion of persons aged between 15 and 64 years who collected water and
+firewood and average daily hours worked by background characteristics, Malawi 2016/17... 98
+Table. 7.1. Distribution of household’s dwelling units by type of housing tenure by
+background characteristics,  Malawi 2016/17................................................................................. 101
+Table. 7.2. Percentage distribution of household’s main dwelling units by type of structure by
+background characteristics, Malawi 2016/17.................................................................................. 103
+Table 7.3 Percentage Distribution of households by number of persons per room by
+background characteristics, Malawi 2016/17.................................................................................. 105
+Table 7. 4 Proportion of households with access to safe water and main source of drinking
+water by background   characteristics, Malawi 2016/17................................................................ 107
+Table 7.5. Proportion of households by main source of fuel for cooking by background
+characteristics, Malawi  2016/17........................................................................................................ 109
+Table 7. 6 Percentage Distribution of households by main source of fuels used for lighting by
+background characteristics, Malawi 2016/17.................................................................................. 111
+Table 7.7. Proportion of households with electricity in dwelling units, landline and mobile
+phones by background characteristics, Malawi 2016/17............................................................... 113
+Table 7.8. Proportion of households with improved sanitation and type of toilet facility being
+used by background characteristics, Malawi 2016/17 ................................................................... 115
+Table 7.9. Percentage distribution of households by kind of rubbish disposal facility used by
+background characteristics, Malawi 2016/17.................................................................................. 117
+Table 7.10 Proportion of household who own durable goods and appliances by background
+characteristics, Malawi 2016/17......................................................................................................... 120
+Table 7.11 Proportion of households who own agricultural tools and equipment by
+background characteristics, Malawi 2016/17.................................................................................. 122
+Table 8.1 Percent of households engaged in agricultural activities, Malawi 2015/16............... 124
+Table 8.2 Average cultivated area (acres) and plot size by households during the 2015/2016
+rainy season .......................................................................................................................................... 126
+Table 8.3 Proportion of plots by method of acquisition, Malawi, 2015/16 ................................. 127
+Table 8.4 Primary plot management by gender, Malawi 2015/16................................................ 129
+Table 8.5 Proportion of plots by various non labour input use, Malawi 2015/16...................... 132
+Table 8.6 Proportion of plots by type of labour input used, Malawi, 2015/16........................... 134
+
+===== PAGE 14 =====
+xiv
+Table 8.7 Proportion of intercropped plots by number of crops grown, Malawi 2015/16....... 135
+Table 8.8 Proportion of plots by type of crop cultivated and average acreage, Malawi 2015/16
+................................................................................................................................................................ 138
+Table 9. 1a Proportion of households reporting inadequate consumption of food, housing
+and health care by background characteristics, Malawi 2016/17................................................. 142
+Table 9. 1b Proportion of households reporting inadequate health care by background
+characteristics,                   Malawi  2016/17 ..................................................................................... 143
+Table 9. 2 Percentage distributions of household perceived current economic well-being by
+background characteristics, Malawi 2016/17 ................................................................................. 145
+Table 9.  3 Percentage distribution of perceived adequacy of households ‘current income by
+background characteristics,  Malawi 2016/17 ................................................................................. 147
+Table 9.  4  Proportion  of  households  where  the  head  has  at  least  two changes of clothes,
+sleeps on what and under what by background characteristics, Malawi 2016/17 .................... 149
+Table 9. 5 Proportion of households where the head sleeps under what during cold season by
+background characteristics, Malawi 2016/17.................................................................................. 151
+Table 9. 6 Proportion of households where the household head sleeps under what during hot
+season by background characteristics, Malawi 2016/17................................................................ 152
+Table 9. 7 Proportion of households severely affected by shocks during the last 12 months by
+location, sex and region, Malawi 2016/17........................................................................................ 154
+Table 9. 8 Proportion of households severely affected by the following grouped shocks during
+the last 12 months, Malawi  2016/17................................................................................................. 155
+Table 9. 9 Mitigation measures for overcoming shocks by background characteristics, Malawi
+2016/17.................................................................................................................................................. 157
+Table 9.10 Food programmes by background characteristics, Malawi 2016/17......................... 175
+Table 9.12 Cash and inputs programmes by background characteristics, Malawi 2016/17..... 179
+Table 9.13 Proportion of children aged 6-59 months who participated in nutrition and under
+five clinic programmes by background characteristics, Malawi 2010 and 2016......................... 181
+Table 9.14 Duration of benefiting from a programme by background characteristics, Malawi
+2016/17.................................................................................................................................................. 183
+Table 10.1 Population by food security status in the week prior to the survey by background
+characteristics, Malawi 2016/17 ........................................................................................................ 187
+Table 10. 2 Population that was food insecure in the 7 days preceding to the survey by coping
+mechanisms by background characteristics, Malawi 2016/17 ..................................................... 190
+
+===== PAGE 15 =====
+xv
+Table 10.3 Percentage distribution of households by number of meals taken per day by adults
+and children under 5 years of age by background characteristics, Malawi 2016/17 ............... 193
+Table 10.4 Proportion of the population that did not have enough food in the  12  months
+preceding  the  survey  and  causes  of  the  situation  by background characteristics, Malawi
+2016/17.................................................................................................................................................. 196
+Table 10.5 Distribution of population by months they experienced food shortage, Malawi
+2016/17.................................................................................................................................................. 198
+Table 11.1 Proportion of households who experienced deaths over the past two years and
+reported causes of deaths by background characteristics, Malawi 2016/17 .............................. 202
+Table 11.2 Proportion of those who diagnosed illness of household members that died by
+background characteristics, Malawi 2016/17.................................................................................. 204
+Table 11.3 Proportion of households who lost assets due to death of any household members
+by background characteristics, Malawi 2016................................................................................... 205
+
+===== PAGE 16 =====
+xvi
+List of Figures
+Figure 2.1 Population pyramid for Malawi........................................................................................ 10
+Figure 2.2 Dependency ratio by marital status of household head................................................ 16
+Figure 2.3 Reasons for migrating......................................................................................................... 20
+Figure 2.4 Patterns of migration .......................................................................................................... 21
+Figure 3. 1 Highest qualification attained by sex of a person, Malawi 2016/17........................... 28
+Figure 3. 2 Enrolment rates by sex of pupils, Malawi 2016/17....................................................... 31
+Figure 3. 3 School participation by place of residence, Malawi 2016 to 2016/17 ......................... 37
+Figure 5. 1 Proportion of households that had some interaction with the credit market, Malawi
+2016/17.................................................................................................................................................... 60
+Figure 6.1 Industry classification of household non-farm enterprises........................................... 71
+Figure 6.2 Employees in non-farm enterprises.................................................................................. 88
+Figure 8. 1 Plot ownership status by region, Malawi 2016 ............................................................ 131
+
+===== PAGE 17 =====
+1
+Chapter 1
+INTRODUCTION
+1.0 Background
+The Integrated Household Survey (IHS) is one of the primary instruments implemented by the
+Government of Malawi through the National Statistical Office (NSO ; www.nsomalawi.mw)
+roughly every 5 years to monitor and evaluate the changing conditions of Malawian
+households. The IHS data have, among other insights, provided benchmark poverty and
+vulnerability indicators to foster evidence -based policy formulation and monitor the progress
+of meeting the Millennium Development Goals (MDGs), the goals listed as part of the Malawi
+Growth and Development Strategy (MGDS) , and now the Sustainable Development Goals
+(SDGs).
+The First Integrated Household Survey (IHS1) was implemented with technical assistance from
+the International Food Policy Research Institute (IFPRI) and the World Bank (WB). The IHS1
+was conducted in Malawi from November 1997 through October 1998 and provided for a
+broad set of appl ications on policy issues regarding households’ behavior and welfare,
+distribution of income, employment, health and education. The Second Integrated Household
+Survey (IHS2; http://go.worldbank.org/JABABM36V0) was implemented with technical
+assistance from the World Bank to compare the current situation with the situation in 1997 -98,
+and to collect more detailed information on a number of topics . The IHS2 was fielded from
+March 2004 through February 2005.
+The Third Integrated Household Survey (IHS3) expand ed on the agricultural content of the
+IHS2 and was implemented from March 2010 to March 2011 under the umbrella of the World
+Bank Living Standards Measurement Study – Integrated Surveys on Agriculture (LSMS -ISA)
+initiative, whose primary objective is to pr ovide financial and technical support to
+governments in sub -Saharan Africa in the design and implementation of nationally -
+representative multi-topic panel household surveys with a strong focus on agriculture.
+
+===== PAGE 18 =====
+2
+The Fourth Integrated Household Survey (IHS4) is the fourth full survey in this series and was
+fielded from April 2016 to April 2017 also under the World Bank LSMS -ISA umbrella. The
+IHS4 is a nationally representative sample survey designed to provide information on the
+various aspects of household we lfare in Malawi. The survey collected information from a
+sample of 12, 480 households statistically designed to be representative at both national,
+district, urban and rural levels enabling the provision of reliable estimates for these levels.
+Starting with the IHS4 the upcoming IHS rounds will be fielded every 3, as opposed to 5, years
+as in line with the NSO vision of collecting poverty data on a more frequent basis.
+1.1: Objectives of the survey
+The data from the IHS, among other insights, provides benchmark poverty, vulnerability, and
+socio-economic indicators to foster evidence -based policy formulation and monitor the
+progress of meeting the Millennium Development Goals (MDGs), Sustainable Development
+Goals (SDGs) as well as the goals listed as part of the Malawi Growth and Development
+Strategy (MGDS). The data from the IHS4 will be used to u pdate the poverty profile for
+Malawi (poverty incidence, poverty gap, severity of poverty ) and, as outlined in this report,
+gives an understanding of the people of Malawi’s living conditions. It allows for the estimation
+of total household expenditure; household consumption patterns with the aim of updating the
+weights in the Malawi Consumer Price Index (CPI); and detailed agricultural activities. The
+data on household consumption and production will be used for National Accounts purposes
+and will support the goal to continue to provide up -to-date socio -economic indicators to
+enhance evidence -based policy formulation. The frequency of the data collection effort is in
+conformity with the envisioned policy of conducting such surveys roughly every 3 years at the
+national level as well as the international level as the global development focus turns to the
+improved monitoring of the SDGs.
+1.2: Sampling Design
+A stratified two-stage sample design was used for the IHS 4.  The p rimary sampling units
+(PSUs) selected at the first sampling stage were the census enum erations areas (EAs) defined
+for the 2008 Malawi Census.  The EA is the smallest operational area established for th e census
+with well-defined boundaries, corresponding to the workload of one census enumerator.  The
+EAs have an average of about 235 households each.  Malawi is divided into 32 districts, which
+were the geographic domains of estimation for the IHS2 and IHS31. The distribution of the EAs
+1The island district of Likoma had been excluded from the IHS3 sampling frame, since it only represents about
+0.1% of the population of Malawi, and the corresponding cost of enumeration would be relatively high.  However,
+for the IHS-4 it was decided to include Likoma in the sampling frame.  Because of the small size of Likoma, for
+
+===== PAGE 19 =====
+3
+and households by district, urban and rural areas from the 2008 Malawi Census is presented in
+Table 1.1, which includes Likoma separately for reference purposes although in the sampling
+frame the EAs of Likoma were combined with those of Nkhata Bay.
+Table 1.1 Distribution of Sample EAs and Households for IHS4 by District
+District
+Projected
+Population
+Sampled
+2016[1] EAs Households
+Malawi 16,141,307 779 12,480
+Chitipa 222,769 24 384
+Karonga 348,110 24 384
+Nkhata Bay 277,861 24 384
+Rumphi 222,769 24 384
+Mzimba 222,769 24 384
+Likoma 10,464 11 192
+Mzuzu City 239,008 24 384
+Kasungu 858,782 24 384
+Nkhotakota 391,575 24 384
+Ntchisi 295,592 24 384
+Dowa 797,426 24 384
+Salima 432,069 24 384
+Lilongwe - Rural 1,490,641 36 576
+Mchinji 610,781 24 384
+Dedza 752,520 24 384
+Ntcheu 588,038 24 384
+Lilongwe City 1,098,167 36 576
+Mangochi 1,053,585 24 384
+Machinga 627,399 24 384
+Zomba– Rural 408,019 24 384
+Chiradzulu 673,178 24 384
+Blantyre - Rural 322,646 24 384
+Mwanza 105,743 24 384
+Thyolo 655,118 24 384
+Mulanje 579,818 24 384
+Phalombe 383,273 24 384
+Chikwawa 549,706 24 384
+Nsanje 288,581 24 384
+Balaka 409,420 24 384
+Neno 158,123 24 384
+Zomba City 147,131 24 384
+Blantyre City 920,226 24 384
+stratification purposes it was combined with the district of Nkhata Bay.  Although it will be represented in the
+national-level survey results, Likoma will not be considered a domain of analysis for the IHS-4.
+2[1] Source: NSO 2008 Population and Housing Census Population Projection Report
+
+===== PAGE 20 =====
+4
+1.3 Questionnaires
+There were four types of questionnaires used during the IHS4. The Household Questionnaire
+is a multi-topic survey instrument and is near -identical to the content and organization of the
+IHS3. It encompasses economic act ivities, demographics, welfare and other sectoral
+information of households.  It covers a wide range of topics, dealing with the dynamics of
+poverty (consumption, cash and non -cash income, savings, assets, food security, health and
+education, vulnerability and social protection). Although the IHS4 household questionnaire
+covers a wide variety of topics in detail , it intentionally excludes in -depth information on
+topics covered in other surveys that are part of the NSO’s statistical plan (such as maternal and
+child health issues covered at length in the Malawi Demographic and Health Survey).
+The second type was an agricultural questionnaire. All IHS4 households that are identified as
+being involved in agricultural or livestock activities were administered t he agriculture
+questionnaire, which is primarily modelled after the IHS3 counterpart. The agriculture
+questionnaire allows, among other things, for extensive agricultural productivity analysis
+through the diligent estimation of land areas, owned and cultiv ated, labour and non -labour
+input use and expenditures, and production figures for main crops, and livestock. Although
+one of the major foci of the agriculture data collection effort was to produce smallholder
+production estimates for major crops, it is also possible to disaggregate the data by gender and
+main geographical regions.
+The third type was a fisheries questionnaire. This questionnaire was also developed to cover in
+detail fish farming for those households engaged in fish farming.
+The fourth type of questionnaire was the community questionnaire which was administered to
+a group of representatives at the community level. A community was defined as the village or
+urban location surrounding the enumeration area selected for inclusion in the sample and
+which most residents recognize as being their community. The IHS4 community questionnaire
+was administered in each of the sample EAs and, identical to the IHS3 approach, to a group of
+several knowledgeable residents such as the village headman, the hea dmaster of the local
+school, the agricultural field assistant, religious leaders, local merchants, health workers and
+long-term knowledgeable residents.  The instrument gathers information on a range of
+community characteristics, including religious and et hnic background, physical infrastructure,
+access to public services, economic activities, communal resource management, organization

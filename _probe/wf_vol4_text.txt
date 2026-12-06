@@ -1,0 +1,911 @@
+
+===== PAGE 1 =====
+LA CONSOMMATION  LA CONSOMMATION  
+DES MÉNAGES À  DES MÉNAGES À  
+WALLIS ET FUTUNAWALLIS ET FUTUNA
+VOL 4 : TABLEAUXVOL 4 : TABLEAUX
+
+===== PAGE 2 =====
+
+===== PAGE 3 =====
+Publication préparée au siège de la CPS, 
+BP D5, 98848, Nouméa Cedex, Nouvelle-Calédonie
+avril 2022
+ENQUÊTE BUDGET  ENQUÊTE BUDGET  
+DES FAMILLES À WALLIS DES FAMILLES À WALLIS 
+ET FUTUNA ET FUTUNA –– 2020 2020
+VOL 4 : TABLEAUX
+===== PAGE 4 =====
+DRAFT
+© Communauté du Pacifique (CPS),  
+Service Territorial de la Statistique et des Etudes Economiques (STSEE) 2022
+Tous droits réservés de reproduction ou de traduction à des fins commerciales/lucratives, sous quelque 
+forme que ce soit. La CPS et le STSEE autorise la reproduction ou la traduction partielle de ce document à 
+des fins scientifiques ou éducatives ou pour les besoins de la recherche, à condition qu’il soit fait mention 
+de la CPS et du STSEE et de la source. L ’autorisation de la reproduction et/ou de la traduction intégrale ou 
+partielle de ce document, sous quelque forme que ce soit, à des fins commerciales/lucratives ou à titre 
+gratuit, doit être sollicitée au préalable par écrit. Il est interdit de modifier ou de publier séparément des 
+graphismes originaux de la CPS et du STSEE sans autorisation préalable.
+Texte original : français
+Communauté du Pacifique, catalogage avant publication (CIP)
+Enquête Budget des Familles à Wallis et Futuna – 2020: vol 4 : tableaux / Communauté du Pacifique, Service 
+Territorial de la Statistique et des Etudes Economiques (STSEE)
+1. Income – Wallis and Futuna.
+2. Consumers – Wallis and Futuna.
+3. Household surveys – Wallis and Futuna – Statistics.
+4. Cost and standard of living – Wallis and Futuna – Statistics.
+5. Consumption (Economics) – Wallis and Futuna – Statistics.
+6. Households – Economic aspects – Wallis and Futuna.
+I. Titre II. Communauté du Pacifique III. Wallis and Futuna. Service territorial de la statistique et des études 
+économiques
+339.41099616        AACR2
+ISBN: 978-982-00-1348-3
+Bertrand Buffière : Statisticien, CPS 
+Olivier Menaouer : Statisticien (Microdonnées), CPS 
+Élodie Lionnet : Assistante administrative, CPS
+Crédit photo de couverture : Rifampici
+===== PAGE 5 =====
+iii
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+TABLE DES MATIÈRES
+ACRONYMES ........................................................................................................................................................................V
+REMERCIEMENTS ..............................................................................................................................................................VI
+1 - POPULATION .................................................................................................................................................................1
+1_1 Population par caractéristiques des ménages .........................................................................................................................................1
+2 DEPENSE DE CONSOMMATION MONETAIRE TOTALE MENSUELLE (F.CFP) ............................................1
+2_1 Par île de résidence .................................................................................................................................................................................1
+2_2 Par sexe de la personne de référence du ménage...................................................................................................................................2
+2_3 Par type de ménage ...............................................................................................................................................................................2
+2_4 Par âge de la personne de référence du ménage ....................................................................................................................................2
+2_5 Par quintiles de niveau de vie .................................................................................................................................................................3
+3 DEPENSE HORS CONSOMMATION MONETAIRE TOTALE MENSUELLE (F.CFP) ......................................4
+3_1 Par île de résidence .................................................................................................................................................................................4
+3_2 Par sexe de la personne de référence du ménage ...................................................................................................................................4
+3_3 Par type de ménage ...............................................................................................................................................................................4
+3_4 Par âge de la personne de référence du ménage ....................................................................................................................................4
+3_5 Par quintiles de niveau de vie .................................................................................................................................................................4
+4 MONTANT MENSUEL ESTIME DE L ’AUTOCONSOMMATION (F.CFP) ..........................................................5
+4_1 Par île de résidence .................................................................................................................................................................................5
+4_2 Par sexe de la personne de référence du ménage ...................................................................................................................................5
+4_3 Par type de ménage ...............................................................................................................................................................................5
+4_4 Par âge de la personne de référence du ménage ....................................................................................................................................5
+4_5 Par quintiles de niveau de vie .................................................................................................................................................................6
+5 MONTANT MENSUEL ESTIME DES CADEAUX REÇUS (F.CFP) .......................................................................6
+5_1 Par île de résidence .................................................................................................................................................................................6
+5_2 Par sexe de la personne de référence du ménage ...................................................................................................................................6
+5_3 Par type de ménage ...............................................................................................................................................................................7
+5_4 Par âge de la personne de référence du ménage ....................................................................................................................................7
+5_5 Par quintiles de niveau de vie .................................................................................................................................................................7
+6 DEPENSE MONETAIRE TOTALE MENSUELLE DE CONSOMMATION ET NOMBRE DE MENAGES 
+DEPENSANT PAR CLASSE (F.CFP) .................................................................................................................................8
+7 MONTANTS MOYENS ESTIMES DES LOYERS IMPUTES (F.CFP) ..................................................................10
+7_1 Par île de résidence ...............................................................................................................................................................................10
+7_2 Par sexe de la personne de référence du ménage .................................................................................................................................10
+7_3 Par type de ménage ..............................................................................................................................................................................10
+7_4 Par âge de la personne de référence du ménage ..................................................................................................................................10
+7_5 Par quintiles de niveau de vie ...............................................................................................................................................................10
+===== PAGE 6 =====
+iv
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+8 REVENU MONETAIRE TOTAL MENSUEL (F.CFP) ................................................................................................11
+8_1 Par île de résidence ...............................................................................................................................................................................11
+8_2 Par sexe de la personne de référence du ménage.................................................................................................................................12
+8_3 Par type de ménage .............................................................................................................................................................................12
+8_4 Par âge de la personne de référence du ménage ..................................................................................................................................13
+8_5 Par quintiles de niveau de vie ...............................................................................................................................................................14
+SOURCES .............................................................................................................................................................................14
+===== PAGE 7 =====
+v
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+ACRONYMES
+BDF Budget des Familles 
+CPS Communauté du Pacifique 
+EBF Étude Budget des Familles 
+F.CFP franc Pacifique
+ISEE Institut de la statistique et des études 
+économiques
+SDD Division statistiques pour le développement 
+STSEE Service Territorial de la Statistique et des 
+Etudes Economiques
+UC unités de consommation 
+===== PAGE 8 =====
+vi
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+REMERCIEMENTS
+Ce rapport est le fruit de la collaboration et la 
+contribution de plusieurs personnes et organisa-
+tions que l’auteur souhaiterait vivement remercier :
+Au niveau du Territoire de Wallis et Futuna :
+• Mr Jean-Paul Goepfert, directeur du Service 
+Territorial de la Statistique et des Etudes 
+Economiques du Territoire des îles Wallis 
+et Futuna (STSEE), pour son soutien, sa 
+confiance et son intérêt manifesté pour ces 
+analyses ; 
+• Mr Maalamalu Lakalaka, responsable de 
+l’enquête au STSEE, pour son investissement 
+dans ce projet ;
+• Toute l’équipe du STSEE ainsi que tous les 
+agents de collecte recrutés dans le cadre de 
+cette enquête ;
+• Les services de l’agriculture, de la pêche, de 
+l’environnement à Wallis et Futuna pour leur 
+contribution à l’élaboration du questionnaire 
+et à la relecture des publications ;
+• L ’Assemblée Territoriale de Wallis et Futuna 
+et plus particulièrement le président de 
+la commission des finances M. Jean-Paul 
+Mailagi, qui a permis le financement de cette 
+collecte.
+Plus largement, pour toute l’assistance technique 
+et financière : 
+• M. David Abbott (Directeur par intérim de la 
+Division statistiques pour le développement 
+(SDD) de la Communauté du Pacifique (CPS) 
+et M. Neil Andrew (Université de Wollongong) 
+pour leur soutien sans faille aux projets et 
+initiatives ayant contribué au financement de 
+ces publications ;
+• M. Michael Sharp, responsable de la section 
+Collecte (SDD), pour son investissement dans 
+l’analyse des données de consommation 
+alimentaires issues des enquêtes ménages ;
+• M. Olivier Menaouer, en charge de la 
+documentation et de l’archivage des 
+micro-données (SDD), pour le nettoyage 
+et la préparation des données nécessaire à 
+l’analyse ;
+• M. Winston Faingaanuku, programmeur 
+questionnaire et expert CAPI (SDD), pour la 
+mise en place du questionnaire, le suivi de la 
+collecte et la formation au logiciel CAPI ;
+• Mme Gaëlle Le Gall-Queguineur, spécialiste 
+de l’information et des publications (SDD), 
+pour la mise en page du rapport ;
+• Mme Valérie Molina, statisticienne à l’Institut 
+de la statistique et des études économiques 
+(ISEE), pour sa relecture et son expertise 
+dansl’analyse des données consommation et 
+revenu des ménages ;
+• Mme Nathalie Troubat, consultant internatio-
+nale – analyste des statistiques sur la sécurité 
+alimentaire, pour son aide dans l’édition et 
+l’apurement des données.
+Les publications et analyses ont été financées par 
+la CPS et le Gouvernement australien au travers du 
+projet FIS/2018/155.
+===== PAGE 9 =====
+1
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+1 - POPULATION
+1_1 Population par caractéristiques des ménages
+Nombre de 
+ménages Population Unités de 
+consommation
+Ile de résidence Futuna  846 3 225 1 889
+Wallis 2 125 8 333 4 835
+Sexe de la personne 
+de référence
+Homme 1 736 7 165 4 095
+Femme 1 235 4 393 2 629
+Type de ménage
+Personne seule  244  244  244
+Couple sans enfant  435  870  653
+Couple avec enfant(s) 1 115 4 773 2 680
+Famille monoparentale  245  648  427
+Famille complexe  932 5 023 2 720
+Âge de la personne de 
+référence
+15_ 34ans  422 1 920 1 072
+35_49ans 1 144 5 093 2 801
+50_64ans  964 3 370 2 064
+65ans+  441 1 175  787
+Quintile de niveau 
+de vie
+Q1  594 2 320 1 350
+Q2  531 2 310 1 309
+Q3  544 2 312 1 316
+Q4  609 2 307 1 344
+Q5  693 2 309 1 405
+TOTAL 2 971 11 558 6 724
+2 DEPENSE DE CONSOMMATION MONETAIRE TOTALE MENSUELLE (F .CFP)
+2_1 Par île de résidence
+Futuna Wallis Ensemble
+1 – Alimentation et boissons non alcoolisées 35 499 700 105 724 400 141 224 100
+2 – Alcool, tabac et narcotiques 10 778 100 40 134 300 50 912 400
+3 – Habillement, chaussures 5 798 800 24 423 200 30 222 000
+4 – Logement 8 120 400 75 962 800 84 083 200
+5 – Equipement du logement 2 855 800 30 316 800 33 172 600
+6 – Santé  64 600  726 000  790 600
+7 – Transports 16 095 800 117 568 200 133 664 000
+8 – Communications 6 637 500 48 152 800 54 790 300
+9 – Loisirs et culture 13 165 300 43 684 400 56 849 700
+10 – Education  60 100  682 100  742 200
+11 – Restaurants et hôtels 2 904 900 28 094 000 30 998 900
+12 – Autres biens et services 8 187 200 33 630 500 41 817 700
+15 – Dépenses au profit d’un autre ménage 1 991 000 17 432 600 19 423 600
+Total 112 159 200 566 532 100 678 691 300
+===== PAGE 10 =====
+2
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+2_2 Par sexe de la personne de référence du ménage
+Homme Femme Ensemble
+1 – Alimentation et boissons non alcoolisées 86 110 300 55 113 700 141 224 000
+2 – Alcool, tabac et narcotiques 32 369 200 18 543 300 50 912 500
+3 – Habillement, chaussures 17 523 900 12 698 100 30 222 000
+4 – Logement 50 832 200 33 251 100 84 083 300
+5 – Equipement du logement 18 024 600 15 148 000 33 172 600
+6 – Santé  541 400  249 200  790 600
+7 – Transports 75 850 500 57 813 500 133 664 000
+8 – Communications 32 534 500 22 255 800 54 790 300
+9 – Loisirs et culture 34 025 400 22 824 300 56 849 700
+10 – Education  516 200  226 000  742 200
+11 – Restaurants et hôtels 17 783 200 13 215 700 30 998 900
+12 – Autres biens et services 24 651 600 17 166 100 41 817 700
+15 – Dépenses au profit d’un autre ménage 11 856 800 7 566 800 19 423 600
+Total 402 619 800 276 071 600 678 691 400
+2_3 Par type de ménage
+Personne 
+seule
+Couple 
+sans 
+enfant
+Couple avec 
+enfant(s)
+Famille 
+mono-
+parentale
+Famille  
+complexe Ensemble
+1 – Alimentation et boissons non alcoolisées 5 545 300 16 380 900 63 156 800 8 036 500 48 104 600 141 224 000
+2 – Alcool, tabac et narcotiques 2 007 500 6 258 200 20 596 800 2 693 100 19 356 800 50 912 500
+3 – Habillement, chaussures  511 9 0 0 2 754 900 13 399 200 1 627 500 11 928 500 30 222 000
+4 – Logement 6 255 400 12 990 600 33 720 200 6 045 900 25 071 100 84 083 300
+5 – Equipement du logement 2 119 200 4 308 200 12 866 800 2 630 200 11 248 200 33 172 600
+6 – Santé  67 600  79 300  471 600  32 200  139 900  790 600
+7 – Transports 5 739 000 14 698 800 64 961 800 8 150 900 40 113 500 133 664 000
+8 – Communications 2 430 500 6 212 600 23 025 800 3 764 300 19 357 000 54 790 200
+9 – Loisirs et culture 2 152 500 7 272 400 25 170 000 3 322 800 18 932 000 56 849 700
+10 – Education   0   0  618 600  39 000  84 500  742 200
+11 – Restaurants et hôtels 2 415 100 4 261 000 15 355 400 3 032 800 5 934 600 30 998 800
+12 – Autres biens et services 1 230 900 4 664 400 18 511 100 2 957 100 14 454 200 41 817 700
+15 – Dépenses au profit d’un autre ménage 1 376 700 3 654 400 7 924 000  893 900 5 574 600 19 423 600
+Total 31 851 600 83 535 700 299 778 300 43 226 200 220 299 500 678 691 300
+2_4 Par âge de la personne de référence du ménage
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+1 – Alimentation et boissons non alcoolisées 19 511 530 63 143 769 43 274 891 15 293 829 141 224 019
+2 – Alcool, tabac et narcotiques 9 583 305 18 669 331 17 743 389 4 916 453 50 912 478
+3 – Habillement, chaussures 4 564 775 14 969 461 9 020 800 1 666 958 30 221 994
+4 – Logement 9 521 538 34 613 101 31 170 265 8 778 355 84 083 259
+5 – Equipement du logement 4 911 323 11 814 680 12 779 192 3 667 414 33 172 609
+6 – Santé  30 423  545 718  169 411  45 056  790 608
+7 – Transports 20 250 022 56 790 929 47 045 211 9 577 813 133 663 975
+8 – Communications 8 182 953 22 036 020 19 962 644 4 608 632 54 790 249
+===== PAGE 11 =====
+3
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+9 – Loisirs et culture 6 454 815 23 069 975 20 425 734 6 899 199 56 849 723
+10 – Education  7 458  547 542  108 183  79 022  742 205
+11 – Restaurants et hôtels 3 358 639 14 404 480 11 433 014 1 802 697 30 998 830
+12 – Autres biens et services 6 040 144 18 368 227 13 965 349 3 443 978 41 817 698
+15 – Dépenses au profit d’un autre ménage 1 421 047 8 557 071 7 329 073 2 116 438 19 423 629
+Total 93 837 972 287 530 304 234 427 156 62 895 844 678 691 276
+2_5 Par quintiles de niveau de vie
+Q1 Q2 Q3 Q4 Q5 Ensemble
+1 – Alimentation et boissons non alcoolisées 17 043 900 20 221 500 24 906 200 32 234 000 46 818 400 141 224 000
+2 – Alcool, tabac et narcotiques 5 140 100 6 434 400 7 995 400 13 510 200 17 832 500 50 912 500
+3 – Habillement, chaussures 1 981 400 3 173 600 5 158 900 8 067 100 1 1 841 000 30 222 000
+4 – Logement 8 065 300 6 708 000 10 645 500 17 126 500 41 537 900 84 083 300
+5 – Equipement du logement 2 114 300 2 496 800 4 914 300 7 174 600 16 472 600 33 172 600
+6 – Santé  67 800  39 100  72 700  345 600  265 400  790 600
+7 – Transports 6 635 900 11 321 300 15 213 600 34 954 000 65 539 100 133 664 000
+8 – Communications 6 962 300 7 266 600 9 441 400 12 897 800 18 222 100 54 790 300
+9 – Loisirs et culture 4 516 800 5 302 300 8 301 300 15 147 700 23 581 600 56 849 700
+10 – Education  45 300  24 600  123 200  199 000  350 000  742 200
+11 – Restaurants et hôtels 1 313 400 2 567 800 2 719 400 5 885 300 18 512 900 30 998 800
+12 – Autres biens et services 3 873 700 5 474 500 7 652 700 10 123 000 14 693 900 41 817 700
+15 – Dépenses au profit d’un autre ménage 1 044 100  456 600 1 987 900 4 233 700 11 701 300 19 423 600
+Total 58 804 300 71 487 100 99 132 500 161 898 500 287 368 700 678 691 300
+© SPC, Bertrand Buffière
+===== PAGE 12 =====
+4
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+3 DEPENSE HORS CONSOMMATION MONETAIRE TOTALE MENSUELLE (F .CFP)
+3_1 Par île de résidence
+Futuna Wallis Ensemble
+90_1 – Transfers sans contrepartie 1 487 100 40 068 400 41 555 500
+90_2 – Impôts et taxes  175 100 3 787 400 3 962 500
+91 – Investissement 2 724 400 7 724 900 10 449 300
+Total 4 386 700 51 580 700 55 967 400
+3_2 Par sexe de la personne de référence du ménage
+Homme Femme Ensemble
+90_1 – Transfers sans contrepartie 24 403 200 17 152 300 41 555 500
+90_2 – Impôts et taxes 2 430 600 1 531 900 3 962 500
+91 – Investissement 8 013 500 2 435 800 10 449 300
+Total 34 847 400 21 120 000 55 967 400
+3_3 Par type de ménage
+Personne 
+seule
+Couple 
+sans enfant
+Couple 
+avec 
+enfant(s)
+Famille 
+mono-
+parentale
+Famille 
+complexe Ensemble
+90_1 – Transfers sans contrepartie 5 297 600 6 755 300 15 680 600 4 172 600 9 649 400 41 555 500
+90_2 – Impôts et taxes  113 70 0 1 292 500 1 277 200  9 200 1 270 000 3 962 500
+91 – Investissement   0 1 085 400 6 741 100   0 2 622 800 10 449 300
+Total 5 411 200 9 133 300 23 698 900 4 181 800 13 542 100 55 967 400
+3_4 Par âge de la personne de référence du ménage
+15_34ans 35_49ans 50_64ans 65ans+ Ensemble
+90_1 – Transfers sans contrepartie 3 764 200 14 387 300 20 563 900 2 840 200 41 555 500
+90_2 – Impôts et taxes  103 100 1 399 000 1 337 900 1 122 600 3 962 500
+91 – Investissement 2 533 200 4 342 700 3 405 900  167 400 10 449 300
+Total 6 400 500 20 129 000 25 307 700 4 130 200 55 967 400
+3_5 Par quintiles de niveau de vie
+Q1 Q2 Q3 Q4 Q5 Ensemble
+90_1 – Transfers sans contrepartie  302 400  942 100 3 317 000 7 656 000 29 338 000 41 555 500
+90_2 – Impôts et taxes  751 900  51 300  189 400  626 400 2 343 600 3 962 500
+91 – Investissement  2 700  910 000  491 500 3 570 600 5 474 500 10 449 300
+Total 1 057 100 1 903 300 3 997 900 11 853 000 37 156 100 55 967 400
+© STSEE
+===== PAGE 13 =====
+5
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+4 MONTANT MENSUEL ESTIME DE L’AUTOCONSOMMATION (F .CFP)
+4_1 Par île de résidence
+Futuna Wallis Ensemble
+Viande 6 501 000 1 741 900 8 242 900
+Poisson 5 503 400 6 369 000 11 872 400
+Fruits 6 203 600 5 220 900 11 424 500
+Légumes  53 000  438 300  491 200
+Tubercules 16 380 400 8 002 600 24 383 100
+Autres 1 331 800  361 200 1 693 000
+Total 35 973 200 22 133 900 58 107 100
+4_2 Par sexe de la personne de référence du ménage
+Homme Femme Ensemble
+Viande 6 501 000 1 741 900 8 242 900
+Poisson 5 503 400 6 369 000 11 872 400
+Fruits 6 203 600 5 220 900 11 424 500
+Légumes  53 000  438 300  491 200
+Tubercules 16 380 400 8 002 600 24 383 100
+Autres 1 331 800  361 200 1 693 000
+Total 35 973 200 22 133 900 58 107 100
+4_3 Par type de ménage
+Personne 
+seule
+Couple 
+sans enfant
+Couple avec 
+enfant(s)
+Famille 
+mono-
+parentale
+Famille  
+complexe Ensemble
+Viande  151 500  970 100 3 799 400  303 400 3 018 500 8 242 900
+Poisson  111 50 0  957 200 5 600 400  270 700 4 932 600 11 872 400
+Fruits  512 400 1 702 100 4 427 200  791 100 3 991 600 11 424 500
+Légumes  9 500  25 500  224 800  4 200  227 200  491 200
+Tubercules  685 800 2 707 400 11 501 000  723 200 8 765 600 24 383 100
+Autres  97 800  7 300  276 000  255 000 1 056 900 1 693 000
+Total 1 568 600 6 369 700 25 828 800 2 347 600 21 992 400 58 107 100
+4_4 Par âge de la personne de référence du ménage
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+Viande 1 596 900 3 015 300 2 850 900  779 800 8 242 900
+Poisson 1 725 600 4 907 200 3 568 900 1 670 700 11 872 400
+Fruits 1 332 300 4 036 400 3 859 800 2 196 000 11 424 500
+Légumes  50 600  182 800  226 200  31 600  491 200
+Tubercules 3 374 500 9 608 900 8 071 900 3 327 700 24 383 100
+Autres  1 300 1 487 700  168 800  35 200 1 693 000
+Total 8 081 200 23 238 300 18 746 500 8 041 100 58 107 100
+===== PAGE 14 =====
+6
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+4_5 Par quintiles de niveau de vie
+Q1 Q2 Q3 Q4 Q5 Ensemble
+Viande 1 242 700 1 895 300 1 847 900 1 736 600 1 520 400 8 242 900
+Poisson  961 400 2 330 200 2 339 300 1 124 100 5 117 400 11 872 400
+Fruits 1 972 400 2 545 300 1 911 000 2 521 300 2 474 500 11 424 500
+Légumes  36 600  52 600  59 100  36 800  306 100  491 200
+Tubercules 3 629 400 5 850 200 4 871 500 5 824 800 4 207 100 24 383 100
+Autres  2 900  3 700  10 000  547 200 1 129 200 1 693 000
+Total 7 845 400 12 677 400 11 038 800 11 790 800 14 754 800 58 107 100
+5 MONTANT MENSUEL ESTIME DES CADEAUX REÇUS (F .CFP)
+5_1 Par île de résidence
+Futuna Wallis Ensemble
+1 – Alimentation et boissons non alcoolisées 18 820 100 25 950 000 44 770 100
+2 – Alcool, tabac et narcotiques  67 500 1 045 900 1 113 400
+3 – Habillement, chaussures  153 500  248 300  401 800
+4 – Logement  422 900  929 500 1 352 400
+5 – Equipement du logement  54 700 1 347 500 1 402 200
+6 – Santé   0  5 900  5 900
+7 – Transports  781 600 4 495 300 5 277 000
+8 – Communications  148 300 1 785 700 1 934 000
+9 – Loisirs et culture  165 000  538 800  703 800
+11 – Restaurants et hôtels 7 900 700 43 287 700 51 188 500
+12 – Autres biens et services  184 500 1 152 500 1 336 900
+Total 28 698 800 80 787 200 109 486 000
+5_2 Par sexe de la personne de référence du ménage
+Homme Femme Ensemble
+1 – Alimentation et boissons non alcoolisées 25 399 100 19 371 000 44 770 100
+2 – Alcool, tabac et narcotiques  695 400  418 100 1 113 400
+3 – Habillement, chaussures  327 600  74 200  401 800
+4 – Logement  912 800  439 600 1 352 400
+5 – Equipement du logement  603 400  798 900 1 402 200
+6 – Santé   0  5 900  5 900
+7 – Transports 2 524 500 2 752 500 5 277 000
+8 – Communications 1 002 300  931 700 1 934 000
+9 – Loisirs et culture  458 900  244 900  703 800
+11 – Restaurants et hôtels 30 153 000 21 035 500 51 188 500
+12 – Autres biens et services  850 200  486 700 1 336 900
+Total 62 927 100 46 559 000 109 486 000
+===== PAGE 15 =====
+7
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+5_3 Par type de ménage
+Personne 
+seule
+Couple 
+sans 
+enfant
+Couple 
+avec 
+enfant(s)
+Famille 
+mono-
+parentale
+Famille  
+complexe Ensemble
+1 – Alimentation et boissons non alcoolisées 2 781 000 5 595 500 13 972 000 4 290 300 18 131 400 44 770 200
+2 – Alcool, tabac et narcotiques  72 800  127 100  432 100  29 300  452 100 1 113 400
+3 – Habillement, chaussures   0  48 800  288 300  24 500  40 100  401 700
+4 – Logement  261 500  321 800  179 700  101 900  487 600 1 352 500
+5 – Equipement du logement  100 600  155 800  260 300  227 300  658 300 1 402 300
+6 – Santé  5 900   0   0   0   0  5 900
+7 – Transports   0 2 391 300 1 536 800  72 100 1 276 800 5 277 000
+8 – Communications  302 900  220 400  389 000  270 200  751 600 1 934 100
+9 – Loisirs et culture  42 100  75 600  310 600  101 700  173 800  703 800
+11 – Restaurants et hôtels 2 696 200 5 071 300 22 384 300 3 978 800 17 057 900 51 188 500
+12 – Autres biens et services  172 700  79 600  414 200  134 000  536 400 1 336 900
+Total 6 435 700 14 087 200 40 167 300 9 230 100 39 566 000 109 486 300
+5_4 Par âge de la personne de référence du ménage
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+1 – Alimentation et boissons non alcoolisées 5 134 800 16 172 500 11 480 000 11 982 800 44 770 100
+2 – Alcool, tabac et narcotiques  76 000  536 300  429 300  71 900 1 113 400
+3 – Habillement, chaussures   0  106 400  281 200  14 200  401 800
+4 – Logement  233 100  215 900  428 200  475 300 1 352 400
+5 – Equipement du logement  123 300  131 100  919 700  228 200 1 402 200
+6 – Santé   0   0   0  5 900  5 900
+7 – Transports  473 500 1 588 800 1 465 200 1 749 400 5 277 000
+8 – Communications  499 900  568 900  589 500  275 700 1 934 000
+9 – Loisirs et culture  61 300  310 600  143 900  188 000  703 800
+11 – Restaurants et hôtels 7 278 000 24 900 200 14 623 100 4 387 100 51 188 500
+12 – Autres biens et services  69 100  537 300  485 600  244 900 1 336 900
+Total 13 949 100 45 068 100 30 845 600 19 623 300 109 486 000
+5_5 Par quintiles de niveau de vie
+Q1 Q2 Q3 Q4 Q5 Ensemble
+1 – Alimentation et boissons non alcoolisées 4 510 000 7 457 800 8 617 400 8 318 700 15 866 300 44 770 100
+2 – Alcool, tabac et narcotiques  143 400  131 600  33 700  225 400  579 400 1 113 400
+3 – Habillement, chaussures  83 900  23 900  175 000  10 400  108 700  401 800
+4 – Logement  331 200  350 700  391 600  200 000  78 900 1 352 400
+5 – Equipement du logement  64 300  110 100  146 000  181 300  900 500 1 402 200
+6 – Santé   0   0  5 900   0   0  5 900
+7 – Transports  215 300  12 900  939 600 2 359 900 1 749 400 5 277 000
+8 – Communications  396 100  332 100  495 100  362 500  348 300 1 934 000
+9 – Loisirs et culture  88 200  96 100  181 900  166 200  171 500  703 800
+11 – Restaurants et hôtels 2 222 500 5 100 800 10 188 100 12 500 000 21 177 100 51 188 500
+12 – Autres biens et services  115 9 0 0  240 700  291 800  220 700  467 800 1 336 900
+Total 8 170 700 13 856 700 21 465 800 24 545 000 41 447 800 109 486 000
+===== PAGE 16 =====
+8
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+6 DEPENSE MONETAIRE TOTALE MENSUELLE DE CONSOMMATION ET NOMBRE DE 
+MENAGES DEPENSANT PAR CLASSE (F .CFP)
+Les dépenses au profit d’un autre ménages sont inclus
+Futuna Wallis Ensemble
+Montant 
+mensuel
+Nbre de 
+ménages
+Montant 
+mensuel
+Nbre de 
+ménages
+Montant 
+mensuel
+Nbre de 
+ménages
+111. Pain et céréales 8 463 000   95 30 553 100   98 39 016 100   192
+112. Viande 13 411 400   93 38 481 600   90 51 893 000   183
+113. Poissons et autres produits de la mer 1 527 900   41 6 155 400   30 7 683 300   71
+114. Lait, fromage, oeufs 3 256 900   72 9 780 500   73 13 037 400   145
+115. Huiles et graisse  164 600   10  686 800   20  851 400   31
+116. Fruits  318 500   15 2 940 200   25 3 258 700   40
+117. Légumes et tubercules 1 103 300   38 5 928 500   53 7 031 800   91
+118. Sucre, confiture, miel, chocolat et produits 
+sucrés 1 252 700   74 3 540 100   65 4 792 800   139
+119. Produits alimentaires n.d.a. 4 201 200   59 10 844 700   68 15 045 900   127
+121. Café, thé, cacao  975 200   46 2 438 300   43 3 413 500   89
+122. Eaux minérales, boissons gazeuses 2 625 900   66 8 666 000   67 11 291 900   133
+21 1. Spiritueux 1 297 800   4 2 148 600   5 3 446 400   9
+212. Vins, cidres et champagne  127 300   2 1 480 000   3 1 607 300   5
+213. Bières 1 278 700   39 8 096 800   54 9 375 500   93
+221. Tabac 6 304 800   35 28 389 000   51 34 693 800   86
+231. Kava 1 769 500   9  311 50 0   1 2 081 000   10
+311. Tissu d’habillement 1 297 700   30 3 668 000   24 4 965 700   54
+312. Vêtements 3 686 600   41 17 245 300   53 20 931 900   94
+313. Autres articles vestimentaires et accessoires 
+d’habillement  49 300   2  28 400   1  77 700   3
+321. Chaussures y compris réparation  765 100   50 3 484 900   42 4 250 000   92
+411. Loyers réels des locataires 1 004 000   2 16 367 500   8 17 371 500   10
+431. Travaux courants d’entretien et de 
+réparation 1 462 800   10 24 677 400   20 26 140 200   30
+441. Service des eaux   0   0 9 566 000   98 9 566 000   98
+451. Electricité 3 977 800   90 20 213 200   94 24 191 000   183
+452. Gaz 1 674 900   93 5 066 700   93 6 741 600   186
+454. Combustibles liquides et solides   0   0  45 500   1  45 500   1
+455. Glaçons   800   1  35 200   2  36 000   3
+511. Meubles, articles d’ameublement et 
+décoration  79 100   4 4 962 900   14 5 042 000   18
+513. Réparation de meubles   0   0   400   1   400   1
+521. Articles de ménage en textile  126 800   11  804 100   15  930 900   26
+531. Gros appareils ménagers, électriques ou non  148 300   2 4 669 500   22 4 817 800   24
+532. Petits appareils électro-ménagers  10 000   1  269 200   11  279 200   12
+533. Réparation d’appareils ménagers   0   0  4 000   1  4 000   1
+540. Verrerie, vaisselle et ustensiles de ménage  12 500   20  119 50 0   24  132 000   44
+551. Outillage pour la maison et le jardin  67 100   1  81 000   2  148 100   2
+552. Petit outillage et accessoires divers  110 9 0 0   10  533 900   10  644 800   20
+===== PAGE 17 =====
+9
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+Futuna Wallis Ensemble
+Montant 
+mensuel
+Nbre de 
+ménages
+Montant 
+mensuel
+Nbre de 
+ménages
+Montant 
+mensuel
+Nbre de 
+ménages
+561. Articles de ménage non durables 1 007 000   27 2 858 200   29 3 865 200   56
+562. Services domestiques et autres services 
+pour l’habitation 1 295 200   49 16 091 200   66 17 386 400   115
+611. Préparations et produits pharmaceutiques  26 100   3  149 600   2  175 700   5
+612. Produits médicaux  19 900   1  133 100   2  153 000   3
+613. Matériel thérapeutique  1 600   1  4 100   1  5 700   2
+621. Services médicaux  14 900   1  344 300   3  359 200   4
+623. Services paramédicaux  2 100   1  95 200   5  97 300   6
+71 1. Automobiles neuves et d’occasion 5 445 200   2 41 687 900   9 47 133 100   12
+712. Moto, Cycles   0   0  191 800   1  191 800   1
+713. Cycles  9 100   1  78 000   1  87 100   2
+721. Pièces détachées et accessoires pour 
+véhicules personnels  341 400   9 8 916 800   35 9 258 200   44
+722. Carburants et lubrifiants 7 891 900   51 41 375 800   76 49 267 700   127
+723. Entretien et réparation de véhicules 
+personnels  10 900   1 3 466 300   27 3 477 200   27
+724. Autres services liés aux véhicules personnels  109 700   1  976 500   5 1 086 200   6
+732. Transports routiers de voyageurs   0   0  94 200   1  94 200   1
+733. Transports aériens de voyageurs 2 287 500   12 20 771 900   39 23 059 400   52
+734. Transports par mer et voies navigables   0   0  9 100   1  9 100   1
+811. Services postaux   0   0  5 000   1  5 000   1
+820. Matériel de téléphonie  53 500   1 2 779 800   21 2 833 300   23
+830. Service de communication 6 583 900   68 45 368 000   88 51 951 900   156
+911. Équipements audio-visuels  130 500   2 1 921 800   12 2 052 300   14
+913. Equipement informatique et bureautique  31 500   1  687 300   5  718 800   6
+921. Autres biens durables importants pour les 
+loisirs et la culture y.c. réparation  618 700   1 2 333 300   1 2 952 000   2
+922. Autres biens durables pour loisirs  2 400   1  33 700   1  36 100   2
+923. Réparation des biens durables pour   0   0  75 100   1  75 100   1
+931. Jeux jouets  118 9 0 0   2  280 700   1  399 600   2
+932. Articles de sport et activités d’extérieur  85 500   1  38 900   1  124 400   2
+933. Articles pour le jardinage  353 500   4 1 464 600   4 1 818 100   8
+934. Animaux domestiques  12 100   1 2 228 500   8 2 240 600   9
+941. Services sportifs et récréatifs  36 300   1 1 026 800   11 1 063 100   11
+942. Services culturels  586 300   9 6 484 800   29 7 071 100   38
+943. Jeux de hasard  592 900   3 1 403 300   2 1 996 200   6
+951. Livres  10 600   1  145 900   3  156 500   3
+952. Presse   0   0  1 900   1  1 900   1
+953. Imprimés divers, articles de papeterie   900   1   0   0   900   1
+954. Articles de papeterie et de dessin  128 900   8 1 205 400   19 1 334 300   27
+971. Elevage (hors ménages professionne 10 413 400   81 25 244 700   61 35 658 100   142
+972. Pêche et chasse  
+(hors ménages professionnels)  67 800   2  70 100   2  137 900   4
+973. Agriculture (hors ménagess professionnels)  32 800   1  97 000   2  129 800   3
+===== PAGE 18 =====
+10
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+Futuna Wallis Ensemble
+Montant 
+mensuel
+Nbre de 
+ménages
+Montant 
+mensuel
+Nbre de 
+ménages
+Montant 
+mensuel
+Nbre de 
+ménages
+1010. Services d’éducation  60 100   1  682 100   5  742 200   7
+1111. Restaurants et débits de boissons 2 623 800   34 24 323 800   52 26 947 600   86
+1 121. Services d’hébergement  281 600   2 5 281 100   11 5 562 700   14
+1211. Salons de coiffure et d’esthétique  6 900   1 1 146 400   17 1 153 300   18
+1212. Appareils électriques pour soins corporels   500   2   0   0   500   2
+1213. Autres biens pour soins corporels 7 874 500   87 28 037 500   93 35 912 000   181
+1231. Articles de bijouterie et d’horlogerie  264 600   7 1 419 900   22 1 684 500   29
+1232. Autres effets personnels  76 800   15  492 000   18  568 800   33
+1252. Assurance habitation  3 600   1  570 800   5  574 400   6
+1253. Assurances santé  86 700   1  487 000   2  573 700   3
+1254. Assurance automobile   0   0 1 054 400   3 1 054 400   3
+1255. Autres assurances   0   0  484 700   8  484 700   8
+1262. Services financiers   0   0  12 500   1  12 500   1
+1270. Autres services  4 400   1  116 20 0   7  120 600   8
+TOTAL 112 159 100 566 532 200 678 691 500
+7 MONTANTS MOYENS ESTIMES DES LOYERS IMPUTES (F .CFP)
+Population des ménages propriétaires et logés gratuitement
+7_1 Par île de résidence
+Futuna Wallis Ensemble
+Montant estimé mensuels des loyers imputés 48 869 700 155 926 500 204 796 100
+7_2 Par sexe de la personne de référence du ménage
+Homme Femme Ensemble
+Montant estimé mensuels des loyers imputés 116 934 800 87 861 300 204 796 100
+7_3 Par type de ménage
+Personne 
+seule
+Couple 
+sans enfant
+Couple avec 
+enfant(s)
+Famille 
+mono- 
+parentale
+Famille 
+complexe Ensemble
+Montant estimé mensuels des loyers imputés 14 223 000 28 347 900 80 358 400 16 125 900 65 741 000 204 796 100
+7_4 Par âge de la personne de référence du ménage
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+Montant estimé mensuels des loyers imputés 28 097 600 79 898 600 69 142 000 27 658 000 204 796 100
+7_5 Par quintiles de niveau de vie
+Q1 Q2 Q3 Q4 Q5 Ensemble
+Montant estimé mensuels des loyers imputés 32 345 100 30 895 400 34 462 800 46 394 600 60 698 200 204 796 100
+===== PAGE 19 =====
+11
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+8 REVENU MONETAIRE TOTAL MENSUEL (F .CFP)
+8_1 Par île de résidence
+Futuna Wallis Ensemble
+Revenus du travail 143 720 300 679 611 800 823 332 200
+Salaires 127 546 600 638 655 300 766 201 900
+Autre revenus des salariés 3 489 200 12 339 000 15 828 200
+Revenus des indépendants et chefs 
+d'entreprises  126 200 2 434 200 2 560 500
+Revenus des activités agricoles 3 244 900 3 658 800 6 903 700
+Revenus des activités liées à la pêche 5 346 200 8 086 700 13 432 900
+Revenus de l'élevage 1 363 800 2 350 200 3 714 000
+Revenus de l'artisanat 2 603 400 12 087 600 14 691 000
+Revenus du capital 1 020 300 10 451 700 11 472 000
+Revenus locatifs 1 020 300 9 724 700 10 745 000
+Autres revenus de la propriété   0  727 000  727 000
+Retraites 18 174 000 89 753 600 107 927 600
+Transferts sociaux 20 723 000 51 660 400 72 383 400
+Allocations familiales 9 093 900 23 624 300 32 718 200
+Minimum Vieillesse 6 401 700 9 598 800 16 000 500
+Autres revenus des transferts 2 502 000 5 912 100 8 414 100
+Revenus des aides financières privées 2 725 400 12 525 200 15 250 600
+Revenus exceptionnels  117 50 0 2 806 300 2 923 800
+Total 183 755 100 834 283 800 1 018 039 000
+Futuna Wallis Ensemble
+Dépenses intermédiaires des activités 
+primaires  348 100 1 393 300 1 741 400
+Agriculture  1 100   0  1 100
+Pêche  47 800  22 900  70 600
+Elevage  279 200 1 210 600 1 489 800
+Artisanat  20 000  159 900  179 900
+© SPC, Bertrand Buffière
+===== PAGE 20 =====
+12
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+8_2 Par sexe de la personne de référence du ménage
+Homme Femme Ensemble
+Revenus du travail 488 088 300 335 243 900 823 332 200
+Salaires 450 386 800 315 815 100 766 201 900
+Autre revenus des salariés 9 214 600 6 613 500 15 828 200
+Revenus des indépendants et chefs 
+d’entreprise 2 560 500   0 2 560 500
+Revenus des activités agricoles 5 261 400 1 642 300 6 903 700
+Revenus des activités liées à la pêche 10 639 600 2 793 300 13 432 900
+Revenus de l'élevage 2 424 900 1 289 100 3 714 000
+Revenus de l'artisanat 7 600 500 7 090 500 14 691 000
+Revenus du capital 7 555 100 3 916 800 11 471 900
+Revenus locatifs 6 917 000 3 828 000 10 745 000
+Autres revenus de la propriété  638 100  88 800  727 000
+Retraites 62 058 700 45 868 900 107 927 600
+Transferts sociaux 42 596 300 29 787 100 72 383 400
+Allocations familiales 20 912 700 11 805 500 32 718 200
+Minimum Vieillesse 8 898 600 7 101 900 16 000 500
+Autres revenus des transferts 5 154 000 3 260 100 8 414 100
+Revenus des aides financières privées 7 631 000 7 619 600 15 250 600
+Revenus exceptionnels 2 048 500  875 300 2 923 800
+Total 602 346 900 415 692 000 1 018 038 900
+Homme Femme Ensemble
+Dépenses intermédiaires des activités 
+primaires  589 200 1 152 100 1 741 400
+Agriculture  1 100   0  1 100
+Pêche  67 500  3 100  70 600
+Elevage  421 400 1 068 300 1 489 800
+Artisanat  99 200  80 700  179 900
+8_3 Par type de ménage
+Personne 
+seule
+Couple sans 
+enfant
+Couple avec 
+enfant(s)
+Famille 
+monoparen-
+tale
+Famille 
+complexe Ensemble
+Revenus du travail 42 940 100 102 432 500 368 820 700 56 407 500 252 731 500 823 332 200
+Salaires 40 421 500 96 705 600 341 663 000 53 431 800 233 980 100 766 201 900
+Autre revenus des salariés 1 322 500 1 357 600 7 423 000  864 900 4 860 200 15 828 200
+Revenus des indépendants et chefs 
+d'entreprises   0 2 434 200  126 200   0   0 2 560 500
+Revenus des activités agricoles  3 200  141 600 4 426 400  754 600 1 577 900 6 903 700
+Revenus des activités liées à la pêche  586 800  28 900 7 241 800   0 5 575 400 13 432 900
+Revenus de l'élevage  384 300  554 800 1 615 100  586 900  573 000 3 714 000
+Revenus de l'artisanat  221 800 1 209 800 6 325 200  769 300 6 164 900 14 691 000
+Revenus du capital  502 600  938 100 5 125 700  774 400 4 131 200 11 471 900
+===== PAGE 21 =====
+13
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+Revenus locatifs  502 600  859 700 5 036 900  774 400 3 571 400 10 745 000
+Autres revenus de la propriété   0  78 400  88 800   0  559 700  727 000
+Retraites 7 103 500 24 874 600 24 332 900 8 410 300 43 206 300 107 927 600
+Transferts sociaux 1 553 200 3 989 300 28 533 900 4 948 300 33 358 700 72 383 400
+Allocations familiales  20 100  677 400 18 346 600 1 121 600 12 552 500 32 718 200
+Minimum Vieillesse  739 500 2 385 300 2 197 800 1 701 100 8 976 900 16 000 500
+Autres revenus des transferts   0  18 200 2 755 600  243 600 5 396 700 8 414 100
+Revenus des aides financières privées  793 600  908 400 5 233 900 1 882 100 6 432 600 15 250 600
+Revenus exceptionnels  308 000  120 000  747 500  80 100 1 668 200 2 923 800
+Total 52 407 400 132 354 500 427 560 700 70 620 600 335 095 900 1 018 038 900
+Personne 
+seule
+Couple sans 
+enfant
+Couple avec 
+enfant(s)
+Famille 
+monoparen-
+tale
+Famille 
+complexe Ensemble
+Dépenses intermédiaires des activités 
+primaires  65 800  45 600 1 386 200  94 600  149 200 1 741 400
+Agriculture   0   0  1 100   0   0  1 100
+Pêche   0   0  46 700   0  23 900  70 600
+Elevage  58 600  24 300 1 259 500  89 500  57 900 1 489 800
+Artisanat  7 200  21 300  78 900  5 100  67 400  179 900
+8_4 Par âge de la personne de référence du ménage
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+Revenus du travail 98 629 100 362 635 300 340 946 200 21 121 600 823 332 200
+Salaires 91 246 600 335 817 000 325 564 600 13 573 600 766 201 900
+Autre revenus des salariés 2 135 700 7 601 100 5 603 300  488 100 15 828 200
+Revenus des indépendants et chefs 
+d'entreprises   0  126 200  816 900 1 617 300 2 560 500
+Revenus des activités agricoles  457 600 4 719 300 1 147 600  579 300 6 903 700
+Revenus des activités liées à la pêche 2 368 400 7 068 900  631 100 3 364 500 13 432 900
+Revenus de l'élevage  353 100 1 367 000 1 636 700  357 200 3 714 000
+Revenus de l'artisanat 2 067 800 5 935 700 5 546 000 1 141 600 14 691 000
+Revenus du capital 1 743 300 3 018 400 5 453 400 1 256 900 11 471 900
+Revenus locatifs 1 743 300 2 929 500 4 815 300 1 256 900 10 745 000
+Autres revenus de la propriété   0  88 800  638 100   0  727 000
+Retraites 15 170 000 17 275 200 36 724 800 38 757 600 107 927 600
+Transferts sociaux 11 183 000 34 183 200 18 066 500 8 950 700 72 383 400
+Allocations familiales 3 725 700 20 560 400 7 419 200 1 012 900 32 718 200
+Minimum Vieillesse 2 481 900 4 012 900 3 593 000 5 912 800 16 000 500
+Autres revenus des transferts 1 454 600 3 983 500 2 474 900  501 000 8 414 100
+Revenus des aides financières privées 3 520 900 5 626 500 4 579 300 1 523 900 15 250 600
+Revenus exceptionnels  139 500 1 869 800  759 800  154 800 2 923 800
+Total
+===== PAGE 22 =====
+14
+Enquête budget des familles à Wallis et Futuna – 2020
+Vol 4 : Tableaux
+DRAFT
+15–34ans 35–49ans 50–64ans 65ans+ Ensemble
+Dépenses intermédiaires des activités 
+primaires  24 600 1 339 500  336 000  41 300 1 741 400
+Agriculture   0  1 100   0   0  1 100
+Pêche  1 700  68 900   0   0  70 600
+Elevage  19 900 1 201 300  257 700  10 800 1 489 800
+Artisanat  3 000  68 200  78 200  30 500  179 900
+8_5 Par quintiles de niveau de vie
+Q1 Q2 Q3 Q4 Q5 Ensemble
+Revenus du travail 13 120 400 53 357 300 98 242 500 200 810 800 457 801 300 823 332 200
+Salaires 8 336 500 47 849 100 89 714 100 185 624 000 434 678 100 766 201 900
+Autre revenus des salariés  255 500  555 500 2 905 800 3 874 700 8 236 600 15 828 200
+Revenus des indépendants et chefs 
+d'entreprises   0   0  126 200  816 900 1 617 300 2 560 500
+Revenus des activités agricoles  243 900  482 900 1 880 600 2 780 200 1 516 100 6 903 700
+Revenus des activités liées à la pêche  860 100  250 900  380 100 1 803 300 10 138 400 13 432 900
+Revenus de l'élevage  72 500  248 400 1 095 700 1 817 400  480 000 3 714 000
+Revenus de l'artisanat 3 351 800 3 970 500 2 139 900 4 094 300 1 134 700 14 691 000
+Revenus du capital   0 1 538 100  361 800  337 000 9 235 100 11 471 900
+Revenus locatifs   0 1 538 100  361 800  337 000 8 508 100 10 745 000
+Autres revenus de la propriété   0   0   0   0  727 000  727 000
+Retraites 3 803 800 10 418 800 22 586 200 24 371 600 46 747 200 107 927 600
+Transferts sociaux 15 186 500 14 461 700 14 373 100 13 812 300 14 549 700 72 383 400
+Allocations familiales 3 930 400 6 165 100 7 273 600 7 661 200 7 687 900 32 718 200
+Minimum Vieillesse 5 963 000 4 325 400 2 918 600 1 539 600 1 253 900 16 000 500
+Autres revenus des transferts 2 437 000 1 420 500 1 879 200 1 435 800 1 241 600 8 414 100
+Revenus des aides financières privées 2 856 100 2 550 700 2 301 700 3 175 700 4 366 400 15 250 600
+Revenus exceptionnels  27 600  106 700  921 600  634 200 1 233 800 2 923 800
+Total 32 138 300 79 882 500 136 485 200 239 966 000 529 567 000 1 018 038 900
+Q1 Q2 Q3 Q4 Q5 Ensemble
+Dépenses intermédiaires des activités 
+primaires  52 800  48 400  374 600  570 700  695 000 1 741 400
+Agriculture   0   0   0   0  1 100  1 100
+Pêche  15 800  1 000  1 500  7 700  44 500  70 600
+Elevage   0  10 800  345 700  515 800  617 500 1 489 800
+Artisanat  36 900  36 500  27 400  47 200  31 900  179 900
+SOURCES
+L ’EBF a été réalisée entre octobre 2019 et novembre 2020. Elle fait suite aux deux dernières EBF réalisées en 
+2006 et 1983. Ces enquêtes fournissent une estimation de la consommation moyenne des différents biens 
+et services. De plus, elles sont la seule source disponible permettant d’estimer l’ensemble des revenus des 
+ménages. 
+Pour plus d’informations concernant l’échantillonnage, la collecte/saisie des données, etc., veuillez vous 
+référer à la documentation : https://microdata.pacificdata.org/index.php/catalog/770
+===== PAGE 23 =====
+Produit par La communauté du Pacifique (CPS)
+La communauté du Pacificque 
+B. P . D5 - 98 848 Nouméa Cedex, Nouvelle-Calédonie 
+Téléphone : + 687 26 20 00  
+Courriel : spc@spc.int - sdd@spc.int 
+https://www.spc.int - https://sdd.spc.int 
+© CPS 2022

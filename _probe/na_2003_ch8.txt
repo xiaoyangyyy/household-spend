@@ -1,0 +1,159 @@
+
+
+===== PAGE 108 =====
+8 Annual consumption and income
+Central Bureau of Statistics 97
+8.1 Annual consumption 
+The following indicators are used in this report to describe annual consumption i.e. total 
+consumption, average household consumption and consumption per capita in Namibia 
+Dollar (N$). Results are disaggregated according to various background characteristics of 
+the households. For ease of analysis and comparison, the data is presented as percentages of 
+households and population. 
+The results show that the aggregated total consumption in Namibian households over the 
+survey period was N$15 639 million or almost N$16 billion (Table 8.1.1). The average annual 
+household consumption is N$42 078 and a consumption per capita of N$8 546. 
+The results reveal large disparities between urban and rural areas. Average consumption per 
+capita is N$4 900 in rural areas compared to N$15 400 in urban areas, more than three times 
+as high.  While rural areas account for 60 per cent of all households in the country and 65 per 
+cent of the population, they only account for 38 per cent of total consumption. 
+The region with the highest consumption per capita is Khomas with N$22 400. This is more 
+than six times the region with the lowest consumption per capita i.e. Ohangwena. 
+In the regions of Khomas and Erongo, the shares of consumption signi ﬁ cantly outweigh the 
+shares of households (Figure 8.1.1). In other words, the households in these regions account 
+for a larger share of the nation’s total consumption than their numbers alone would suggest. 
+Table 8.1.1 
+Annual consumption by region and urban/rural areas
+Region  House- Popu- Average Total consumption Average Consumption
+holds lation household household per capita 
+size consumption
+ %%  Million N$ % N$ N$
+Caprivi 5.0 4.7 4.6 452 2.9 24 304 5 232
+Erongo 7.5 5.4 3.6 1 460 9.3 52 675 14 743
+Hardap 4.4 3.7 4.2 680 4.4 41 575 9 977
+Karas 4.2 3.4 4.0 673 4.3 43 248 10 780
+Kavango 8.7 11.4 6.4 739 4.7 22 849 3 547
+Khomas 17.5 14.1 4.0 5 782 37.0 89 065 22 367
+Kunene 3.6 3.4 4.6 346 2.2 25 915 5 618
+Ohangwena 10.2 12.9 6.3 821 5.2 21 685 3 467
+Omaheke 3.6 3.1 4.2 523 3.3 39 152 9 325
+Omusati 10.6 12.3 5.7 994 6.4 25 325 4 410
+Oshana 8.5 9.3 5.4 1 396 8.9 43 965 8 204
+Oshikoto 8.6 9.4 5.4 818 5.2 25 662 4 738
+Otjozondjupa 7.7 6.8 4.3 955 6.1 33 251 7 680
+Namibia 100 100 4.9 15 639 100 42 078 8 546
+Urban                                             40.5 34.7 4.2 9 764 62.4 64 863 15 393
+Rural                                             59.5 65.3 5.4 5 875 37.6 26 568 4 914
+
+===== PAGE 109 =====
+8 Annual consumption and income
+98 Central Bureau of Statistics
+Figure 8.1.1 
+Annual household consumption by region
+01 0 2 0 3 0 4 0
+Kunene
+Omaheke
+Karas
+Hardap
+Caprivi
+Erongo
+Otjozondjupa
+Oshana
+Oshikoto
+Kavango
+Ohangwena
+Omusati
+Khomas
+Per cent
+Consumption
+ Households
+
+===== PAGE 110 =====
+8 Annual consumption and income
+Central Bureau of Statistics 99
+Female headed households which account for 41 per cent of all households, only command 
+a 29 per cent share of total consumption (Table 8.1.2). The average consumption in male 
+headed households is N$50 100 compared to N$30 500 in female headed households. 
+Similarly, consumption per capita in male headed households is N$10 200 compared to N$6 
+100 in households headed by females. In other words, consumption per capita is 40 per cent 
+lower in female headed households.
+Table 8.1.2 
+Annual consumption by urban/rural areas and sex of head of household
+Urban/ rural                                             House- Popu- Average Total consumption Average Consumption
+Sex of head holds lation household household per capita 
+size consumption
+ % %  Million N$ % N$ N$
+Urban                                             
+     Female 37.6 37.2 4.2 2 602 26.6 45 913 11 013
+     Male 62.3 62.7 4.2 7 159 73.3 76 324 17 993
+     Both sexes 100 100 4.2 9 764 100 64 863 15 393
+Rural                                             
+     Female 42.4 42.8 5.5 1 982 33.7 21 130 3 876
+     Male 56.9 57.0 5.4 3 851 65.5 30 584 5 653
+     Both sexes 100 100 5.4 5 875 100 26 568 4 914
+Namibia
+     Female 40.5 40.8 5.0 4 584 29.3 30 465 6 132
+     Male 59.1 59.0 4.9 11 010 70.4 50 113 10 204
+     Both sexes 100 100 4.9 15 639 100 42 078 8 546
+
+===== PAGE 111 =====
+8 Annual consumption and income
+100 Central Bureau of Statistics
+Table 8.1.3 
+Annual consumption by main language spoken in household
+Main  House- Popu- Average Total consumption Average Consumption
+language holds lation household household per capita 
+spoken size consumption
+ % %  Million N$ % N$ N$
+Khoisan 1.3 1.5 5.6 72 0.5 14 505 2 570
+Caprivi languages 5.3 4.9 4.6 573 3.7 29 133 6 362
+Otjiherero 8.8 8.1 4.6 1 388 8.9 42 478 9 319
+Rukavango 9.3 11.8 6.2 718 4.6 20 659 3 338
+Nama/Damara 11.4 10.5 4.5 1 016 6.5 23 920 5 285
+Oshiwambo 48.8 51.9 5.2 5 657 36.2 31 188 5 953
+Setswana 0.4 0.3 3.8 59 0.4 40 025 10 442
+Afrikaans 10.6 8.2 3.8 3 668 23.5 93 156 24 585
+German 1.1 0.5 2.5 776 5.0 193 684 77 630
+English 1.9 1.3 3.3 1 333 8.5 193 505 58 039
+Other 0.7 0.6 4.0 294 1.9 116 106 29 123
+Not stated 0.4 0.4 5.0 84 0.5 58 105 11 636
+Total 100 100 4.9 15 639 100 42 078 8 546
+Households that comprise of the head and/or a spouse have a per capita consumption of 
+N$32 750 and households where the head lives alone or with a spouse and with 1 child have 
+a per capita consumption of N$18 299 (Table 8.1.4). In households where the head lives 
+alone or with a spouse and with relatives have a lower consumption, N$5 341. Households 
+where there is one or more orphaned children have a per capita consumption of N$4 562 
+compared to N$10 580, in households where there are no orphans. 
+Table 8.1.4 
+Annual consumption by household composition and orphan hood
+Household composition  House- Popu- Average Total consumption Average Consumption
+Orphan hood holds lation household household per capita 
+size consumption
+ % %  Million N$ % N$ N$
+Household composition
+With head or head & spouse only 16.4 4.4 1.3 2 611 16.7 42 745 32 750
+With 1 child no relatives 7.7 4.0 2.6 1 352 8.6 47 242 18 299
+With 2+ children no relatives 18.1 18.7 5.1 3 462 22.1 51 522 10 134
+With relatives 48.0 61.4 6.3 6 003 38.4 33 681 5 341
+With non-relatives 9.8 11.5 5.8 2 212 14.1 60 493 10 488
+Total 100 100 4.9 15 639 100 42 078 8 546
+Orphan hood
+Households without orphans 76.8 66.2 4.2 12 817 82.0 44 926 10 580
+Households with orphans 23.2 33.8 7.2 2 822 18.0 32 669 4 562
+
+===== PAGE 115 =====
+8 Annual consumption and income
+104 Central Bureau of Statistics
+Table 8.1.8 
+Monthly per capita consumption, 1993/1994-2003/2004 (in N$)
+Deciles 1993/1994 2003/2004 Ratio of 2003/2004 
+to 1993/1994 values
+1 29.74 135.13 4.5
+2 43.11 183.81 4.3
+3 57.40 238.35 4.2
+4 74.47 302.68 4.1
+5 98.85 390.67 4.0
+6 134.79 534.44 4.0
+7 194.17 748.52 3.9
+8 301.52 1 176.32 3.9
+9 687.43 2 579.62 3.8
+10 31 242.11 49 854.20 1.6

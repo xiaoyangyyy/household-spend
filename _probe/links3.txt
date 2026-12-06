@@ -1,0 +1,41 @@
+
+== me_home.html 73796 ==
+Consumer prices index CPI | page.php?id=26&page_id=26
+Harmonized Index of Consumer Prices (HICP) | page.php?id=27&page_id=27
+Construction works and consumption materials - business companies | page.php?id=1978&page_id=1978
+Energy consumption in the household sector | page.php?id=2249&page_id=2249
+Energy consumption in the services sector | page.php?id=2250&page_id=2250
+Household budget survey | page.php?id=72&page_id=72
+Survey on Income and Living Conditions | page.php?id=1531&page_id=1531
+ICT usage in households | page.php?id=1664&page_id=1664
+Classification of Individual Consumption by Purpose | page.php?id=2068&page_id=2068
+CPI Consumer prices in October 2026, compared to the same month of the previous year, were on average higher by 5.9% 5.9% | https://monstat.org/DS/CPI/CPI_EN_Oct_2026.html
+
+== ba_home.html 74957 ==
+Living conditions, income and consumption | /Calendar/Category/38
+
+== th_home.html 440482 ==
+Plan Policies/Performance and Budget Spending | https://www.nso.go.th/nsoweb/category/t
+
+== pe_home.html 381272 ==
+INEI: Precios al consumidor de Lima Metropolitana subieron 1,08% en noviembre de 2026, impu... | /institucion/inei/noticias/1483028-inei-precios-al-consumidor-de-lima-metropolitana-subieron-1-08-en-noviembre-de-2026-impulsados-por-alimentos-y-transporte
+INEI: Producto Bruto Interno creció 3,1% en el tercer trimestre de 2026 impulsado por el di... | /institucion/inei/noticias/1479605-inei-producto-bruto-interno-crecio-3-1-en-el-tercer-trimestre-de-2026-impulsado-por-el-dinamismo-del-consumo-y-de-la-inversion-bruta-fija
+
+== it_home.html 193219 ==
+Population and households | https://www.istat.it/en/statistical-themes/population/population-and-households/
+Households economic conditions | https://www.istat.it/en/statistical-themes/population/households-economic-conditions/
+Consumer Prices (monthly, for the whole nation, YoY) | /grafici-sdmx/OutputGrafici/HP_ConsPriceIndex_ns.html
+Consumer prices (provisional data) &#8211; November 2026 | https://www.istat.it/en/press-release/consumer-prices-provisional-data-november-2026/
+Read Consumer prices (provisional data) &#8211; November 2026 | https://www.istat.it/en/press-release/consumer-prices-provisional-data-november-2026/
+Consumer and business confidence &#8211; November 2026 | https://www.istat.it/en/press-release/consumer-and-business-confidence-november-2026/
+Read Consumer and business confidence &#8211; November 2026 | https://www.istat.it/en/press-release/consumer-and-business-confidence-november-2026/
+Household Budget Survey: public use micro.stat files | https://www.istat.it/en/microdata/household-budget-survey-2/
+Read Household Budget Survey: public use micro.stat files | https://www.istat.it/en/microdata/household-budget-survey-2/
+Household Budget Survey | https://www.istat.it/en/microdata/household-budget-survey/
+Read Household Budget Survey | https://www.istat.it/en/microdata/household-budget-survey/
+Consumer prices: data and information | https://www.istat.it/en/news/consumer-prices-data-and-information/
+Population and Households | https://www.istat.it/en/statistical-themes/population/population-and-households/
+
+== at_home.html 113404 ==
+Consumer health information system (VIS) | /en/datenbanken/consumer-health-information-system-vis
+CPI inflation rate November 2026, flash estimate 3.2 % Increased vs. November 2025 | /en/statistics/national-economy-and-public-finance/prices-and-price-indices/consumer-price-index-cpi/-hicp

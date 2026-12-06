@@ -1,0 +1,51 @@
+ 
+57 
+The Gini Coefficient for Saint Lucia did not change considerably over the 10 -year period, 
+moving from 43.1 in 2006 to 43.2 in 2016. However, at the district level there were substantial 
+changes in some communities, Anse la Raye Canaries experienced a significant increase in 
+inequality – 34.8 to 41.9, Dennery 33.9 to 41.6; Soufriere, 40.1 to 58.1 and Micoud, 42.2 to 
+50.7. The opposite occurred in Choiseul 38.1 to 33.9 and in Gros Islet 46.3 to 38.9, where 
+there was a relative increase in the population along with a better distribution of income within 
+the community. Its weight in the sample compensated for the increase in inequality in other 
+areas with the result that overall inequality hardly changed. Figure 4.2 to Figure 4.4 reflect the 
+information for the country and for urban and rural areas33. 
+Table 4.8: Mean and Median Per Capita Consumption Expenditure in EC$, Growth, and the Gini Coefficient 
+  Mean Median Gini 
+Coefficient 
+SLC-HBS2006 
+   
+Urban 11,931.9 7,917.0 43.6 
+Rural 7,845.1 6,055.0 38.0     
+Total 10,619.2 7,352.0 43.1     
+SLC-HBS2016 
+   
+Urban 14,663.8 10,307.8 42.8 
+Rural 12,592.3 8,727.6 43.7     
+Total 14,063.9 9,823.1 43.2     
+Percentage change 
+   
+Urban 22.9 30.2 
+ 
+Rural 60.5 44.1 
+ 
+    
+Total 32.4 33.6 
+ 
+    
+Change 
+   
+Urban 
+  
+-0.8 
+Rural 
+  
+5.7     
+Total 
+  
+0.2 
+ 
+ 
+                                                
+33 For the 2016 Survey of Living Conditions, Saint Lucia was divided into ten independent strata comprising one City 
+(subdivided into Castries City, Castries Suburban) and three towns (Gros-Islet, Soufriere, Vieux-Fort) defined as urban, in 
+addition to five districts (Anse la Raye/Canaries, Choiseul, Laborie, Micoud and Dennery) defined as rural 

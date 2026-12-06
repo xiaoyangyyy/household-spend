@@ -1,0 +1,203 @@
+{
+    "user": {
+    "typeOptions": [
+      {
+        "id": "citizen",
+        "label": {
+          "it": "Cittadino",
+          "en": "Citizen"
+        }
+      },
+      {
+        "id": "authority",
+        "label": {
+          "it": "Ente",
+          "en": "Public Authority"
+        }
+      }
+    ]
+  },
+	"tableDefaultSettings" : {
+		"layoutAggregateCells": "JOIN,JOIN"
+	},
+    "mapConfig": {
+      "geometryBorderColor": "rgba(128, 128, 128, 0.5)",
+      "defaultExtent": null
+    },
+    "mapDefaultSettings": {
+      "baseLayer": null,
+      "classificationMethod": "quantile",
+      "paletteStartColor": "#EFF3FF",
+      "paletteEndColor": "#2171B5",
+      "paletteCardinality": 7,
+      "opacity": 0.75,
+      "isLegendCollapsed": false
+    },
+    "chartConfig": {
+      "defaultChartColor": [
+        "rgba(30, 136, 229, 0.5)",
+        "rgba(194, 24, 91, 0.5)",
+        "rgba(253, 216, 53, 0.5)",
+        "rgba(14, 157, 89, 0.5)",
+        "rgba(240, 98, 146, 0.5)",
+        "rgba(255, 112, 67, 0.5)",
+        "rgba(139, 195, 74, 0.5)",
+        "rgba(0, 188, 212, 0.5)",
+        "rgba(234, 63, 77, 0.5)",
+        "rgba(170, 71, 188, 0.5)",
+        "rgba(38, 166, 154, 0.5)",
+        "rgba(255, 152, 0, 0.5)"
+      ],
+      "disableCategoriesAxisPanAndZoom": false,
+	  "extremitiesCartesianAxesGraphs": "Automatic"
+    },
+    "chartDefaultSettings": {
+      "stacked": false,
+      "legendPosition": "top",
+      "showAxesLabel": true,
+      "dataLabelType": "none"
+    },
+    "exportSettings": {
+      "logoURL": null,
+      "DefaultMapSheetOrientation": "vertical",
+      "DefaultGraphSheetOrientation": "vertical"
+    },
+    "pwaManifestPath": "./config/pwa/manifest.json",
+	"timePeriod": {
+        "formatYear": [
+            "YYYY",
+            "YY"
+        ],
+        "formatMonth": [
+            "YYYY-MM",
+            "MM-YYYY",
+            "MMM YYYY",
+            "MMMM YYYY"
+        ],
+        "formatDay": [
+            "YYYY-MM-DD",
+            "D-MM-YYYY",
+            "DD-MM-YYYY",
+            "MM-DD-YYYY",
+            "D MMM YYYY",
+            "MMM D YYYY",
+            "MMM Do YYYY",
+            "D MMMM YYYY",
+            "Do MMMM YYYY",
+            "MMMM Do YYYY"
+        ],
+        "formatQuarter": [
+            "YYYY-[Q]Q",
+            "[Q]Q-YYYY",
+            "[Q]Q YYYY"
+        ],
+        "formatSemester": [
+            "YYYY-[S]Sm",
+            "[S]Sm-YYYY",
+            "[S]Sm YYYY"
+        ]
+    },
+    "colorSchemes": {
+      "hub": {
+			"palette": {
+				"text": {
+					"primary": "#00295a"
+				},
+				"primary": {
+					"main": "#00295a",
+					"light": "#3b5187",
+					"dark": "#000030",
+					"contrastText": "#ffffff"
+				},
+				"secondary": {
+					"main": "#f8a81e",
+					"light": "#ffd956",
+					"dark": "#c07900",
+					"contrastText": "#00295a"
+				}
+			}
+		},
+      "nodes": {
+			"DW": {
+				"palette": {
+					"text": {
+						"primary": "#00295a"
+					},
+					"primary": {
+						"main": "#00295a",
+						"light": "#3b5187",
+						"dark": "#000030",
+						"contrastText": "#ffffff"
+					},
+					"secondary": {
+						"main": "#00295a",
+						"light": "#3b5187",
+						"dark": "#000030",
+						"contrastText": "#ffffff"
+					}
+				}
+			}
+		},
+    "CENSIMENTOAGRICOLTURA": {
+				"palette": {
+					"text": {
+						"primary": "#00295a"
+					},
+					"primary": {
+						"main": "#00295a",
+						"light": "#3b5187",
+						"dark": "#000030",
+						"contrastText": "#ffffff"
+					},
+					"secondary": {
+						"main": "#00295a",
+						"light": "#3b5187",
+						"dark": "#000030",
+						"contrastText": "#ffffff"
+					}
+				}
+			}
+	},
+    "a11yColorSchemes": {
+      "hub": {
+			"palette": {
+				"text": {
+					"primary": "#000000"
+				},
+				"primary": {
+					"main": "#000000",
+					"light": "#000000",
+					"dark": "#000000",
+					"contrastText": "#ffffff"
+				},
+				"secondary": {
+					"main": "#000000",
+					"light": "#000000",
+					"dark": "#000000",
+					"contrastText": "#ffffff"
+				}
+			}
+		},
+      "nodes": {
+			"NODE_CODE_EXAMPLE": {
+				"palette": {
+					"text": {
+						"primary": "#00295a"
+					},
+					"primary": {
+						"main": "#00295a",
+						"light": "#3b5187",
+						"dark": "#000030",
+						"contrastText": "#ffffff"
+					},
+					"secondary": {
+						"main": "#f8a81e",
+						"light": "#ffd956",
+						"dark": "#c07900",
+						"contrastText": "#00295a"
+					}
+				}
+			}
+		}
+    }
+  }

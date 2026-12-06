@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+
+    <link href="https://fonts.googleapis.com/css?family=Rubik:400,700" rel='stylesheet' type='text/css'>
+    
+    <script src="https://www.google.com/recaptcha/api.js?hl=en"></script>
+    <link rel="stylesheet" href="/Content/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/Content/css/tooltipster.css">
+    <link rel="stylesheet" href="/Content/css/slick.css">
+    <link rel="stylesheet" href="/Content/css/slick-theme.css">
+    <link rel="stylesheet" href="/Content/css/style.css">
+    <link rel="stylesheet" href="/Content/css/style-custom.css">
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="/Content/js/custom.js"></script>
+    <script src="/Content/js/jquery.tooltipster.min.js"></script>
+    <script src="/Content/js/slick.min.js"></script>
+    <script src="/Content/js/bootstrap.min.js"></script>
+    <script src="/Content/js/prefixfree.min.js"></script>
+    <script src="/Content/js/core.js"></script>
+    <script src="/Content/js/touch.js"></script>
+    <script src="/Content/js/checkbox.js"></script>
+    <script src="/Content/js/moment.min.js"></script>
+    <script src="/Content/js/owl.carousel.min.js"></script>
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script>  (function (i, s, o, g, r, a, m) { i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () { (i[r].q = i[r].q || []).push(arguments) }, i[r].l = 1 * new Date(); a = s.createElement(o), m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m) })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga'); ga('create', 'UA-46914903-1', 'kruchten.com'); ga('send', 'pageview');</script>
+    <!-- external libs from cdnjs -->
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-96827699-2"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-96827699-2');
+</script>
+
+
+
+</head>
+
+<body>
+    <!-- Mobile top bar -->
+    <div class="mobile-bar">
+        <div class="header__search">
+            <form class="form">
+                <input id="searchTBMobile" class="form-control" name=" " value="" placeholder="Search" type="text">
+                <a href="#" id="searchBtnMobile" class="btn btn-primary btn-search"><i class="icon-arrow"></i></a>
+                <a href="#" class="btn btn-closesearch"><i class="icon-x"></i></a>
+            </form>
+        </div>
+
+        <div class="logobox">
+                <img class="logo" src="/Content/img/logo-en.png" alt="Agencija za statistiku Bosne i Hercegovine">
+        </div>
+        <a href="#" class="btn-showsearch"><i class="icon-search"></i></a>
+        <div class="mobile-menu">
+            <button type="button" class="navbar-toggle btn-mobilemenu">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="title">MENI</span>
+                <span class="bars">
+                    <span class="icon-bar icon-bar1"></span>
+                    <span class="icon-bar icon-bar2"></span>
+                    <span class="icon-bar icon-bar3"></span>
+                </span>
+            </button>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <!-- Header -->
+
+<header class="header">
+    <div class="header__search">
+        <form class="form">
+            <input id="searchTB" class="form-control" name=" " value="" placeholder="Search" type="text">
+            <a href="#" id="searchBtn" class="btn btn-primary btn-search"><i class="icon-arrow"></i></a>
+            <a href="#" class="btn btn-closesearch"><i class="icon-x"></i></a>
+        </form>
+    </div>
+    <div class="header__topbar" > <div class="container" > <ul class="list-inline list-soc-header" ><li><a href="https://www.facebook.com/BHAS.BIH/"><span class="icon-facebook" style="color: #034A8A !important" ></span></a></li><li><a href="https://twitter.com/bhas_statistics"><span class="icon-twitter"  style="color: #034A8A !important" ></span></a></li></ul><ul class="list-inline list-lang" > <li><a href="?lang=bs">Ba</a></li><li><a href="?lang=hr">Hr</a></li><li><a href="?lang=sr">Sr</a></li><li><a class="active" href="?lang=en">En</a></li></ul ><div class="dropdown dropdown--statbih" > <a href="/Links/" class="btn dropdown-toggle"  id ="dropdownMenu2" style="color:black !important;" aria-haspopup="true" aria-expanded="false" >Links    </a><ul class="dropdown-menu" > </ul></div ><div class="header__logo" > <p>Bosnia and Herzegovina</p><img src = "/Content/img/grb-bih.png" alt ="Grb Bosne i Hercegovine" > </div></div></div>
+
+    <div class="header__navbar">
+        <nav class="navbar navbar-default">
+            <div class="container">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#mobile-side" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a href="#" class="btn-closemenu"><i class="icon-x"></i></a>
+                    <a class="navbar-brand" href="/Home/">
+                            <img class="logo" src="/Content/img/logo-en.png" alt="Agencija za statistiku Bosne i Hercegovine">
+                       
+                    </a>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse" id="mobile-side">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="third">
+                            <ul class="list-inline list-lang">
+                                    <li><a  href="?lang=bs">Ba</a></li>
+                                                                    <li><a href="?lang=hr">Hr</a></li>
+                                                                    <li><a href="?lang=sr">Sr</a></li>
+                                                                    <li><a class="active" href="?lang=en">En</a></li>
+                                
+                            </ul>
+                        </li>
+                        <li class="dropdown mega-dropdown"><a href="#" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Statistics <span class="caret"></span></a><div class="dropdown-menu mega-dropdown-menu"><div class="container" ><ul class="list-dropdown-menu" ><li><ul><li><a class="statGroup1" href="/Calendar/Category/10">Prices</a></li><li><a class="statGroup1" href="/Calendar/Category/11">International trade </a></li><li><a class="statGroup1" href="/Calendar/Category/12">National accounts</a></li></ul></li><li><ul><li><a class="statGroup2" href="/Calendar/Category/13">Labor market</a></li><li><a class="statGroup2" href="/Calendar/Category/14">Population</a></li><li><a class="statGroup2" href="/Calendar/Category/15">Education</a></li><li><a class="statGroup2" href="/Calendar/Category/16">Criminality</a></li><li><a class="statGroup2" href="/Calendar/Category/36">Culture and art</a></li><li><a class="statGroup2" href="/Calendar/Category/37">Social protection</a></li><li><a class="statGroup2" href="/Calendar/Category/38">Living conditions, income and consumption</a></li><li><a class="statGroup2" href="/Calendar/Category/40">National health accounts</a></li></ul></li><li><ul><li><a class="statGroup3" href="/Calendar/Category/17">Construction</a></li><li><a class="statGroup3" href="/Calendar/Category/18">Industry</a></li><li><a class="statGroup3" href="/Calendar/Category/19">Tourism</a></li><li><a class="statGroup3" href="/Calendar/Category/20">Short-term service statistics</a></li><li><a class="statGroup3" href="/Calendar/Category/21">Structural business statistics</a></li><li><a class="statGroup3" href="/Calendar/Category/22">Investments</a></li><li><a class="statGroup3" href="/Calendar/Category/39">Statistical business register</a></li></ul></li><li><ul><li><a class="statGroup4" href="/Calendar/Category/23">Agriculture</a></li><li><a class="statGroup4" href="/Calendar/Category/24">Forestry</a></li></ul></li><li><ul><li><a class="statGroup5" href="/Calendar/Category/25">Transport</a></li></ul></li><li><ul><li><a class="statGroup6" href="/Calendar/Category/26">Energy</a></li><li><a class="statGroup6" href="/Calendar/Category/27">Environment</a></li></ul></li><li><ul><li><a class="statGroup7" href="/Calendar/Category/28">Research and development</a></li><li><a class="statGroup7" href="/Calendar/Category/29">Communications</a></li></ul></li><li><ul><li><a class="statGroup8" href="/Calendar/Category/30">BiH in figures</a></li><li><a class="statGroup8" href="/Calendar/Category/31">Elections</a></li><li><a class="statGroup8" href="/Calendar/Category/32">Women and men</a></li><li><a class="statGroup8" href="/Calendar/Category/33">Sustainable Development Goals</a></li><li><a class="statGroup8" href="/Calendar/Category/44">Other</a></li></ul></li><li><ul></ul></li></ul></div></div><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Statistics in BiH <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/87?title=StatističkisistemBiH">Statistical system of BiH</a></li><li><a href="/Content/Read/88?title=VijećezastatistikuBiH">Statistical Council of BiH</a></li><li><a href="/Content/Read/89?title=Legislativa">Legislation</a></li><li><a href="/Content/Read/90?title=Planiprogramrada">Work plan and program </a></li><li><a href="/Content/Read/91?title=Izvještajioradu">Work reports </a></li><li><a href="/Content/Read/92?title=Kvalitet">Quality</a></li></ul></li><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">European statistics <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/94?title=Evropskistatističkisistem(ESS)">European Statistical System (ESS)</a></li><li><a href="/Content/Read/96?title=Pomoćkorisnicima(ESDS)">ESDS - users help</a></li><li><a href="/Content/Read/97?title=Kodeksprakseevropskestatistike">European Statistics Code of Practice</a></li><li><a href="/Content/Read/98?title=Kompendijumstatističkihzahtjeva">Statistical requirements compendium</a></li><li><a href="/Content/Read/99?title=Principizvaničnestatistike">Principles of official statistics</a></li></ul></li><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">About agency <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/101?title=Onama">About us</a></li><li><a href="/Content/Read/103?title=Međunarodnasaradnja">International Cooperation</a></li><li><a href="/Content/Read/104?title=Finansije">Finance</a></li><li><a href="/Content/Read/106?title=Javnenabavke">Public procurement</a></li><li><a href="/Content/Read/105?title=Dokumenti">Documents</a></li><li><a href="/Content/Read/133?title=Javnekonsultacije">Public consultations</a></li></ul></li><li ><a href="/News/" >News</a><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Services <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/111?title=Korisničkiupitiipristupstatističkimpodacima">User queries and access to statistical data</a></li><li><a href="/Content/Read/112?title=Pristupinformacijama(ZOSPI)">Access to information (FOIA)</a></li><li><a href="/Content/Read/130?title=FAQ">FAQ</a></li></ul></li><li class="dropdown"><a href="javascript:void(0);" class="dropdown-toggle" aria-expanded="false" data-toggle="dropdown">Contact <span class="caret"></span></a><ul class="dropdown-menu"><li><a href="/Content/Read/110?title=Kontaktiilokacija">Contacts and location</a></li></ul></li>
+                        <li class="sec"><a href="#" class="btn-showsearch"><i class="icon-search"></i></a></li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+    </div>
+
+</header> <!-- End Header -->
+<script type="text/javascript">
+    function newSearch(searchTerm) {
+        window.location = '/search/results?searchTerm=' + searchTerm;
+    }
+    $(document).ready(function () {
+        $('#searchBtn').click(function () {
+            newSearch($('#searchTB').val());
+        });
+        $('#searchTB').keypress(function (e) {
+            if (e.keyCode == 13) {
+                newSearch($('#searchTB').val());
+                return false;
+            }
+        });
+    });
+</script>
+
+    
+<style>
+    .selector {
+        cursor: pointer;
+    }
+</style>
+
+<!-- Main Content -->
+<main class="content">
+    <!-- Subheader -->
+    <section class="subheader">
+        <div class="container">
+
+            <div class="statsbar">
+                <ul class="list-inline list-stats list-stats--topstats">
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Annual rate of change in the Consumer Price Index "><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-priceindex.png" alt="CPI"> 
+
+                            <p class="list-stats__val">6.0%</p>
+                            <p class="list-stats__desc">Inflation (CPI)</p>
+                            <p class="list-stats__year">IX-2026/IX-2025</p>
+                        </li>
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Average net wages paid to employees in month"><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-salary.png" alt="Prosječna neto plaća"> 
+
+                            <p class="list-stats__val">1.701 KM</p>
+                            <p class="list-stats__desc">Average net wages </p>
+                            <p class="list-stats__year">VIII-2026</p>
+                        </li>
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Import of goods in current year"><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-import.png" alt="Uvoz robe"> 
+
+                            <p class="list-stats__val">24.153.874</p>
+                            <p class="list-stats__desc">Imports of goods (in thous. of KM)</p>
+                            <p class="list-stats__year">I-IX, 2026</p>
+                        </li>
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Export of goods in current year"><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-export.png" alt="Izvoz robe"> 
+
+                            <p class="list-stats__val">13.397.484</p>
+                            <p class="list-stats__desc">Exports of goods (in thous. of KM)</p>
+                            <p class="list-stats__year">I-IX, 2026</p>
+                        </li>
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Annual rate of change Index of industrial production"><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-industry.png" alt="Indeks industrijske proizvodnje"> 
+
+                            <p class="list-stats__val">-2,8%</p>
+                            <p class="list-stats__desc">Index of industrial production</p>
+                            <p class="list-stats__year">III-2026/III-2025</p>
+                        </li>
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Gross domestic product (GDP)"><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-bdp.png" alt="BDP"> 
+
+                            <p class="list-stats__val">2,1%</p>
+                            <p class="list-stats__desc">Gross domestic product (GDP)</p>
+                            <p class="list-stats__year">Q4-2025/Q4-2024</p>
+                        </li>
+                        <li class="" style="" tabindex="-1" role="option" aria-describedby="slick-slide00">
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" tabindex="-1" title="Census 2013."><i class="icon-info"></i></a>
+
+<img src="/Content/img/icon-population.png" alt="Population"> 
+
+                            <p class="list-stats__val">3.531.159</p>
+                            <p class="list-stats__desc">Population</p>
+                            <p class="list-stats__year">2013</p>
+                        </li>
+                    
+
+
+                </ul>
+            </div>
+
+        </div>
+    </section> <!-- End Subheader -->
+
+    <section class="block">
+
+        <div class="container">
+
+            <div class="main main--home">
+                <div class="main__content">
+
+
+                    <!-- Box: Latest -->
+                    <div class="box box--news">
+                        <div class="box__header box__header--withactions">
+                            <div class="box__headertitle">
+                                <h3>Latest releases</h3>
+                            </div>
+                            <div class="box__headeraction">
+                                <a href="/Calendar/" class="btn-text btn-withicon">Release calendar<i class="icon-arrow-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="box__body">
+                            <ul class="list-unstyled list-announc"><li class="list-announc__date" >12/3/2026</li><li><a href = "/data/Publikacije/Saopstenja/2026/STS_05_2026_Q3_1_BS.pdf">Turnover indices of other services, 3rd quarter 2026<span class="date icon--2" ></span></a></li></ul><ul class="list-unstyled list-announc"><li class="list-announc__date" >12/2/2026</li><li><a href = "/data/Publikacije/Saopstenja/2026/STS_04_2026_Q3_1_BS.pdf">Turnover indices for transportation and storage activities, 3rd quarter 2026<span class="date icon--2" ></span></a></li></ul><ul class="list-unstyled list-announc"><li class="list-announc__date" >12/1/2026</li><li><a href = "/data/Publikacije/Saopstenja/2026/ENE_04_2025_Y1_1_BS.pdf">Coal and Coke-Oven Coke, 2025<span class="date icon--3" ></span></a></li><li><a href = "/data/Publikacije/Saopstenja/2026/STS_01_2026_10_1_BS.pdf">Retail trade turnover indices, October 2026<span class="date icon--1" ></span></a></li></ul><ul class="list-unstyled list-announc"><li class="list-announc__date" >11/30/2026</li><li><a href = "/data/Publikacije/VremenskeSerije/IND_02.xlsx">Industrial turnover index<span class="date icon--1" ></span></a></li></ul><ul class="list-unstyled list-announc"><li class="list-announc__date" >11/30/2026</li><li><a href = "/data/Publikacije/VremenskeSerije/STS_01.xlsx">Retail trade turnover indices<span class="date icon--1" ></span></a></li></ul>
+                            <ul class="list-inline list-legend">
+                                <li><span class="circle circle--label circle--label1"></span> Monthly</li>
+                                <li><span class="circle circle--label circle--label2"></span> Quarterly</li>
+                                <li><span class="circle circle--label circle--label5"></span> Semiannual</li>
+                                <li><span class="circle circle--label circle--label3"></span> Annual</li>
+                                <li><span class="circle circle--label circle--label4"></span> Multiannual</li>
+                            </ul>
+                            <div class="list-qlinks">
+                                <a href="https://pdo.bhas.gov.ba/">
+                                    <i class="icon-users"></i>
+                                    <p>Demographic Resilience</p>
+                                </a>
+                                <a href="http://klasifikacije.bhas.gov.ba/default.aspx?l=e">
+                                    <i class="icon-chart"></i>
+                                    <p>Classifications</p>
+                                </a>
+                                <a href="http://popis.gov.ba/">
+                                    <i class="icon-census"></i>
+                                    <p>Census 2013</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Box: Latest -->
+                    <!-- Box: News -->
+                    <div class="box box--news">
+                        <div class="box__header box__header--withactions">
+                            <div class="box__headertitle">
+                                <h3>News</h3>
+                            </div>
+                            <div class="box__headeraction">
+                                <a href="/News" class="btn-text btn-withicon">All news<i class="icon-arrow-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="box__body">
+                            <ul class="list-inline list-topnews">
+                                    <li>
+                                        <a href="/News/Read/135">
+                                            <div class="imgbox" style="background-image: url(/data/Fotografije/jpg/Ilustracija_KD.jpg)">
+                                                <span class="date">11/27/2026</span>
+                                            </div>
+                                            <div class="list-topnews__body">
+                                                <p class="list-topnews__title">Keeping pace with changes in the modern economy: A new classification of economic activities under preparation</p>
+                                                <p>Technological developments, digitalisation and new business models are reshaping the economy, with new activities emerging, existing ones evolving and their relative importance changing. To ensure that official statistics accurately reflect economic reality, the classification of economic activities must be revised periodically.</p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="/News/Read/134">
+                                            <div class="imgbox" style="background-image: url(/data/Fotografije/jpg/IUS_261123_1.jpeg)">
+                                                <span class="date">11/23/2026</span>
+                                            </div>
+                                            <div class="list-topnews__body">
+                                                <p class="list-topnews__title">Statistika u praksi: Nova generacija studenata IUS-a u posjeti Agenciji za statistiku BiH</p>
+                                                <p>Kako nastaju službeni podaci o stanovništvu, plaćama, turizmu ili vanjskoj trgovini? Gdje se mogu pronaći pouzdane informacije za seminarske i istraživačke radove? </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                            </ul>
+                            <ul class="list-unstyled list-news">
+                                    <li>
+                                        <a href="/News/Read/133">
+                                            <p>BHAS at the DGINS Conference in Bern: How Is Artificial Intelligence Shaping the Future of Official Statistics?</p>
+                                            <p class="date date--1">11/2/2026</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="/News/Read/132">
+                                            <p>Agency for Statistics of BiH Launches EU SDG Portal for Bosnia and Herzegovina</p>
+                                            <p class="date date--1">10/27/2026</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="/News/Read/131">
+                                            <p>Agency for Statistics of Bosnia and Herzegovina Marks European Statistics Day</p>
+                                            <p class="date date--1">10/20/2026</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="/News/Read/130">
+                                            <p>EU4ADMIN – From Project to Practice: Agreements Signed for Sustainable Administrative Data Exchange</p>
+                                            <p class="date date--1">9/16/2026</p>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="/News/Read/129">
+                                            <p>Announcement of a Major Revision of Gross Domestic Product Data</p>
+                                            <p class="date date--1">9/8/2026</p>
+                                        </a>
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Box: News -->
+
+
+                </div>
+
+                <aside class="main__side">
+
+                    <!-- Sidebox: Anketa -->
+<a href="https://bhas.gov.ba/anketa/?lang=en&amp;src=baner" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
+    <div class="box box--side" style="background-color: #0B4F9C; transition: background-color 0.2s ease;" onmouseover="this.style.backgroundColor='#0A3F80';" onmouseout="this.style.backgroundColor='#0B4F9C';">
+        <div class="box__header box__header--withactions">
+            <!-- Ikona: upitnik -->
+            <svg width="70" height="70" viewBox="0 0 64 64" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 70px; display: block; margin-right: 10px;" aria-hidden="true">
+                <rect x="14" y="10" width="36" height="46" rx="4" />
+                <rect x="24" y="6" width="16" height="8" rx="2" fill="#0B4F9C" />
+                <path d="M21 26l3 3 5-6" />
+                <path d="M33 27h10" />
+                <path d="M21 38l3 3 5-6" />
+                <path d="M33 39h10" />
+                <path d="M33 49h10" />
+                <rect x="21" y="45" width="7" height="7" rx="1" />
+            </svg>
+
+            <div class="box__headeraction">
+                <p style="text-align: left; color: #FFFFFF; margin: 0;">
+                    <strong>User Satisfaction Survey</strong><br />
+                    <span style="font-size: 0.9em; opacity: 0.9;">Your opinion matters – it takes about 10 minutes</span>
+                </p>
+            </div>
+        </div>
+    </div>
+</a>
+<!-- Sidebox: Trends -->
+                    <div class="box box--side">
+
+                        <div class="box__header box__header--withactions">
+                            <div class="box__headertitle">
+                                <h3>Trends</h3>
+                            </div>
+                            <div class="box__headeraction">
+                                <a href="#" class="btn-text btn-withicon">Classifications<i class="icon-arrow-alt"></i></a>
+                            </div>
+                        </div>
+
+
+                        <div class="box__body box__body--nopadding">
+                            <ul class="nav nav-tabs nav-tabs--charts" role="tablist">
+                                <li role="presentation" class="active"><a href="#bdp" aria-controls="BDP" role="tab" data-toggle="tab">GDP</a></li>
+                                <li role="presentation"><a href="#cpi" aria-controls="CPI" role="tab" data-toggle="tab">CPI</a></li>
+                                <li role="presentation"><a href="#unemployment" aria-controls="Nezaposlenost" role="tab" data-toggle="tab">Unemployment</a></li>
+                            </ul>
+
+                            <div class="tab-content">
+                                <!-- Tab 1: BDP -->
+                                <div role="tabpanel" class="tab-pane active" id="bdp">
+                                    <div class="chart chart--bdp" id="chart--bdp" data-highcharts-chart="0"><div id="highcharts-t5edgz7-0" style="position: relative; overflow: hidden; width: 370px; height: 260px; text-align: left; line-height: normal; z-index: 0; font-family: &quot;Rubik&quot;,sans-serif; left: 0.56665px; top: 0.383331px;" class="highcharts-container "><svg version="1.1" class="highcharts-root" style="font-family:'Rubik', sans-serif;font-size:12px;" xmlns="http://www.w3.org/2000/svg" width="370" height="260" viewBox="0 0 370 260"><desc>Created with Highcharts 5.0.11</desc><defs><clipPath id="highcharts-t5edgz7-1"><rect x="0" y="0" width="309" height="213" fill="none"></rect></clipPath></defs><rect fill="#525B6D" class="highcharts-background" x="0" y="0" width="370" height="260" rx="0" ry="0"></rect><rect fill="none" class="highcharts-plot-background" x="51" y="10" width="309" height="213"></rect><g class="highcharts-grid highcharts-xaxis-grid "><path fill="none" class="highcharts-grid-line" d="M 53.5 10 L 53.5 223" opacity="1"></path><path fill="none" class="highcharts-grid-line" d="M 140.5 10 L 140.5 223" opacity="1"></path><path fill="none" class="highcharts-grid-line" d="M 226.5 10 L 226.5 223" opacity="1"></path><path fill="none" class="highcharts-grid-line" d="M 313.5 10 L 313.5 223" opacity="1"></path></g><g class="highcharts-grid highcharts-yaxis-grid "><path fill="none" stroke="#707073" stroke-width="1" class="highcharts-grid-line" d="M 51 223.5 L 360 223.5" opacity="1"></path><path fill="none" stroke="#707073" stroke-width="1" class="highcharts-grid-line" d="M 51 170.5 L 360 170.5" opacity="1"></path><path fill="none" stroke="#707073" stroke-width="1" class="highcharts-grid-line" d="M 51 117.5 L 360 117.5" opacity="1"></path><path fill="none" stroke="#707073" stroke-width="1" class="highcharts-grid-line" d="M 51 63.5 L 360 63.5" opacity="1"></path><path fill="none" stroke="#707073" stroke-width="1" class="highcharts-grid-line" d="M 51 9.5 L 360 9.5" opacity="1"></path></g><rect fill="none" class="highcharts-plot-border" x="51" y="10" width="309" height="213"></rect><g class="highcharts-axis highcharts-xaxis "><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 53.5 223 L 53.5 233" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 140.5 223 L 140.5 233" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 226.5 223 L 226.5 233" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 313.5 223 L 313.5 233" opacity="1"></path><path fill="none" class="highcharts-axis-line" stroke="#707073" stroke-width="1" d="M 51 223.5 L 360 223.5"></path></g><g class="highcharts-axis highcharts-yaxis "><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 51 223.5 L 41 223.5" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 51 170.5 L 41 170.5" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 51 117.5 L 41 117.5" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 51 63.5 L 41 63.5" opacity="1"></path><path fill="none" class="highcharts-tick" stroke="#707073" stroke-width="1" d="M 51 9.5 L 41 9.5" opacity="1"></path><path fill="none" class="highcharts-axis-line" d="M 51 10 L 51 223"></path></g><g class="highcharts-series-group"><g class="highcharts-series highcharts-series-0 highcharts-area-series highcharts-color-undefined " transform="translate(51,10) scale(1 1)" clip-path="url(#highcharts-t5edgz7-1)"><path fill="rgba(0,0,0,.1)" d="M 3.0294117647032 166.21029 L 46.306722689074 157.084305 L 89.584033613444 152.106495 L 132.86134453781 138.81423 L 176.13865546219 109.661985 L 219.41596638656 85.27348500000001 L 262.69327731093 66.95335500000002 L 305.9705882353 48.80362500000001 L 305.9705882353 213 L 262.69327731093 213 L 219.41596638656 213 L 176.13865546219 213 L 132.86134453781 213 L 89.584033613444 213 L 46.306722689074 213 L 3.0294117647032 213" class="highcharts-area"></path><path fill="none" d="M 3.0294117647032 166.21029 L 46.306722689074 157.084305 L 89.584033613444 152.106495 L 132.86134453781 138.81423 L 176.13865546219 109.661985 L 219.41596638656 85.27348500000001 L 262.69327731093 66.95335500000002 L 305.9705882353 48.80362500000001" class="highcharts-graph" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path><path fill="none" d="M -6.9705882352968 166.21029 L 3.0294117647032 166.21029 L 46.306722689074 157.084305 L 89.584033613444 152.106495 L 132.86134453781 138.81423 L 176.13865546219 109.661985 L 219.41596638656 85.27348500000001 L 262.69327731093 66.95335500000002 L 305.9705882353 48.80362500000001 L 315.9705882353 48.80362500000001" stroke-linejoin="round" visibility="visible" stroke="rgba(192,192,192,0.0001)" stroke-width="22" class="highcharts-tracker"></path></g><g class="highcharts-markers highcharts-series-0 highcharts-area-series highcharts-color-undefined highcharts-tracker" transform="translate(51,10) scale(1 1)"><path fill="#525B6D" d="M 10 166 A 7 7 0 1 1 9.999996500000291 165.99300000116665 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 53 157 A 7 7 0 1 1 52.99999650000029 156.99300000116665 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 96 152 A 7 7 0 1 1 95.9999965000003 151.99300000116665 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 139 139 A 7 7 0 1 1 138.9999965000003 138.99300000116665 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 183 110 A 7 7 0 1 1 182.9999965000003 109.99300000116666 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 226 85 A 7 7 0 1 1 225.9999965000003 84.99300000116666 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 269 67 A 7 7 0 1 1 268.9999965000003 66.99300000116666 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path><path fill="#525B6D" d="M 312 49 A 7 7 0 1 1 311.9999965000003 48.99300000116666 Z" stroke="#fff" stroke-width="2" class="highcharts-point"></path></g></g><g class="highcharts-axis-labels highcharts-xaxis-labels "><text x="54.029411764703184" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="middle" transform="translate(0,0)" y="242" opacity="1"><tspan>2010</tspan></text><text x="140.5840336134442" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="middle" transform="translate(0,0)" y="242" opacity="1"><tspan>2012</tspan></text><text x="227.13865546218526" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="middle" transform="translate(0,0)" y="242" opacity="1"><tspan>2014</tspan></text><text x="313.6932773109263" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="middle" transform="translate(0,0)" y="242" opacity="1"><tspan>2016</tspan></text></g><g class="highcharts-axis-labels highcharts-yaxis-labels "><text x="36" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="end" transform="translate(0,0)" y="227" opacity="1"><tspan>0</tspan></text><text x="36" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="end" transform="translate(0,0)" y="174" opacity="1"><tspan>50k</tspan></text><text x="36" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="end" transform="translate(0,0)" y="121" opacity="1"><tspan>100k</tspan></text><text x="36" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="end" transform="translate(0,0)" y="67" opacity="1"><tspan>150k</tspan></text><text x="36" style="color:#E0E0E3;cursor:default;font-size:11px;fill:#E0E0E3;" text-anchor="end" transform="translate(0,0)" y="14" opacity="1"><tspan>200k</tspan></text></g></svg></div></div>
+                                </div>
+
+                                <!-- Tab 2: CPI -->
+                                <div role="tabpanel" class="tab-pane" id="cpi">
+                                    <div class="chart chart--cpi" id="chart--cpi"></div>
+                                </div>
+
+                                <!-- Tab 3: Unemployment -->
+                                <div role="tabpanel" class="tab-pane" id="unemployment">
+                                    <div class="chart chart--unemployment" id="chart--unemployment"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Sidebox: Statistic Groups -->
+                    <div class="box box--side">
+
+                        <div class="box__header box__header--withactions">
+                            <div class="box__headertitle">
+                                <h3>Statistical groups</h3>
+                            </div>
+                            <div class="box__headeraction">
+                                <a href="/Calendar/Category/" class="btn-text btn-withicon">All statistics<i class="icon-arrow-alt"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="box__body box__body--nopadding">
+
+                            <ul class="list-unstyled list-groups list-groups--light list-groups--withsub">
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-1"></i>
+                                                Economy statistics
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/10';"><a  id="10">Prices</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/11';"><a  id="11">International trade </a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/12';"><a  id="12">National accounts</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-2"></i>
+                                                Demography and social statistics
+
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/13';"><a  id="13">Labor market</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/14';"><a  id="14">Population</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/15';"><a  id="15">Education</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/16';"><a  id="16">Criminality</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/36';"><a  id="36">Culture and art</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/37';"><a  id="37">Social protection</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/38';"><a  id="38">Living conditions, income and consumption</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/40';"><a  id="40">National health accounts</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-3"></i>
+                                                Business statistics
+
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/17';"><a  id="17">Construction</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/18';"><a  id="18">Industry</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/19';"><a  id="19">Tourism</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/20';"><a  id="20">Short-term service statistics</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/21';"><a  id="21">Structural business statistics</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/22';"><a  id="22">Investments</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/39';"><a  id="39">Statistical business register</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-4"></i>
+                                                Agriculture and forestry
+
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/23';"><a  id="23">Agriculture</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/24';"><a  id="24">Forestry</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-5"></i>
+                                                Transport
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/25';"><a  id="25">Transport</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-6"></i>
+                                                Environment and energy
+
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/26';"><a  id="26">Energy</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/27';"><a  id="27">Environment</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-7"></i>
+                                                Science, technology and digital society
+
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/28';"><a  id="28">Research and development</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/29';"><a  id="29">Communications</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li>
+                                            <a href="#" >
+                                                <i class="icon-group-8"></i>
+                                                Special editions
+
+                                            </a>
+                                            <ul class="list-unstyled list-groups-sub" style="display: none;">
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/30';"><a  id="30">BiH in figures</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/31';"><a  id="31">Elections</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/32';"><a  id="32">Women and men</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/33';"><a  id="33">Sustainable Development Goals</a></li>
+                                                    <li class="selector" onclick="location.href = '/Calendar/Category/44';"><a  id="44">Other</a></li>
+                                            </ul>
+
+                                        </li>
+                                        <li class="selector" onclick="location.href = '/Calendar/Category/35';">
+                                            <a class="list-groups--noicon" href="#">
+                                                <strong>Statistics of the Brčko District BiH</strong>
+                                            </a>
+                                        </li>
+                            </ul>
+
+                        </div>
+                    </div>
+
+
+			<a href="https://sdg.bhas.gov.ba" target="_blank" style="text-decoration: none; color: inherit;">
+    <div class="box box--side" style="background-color: #FFFFFF; transition: background-color 0.2s ease;" onmouseover="this.style.backgroundColor='#F0F0F0';" onmouseout="this.style.backgroundColor='#FFFFFF';">
+        <div class="box__header box__header--withactions">
+            <!-- Image inserted here -->
+            <img src="/data/Fotografije/png/SDG%20Wheel_Transparent_WEB.png" style="max-width: 70px; display: block; margin-right: 10px;">
+
+            <div class="box__headeraction">
+                <p style="text-align: left;">UN indicators of sustainable development goals for Bosnia and Herzegovina</p>
+            </div>
+        </div>
+    </div>
+</a>
+
+<a href="https://eu-sdg.bhas.gov.ba" target="_blank" style="text-decoration: none; color: inherit;">
+    <div class="box box--side" style="background-color: #D1E5ED; transition: background-color 0.2s ease;" onmouseover="this.style.backgroundColor='#B8D8E5';" onmouseout="this.style.backgroundColor='#D1E5ED';">
+        <div class="box__header box__header--withactions">
+            <!-- Image inserted here -->
+            <img src="/data/Fotografije/png/SDG%20Wheel_Transparent_WEB.png" style="max-width: 70px; display: block; margin-right: 10px;">
+
+            <div class="box__headeraction">
+                <p style="text-align: left;">EU indicators of sustainable development goals for Bosnia and Herzegovina</p>
+            </div>
+        </div>
+    </div>
+</a>
+
+                    <!-- Sidebox: Publications -->
+                    <div class="box box--side">
+
+                        <div class="box__header box__header--withactions">
+                            <div class="box__headertitle">
+                                <h3>Publications</h3>
+                            </div>
+                            <div class="box__headeraction">
+                                <a href="/Archive/Category/1" class="btn-text btn-withicon">All publications<i class="icon-arrow-alt"></i></a> 
+                            </div>
+                        </div>
+
+                        <div class="box__body box__body--nopadding">
+                            <ul class="list-unstyled list-groups list-groups--docs">
+                                            <li><a href="/data/Publikacije/Bilteni/2026/ENV_00_2026_TB_2_BS.pdf"><i class="icon-doc"></i>Environment, 2026</a></li>
+                                            <li><a href="/data/Publikacije/Bilteni/2026/DEM_00_2025_TB_1_BS.pdf"><i class="icon-doc"></i>Demography, 2025</a></li>
+                                            <li><a href="/data/Publikacije/Bilteni/2026/BRC_00_2026_B4_1_BS.pdf"><i class="icon-doc"></i>Statistical bulletin BD No. 4</a></li>
+                                            <li><a href="/data/Publikacije/Bilteni/2026/BRC_08_2025_Y1_1_BS.pdf"><i class="icon-doc"></i>National accounts BD, 2024</a></li>
+                                            <li><a href="/data/Publikacije/Bilteni/2026/SOC_00_2025_TB_1_BS.pdf"><i class="icon-doc"></i>Social welfare, 2025</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                </aside>
+            </div>
+
+
+            <!-- Key Indicators -->
+            <div class="indicators">
+                <h4>Annual indicators</h4>
+
+                <ul class="list-inline list-stats list-stats--blocks">
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Deaths in BiH"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">37.153</p>
+                            <p class="list-stats__desc">Deaths in BiH</p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Live births in BiH"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">26.108</p>
+                            <p class="list-stats__desc">Live births in BiH</p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Employment rate by ILO definition (LFS)"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">43,5%</p>
+                            <p class="list-stats__desc">Employment rate by ILO definition (LFS)</p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Unemployment rate by ILO definition (LFS)"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">12,2%</p>
+                            <p class="list-stats__desc">Unemployment rate by ILO definition (LFS)</p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Average net wages in BiH in KM"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">1.570 KM</p>
+                            <p class="list-stats__desc">Average net wages in BiH in KM</p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="External trade balance in thousands of KM"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">-12.979.808</p>
+                            <p class="list-stats__desc">External trade balance in thousands of KM</p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">29.953.873</p>
+                            <p class="list-stats__desc"></p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">16.974.065</p>
+                            <p class="list-stats__desc"></p>
+                            <p class="list-stats__year">2025</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="GDP per capita (GDP/C) in KM"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">13.263 KM</p>
+                            <p class="list-stats__desc">GDP per capita (GDP/C) in KM</p>
+                            <p class="list-stats__year">2022</p>
+                        </li>
+                        <li>
+                            <a href="#" class="btn-helper btn-tooltip tooltipstered" title="Gross domestic product (GDP) in millions KM"><i class="icon-info"></i></a>
+                            <p class="list-stats__val">45.505 KM</p>
+                            <p class="list-stats__desc">Gross domestic product (GDP) in millions KM</p>
+                            <p class="list-stats__year">2022</p>
+                        </li>
+                </ul>
+            </div>
+
+        </div>
+    </section> <!-- Block: Features -->
+
+</main> <!-- End Main Content -->
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        var bdpData, cpiData, unemploymentData, bdpPeriod,cpiPeriod,unemploymentPeriod;
+        getBdp();
+        $("div#bannerImages").removeClass("hidden");
+        $(".picto").owlCarousel({
+            autoPlay: 3000,
+            pagination: false,
+            navigation: false,
+            dots: false,
+            singleItem: true,
+            slideSpeed: 700,
+            navigationSpeed: 700
+        });
+
+
+        function getBdp() {
+            $.ajax({
+                type: 'GET',
+                url: '/Chart/GetData?area=Cms',
+               dataType: "json",
+                success: function (data) {
+                    bdpData = data.bdp;
+                    console.log(data.bdp);
+                    cpiData = data.cpi;
+                    unemploymentData = data.unemployment;
+                    bdpPeriod = data.bdpperiod;
+                    cpiPeriod = data.cpiperiod;
+                    unemploymentPeriod = data.unemploymentperiod;
+                    //-- BDP Chart 
+                    Highcharts.chart('chart--bdp', {
+                        chart: { type: "area" },
+                        title: { text: '' },
+                        subtitle: { text: '' },
+                        xAxis: {
+                            labels: { formatter: function () { return bdpPeriod[this.value]; } },
+                        },
+                        yAxis: {
+                            title: { text: '' }
+                        },
+                        legend: { enabled: false, },
+                        credits: { enabled: false },
+                        series: [{
+                            name: 'GDP',
+                            data: bdpData,
+                            color: '#fff'
+                        }]
+
+                    });
+                    
+                },
+                complete: function() {
+                    
+                },
+                cache: false
+            });
+        }
+        if ($('.chart--bdp').length != 0) {
+            Highcharts.theme = {
+                colors: ['#fff', '#90ee7e', '#f45b5b', '#7798BF', '#aaeeee', '#ff0066', '#eeaaee',
+                   '#55BF3B', '#DF5353', '#7798BF', '#aaeeee'],
+                chart: {
+                    backgroundColor: '#525B6D',
+                    style: {
+                        fontFamily: '\'Rubik\', sans-serif'
+                    },
+                    plotBorderColor: '#606063'
+                },
+                title: {
+                    style: {
+                        color: '#E0E0E3',
+                        textTransform: 'uppercase',
+                        fontSize: '20px'
+                    }
+                },
+                subtitle: {
+                    style: {
+                        color: '#E0E0E3',
+                        textTransform: 'uppercase'
+                    }
+                },
+                xAxis: {
+                    gridLineColor: '#707073',
+                    labels: {
+                        style: {
+                            color: '#E0E0E3'
+                        }
+                    },
+                    lineColor: '#707073',
+                    minorGridLineColor: '#505053',
+                    tickColor: '#707073',
+                    title: {
+                        style: {
+                            color: '#A0A0A3'
+
+                        }
+                    }
+                },
+                yAxis: {
+                    gridLineColor: '#707073',
+                    labels: {
+                        style: {
+                            color: '#E0E0E3'
+                        }
+                    },
+                    lineColor: '#707073',
+                    minorGridLineColor: '#505053',
+                    tickColor: '#707073',
+                    tickWidth: 1,
+                    title: {
+                        style: {
+                            color: '#A0A0A3'
+                        }
+                    }
+                },
+                tooltip: {
+                    backgroundColor: 'rgba(0, 0, 0, 0.85)',
+                    borderWidth: 0,
+                    style: {
+                        color: '#F0F0F0'
+                    }
+                },
+                plotOptions: {
+                    series: {
+                        dataLabels: {
+                            color: '#B0B0B3'
+                        }
+                    },
+                    boxplot: {
+                        fillColor: '#505053'
+                    },
+                    candlestick: {
+                        lineColor: 'white'
+                    },
+                    errorbar: {
+                        color: 'white'
+                    }
+                },
+                legend: {
+                    itemStyle: {
+                        color: '#E0E0E3'
+                    },
+                    itemHoverStyle: {
+                        color: '#FFF'
+                    },
+                    itemHiddenStyle: {
+                        color: '#606063'
+                    }
+                },
+                credits: {
+                    style: {
+                        color: '#666'
+                    }
+                },
+                labels: {
+                    style: {
+                        color: '#707073'
+                    }
+                },
+
+                drilldown: {
+                    activeAxisLabelStyle: {
+                        color: '#F0F0F3'
+                    },
+                    activeDataLabelStyle: {
+                        color: '#F0F0F3'
+                    }
+                },
+
+                navigation: {
+                    buttonOptions: {
+                        symbolStroke: '#DDDDDD',
+                        theme: {
+                            fill: '#505053'
+                        }
+                    }
+                },
+
+                // scroll charts
+                rangeSelector: {
+                    buttonTheme: {
+                        fill: '#505053',
+                        stroke: '#000000',
+                        style: {
+                            color: '#CCC'
+                        },
+                        states: {
+                            hover: {
+                                fill: '#707073',
+                                stroke: '#000000',
+                                style: {
+                                    color: 'white'
+                                }
+                            },
+                            select: {
+                                fill: '#000003',
+                                stroke: '#000000',
+                                style: {
+                                    color: 'white'
+                                }
+                            }
+                        }
+                    },
+                    inputBoxBorderColor: '#505053',
+                    inputStyle: {
+                        backgroundColor: '#333',
+                        color: 'silver'
+                    },
+                    labelStyle: {
+                        color: 'silver'
+                    }
+                },
+
+                navigator: {
+                    handles: {
+                        backgroundColor: '#666',
+                        borderColor: '#AAA'
+                    },
+                    outlineColor: '#CCC',
+                    maskFill: 'rgba(255,255,255,0.1)',
+                    series: {
+                        color: '#7798BF',
+                        lineColor: '#A6C7ED'
+                    },
+                    xAxis: {
+                        gridLineColor: '#505053'
+                    }
+                },
+
+                scrollbar: {
+                    barBackgroundColor: '#808083',
+                    barBorderColor: '#808083',
+                    buttonArrowColor: '#CCC',
+                    buttonBackgroundColor: '#606063',
+                    buttonBorderColor: '#606063',
+                    rifleColor: '#FFF',
+                    trackBackgroundColor: '#404043',
+                    trackBorderColor: '#404043'
+                },
+
+                // special colors for some of the
+                legendBackgroundColor: 'rgba(0, 0, 0, 0.5)',
+                background2: '#505053',
+                dataLabelsColor: '#B0B0B3',
+                textColor: '#C0C0C0',
+                contrastTextColor: '#F0F0F3',
+                maskColor: 'rgba(255,255,255,0.3)'
+            };
+
+            // Apply the theme
+            Highcharts.setOptions(Highcharts.theme);
+
+
+
+
+
+            var cpichartcreated = false;
+            var emplychartcreated = false;
+        
+
+            $('a[data-toggle="tab"]').on('shown.bs.tab', function (e) {
+
+
+                if ($(e.target).attr('href') == '#bdp') {
+
+                    //-- BRP Redraw
+                    Highcharts.chart('chart--bdp', {
+                        chart: {type: "area"},
+                        title: {text: ''},
+                        subtitle: {text: ''},
+                        xAxis: {
+                            labels: { formatter: function () { return bdpPeriod[this.value]; } },
+                        },
+                        yAxis: {
+                            title: {text: ''}
+                        },
+                        legend: {enabled: false,},
+                        credits: {enabled: false},
+                        series: [{
+                            name: 'GDP',
+                            data: bdpData,
+                            color: '#fff'
+                        }]
+
+                    });
+
+                } else if ($(e.target).attr('href') == '#cpi') {
+
+                    //-- CPI Chart 
+                    Highcharts.chart('chart--cpi', {
+                        chart: { type: "area" },
+                        title: { text: '' },
+                        subtitle: { text: '' },
+                        xAxis: {
+                            labels: { formatter: function () { return cpiPeriod[this.value]; } },
+                        },
+                        yAxis: {
+                            title: { text: '' }
+                        },
+                        legend: { enabled: false, },
+                        credits: { enabled: false },
+                        series: [{
+                            name: 'CPI',
+                            data: cpiData,
+                            color: '#fff'
+                        }]
+
+
+                    });
+
+                } else if ($(e.target).attr('href') == '#unemployment') {
+
+                    //-- Unemployment Chart 
+                    Highcharts.chart('chart--unemployment', {
+                        chart: { type: "area" },
+                        title: { text: '' },
+                        subtitle: { text: '' },
+                        xAxis: {
+                            labels: { formatter: function () { return unemploymentPeriod[this.value]; } },
+                        },
+                        yAxis: {
+                            title: { text: '' }
+                        },
+                        legend: { enabled: false, },
+                        credits: { enabled: false },
+                        series: [{
+                            name: 'Nezaposlenost',
+                            data: unemploymentData,
+                            color: '#fff'
+                        }]
+
+                    });
+
+                }
+
+            });
+
+
+        }
+
+
+     
+    });
+
+</script>
+
+
+    <!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <!-- Newsletter -->
+        <div class="newsletter">
+            <div class="form">
+                <p class="newsletter__head">Subscribe to newsletter</p>
+                <p>Receive statistics, news, and information directly into your Inbox</p>
+                <div class="form-group form-group-lg">
+                    <div class="form-prefix">
+                        <i class="icon-email picto"></i>
+                        <input id="email" class="form-control" name=" " value="" placeholder="Your email address" type="text">
+                        <button id="btnSubmit" type="submit" class="btn btn-submitnewsletter btn-withicon">SUBSCRIBE<i class="icon-arrow"></i></button>
+                    </div>
+                </div>
+                <div class="form-group"><div class="g-recaptcha" data-sitekey="6LeB27AUAAAAAPwD25WyzENmk50t9MVhb0qZlVxu"></div></div>
+                <div id="subscribemessage">
+                </div>
+            </div>
+    </div>
+
+
+    <ul class="list-inline list-soc">
+        <li><a href="https://www.facebook.com/BHAS.BIH/"><i class="icon-facebook"></i></a></li>
+        <li><a href="https://twitter.com/bhas_statistics"><i class="icon-twitter"></i></a></li>
+    </ul>
+
+    <ul class="list-inline list-links">
+        
+        <li><a href="#">Terms of use</a></li>
+        <li><a href="#">Privacy policy</a></li>
+    </ul>
+    <p class="footer__copy">&#169; 2002-2026 Agency for Statistics of Bosnia and Herzegovina</p>
+
+
+</div>
+
+</footer> <!-- End Footer -->
+<script type="text/javascript">
+    $(document).on("click", "#btnSubmit", function () {
+        var a = $('#email').val();
+            $.ajax({
+                type: 'POST',
+                url: '/Newsletter/Subscribe',
+                data: { email: $('#email').val(), captcha: $("#g-recaptcha-response").val() },
+                success: function (response) {
+                    if (response.indexOf('[[Success]]') == 0) {
+                        $("#subscribemessage").html('<div class="alert alert-success"><a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>' + response.replace("[[Success]]", "") + '</div>');
+                        $(".alert-success").delay(1000).fadeOut(1000);
+                        $('#email').val('');
+                    }
+                    else {
+                        $("#subscribemessage").html('<div class="alert alert-danger"><a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a><span>' + response + '</span></div>');
+                        $(".alert-danger").delay(1000).fadeOut(1000);
+                    }
+                },
+                cache: false
+
+            });
+        });
+</script>
+
+
+    
+
+        <script> moment.locale('en'); </script>
+
+    <script type="text/javascript">
+
+        $('#spinnercontainer, #spinner').ajaxStart(function () {
+            $(this).fadeIn('fast');
+        }).ajaxStop(function () {
+            $(this).stop().fadeOut('fast');
+        });
+
+        $("#backontop").click(function () {
+            $("html, body").animate({ scrollTop: 0 }, 1000);
+        });
+
+        /* When the user clicks on the button,
+    toggle between hiding and showing the dropdown content */
+        function ToggleClass(id) {
+            document.getElementById("dropdown" + id).classList.toggle("show");
+        }
+
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function (event) {
+            if (!event.target.matches('.dropbtn')) {
+
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+
+
+        function hideEvents() {
+            //$(".active #eventListing p").html('Resources.UITranslation.Events');
+            $('.active #eventListing').hide();
+            $('.active #CalendarTable').show();
+
+        }
+
+    </script>
+
+
+
+
+    <script type="text/template" id="sml-clndr-template">
+
+        <div id="CalendarTable">
+            <div class='clndr-controls' id="cal_control">
+                <div class='clndr-control-button'>
+                    <span class='clndr-previous-button'> <</span>
+                </div>
+                <div class='month'><%= month %> <%= year %> </div>
+                <div class='clndr-control-button rightalign'>
+                    <span class='clndr-next-button'> > </span>
+                </div>
+            </div>
+
+            <table class='clndr-table'>
+                <thead>
+                    <tr class='header-days'>
+                        <% for(var i = 0; i < daysOfTheWeek.length; i++) { %>
+                        <td class='header-day'><%= daysOfTheWeek[i] %></td>
+                        <% } %>
+                    </tr>
+                </thead>
+                <tbody class="days">
+                    <% for(var i = 0; i < numberOfRows; i++){ %>
+                    <tr>
+                        <% for(var j = 0; j < 7; j++){ %>
+                        <% var d = j + i * 7; %>
+                        <td class='<%= days[d].classes %>'>
+                            <div class='day-contents'><%= days[d].day %></div>
+                            <span class="eventInCalendar"><%=  (  _.pluck(days[d].events, "title"))%> </span>
+
+                        </td>
+                        <% } %>
+                    </tr>
+                    <% } %>
+                </tbody>
+            </table>
+        </div>
+        <div class="event-listing" hidden id="eventListing" style="max-height 400px; overflow-y scroll;">
+            <div class="event-header">
+                <p>Resources.UITranslation.Events </p>  <span class="event-x-header" onclick="hideEvents()"> X </span>
+
+            </div>
+            <div id="eventListingBody">
+                <% _.each(eventsThisMonth, function(event) {
+                %>
+
+                <% }); %>
+            </div>
+
+        </div>
+    </script>
+
+    
+    
+</body>
+
+</html>
+<script type="text/javascript">
+    function newSearch(searchTerm) {
+        window.location = '/search/results?searchTerm=' + searchTerm;
+    }
+    $(document).ready(function () {
+        $('#searchBtnMobile').click(function () {
+            newSearch($('#searchTBMobile').val());
+        });
+        $('#searchTBMobile').keypress(function (e) {
+            if (e.keyCode == 13) {
+                newSearch($('#searchTBMobile').val());
+                return false;
+            }
+        });
+    });
+</script>

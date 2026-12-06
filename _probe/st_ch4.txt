@@ -1,0 +1,291 @@
+
+===== 15 =====
+15 
+  Não-pobre Pobre 
+Dependência (crianças) 0.59 1.05 
+Dependência (idade) 0.05 0.05 
+Fonte: IOF 2017. 
+ 
+Existe uma forte relação entre educação e pobreza. Esse resultado não é surpreendente, pois é o que 
+pode ser observado em todo o mundo. A prevalência da pobreza tende a diminuir com níveis mais altos 
+de educação do chefe da família. Isso , geralmente é verdade no nível individual e no nível familiar - ao 
+comparar as taxas de pobreza entre os níveis de  educação do chefe de família. A Figura 5 mostra a 
+prevalência de pobreza associada a diferentes níveis de escolaridade para todos os indivíduos em STP 
+(Figura 5.a), bem como para o chefe de família (Figura 5.b). 
+ 
+Figura 5. Parcela da população e taxa de pobreza por nível de educação do indivíduo e do chefe de 
+família 
+ 
+Fonte:  IOF 2017 . 
+Escolaridade e o Rendimento Familiar 
+Em STP, a maioria da população vive em agregados onde o chefe obteve alguma educação, incluindo a 
+conclusão do ensino primário (ver Figura 6). O ensino primário compreende os primeiros seis anos de 
+escolaridade em STP. Cerca de 57,2% das famílias no país têm um chefe que  obteve escolaridade, alguma 
+educação formal ou educação prim ária. Apenas 36,5% dos agregados familiares têm um chefe que 
+concluiu a escolaridade dos 7 aos 12 anos de estudo, e outros 6,3% dos agregados familiares têm um 
+chefe com ensino superior. Evidentemente, a transição para o ensino secundário é muito baixa, e muito 
+menor para o ensino superior. 
+0
+10
+20
+30
+40
+50
+60
+70
+80
+0
+10
+20
+30
+40
+50
+60
+Até o 6º ano Do 7º ao 12º
+ano
+Ensino
+Superior
+Taxa de pobreza (%)
+Parcela da população (%)
+a. Educação de todos os indivíduos
+Parcela da população Taxa de pobreza
+0
+10
+20
+30
+40
+50
+60
+70
+0
+10
+20
+30
+40
+50
+60
+70
+Até o 6º ano Do 7º ao 12º
+ano
+Ensino
+Superior
+Taxa de pobreza(%)
+Parcela da população (%)
+b. Educação do Chefe da Família
+Parcela da população Taxa de pobreza
+===== 16 =====
+16 
+Especialmente para os que estão no quintil mais baixo, a transição para um nível superior de educação é 
+baixa (Figura 6). Entre os a gregados familiares do quintil de riqueza mais baixo, 71% têm um chefe de 
+família que concluiu alguma educação e parou no ensino primário, na melhor das hipóteses. Apenas 25% 
+dos agregados familiares no quintil inferior têm um chefe de família que ingressou no ensino médio (entre 
+7 e 12 anos de estudo), enquanto 3,9% têm um chefe no ensino superior (incluindo o ensino técnico). 
+Entre o quintil de maior riqueza, uma parcela muito maior de famílias obteve educação superior (47,2%). 
+ 
+Figura 6. Educação do Chefe de família por quintil 
+ 
+Fonte:  IOF 2017 . 
+ 
+Tabela 9. Intervalo de confiança do consumo anual per capita pelo nível educacional do chefe da família 
+Nível educacional STD Erro padrão 
+Intervalo de confiança 
+de 95% 
+Min Max 
+Até 6º ano (primário) 23.920 2.190 19.640 28.200 
+Do 7ºao 12º anos (secundário) 35.310 3.110 29.190 41.410 
+Ensino Superior 89.760 19.370 51.480 128.040 
+Fonte:  IOF 2017 . 
+ 
+Os agregados familiares com um chefe de família mais instruído têm padrões de vida mais elevados. O 
+valor do bem-estar social (STD 35.310,00) para os agregados familiares, cujo os chefes obtiveram ensino 
+secundário é estatisticamente significativo e maior do que para as famílias cujo o nível de escolaridade é 
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+70%
+80%
+90%
+100%
+1 2 3 4 5
+Até 6º ano Do 7º ao 12º ano Ensino Superior
+===== 52 =====
+52 
+Figura 29. Estimação da equação de salários (Equação de Mincer) 
+ 
+Fonte: IOF 2017. 
+ 
+ 
+  
+===== 53 =====
+53 
+CAPÍTULO IV: DESPESAS DE CONSUMO DOS AGREGADOS FAMILIARES 
+ 
+Este capítulo discorre sobre o perfil das despesas de consumo dos agregados familiares. O agregado médio 
+ou típico de STP gasta 51 % de suas despesas com alimentos e 28 % com moradia e saúde (Tabela 27). A 
+Tabela 26 detalha os principais itens da cesta alimentar em STP, compondo 90 % dos gastos totais com 
+esses bens. Quanto aos itens referentes a moradia e saúde, os maiores gastos se referem ao alugue r e 
+electricidade. Os agregados no país, sejam ou não classificados como pobres segundo a DPC, possu em 
+uma variedade de bens duráveis e semiduráveis tais como móveis e eletrodomésticos. Podemos detectar 
+uma maior privação de bens entre os agregados no primeiro quintil de DPC, que tendem a não possuir 
+meio de transporte motorizado, fogão a gás ou eléctrico e gerador de energia. 
+ 
+Tabela 26. Produtos alimentícios consumidos com frequência 
+Código Nome do alimento 
+Proporção do gasto 
+alimentar Gasto acumulado 
+01111101 Arroz grão longo 7% 7% 
+01112101 Pão de 2 dobras 6% 12% 
+01154100 Óleo alimentar 4% 16% 
+01131111 Bica 4% 20% 
+05611109 Sabão (azul) 3% 23% 
+01175100 Feijão 3% 26% 
+02131102 Cerveja nacional - Rosema 3% 29% 
+01124100 Frangos 3% 31% 
+01178105 Matabala 3% 34% 
+01131109 Voador 3% 36% 
+01131105 Fulo-fulo 3% 39% 
+02121102 Vinhos 2% 41% 
+01178106 Mandioca 2% 43% 
+01113102 Esparguete 2% 46% 
+01178103 Banana prata verde 2% 48% 
+01181100 Açúcar  2% 49% 
+01132102 Búzio de mato 2% 51% 
+01153101 Azeite de palma 2% 53% 
+===== 54 =====
+54 
+Código Nome do alimento 
+Proporção do gasto 
+alimentar Gasto acumulado 
+01173105 Tomate 2% 54% 
+01162103 Goiabas 1% 56% 
+01131110 Atum 1% 57% 
+01144100 Iogurte naturais ou de aroma 1% 59% 
+01178102 Banana pão (Tubérculo) 1% 60% 
+01161103 Banana prata madura 1% 61% 
+01127101 Galinhas 1% 63% 
+01174101 Alho 1% 64% 
+01147100 Ovos  1% 65% 
+01143102 
+Leite em pó, não instantâneo, exceto para 
+bebé 1% 67% 
+01122101 Carne de porco  1% 68% 
+01174102 Cebola 1% 69% 
+01161102 Limão 1% 70% 
+01115104 Farinha de trigo, para usos culinários 1% 71% 
+01131106 Macho-pombo 1% 72% 
+01141102 Leite meio gordo 1% 74% 
+01174103 Cenoura 1% 75% 
+01173104 Pimentão 1% 76% 
+01191100 Vinagre 1% 77% 
+01192101 Sal 1% 78% 
+04454101 Carvão de madeira/carvão mineral 1% 79% 
+01131101 Peixe Andala 1% 79% 
+01178104 Fruta pão (Tubérculo) 1% 80% 
+01151100 Manteiga 1% 81% 
+01131102 Peixe Bonito 1% 82% 
+01112104 Bolachas 1% 83% 
+01131108 Peixe Vermelho 1% 83% 
+===== 55 =====
+55 
+Código Nome do alimento 
+Proporção do gasto 
+alimentar Gasto acumulado 
+01222100 Refrigerantes em lata 1% 84% 
+01131112 Peixe Cavala 1% 85% 
+01176100 
+Concentrado de tomate (massa de 
+tomate) 1% 86% 
+01173102 Feijão verde 1% 86% 
+01111102 Arroz grão médio 1% 87% 
+02111102 Cacharamba 1% 88% 
+01112103 Pão de milho ou broa 1% 88% 
+01192105 Tempero (pimenta e cominhos) 1% 89% 
+01211100 Café 1% 89% 
+01131103 Carapau, peixe de tamanho médio 1% 90% 
+Fonte: IOF 2017. 
+ 
+ 
+Tabela 27. Divisão dos gastos em grandes grupos 
+Alimento 51% 
+Moradia e Saúde 28% 
+Outro 21% 
+Percentual 100% 
+Fonte: IOF 2017. 
+ 
+ 
+Tabela 28. Proporção dos gastos por item de consumo 
+Itens de consumo Proporção dos gastos Proporção dos gastos 
+(exclui aluguel imputado) 
+Aluguer-fictício 71% - 
+Electricidade - conta 14% 48% 
+Medicamento 3-meses 3% 10% 
+Propinas escolar 2% 9% 
+===== 56 =====
+56 
+Itens de consumo Proporção dos gastos Proporção dos gastos 
+(exclui aluguel imputado) 
+Cadernos e outros escolar 2% 7% 
+Aluguel - pago 1% 5% 
+Transporte escolar 1% 4% 
+Consulta 3-meses 1% 4% 
+Uniforme escolar 1% 3% 
+Material didáctico 1% 3% 
+Matricula escolar 1% 3% 
+Exame/tratamento 3-meses 0% 2% 
+Água - outra fonte paga 0% 1% 
+Consulta 3-meses 0% 1% 
+Check-up 12-meses 0% 0% 
+Consulta 3-meses 0% 0% 
+Cantina escolar 0% 0% 
+Alojamento escolar 0% 0% 
+Óculos 12-meses 0% 0% 
+Consulta 3-meses 0% 0% 
+Agua - conta recorrente 0% 0% 
+Muleta 12-meses 0% 0% 
+Vacina 12-meses 0% 0% 
+Protese dente 12-meses 0% 0% 
+Telef fixo - conta 0% 0% 
+Cadeira 12-meses 0% 0% 
+Circuncisao 12-meses 0% 0% 
+Recarga internet 0% 0% 
+Protese outro tipo 12-meses 0% 0% 
+Fonte: IOF 2017. 
+ 
+ 
+===== 57 =====
+57 
+Tabela 29. Quantidade de bens semi-duráveis e duráveis por situação de pobreza 
+Bens Não Pobre Pobre Total 
+Conjunto de sala de visita (sofás e mesa baixa) 1.152 1.051 1.105 
+Conjunto de mesa de jantar (mesa e cadeiras) 1.520 1.285 1.392 
+Cama  1.880 1.745 1.804 
+Colchões simples/esponja 1.702 1.596 1.642 
+Colchões de mola 1.429 1.341 1.401 
+Armários e outros móveis 1.271 1.079 1.174 
+Ferro de passar eléctrico 1.065 1.009 1.037 
+Ferro de passar à base de carvão 1.032 1.028 1.030 
+Fogão a gás ou eléctrico 1.059 0.862 1.028 
+Forno a gás ou eléctrico 1.096 0.997 1.055 
+Forno de microondas eléctrico 1.064 0.832 1.025 
+Misturador/espremedor de frutas eléctrico 1.070 0.779 1.044 
+Frigorífico/Congelador 1.152 1.015 1.089 
+Ventilador  1.151 1.012 1.100 
+Rádio simples/Rádio com cassete 1.086 1.004 1.048 
+Televisão 1.156 1.073 1.113 
+Leitor CD/DVD 1.122 1.003 1.065 
+Antena parabólica livre 1.056 0.963 1.009 
+Antena parabólica DSTV / ZAP 1.012 1.005 1.010 
+Aspirador 1.000 1.000 1.000 
+Cortador de relva e outro artigo de jardinagem 2.441 
+ 
+2.441 
+Grupo gerador 1.094 0.879 1.024 
+Carro particular 1.123 0.772 1.055 
+Motocicleta 1.199 0.939 1.109 
+Bicicleta 1.212 1.008 1.180 
+Máquina fotográfica 1.061 1.110 1.065 
+Câmera de vídeo 1.235 1.000 1.221 

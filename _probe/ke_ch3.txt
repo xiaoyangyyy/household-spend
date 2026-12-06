@@ -1,0 +1,251 @@
+
+
+===== PAGE 39 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 37
+CHAPTEr THrEE
+Overview of Consumption Expenditure Patterns
+The 2015/16 KIhbs collected detailed data on consumption of food and non-food items. The 
+interviewed households provided details on their consumption expenditures on purchased items, 
+and consumption from own production. For food items, details were collected on expenditures, 
+usually within a pre-defined reference period of seven (7) days. The information sought included 
+quantity, unit, and price of each item. The households were further asked to quantify how much 
+food was consumed from purchased, own production, stocks and gifts. The value of total food 
+consumption consists of the sum of the value of consumption from the four sources (purchases, 
+own production, stock and gifts).
+3.1      Consumption Aggregates used in the Analysis
+household consumption expenditure refers to the value of goods and services acquired for final 
+consumption plus the value of goods and services received in kind (e.g. gifts) and consumed by the 
+household or individual members thereof. Consumption includes all goods and services that were 
+acquired or purchased for use by households, but excludes those used for business purposes or 
+accumulation of wealth. More specifically, it covers food, health and education, personal services, 
+housing and consumer durables. some non-food goods and services included in the household 
+survey are excluded from the consumption aggregate. household final consumption expenditure 
+excludes income tax and other direct taxes, pension and social security contributions, assimilated 
+insurance premiums, remittances, gifts and similar transfers to other households.
+The food component consisted of the following sub-groups: cereals and bread, roots and tubers, 
+poultry (chicken), meat, fish and seafoods. It further consisted of dairy products and eggs, vegetable 
+oil and animal fats, fruits, vegetables, pulses, sugar, non-alcoholic beverages, alcoholic beverages, 
+food eaten in restaurants and canteens, and spices and condiments.
+The main non-food sub-groups include; education, health expenditure (only include medication), 
+tobacco, water, cooking and lighting fuel, household operations and personal care, transport, 
+communication, refuse costs, domestic services (domestic workers), recreation and entertainment, 
+clothing and footwear, furnishings, and rent (actual or imputed). however, the expenditure totals 
+used in poverty analysis exclude rent for rural areas.
+The analysis of expenditure patterns excluded use value of consumer durables, and infrequent 
+expenses such as legal fees and expenses, home repair and improvements as well as expenditure 
+on social ceremonies, marriages, births and funerals. Non-consumption expenditure items such as 
+insurance were also excluded in the analysis.
+3.2    Food Expenditure by Source
+For each food item, the survey collected data on four sources of consumption, namely, purchases, 
+own-production, own stock, and gifts. The expenditure on household purchases made during 
+the reference period utilised the actual quantity consumed from purchases, rather than the entire 
+purchases made during the period.
+Table 3.1 presents the percentage share of total food consumed disaggregated by source. Nationally, 
+food consumed from purchases was the main source accounting for 68.3 per cent of total food 
+consumed. similarly, a significant share (57.4%) of food consumption in the rural areas was from 
+purchases. At the county level, Mombasa had the highest share of food consumption from purchases 
+(88.9%) while West Pokot had the least share (44.4%). Nationally, in conformity to the expected 
+norm, rural areas reported the highest share (27.7%) of food consumption from own production. 
+On the other hand, Mombasa County reported the least share (0.4%) of consumption from own 
+production followed by Nairobi City (1.6%). Consumption from gifts and other sources was highest 
+(17%) among households in homa bay.  
+
+===== PAGE 41 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 39
+Table 3.1: Percentage Distribution of Household Food Consumption by Source and residence
+residence / County Purchases Stock O w n             
+production
+Gifts Total
+National 68.3 8.4 18.0 5.2 100
+  
+Rural 57.4 8.1 27.7 6.7 100
+Peri-Urban 65.6 7.9 21.7 4.8 100
+Urban 85.7 8.9 2.4 2.9 100
+  
+Mombasa 88.9 7.5 0.4 3.0 100
+Kwale 70.9 4.8 20.7 3.6 100
+Kilifi 70.0 7.5 15.5 7.0 100
+Tana River 81.1 4.7 9.0 5.1 100
+Lamu 76.3 6.0 13.2 4.6 100
+Taita/Taveta 63.1 8.8 22.1 5.5 100
+Garissa 38.0 47.2 9.8 5.0 100
+Wajir 68.9 18.8 10.1 2.3 100
+Mandera 75.3 5.2 10.6 9.0 100
+Marsabit 67.3 11.5 13.4 7.5 100
+Isiolo 71.7 12.9 9.4 6.0 100
+Meru 61.9 9.4 21.9 6.8 100
+Tharaka-Nithi 49.3 8.3 32.8 9.6 100
+Embu 58.9 9.0 25.6 6.5 100
+Kitui 56.9 6.5 31.7 4.8 100
+Machakos 73.7 8.1 15.6 2.7 100
+Makueni 60.8 5.7 30.4 3.1 100
+Nyandarua 58.7 7.1 28.4 5.9 100
+Nyeri 61.2 10.3 20.8 7.7 100
+Kirinyaga 68.4 10.3 15.5 5.6 100
+Murang'a 59.2 8.2 27.0 5.6 100
+Kiambu 83.8 6.6 7.6 1.9 100
+Turkana 63.2 13.8 7.0 16.0 100
+West Pokot 44.4 14.8 34.1 6.7 100
+samburu 56.4 11.4 21.1 11.0 100
+Trans Nzoia 59.8 10.5 21.4 8.4 100
+Uasin Gishu 66.6 6.7 23.2 3.5 100
+Elgeyo / Marakwet 48.2 11.7 35.6 4.5 100
+Nandi 60.7 6.8 28.4 4.0 100
+baringo 68.6 4.8 21.5 5.1 100
+Laikipia 66.7 11.7 15.0 6.6 100
+Nakuru 71.7 8.7 16.2 3.4 100
+Narok 62.7 5.8 28.6 2.9 100
+Kajiado 83.5 6.0 7.8 2.6 100
+Kericho 55.1 9.5 31.1 4.0 100
+bomet 56.4 10.6 28.6 4.4 100
+Kakamega 59.3 5.0 28.8 6.8 100
+Vihiga 60.6 4.7 29.3 5.2 100
+bungoma 67.1 5.9 22.1 4.7 100
+busia 52.9 2.2 38.1 6.8 100
+siaya 57.4 5.2 28.5 9.0 100
+Kisumu 83.7 3.2 8.9 4.2 100
+homa bay 56.0 9.4 17.6 17.0 100
+Migori 54.9 8.0 32.4 4.3 100
+Kisii 60.9 9.0 25.5 4.5 100
+Nyamira 46.5 18.3 26.8 8.4 100
+Nairobi City 86.7 9.2 1.6 2.6 100
+
+===== PAGE 42 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya40
+Table 3.2: Mean Monthly Food and Non-Food Expenditure per Adult Equivalent 
+residence / County Expenditure Percentage share
+Food Non-food Total Food Nonfood
+National 4,239 3,572 7,811 54.3 45.7
+      
+Rural 3,447 1,879 5,326 64.7 35.3
+Peri-urban 3,792 2,749 6,540 58.0 42.0
+Core-urban 5,550 6,349 11,900 46.6 53.4
+      
+Mombasa 5,459 5,510 10,970 49.8 50.2
+Kwale 3,924 2,546 6,470 60.6 39.4
+Kilifi 4,081 3,828 7,908 51.6 48.4
+Tana River 2,935 2,017 4,952 59.3 40.7
+Lamu 5,006 2,719 7,725 64.8 35.2
+Taita / Taveta 4,023 2,893 6,917 58.2 41.8
+Garissa 2,954 1,668 4,622 63.9 36.1
+Wajir 2,686 1,097 3,784 71.0 29.0
+Mandera 2,287 1,173 3,461 66.1 33.9
+Marsabit 2,983 1,510 4,493 66.4 33.6
+Isiolo 3,592 2,661 6,252 57.5 42.6
+Meru 4,612 2,616 7,228 63.8 36.2
+Tharaka - Nithi 4,382 2,861 7,243 60.5 39.5
+Embu 4,148 2,859 7,007 59.2 40.8
+Kitui 3,424 2,054 5,478 62.5 37.5
+Machakos 4,403 4,053 8,455 52.1 47.9
+Makueni 3,620 2,453 6,073 59.6 40.4
+Nyandarua 4,254 2,439 6,694 63.5 36.4
+Nyeri 5,402 3,818 9,220 58.6 41.4
+Kirinyaga 4,359 3,010 7,369 59.2 40.8
+Murang'a 3,690 2,705 6,394 57.7 42.3
+Kiambu 4,567 5,027 9,594 47.6 52.4
+Turkana 3,704 1,158 4,862 76.2 23.8
+West Pokot 2,552 1,362 3,914 65.2 34.8
+samburu 3,037 1,440 4,477 67.8 32.2
+Trans Nzoia 3,543 2,942 6,485 54.6 45.4
+Uasin Gishu 3,778 3,252 7,030 53.7 46.3
+Elgeyo / Marakwet 3,108 1,800 4,909 63.3 36.7
+Nandi 3,215 2,069 5,284 60.8 39.2
+baringo 3,938 2,773 6,712 58.7 41.3
+Laikipia 3,960 2,287 6,247 63.4 36.6
+Nakuru 4,765 3,869 8,634 55.2 44.8
+Narok 4,559 3,706 8,265 55.2 44.8
+Kajiado 4,122 4,285 8,407 49.0 51.0
+Kericho 3,342 2,260 5,602 59.7 40.3
+bomet 3,179 1,443 4,622 68.8 31.2
+Kakamega 3,311 1,961 5,272 62.8 37.2
+Vihiga 2,951 1,686 4,637 63.6 36.4
+bungoma 3,619 2,222 5,841 62.0 38.0
+busia 2,617 1,307 3,924 66.7 33.3
+siaya 4,106 1,853 5,959 68.9 31.1
+Kisumu 4,435 3,238 7,673 57.8 42.2
+homa bay 3,724 1,954 5,677 65.6 34.4
+Migori 3,239 1,833 5,072 63.9 36.1
+Kisii 3,336 2,043 5,378 62.0 38.0
+Nyamira 3,402 2,379 5,781 58.8 41.2
+Nairobi City 6,153 8,158 14,311 43.0 57.0
+
+===== PAGE 61 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya 59
+4.7 Basic results on inequality in Kenya 2015/16
+Quintile Analysis
+Inequality using quintiles divides a population into five equal groups of 20 per cent each based on the 
+expenditure distribution ranking from the lowest to the highest.  Typically, in a normally distributed 
+population with perfect equality, each quintile is expected to control 20 per cent of the total expenditure. 
+The analysis of the 2015/16 survey in Table 4.8 presents a pattern similar to that of other developing 
+countries with income distribution challenges. The results show that nationally, more than half (59.4 
+%) of total expenditure is controlled by the topmost quintile (Q5) while the bottom quintile (Q1) 
+controls the least share of 3.6 per cent. This national pattern is consistently replicated across the rural, 
+peri-urban and core-urban areas. however, among the core-urban dwellers, more than 90 per cent of 
+total household expenditure is controlled by the uppermost two quintiles (Q4 and Q5).  
+Over space across the 47 counties, the distribution of expenditure by quintiles shows that for all 
+counties that exhibited high poverty rates, the two bottom quintiles control relatively larger shares 
+of expenditure compared to counties depicting relatively lower poverty rates. On the other hand, 
+counties with significant components of urban population present skewed expenditures in favour of 
+the uppermost quintiles.
+
+===== PAGE 62 =====
+Basic Report on Well-Being in Kenya Basic Report on Well-Being in Kenya60
+Table 4.8: The Mean and Median Per Capita Consumption Expenditure (in KShs) and Quintile 
+Distribution by Place of residence and County
+residence / 
+County Mean Median
+< 3,159 3,159 - 4,801 4,802 - 7,037 7,038 - 10,859 > 10,859
+Q1 Q2 Q3 Q4 Q5
+National 7,811 5,830 3.6 6.6 10.7 19.7 59.4
+       
+Rural 5,326 4,282 8.1 13.9 19.5 25.9 32.6
+Peri-urban 6,541 5,174 0.5 1.2 4.0 14.8 79.5
+Core-urban 11,900 9,723 4.0 10.1 15.8 25.3 44.8
+       
+Mombasa 10,970 9,851 0.3 1.2 3.2 17.2 78.2
+Kwale 6,470 4,736 5.8 12.0 11.0 23.1 48.1
+Kilifi 7,908 6,019 3.6 7.2 8.2 19.7 61.2
+Tana River 4,952 3,438 12.1 17.0 15.4 18.7 36.8
+Lamu 7,725 6,055 2.3 7.6 10.9 23.0 56.2
+Taita / Taveta 6,917 5,449 3.8 9.9 12.2 23.7 50.4
+Garissa 4,622 3,608 13.9 14.9 17.2 23.6 30.4
+Wajir 3,784 3,156 19.0 24.9 28.3 17.1 10.7
+Mandera 3,461 2,623 27.0 19.1 14.8 22.1 17.0
+Marsabit 4,493 3,450 16.9 14.0 18.7 19.5 30.9
+Isiolo 6,252 4,653 4.9 10.7 19.9 20.6 43.9
+Meru 7,228 5,866 3.0 6.4 13.7 24.3 52.5
+Tharaka - Nithi 7,243 5,887 2.5 7.9 14.5 24.2 51.0
+Embu 7,007 5,355 3.5 8.7 16.2 20.9 50.7
+Kitui 5,478 4,082 10.1 12.2 16.9 22.8 38.0
+Machakos 8,455 6,793 2.1 4.4 9.7 20.2 63.6
+Makueni 6,073 5,005 6.2 9.9 16.5 26.6 40.8
+Nyandarua 6,694 5,581 3.7 9.3 13.9 26.6 46.5
+Nyeri 9,220 7,725 0.8 3.7 7.1 21.7 66.7
+Kirinyaga 7,369 5,881 1.7 8.7 13.5 24.5 51.6
+Murang'a 6,394 5,452 3.5 9.4 17.1 28.2 41.7
+Kiambu 9,594 8,028 0.9 3.1 7.9 20.6 67.6
+Turkana 4,862 2,572 15.8 9.1 7.9 12.3 54.9
+West Pokot 3,914 3,228 18.4 21.1 22.5 18.7 19.3
+samburu 4,477 2,744 20.0 12.9 11.2 14.0 42.0
+Trans Nzoia 6,485 4,845 5.7 8.4 16.8 20.2 49.0
+Uasin Gishu 7,030 5,960 4.9 5.5 11.9 26.3 51.5
+Elgeyo / Marakwet 4,909 3,876 11.2 16.9 17.1 28.2 26.7
+Nandi 5,284 4,522 7.7 13.2 22.8 31.5 24.8
+baringo 6,712 5,216 4.3 9.7 12.3 23.9 49.8
+Laikipia 6,247 4,676 7.5 8.1 14.0 21.6 48.9
+Nakuru 8,634 6,613 2.6 4.7 10.0 20.1 62.5
+Narok 8,265 6,481 2.2 4.7 9.0 24.4 59.6
+Kajiado 8,407 6,241 3.6 3.9 9.2 19.8 63.4
+Kericho 5,602 4,712 5.5 13.6 21.3 25.1 34.5
+bomet 4,622 3,734 9.0 25.1 23.9 22.1 19.9
+Kakamega 5,272 4,397 6.9 14.4 24.4 26.9 27.4
+Vihiga 4,637 3,825 10.1 21.1 23.3 27.1 18.4
+bungoma 5,841 4,477 6.5 13.8 20.9 20.5 38.3
+busia 3,924 3,033 22.4 22.5 19.5 13.8 21.8
+siaya 5,959 4,888 4.9 11.1 20.3 25.9 37.8
+Kisumu 7,673 5,577 3.1 7.1 13.6 22.0 54.2
+homa bay 5,677 4,959 5.3 11.8 20.0 32.2 30.7
+Migori 5,072 3,913 6.7 21.9 20.7 23.5 27.2
+Kisii 5,378 4,093 7.1 17.8 19.8 26.0 29.3
+Nyamira 5,781 4,760 7.1 10.8 18.1 25.3 38.7
+Nairobi City 14,311 11,381 0.1 0.3 2.3 10.9 86.4

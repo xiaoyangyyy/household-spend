@@ -1,0 +1,351 @@
+
+
+===== PAGE 1 =====
+THE GOVERNMENT OF THE GAMBIA
+INTEGRATED HOUSEHOLD SURVEY
+2020
+Volume II
+Prevalence and Depth of Poverty
+The Gambia Bureau of Statistics (GBoS)
+Banjul, The Gambia
+December 2022
+
+
+===== PAGE 2 =====
+ii
+Table of Contents
+LIST OF FIGURES ............................................................................................................................... iv
+LIST OF ANNEXES ...............................................................................................................................v
+ABBREVIATIONS AND ACRONYMS ..............................................................................................vi
+FOREWORD ........................................................................................................................................ vii
+ACKNOWLEDGEMENTS ................................................................................................................ viii
+EXECUTIVE SUMMARY ................................................................................................................. viii
+Chapter 1 - BACKGROUND, SURVEY METHODOLOGY AND ORGANISATION ..................1
+1.1 Introduction...........................................................................................................................1
+1.2Socio-economicEnvironment.........................................................................................................3
+1.3ObjectivesoftheIntegratedHouseholdSurvey(IHS)....................................................................3
+1.4SamplingandCoverageoftheSurvey............................................................................................4
+1.4.1 SamplingFrame....................................................................................................................4
+1.4.2SampleSizeandAllocation......................................................................................................5
+1.4.3.SampleSelectionProcedures....................................................................................................8
+1.4.5Surveyinstruments..................................................................................................................13
+1.5Trainingofsurveyteams...............................................................................................................15
+1.6SurveyOrganization......................................................................................................................16
+1.7 DataCollection.........................................................................................................................16
+1.8 DataProcessing.........................................................................................................................16
+Chapter 2 - POVERTY CONCEPTS ..................................................................................................18
+2.1 PovertyMeasures.........................................................................................................................18
+2.1.1PovertyHeadcountIndex........................................................................................................18
+2.1.2 PovertyGapIndex..................................................................................................................19
+2.1.3PovertySeverityIndex...........................................................................................................19
+2.2InequalityMeasures......................................................................................................................19
+2.2.1 GiniCoefficient..................................................................................................................20
+2.2.2ThePalmaIndex.....................................................................................................................21
+2.2.3TheDecileRatio.....................................................................................................................21
+Chapter 3 - POVERTY MEASUREMENT ........................................................................................23
+3.1DefinitionandConstructionofWell-being...................................................................................23
+3.1.1AggregationofFoodConsumptionExpenditure.....................................................................24
+3.1.2AggregationofNon-foodConsumptionExpenditure.............................................................24
+3.1.3Exclusionstowelfareaggregate..............................................................................................25
+
+===== PAGE 3 =====
+iii
+3.1.4 Changessince2015/16.........................................................................................................25
+3.2 FoodBasket.........................................................................................................................26
+3.3 Povertylines.........................................................................................................................28
+3.4AdjustmentsforPriceDifferencesandHouseholdSize................................................................29
+Chapter 4 – OVERVIEW OF EXPENDITURE PATTERNS ..........................................................30
+4.1 Introduction.........................................................................................................................30
+4.2FoodExpenditurebySource.........................................................................................................30
+4.3SourcesofFoodbyExpenditureDecile........................................................................................31
+4.4FoodConsumptionbyCOICOPclassification.............................................................................31
+4.5Foodandnon-foodexpenditure....................................................................................................35
+4.6HouseholdConsumptionPatterns..................................................................................................33
+Chapter 5 – POVERTY MAIN FINDINGS ....................................................................................... 35
+5.1 Introduction.........................................................................................................................35
+5.2Comparabilitywith2015/16IHS..................................................................................................35
+5.3 Absolutepoverty.........................................................................................................................36
+5.3.1Nationalpovertyestimates......................................................................................................36
+5.3.2PovertybyGeographicalLocation..............................................................................................38
+5.3.3PovertyGapandPovertySeverityIndex.................................................................................39
+5.3.4Districtabsolutepovertyfor2020...........................................................................................40
+5.4 ExtremePoverty.........................................................................................................................42
+5.5 FoodInsecurity.........................................................................................................................44
+Chapter 6 – MEASURES OF INEQUALITY ....................................................................................46
+6.1 Gini.........................................................................................................................46
+6.2Expendituresharedistributionbywealth.......................................................................................46
+6.3 ThePalmaIndex.........................................................................................................................47
+6.4DecileDispersionRatio..................................................................................................................48
+Chapter 7 - CONCLUSIONS AND POLICY RECOMMENDATIONS .........................................49
+Conclusions.........................................................................................................................................49
+PolicyRecommendations....................................................................................................................50
+REFERENCES ......................................................................................................................................51
+ANNEXES ..............................................................................................................................................53
+
+===== PAGE 4 =====
+iv
+LIST OF TABLES
+Table1:PovertySurveysConductedinTheGambia................................................................................................................2
+Table2:DistributionofEAsandhouseholdsinTheGambia2013Censussamplingframe...................................................5
+Table3:AveragenumberofhouseholdsperEAandaveragehouseholdsize,byLGAandurban/ruralareas.......................5
+Table4:AllocationofsampleEAsandhouseholdsfor2020IHSbydistrict,urbanandruralstrata......................................7
+Table5:FoodBasketofthePoorest30-55PercentilesPopulation,2020..............................................................................26
+Table6:SelectedimplementationapproachesofCaloriesforsomecountries......................................................................27
+Table7:Povertylines,2020....................................................................................................................................................28
+Table8:FoodandNon-fooddeflators,2020..........................................................................................................................29
+Table9:FoodSharesbyKeyComponentsbyAreaofResidenceandLocalGovernmentArea,2020.................................30
+Table10:FoodSharesbyKeyComponentsandExpendituredecile,2020...........................................................................31
+Table11:ConsumptionSharesonFoodbyBroadCOICOPClassification,AreaofResidenceandLocalGovernmentArea,
+2020................................................................................................................................................................................33
+Table12:ConsumptionFoodSharesbyBroadCOICOPClassificationandExpenditureDecile,2020...............................34
+Table13:MeanMonthly-DeflatedExpenditure(GMD)byKeyComponents,AreaofResidenceandLocalGovernment
+Area,2020......................................................................................................................................................................31
+Table14:Meanmonthly-deflatedexpenditure(GMD)bykeycomponentsbyPerCapitaExpenditureDecile,2020.........32
+Table15:PercentageShareofConsumptionbyKeyComponents,AreaofResidenceandLocalGovernmentArea,202033
+Table16:PercentageShareofConsumptionbyKeyComponentsbyExpenditureDecile,2020.........................................34
+Table17:PercentChangeofPovertyandNumberofPoor,2015/16and2020....................................................................37
+Table18:PovertyMeasureTrendsandNumberofthePoorbyAreaofResidenceandLocalGovernmentArea,2015/16
+and2020.........................................................................................................................................................................39
+Table19:ExtremePovertybyAreaofResidenceandLocalGovernmentArea,2015/16and2020....................................43
+Table20:FoodPovertybyLocalGovernmentArea,2020....................................................................................................45
+Table21:GiniindexbyAreaofResidenceandLGA,2010,2015/16,and2020..................................................................46
+Table22:MonthlyExpenditureShareDistributionbyWealthquintiles,2020.....................................................................47
+Table23:PalmaRatiobyAreaofResidenceandLocalGovernmentArea,2020.................................................................47
+Table24:DecileDispersionRatiobyAreaofResidenceandLocalGovernmentArea,2020..............................................48
+LIST OF FIGURES
+Figure1:IllustrationoftheLorenzCurve..............................................................................................................................20
+Figure2:NationalPoverty(%)andNumberofPoor(millions),2015/16and2020..............................................................36
+Figure3:Rural-urbanPoverty(%),2015/16and2020...........................................................................................................37
+Figure4:AreaAbsolutePoverty(%)byAreaofResidenceandLocalGovernmentArea,2015/16and2020....................38
+Figure5:ShareofAbsolutePoorbyLocalGovernmentArea,2015/16and2020................................................................39
+Figure6:DistrictMountainofAbsolutePoverty(%),2020..................................................................................................41
+
+===== PAGE 5 =====
+v
+LIST OF ANNEXES
+A.1:FoodExpenditures(deflated)ComponentsbyAreaofResidence,LocalGovernmentArea,DistrictandExpenditure
+Decile,2020....................................................................................................................................................................53
+A.2:FoodSharesbyKeyComponentsbyAreaofResidence,LocalGovernmentAreaandDistrict,2020........................55
+A.3:MeanMonthlyFoodandNon-foodExpenditure(deflated)byAreaofResidence,LocalGovernmentAreaand
+District,2020..................................................................................................................................................................57
+A.4:MeanPercentageShareofConsumptionbyAreaofResidence, LocalGovernmentAreaandDistrict,2020............59
+A.5:AbsolutePovertybyAreaofResidence,LocalGovernmentAreaandDistrict,2020....................................................1
+A.6:GiniIndexbyAreaofResidence,LocalGovernmentAreaandDistrict,2020...............................................................3
+A.7:PalmaRatiobyAreaofResidence, LocalGovernmentAreaandDistrict,2020...........................................................4
+A.8:DecileRatioDispersionbyAreaofResidence,LocalGovernmentAreaandDistrict,2020.........................................6
+
+===== PAGE 6 =====
+vi
+ABBREVIATIONS AND ACRONYMS
+CBEMP CapacityBuildingforEconomicManagementProject
+CBN Cost-of-BasicNeeds
+COICOP Classificationofindividualconsumptionbypurpose
+CPI ConsumerPriceIndex
+EAs EnumerationAreas
+FAO FoodandAgricultureOrganization
+FGT Foster-Greer-Thorbecke
+GBoS GambiaBureauofStatistics
+GoTG GovernmentofTheGambia
+GMD GambianDalasi
+IHS IntegratedHouseholdSurvey
+LGA LocalGovernmentArea
+MICS MultipleIndicatorClusterSurvey
+NSO NationalStatisticsOffice
+Pα=0 Povertyheadcountindex
+Pα=1 PovertydepthIndex
+Pα=2 PovertyseverityIndex
+PPS ProbabilityProportionaltoSize
+PSUs PrimarySamplingUnits
+SDGs SustainableDevelopmentGoals
+SNA SystemofNationalAccounts
+UNDP UnitedNationsDevelopmentProgramme
+UNICEF UnitedNationsChildren’sFund
+WB WorldBank
+WFP WorldFoodProgramme
+WHO WorldHealthOrganization
+
+===== PAGE 7 =====
+vii
+FOREWORD
+The greatest challenge ofany country istoreduce the widespread problem of poverty. The Gambia is
+no exception and it has been a difficult task monitoring progress because of lack of reliable and
+adequatedata. The Gambia Bureauof Statistics(GBoS) hasundertakenIntegrated HouseholdSurveys
+(IHSs) since 2003/04. However, the release of the findings of the Integrated Household Survey
+conductedbyGBoSin2020isanimportantmilestonefortheGovernmentofTheGambia.
+Since the IHS is an extensive survey and detailed in its coverage of various topics, it serves as a good
+basis for in-depth analysis of living standards in the country and lends itself to the monitoring,
+evaluation and analysis of poverty. The survey was designed to provide district-level estimates unlike
+the previous surveys (2003/04 and 2010), which were only representative at the Local Government
+Area level. It is the desire of the Government to conduct similar surveys every 3 years to monitor
+progress effectively. The main objective of thesurvey is toprovide timely and reliable information on
+welfare and socio-economic indicators at various levels such as national; urban-rural; LGA and
+districts as well as disaggregated by sex. An important aspect of the IHS 2020 is that it will be the
+baseline for many socio-economic indicators. In-between the integrated household surveys, is a desire
+toconductlightpovertysurveystomonitorprogress.
+The survey provides users with a dataset that would allow in-depth analysis to inform policy making.
+The survey highlights an understanding of the living standards of the population, while at the same
+time serving the needs of planning and monitoring progress towards attainment of the Gambia’s
+development goals and at the international level, the Sustainable Development Goals (SDGs). Among
+other crucial indicators, the information includes poverty and income inequality, demographic
+characteristics, health, education, credit and loan, consumption and asset ownership, agriculture, and
+housing and environment among others. It is anticipated that users will make use of the results
+presentedtodesignpoliciesandprogrammesthatwillimprovethelivingconditionsofthepoor.
+Special thanks to the GBoS staff, particularly the Statistician General for their dedication towards
+production of this IHS report, which is among the many reports scheduled for production from this
+roundofIHS.
+The 2020 Integrated Household Survey (IHS 2020) was funded by the Government of The Gambia
+(GoTG), the World Bank (WB), United Nations Development Programme (UNDP), United Nations
+Children’s Fund (UNICEF), Food and Agricultural Organization (FAO), World Food Programme
+(WFP), World Health Organization (WHO) and implemented by the Gambia Bureau of Statistics
+(GBoS).
+SeedyKMKeita
+Minister of Finance and Economic Affairs
+
+===== PAGE 8 =====
+viii
+ACKNOWLEDGEMENTS
+The implementation of the Integrated Household Survey (IHS) was a success following cooperation
+from several partners who provided technical, moral and financial support. Furthermore, I would like
+toacknowledgetheGambiaBureauofStatisticsCouncilfortheirtirelesssupport.
+The technical working committee that has overseen the work of the IHS deserves special thanks for
+working tirelessly on this exercise. These include the ministries, department and agencies and
+developmentpartnerswhotirelesslyworkedthroughthesurveydesign.
+A special thank you goes to UNDP Country Office for initiating the survey by providing the funds to
+start this process. GBoS benefitted from technical support from World Bank throughout the design,
+implementationanddata analysisoftheIHS.Furthermore, all ministries,department andagenciesand
+developmentpartnerswhoprovidedfeedbackonthesurveyinstrumentsarehighlyappreciated.
+Thisreport wascompiledbya team ofGBoS Officials—AbdouSanyang, AlimouJallow,AwaNagib,
+BubaJadama,EbrimaSuso,FatouJobarteh,IsatouBadjie,KutubHydara,LaminKanteh,MamaJarju,
+Mariama Davies, Mawdo Gibba, Mohammed L Janneh, Muhammed I Jaiteh, Omar CF Kebbeh, Pa
+Ousman Ceesay and Sanna Manjang. Special thanks also goes to Alieu Saho for reviewing and
+providingvaluablecommentstothereports.
+We would like to thank Dr. Sering Touray (Economist) and Rose Mungai (Senior
+Economist/Statistician) of the World Bank, Washington DC for providing exceptional technical
+guidanceandcapacitybuildingoftheGBoSteamintheareaofpovertyanalysis.
+NyakassiMBSanyang
+Statistician General
+
+===== PAGE 9 =====
+ix
+EXECUTIVESUMMARY
+This report focuses on the well-being of the population of The Gambia in respect to whether they can
+meet their basic food and non-food commodities for a decent standard of living. Poverty lines were
+derivedfromthe2020IHSdatausingtheCost-of-BasicNeeds(CBN)method,wherethefoodpoverty
+line, based on the monthly cost of meeting 2400 kilo-calories per person per day, was estimated at
+GMD 982.9 for both urban and rural areas. The absolute poverty line (food and non-food) was
+obtained by adjusting the food poverty line iteratively by increments of +/-1 per cent up to +/-10 per
+cent. The median of the non-food iterations was added to the food poverty line to derive the absolute
+povertyline.Severalmethods1toderivethenon-foodpovertylineweretestedforrobustness.
+Commodities included in the food and non-food consumption were mostly purchased by households,
+but also included the value of own produce consumed as well as gifts. The absolute poverty line was
+estimated at GMD 2,236.85 per person per month. The extremely poor are those whose consumption
+expenditure on food and non-food is less than the cost of the food basket (GMD 1,428.17) and those
+whoseconsumptionexpenditureisbelowGMD2,236.85asabsolute.
+The poverty measures used in the analysis are Foster-Greer-Thorbecke (FGT) class of decomposable
+poverty measures. They are the headcount ratio, which is the proportion of the population living in
+povertyor fallingbelow theabsolutepovertyline,thepoverty gapindex,whichmeasuresthedepth of
+poverty suffered by the population—i.e., how far the poor are from the poverty line, and the squared
+povertygapindex,whichmeasurestheseverityofpoverty.
+Main findings
+ Food purchases account for the largest share of total food consumption expenditure. This
+accounts for 71.3 per cent of total food share. By residence, the proportion of food purchased
+ishigherintheurbanthanintheruralareas(75.2%and63.8%respectively).
+ Food consumed away from home are 5.7 times higher in the urban than in the rural areas.
+Banjulhasthelargestshareat18.7percentcomparedtothenationalaverageof7.8percent.
+ Average monthly household expenditure in Gambia is GMD8,848.1 whilst the mean monthly
+per capita consumption expenditure is GMD4,047.6. Regional differences exist with Banjul
+having the highest per capita expenditure of GMD6,475.5 whilst Kuntaur has the lowest
+GMD1,854. The average annual household expenditure isslightly over two times higher inthe
+urban (GMD4,986.7) than in the rural areas (GMD2,219.9) even though the household size in
+theruralareastendstobelargerthanthatoftheurbanareas(9.5vs6.0).
+1 Methodology for Poverty Analysis—The Gambia (forthcoming) a detailed methodological paper. Three methods
+namely:Regressionmethodforsetofvariables,Engel’scurveandtheRavallionnon-parametric
+
+===== PAGE 10 =====
+x
+ Food expenditure accounts for about three-fifth of total household expenditure (58.5 %).
+Expenditure on housing amounts to an average of 6.7 per cent of total household expenditure.
+Expenditure on housing is highest in Kanifing (8.2 %), followed by Brikama (7.2 %) and
+Banjul(6.9%)comparedtoallotherLGAs.
+ Absolute poverty increased from 48.6 per cent in2015/16 to 53.4per cent in 2020. In absolute
+terms,however, thenumberofpeoplelivinginpovertyincreasedfrom 0.94millionin2015/16
+to1.08million,additionalof 148,091people.
+ Poverty was higher in rural than in urban areas 76.7 per cent and 34.4 per cent respectively in
+2020. Conversely, in 2015/16, rural poverty was estimated at 69.5 per cent and urban poverty
+31.6 per cent. This shows an increase of 7.2 percentage points in rural poverty and an increase
+of3.8percentagepointsinurbanpovertyin2020.
+ A change in the prevalence of poverty has been observed at district level comparing the
+2015/16 and 2020 surveys. In 2015/16, Niamina West and Foni Bondali were the poorest
+districts with 88.1 per cent and 87.6 per cent respectively. Whilst in 2020, the poverty
+prevalence rate was highest in the district of Sabach Sanjal with 90.4 per cent followed by
+Niamina Dankunku with 89.5 per cent. Meaning there is a shift in the prevalence of poverty
+from Janjanbureh LGA to Kerewan; however, Janjanbureh still has one of the poorest districts
+in the country. The poverty rates were lowest in Kombo North district in both 2015/16 and
+2020with30percentand39.8percentrespectively.
+ KuntaurLGAhadthehighestpovertyheadcountratio—86.3percentcomparedtootherLGAs.
+For example, the headcount ratio was 71.1 per cent for Basse LGA, 48.3 per cent for Brikama
+and 7.6 per cent for Banjul. Mansakonko, Kerewan, Kuntaur and Basse LGAs saw an increase
+inpovertyratesbetween2015/16and2020.
+ While poverty increased in Mansakonko, Kerewan, Kuntaur and Basse LGAs, the poverty gap
+index also went up, implying that those living in poverty in 2020 were not better off than in
+2015/16—the resource shortfall is higher and it will take more financial resources to move
+thoselivinginpovertyabovethepovertyline.
+ Extreme poverty increased from 20.8 per cent in 2015/16 to 26.3 per cent in 2020. Disparities
+existinthewelfarelevelsofthepeoplelivinginextremepoverty.
+ Variations in intensity exist in the welfare of the people living in extreme poverty. This is
+indicated by the overall poverty severity index or squared poverty gap index of 3.1 per cent at
+the national level, 5.4 per cent, and 1.1 per cent in rural and urban areas respectively in 2020.
+
+===== PAGE 11 =====
+xi
+While these values are higher compared to 2015/16, there remain wide variations in intensity
+amongtheextremelypoorpeopleatthelevelofLGAswithKuntaurhavingthehighestsquared
+poverty gap index value followed by Kerewan. Variation among the extremely poor people in
+Banjulisalmostnon-existentwhileKanifingLGAregisteredavalueof0.3.
+ Compared to 2015/16, the squared poverty gap index has increased significantly at national as
+well as sub-national levels.At national level thesquared poverty gapindex in2015/16was 1.8
+and rose to 3.1 in 2020, while Kerewan LGA for example saw its squared poverty gap index
+increasedfrom3.9percentin2015/16to8.6percentin2020.
+ Inequalitiesasmeasured bytheGini index hasremainedat 0.388withslight increase observed
+for both rural and urban areas. Brikama, which has the largest population increase in the last
+decadehasthelargestGiniindex.
+ Regardingwealth concentrationasmeasuredbythePalmaIndex (that istheratiooftherichest
+10per cent of thepopulation's share of consumptionexpendituredivided by thepoorest 40 per
+cent's share) shows that the top 10 per cent of the population has disproportionate share of
+consumptionexpenditure.
+
+===== PAGE 12 =====
+1
+Chapter 1 - BACKGROUND, SURVEY METHODOLOGY AND
+ORGANISATION
+1.1 Introduction
+Household surveys are an important source of information for planning, monitoring and evaluation of
+national and international development frameworks, and for policy decision-making. To monitor the
+performance and outcomes of policy interventions, The Gambia Bureau of Statistics (GBoS) developed
+a national survey frame, which is used as a tool for information gathering from a representative sample
+of households. This is critical for the evaluation of progress made in the country over the years and
+challengesthatrequireremedies.
+The Integrated Household Survey (IHS) and Multiple Indicator Cluster Survey (MICS) are the major
+household surveys that are regularly conducted by The Gambia through GBoS. The first, second and
+third IHSs were conducted in 2003/04, 2010, and 2015/16 respectively. The results of the IHSs have
+been key inputs in the measurement of poverty at the national and sub-national levels as well as
+providingvaluableinformationintheevaluation ofchanging conditionsofhouseholds.Theinformation
+has provided government and stakeholders with indicators (mostly on poverty and vulnerability to food
+insecurity) to enable evidence-based policy formulation and to monitor progress towards national and
+internationaldevelopmentframeworks.
+This report presents the results for the fourth round of IHS that was conducted from February 2020 to
+January 2021. It is important to note that the third IHS (2015/16) had a sample size of 13,340
+householdswiththesamplingdoneatthedistrictlevel.Similarly,the2020IHSprovidesestimatesatthe
+districtlevelwitharepresentativesamplesizeof14,248households.
+Eight rounds of household surveys data on poverty have been collected inThe Gambia since 1989. The
+1989 survey formed a benchmark for the subsequent surveys but there is no readily available
+information on that survey. The first Integrated Household Survey (IHS 2003/04) was designed and
+conducted by the then Central Statistics Department with technical and financial assistance from World
+Bank (WB) through the Capacity Building for Economic Management Project (CBEMP). The primary
+objectivesofthestudyweretomonitorthedeterminantsofpovertyanditsdynamics,assistTheGambia
+Government and other policy makers and planners with the necessary socio-economic data for poverty
+monitoring and policy formulation. Furthermore, the survey was to provide new weights for the
+Consumer Price Index (CPI) and to provide the necessary data to update the System of National
+Accounts (SNA) that led to the shift from SNA 1968 to SNA 1993. The second IHS (IHS 2010) made
+provisionforimportant dataonhouseholdincome,consumptionexpenditureandexpenditurepatternsat
+nationalandsub-nationallevels.

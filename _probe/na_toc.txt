@@ -1,0 +1,439 @@
+
+
+===== PAGE 1 =====
+1
+ 
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+$
+
+===== PAGE 2 =====
+2
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+Vision Statement
+“To be a high performance institution in 
+quality statistics delivery”
+Core Values
+  Integrity
+ 
+  Excellent Performance
+  Accuracy
+  Team Work
+  Accountability
+  Transparency
+Mission Statement
+“Leveraging on partnerships and innovative 
+technologies, to produce and disseminate 
+relevant, quality, timely statistics and spatial 
+data that are fit-for-purpose in accordance 
+with international standards and best 
+practice”
+
+===== PAGE 3 =====
+3
+ 
+Namibia Statistics Agency
+P .O. Box 2133, FGI House, Post Street Mall,
+Windhoek, Namibia
+Tel: +264 61 431 3200
+Fax: +264 61 431 3253
+Email: info@nsa.org.na
+www.nsa.org.na
+
+===== PAGE 4 =====
+4
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+Contents
+Contents ..............................................................................................................................................................................4
+List of Figures .......................................................................................................................................................................6
+List of Tables ........................................................................................................................................................................7
+Foreword    .........................................................................................................................................................................10
+Acronyms ...........................................................................................................................................................................11
+Executive Summary ............................................................................................................................................................12
+1. Survey Methodology ......................................................................................................................................................16
+1.1 Introduction    ...................................................................................................................................................................16
+1.2 Survey Objectives .............................................................................................................................................................16
+1.3 Sample Design...................................................................................................................................................................16
+1.4 Definitions .........................................................................................................................................................................18
+1.5 Response Rate...................................................................................................................................................................20
+1.6 Consultation With Stakeholders  ......................................................................................................................................21
+1.7 The Questionnaires ...........................................................................................................................................................21
+1.8 Pilot Survey  ......................................................................................................................................................................22
+1.9 Field Organization  ............................................................................................................................................................23
+1.10 Training ............................................................................................................................................................................23
+1.11 Survey Publicity and Advocacy .......................................................................................................................................24
+1.12 Data Collection ................................................................................................................................................................24
+1.13 Survey Monitoring (Data Quality Control) .....................................................................................................................24
+1.14 Data Processing  ..............................................................................................................................................................25
+1.15 In-field Automated listing and Sampling Program ........................................................................................................26
+1.16 Case Management Program ..........................................................................................................................................26
+1.17 Data Entry  ......................................................................................................................................................................26
+1.18 Data Synchronization  .....................................................................................................................................................26
+1.19 Post Data Processing Programs ......................................................................................................................................27
+1.20 Data Validation ................................................................................................................................................................27
+1.21 Other Checks...................................................................................................................................................................28
+1.22 Data Analysis ...................................................................................................................................................................31
+2. Demographic Characteristics ..........................................................................................................................................32
+2.1 Households and Population .............................................................................................................................................32
+2.2 Population by Age and Sex ...............................................................................................................................................33
+2.3 Households and Orphanhood ..........................................................................................................................................37
+
+===== PAGE 5 =====
+5
+Contents
+3. Housing and Utilities ......................................................................................................................................................42
+3.1 Types of Dwelling Units ....................................................................................................................................................42
+3.2 Materials Used for Dwellings ...........................................................................................................................................48
+3.3 Type of Tenure ..................................................................................................................................................................50
+3.4 Sources of Energy .............................................................................................................................................................51
+3.5 Main Source of Drinking Water ........................................................................................................................................54
+3.6 Disposal of Child Stools.....................................................................................................................................................60
+3.7 Selected Indicators on Housing Condition.......................................................................................................................60
+4. Access to Services ..........................................................................................................................................................62
+4.1 Time to Drinking Water ....................................................................................................................................................62
+4.2 Distance to Health Facilities .............................................................................................................................................64
+4.3 Distance to Banking Facilities ...........................................................................................................................................64
+4.4 Distance to Public Transport ............................................................................................................................................65
+4.5 Distance to Primary School ..............................................................................................................................................66
+5. Education .......................................................................................................................................................................68
+5.1 Literacy ..............................................................................................................................................................................68
+5.2 Mode of Transport to School ...........................................................................................................................................69
+5.3 Age at Enrolment in Primary School ................................................................................................................................70
+5.4 Cost of Education ..............................................................................................................................................................70
+6. Health ............................................................................................................................................................................72
+6.1 Type of Chronic Illness ......................................................................................................................................................72
+6.2 Disability ............................................................................................................................................................................75
+7. Main Source of Income ..................................................................................................................................................76
+8. Household Indebtedness ................................................................................................................................................80
+8.1 Types of Debt ....................................................................................................................................................................81
+9. Ownership of and access to assets .................................................................................................................................82
+9.1 Ownership of and Access to Selected Assets ..................................................................................................................82
+10. Annual Consumption ....................................................................................................................................................94
+10.1 Annual Consumption  .....................................................................................................................................................95
+11. Distribution of annual consumption ............................................................................................................................100
+11.1 Consumption Groups ...................................................................................................................................................100
+11.2 Poverty and Inequality..................................................................................................................................................104
+11.3 The GINI-Coefficient .....................................................................................................................................................107
+Appendix 1: Detailed Tables ..............................................................................................................................................108
+Appendix 2: The Sample Weights ......................................................................................................................................114
+Appendix 3: Estimation .....................................................................................................................................................120
+Appendix 4: Sampling Errors .............................................................................................................................................122
+
+===== PAGE 6 =====
+6
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+Figure 1.14.1 NHIES data management and processing process .........................................................................................25
+Figure 1.16.1 Fieldwork Team data flow .............................................................................................................................26
+Figure 1.19.1 Primary - Post Data Processing data flow ......................................................................................................27
+Figure 1.21.1 2015/2016 NHIES-based population pyramid ...............................................................................................29
+Figure 1.21.2 Age heaping, Namibia, 2015/2016 ................................................................................................................30
+Figure 2.1 Changes in average household size by urban/rural area ....................................................................................33
+Figure 3.4.1 Proportion of households that are not using electricity or gas for cooking by urban/rural areas  ...................54
+Figure 3.5.1 Proportions of Households with access to safe water by region .....................................................................56
+Figure 3.5.2 Households with stagnant, flowing or other main source of drinking water ...................................................57
+Figure 3.5.3 Percentage of Households that use bush/no toilet by urban/rural areas. .......................................................59
+Figure 5.1.6 Households receiving outside financial assistance for education ....................................................................71
+Figure 8.1.1 Distribution of indebted households by type of debt ......................................................................................81
+Figure 8.1.2 Component (%) of household debt .................................................................................................................81
+Figure 9.1.1 Percentage of households that own a radio by region and urban/rural, 1993/1994, 2003/2004-2009/2010, 
+2015-2016 ..........................................................................................................................................................................92
+Figure 9.1.2 Percentage of households that own a telephone by region and urban/rural, 1993/1994, 2003/2004, 
+2009/2010, 2015/2016 .......................................................................................................................................................92
+Figure 9.1.3 Percentage of households that own a motor vehicle by region and urban/rural, 1993/1994, 2003/2004-
+2009/2010, 2015-2016 .......................................................................................................................................................93
+Figure 10.1.1 Annual household consumption by region....................................................................................................96
+Figure 10.1.2 Monthly per capita consumption (N$), 2003/2004 to 2015/2016 .................................................................99
+Figure 11.2.1 Incidence of Poverty by Sex of head of household .......................................................................................106
+Figure 11.2.2 Incidence of Poverty by Urban and Rural Areas ...........................................................................................106
+Figure 11.2.3 Distribution of Poverty by Regions ...............................................................................................................107
+Figure 11.3.1 Lorenz diagram for income distribution among the population in Namibia .................................................107
+List of Figures
+
+===== PAGE 7 =====
+7
+List of Tables
+Selected Indicators, 1993/1994-2015/2016 ........................................................................................................................15
+Table 1.3.1 Institutions and population not covered by the NHIES 2015/2016 ...................................................................17
+Table 1.5.1 Response rate by region ...................................................................................................................................21
+Table 1.9.1 Number of Field staff by regions and quarters .................................................................................................23
+Table 1.21.1 Measuring age heaping – the Whipple index .................................................................................................30
+Table 2.1 Households and Population by urban/rural and region  ......................................................................................32
+Table 2.2.1 Total Population by sex and age group .............................................................................................................33
+Table 2.2.2 Population in urban areas by sex and age group ..............................................................................................34
+Table 2.2.3 Population in rural areas by sex and age group ................................................................................................35
+Table 2.2.4 Population by sex and citizenship.....................................................................................................................36
+Table 2.2.5 Population 12 years and above by marital status and urban/rural area ...........................................................36
+Table 2.3.1 Households by sex of head, urban/rural and region .........................................................................................37
+Table 2.3.2 Households and population by main language spoken in the households ........................................................38
+Table 2.3.3 Households with at least one orphaned member aged below 18 years by urban/rural and region ..................38
+Table 2.3.4 Children below 18 years and percentage of orphans by urban/rural and region ..............................................39
+Table 2.3.5 Households headed by orphans, sex of orphans and region .............................................................................39
+Table 2.3.6 Households by percentage of orphans in the household and region and urban/rural areas .............................40
+Table 2.3.7 Households by percentage of orphans in the household, urban/rural areas and sex of head of household .....41
+Table 3.1.1 Households type of dwelling  and  region and urban/rural areas .....................................................................42
+Table 3.1.2 Households by type of dwelling, urban/rural areas and sex of head of household ..........................................43
+Table 3.1.3 Households by type of dwelling and main language spoken in the household .................................................44
+Table 3.1.4 Households by type of dwelling, household composition and orphanhood .....................................................44
+Table 3.1.6. Households by type of dwelling and main source of income ...........................................................................45
+Table 3.1.7 Households by type of dwelling and percentile group after adjusted per capita income ..................................46
+Table 3.1.8 Average number of persons per room by region and urban/rural areas ...........................................................47
+Table 3.1.9 Distribution of dwellings ownership titles by type of dwelling .........................................................................47
+Table 3.2.1 Households by main material used for roof and region and urban/rural areas ................................................48
+Table 3.2.2 Households by main material used for wall and region and urban/rural areas ................................................49
+Table 3.2.3 Households by main material used for floor and region and urban/rural areas ...............................................50
+Table 3.3.1 Households by type of tenure and region and urban/rural areas .....................................................................51
+Table 3.4.1 Households main source of energy for cooking by region and urban/rural areas .............................................52
+Table 3.4.2 Households by source of energy for lighting and region and urban/rural areas ...............................................52
+Table 3.4.3 Households by source of energy for heating and region and urban/rural areas ...............................................53
+Table 3.5.1 Main source of drinking water by region and urban/rural areas ......................................................................55
+List of Tables
+
+===== PAGE 8 =====
+8
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+Table 3.5.2 Households by methods of purifying water for drinking, region and urban/rural areas ...................................57
+Table 3.5.3 Households by toilet facility, region and urban/rural areas ..............................................................................58
+Table 3.5.4 Households by method of child stool disposal, region and urban/rural areas. .................................................60
+Table 3.5.5 Households by selected indicators on housing condition, orphanhood and region and urban/rural areas .......61
+Table 4.1.1 Households by time to drinking water, region and urban/rural areas ..............................................................62
+Table 4.1.2 Households by distance to drinking water sources and percentile group after adjusted per capita income ..... 63
+Table 4.2.1 Households by distance to hospital/clinic, region and urban/rural areas .........................................................64
+Table 4.3.1 Households by distance to banking facilities, region and urban/rural areas .....................................................65
+Table 4.4.1 Households by distance to public transport, region and urban/rural areas ......................................................66
+Table 4.5.1 Households by distance to primary school, region and urban/rural areas ........................................................67
+Table 5.1.1 Population 15 years and above by sex, literacy, region and urban/rural areas. ................................................68
+Table 5.1.2 Population aged 15-24 years by sex, literacy and region and urban/rural areas ...............................................69
+Table 5.1.3 Mode of traveling to school .............................................................................................................................69
+Table 5.1.4 Age at first enrolment in primary by region ......................................................................................................70
+Table 5.1.6 Cost of education by expense category and region (average N$ per year) ........................................................71
+Table 6.1.1 Types of chronic illness in the population by region and urban/rural areas ......................................................73
+Table 6.1.2 Types of chronic Illness by age groups   ............................................................................................................74
+Table 6.1.3 Types of disabilities by urban/rural areas .........................................................................................................75
+Table 7.1.1 Households by main source of income, region and urban/rural areas ..............................................................76
+Table 7.1.2 Households by main source of income, urban/rural areas and sex of head of households ...............................77
+Table 7.1.3 Households by main source of income and main language spoken in the household .......................................77
+Table 7.1.4 Households by main source of income and percentile group after adjusted per capita income .......................78
+Table 7.5 Households with orphans by main source of income, region and urban/rural areas ...........................................79
+Table 8.1.1 Households by debt/outstanding loans, region and urban/rural areas ............................................................80
+Table 9.1.1 Households by ownership of/access to selected assets, region and urban/rural areas.....................................82
+Table 9.1.2 Households by ownership of/access to selected assets, sex of head of household and urban/rural areas .......84
+Table 9.1.3 Households by ownership of/access to selected assets and main language spoken in households ..................85
+Table 9.1.4 Households by ownership of/access to selected assets, household composition and orphan-hood ................87
+Table 9.1.5 Households by ownership of/access to selected assets and main source of income ........................................88
+Table 9.1.6 Households by ownership of/access to selected assets, after adjusted per capita income ...............................90
+Table 10.1.1 Annual consumption by region and urban/rural areas ...................................................................................95
+Table 10.1.2 Annual consumption by urban/rural areas and sex of head of household .....................................................96
+Table 10.1.3 Annual consumption by main language spoken in the household ..................................................................97
+Table 10.1.4 Annual consumption by main source of income .............................................................................................98
+List of Tables
+
+===== PAGE 9 =====
+9
+List of Figures
+Table 10.1.5 Annual consumption by percentile group and deciles after adjusted per capita income ................................99
+Table 11.1.1 Annual consumption by consumption group, region and urban/rural areas .................................................100
+Table 11.1.2 Annual consumption by consumption group, urban/rural areas and sex of head of household ....................101
+Table 11.1.3 Annual consumption by consumption group and main language spoken in the household ..........................102
+Table 11.1.4 Annual consumption by consumption group and main source of income .....................................................103
+Table 11.1.5 Annual consumption by consumption group and percentile group after adjusted per capita income ...........103
+Table 11.2.1 Namibia’s poverty lines (current ND/adult/month), 2003/04-2015/2016 .....................................................104
+Table 11.2.2 Selected inequality and poverty estimates, 2003/04-2015/2016 ..................................................................105
+Table 11.2.3 Incidence, depth and severity of poverty by category of poor persons, 2015/2016 .......................................105
+List of Tables
+
+===== PAGE 10 =====
+Foreword   
+Namibia has adopted a five-year 
+development cycle called National 
+Development Plans simply known 
+as NDPs as well as a long-term goal 
+of Vision 2030. However, for any 
+effective and meaningful planning 
+to take place, the Government and 
+other developmental stakeholders 
+need to have appropriate and correct 
+information on the socio-economic 
+status of the country. Relevant, quality 
+and timely data are required from 
+surveys such as the Namibia Household 
+Income and Expenditure Survey 
+(NHIES) as a specialised study that can 
+provide crucial statistics. In 2003/2004 
+it was decided to align the undertaking 
+of NHIES with the planning process of 
+NDPs and conduct the survey at five-
+year regular intervals.
+Therefore, information from NHIES 
+2015/2016 will be used to evaluate 
+and assess national development 
+plans to so see if the government is 
+achieving the intended developmental 
+objectives. Similarly, NHIES data is 
+needed to provide baseline data for 
+poverty and income indicators for the, 
+monitoring and evaluation of NDP5. 
+The survey also serves as one of the 
+main sources of indicators for the 
+Sustainable Development Goals (SDGs).
+The NHIES 2015/2016 was fully 
+financed by the Namibian Government 
+through the Ministry of Economic 
+Planning.
+ 
+I would like to thank all our stakeholders, 
+the media and all participating 
+households whose co-operations were 
+vital to the success of the survey. My 
+gratitude also goes to our international 
+partners, particularly the United States 
+Census Bureau through the USAID and 
+the World Bank (WB) for their technical 
+inputs to the survey.
+ALEX SHIMUAFENI
+STATISTICIAN-GENERAL
+"
+Relevant, quality 
+and timely data 
+are required from 
+surveys such 
+as the Namibia 
+Household Income 
+and Expenditure 
+Survey (NHIES) as 
+a specialised study 
+that can provide 
+crucial statistics.
+The NHIES 2015/2016 was fully financed by the Namibian 
+Government through the Ministry of Economic Planning sectoral 
+budget. The technical support in the area of data processing 
+during the development of data entry and listing applications 
+was provided by experts from the United States Census Bureau 
+who were financially supported by USAID. In addition, experts 
+from the World Bank (WB) provided technical expertise during 
+data analysis.
+I would like to thank all participating households whose co-
+operation was vital to the success of this survey. My gratitude 
+also go to the United States Census Bureau through the USAID 
+for their technical support in data entry applications, as well as 
+the World Bank (WB) for technical support in data analysis.
+10
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report
+
+===== PAGE 11 =====
+Acronyms
+APCI Adjusted Per Capita Income
+AU African Union
+CAPI Computer Assisted Personal Interviewing
+COICOP Classification of Individual Consumption by Purpose
+DRB Daily Record Book
+EA Enumeration areas
+HPP  Harambee Prosperity Plan 
+NDP National Development Plans (NDPs) 
+NDP4 Fourth National Development Plan
+NDP5 Fifth National Development Plan
+NHIES  Namibia Household Income and Expenditure Survey
+NSA Namibia Statistics Agency
+PPS Probability Proposal to Size
+PSU  Primary Sampling Unit 
+SADC Southern African Development Countries
+SDGs Sustainable Development Good(s)
+TV Television
+USAID United States Agency for International Development 
+WB World Bank
+11
+Acronyms
+
+
+===== PAGE 12 =====
+Executive Summary
+Background and Overview (Chapter 1)
+The main objective of the Namibia Household Income and 
+Expenditure Survey (NHIES 2015/2016) is to provide data 
+to measure the levels of living conditions of the Namibian 
+population, for example,  using actual patterns of consumption 
+and income, as well as a range of other socio-economic 
+indicators. Statistical information from this  survey will inform 
+planning and policy making processes  at national, regional 
+and  international levels in particular the implementation of  
+Fifth National Development Plan, SADC agenda,  AU Agenda 
+2063 and Sustainable Development Goals (SDGs). The NHIES 
+was designed to provide policy makers with reliable, up to 
+date and quality  statistics at national, regional levels as well as 
+rural urban disaggregated statistics for planning and decision 
+making purposes.
+A representative sample of 10368 households from 864 
+Primary Sampling Units (PSUs) was selected for the survey. 
+Data was collected  over a twelve months period consisting of 
+thirteen survey rounds.
+Two questionnaires (Form 1 and Form 2) were administered to 
+sampled households. While the data collection methodology 
+of the NHIES 2003/2004 and 2009/2010 has remained basically 
+the same, new  questions were added to the questionnaire 
+for 2009/2010 and 2015/2016  surveys in response to users’ 
+needs. Survey methodology is discussed in Chapter 1 of this 
+report. Furthermore, key summary highlights of each chapter 
+are provided under the following sections.
+Demographic Characteristics (Chapter 2)
+There were an estimated 544 655 private households during 
+the survey, with an estimated household population of 2 280 
+716. The majority of the population (53.1 percent) live in 
+rural areas, while 46.9 percent live in urban areas. A shift in 
+the households from rural to urban areas has been observed 
+since 2009/2010. Khomas is the most populated region with 
+17.5 percent of the total population, whereas Omaheke is 
+the least populated with 3.2 percent of the population. 
+The estimated average household size in Namibia is 4.2 
+persons. On average rural households are bigger than 
+urban households, 4.9 compared to 3.6 persons per 
+household respectively. The national average household 
+size has decreased from 4.7 persons in 2009/2010 to 4.2 in 
+2015/2016.
+Housing and Utilities (Chapter 3)
+The NHIES collected information on type of dwelling 
+categorised as follows: traditional dwelling, detached house, 
+semi-detached house, improvised house and flat as well as on 
+type of tenure or ownership. Overall, 33 percent of households 
+reported that they live in a traditional dwelling, compared to 
+31 percent in 2009/2010. Of all households 31 percent live in 
+a detached house, 6 percent in a semi-detached house and 
+3 percent in a flat. These three categories together can be 
+considered as modern housing. In rural areas, 66 percent of 
+households live in traditional dwellings compared to 5 percent 
+in urban areas. At national level 20 percent of households live 
+in improvised housing, which is a decrease from 24 percent in 
+2009/2010.Improvised housing in urban areas (30%) has not 
+changed since 2009/2010. The proportion has almost doubled 
+in rural areas between 2003/2004 and 2009/2010.
+Households were classified according to the type of tenure or 
+ownership of the dwelling. Land right certificate ownership 
+accounted for a large proportion of traditional dwellings, 
+followed by leasehold certificate with 72.7 and 61.5 percent 
+respectively. The tittle deed type of ownership accounted for 
+a high proportion of detached and semi-detached dwellings 
+with 64 and 12.6 percent respectively, compared to other 
+types of ownership.
+The survey also collected data on main source of drinking 
+water . Piped water is the main source of drinking water for 
+84 percent of all households, 8 percent reported a borehole 
+or protected well, less than 1 percent stagnant water and 
+2 percent flowing water . A larger proportion of urban 
+households, 98 percent, use piped water compared to rural 
+households that accounted for 69 per cent.
+The type of toilet at the disposal of households is one of the 
+important indicators of sanitation. The survey reported that 
+45 percent of households use flush toilet, 10 percent use pit 
+latrine, less than 1 percent use bucket toilet and 45 percent 
+use bush/no toilet. A large proportion of urban households 
+use flush toilet (70 percent), compared to rural households 
+(15 percent). The availability of modern toilet facilities has 
+improved only modestly over the past years. The percentage 
+of households using bush/no toilet has decreased slightly in 
+both urban and rural areas since 1993/1994.
+12
+Namibia Household Income and Expenditure Survey 
+(NHIES) 2015/2016 Report

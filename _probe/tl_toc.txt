@@ -1,0 +1,487 @@
+
+===== 0 =====
+ 
+  
+     
+ 
+National Statistics Directorate 
+General Directorate for Analysis & Research 
+Ministry of Finance 
+Timor-Leste 
+ 
+Timor-Leste Household Income and 
+Expenditure Survey 2011  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+
+===== 1 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        2 
+ 
+ 
+Table of contents 
+Table of contents 2  
+Abbreviations and acronyms 3  
+Foreword 4  
+Human resource table 6  
+Executive summary 7  
+1 Introduction 9  
+2 Survey design and preparations 10  
+2.1 Purpose 10  
+2.2 Duration 10  
+2.3 Early preparations 11  
+2.4 Pilot survey 12  
+2.5 Software development 12  
+2.6 Interviewer training 13  
+2.7 The delays 14  
+3 Sampling 15  
+4 Data collection and editing 19  
+5 Income and expenditure 21  
+5.1 Summary information about income and expenditure 22  
+5.2 More detailed information about income 32  
+5.3 More detailed information about expenditure - food 44  
+5.4 More detailed information about expenditure – non-food 61  
+5.5 More detailed information about expenditure – other costs 68  
+6 Associated statistical information 70  
+6.1 Age distribution 70  
+6.2 Education 72  
+6.3 Health 74  
+6.4 Employment 74  
+6.5 Fertility 76  
+6.6 Durable goods 78  
+6.7 Social security payments 79  
+6.8 Food security 79  
+6.9 Smoking 81  
+6.10 Use of various facilities and how to get there 81  
+References 83  
+Annex 1. Data archive 84  
+Annex 2. Questionnaire 86  
+ 
+ 
+===== 2 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        3 
+ 
+Abbreviations and acronyms 
+ADB 
+ASCII 
+Asian Development Bank 
+American Standard Code for Information Interchange 
+CPI Consumer Price Index 
+CSPro Census and Survey Processing (software package) 
+EA (Census)  enumeration area
+EC Commission of the European Union 
+GDP Gross Domestic Product 
+GPS Global Positioning System 
+HIES Household Income and Expenditure Survey 
+INE Instituto Nacional de Estatística (Mozambique) 
+LFS Labor Force Survey 
+MoF Ministry of Finance 
+NSD National Statistics Directorate 
+PASW Predictive analytics software (renamed IBM SPSS) 
+TL Team leader 
+TL-DHS Timo r-Leste Demographic and Health Survey
+TL-SLS Timor-Leste Standards of Living Survey 
+ToR Terms of reference 
+  
+ 
+  
+===== 3 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        4 
+ 
+Foreword 
+The Timor-Leste Household Income and Expenditure Survey 
+2011 is the first survey of this type ever conducted in the country. 
+It is also special in the sense that it was undertaken entirely by 
+the staff of the National Directorate of Statistics and funded from 
+national resources. Only limited and occasional technical 
+assistance was provided from abroad. 
+ 
+The survey was undertaken primarily to address two important 
+issues in the national statistical system. The first is the method of 
+calculating consumer price indices (CPI). For the CPI to be representative, it is necessary to 
+have reliable information about the expenditure patterns of households, in terms of food 
+items as well as other goods and services. In this respect expenditure means not just buying 
+for cash, but also consuming items that were self-produced or obtained as a gift. The results 
+of the HIES2011 will allow the basket of items included in the calculation of the CPI to be 
+brought up-to-date. 
+ 
+The second issue is the system of national accounts. Information about the financial flows 
+pertaining to private households is crucial in drawing up these accounts. As concerns 
+expenditure, private households currently account for over one-third of final national 
+consumption. In the income approach households are on the receiving end of compensation 
+for employees, income from household businesses (including farms) and benefits from 
+home ownership. A household income and expenditure survey will provide information on 
+all of these components of the system of national accounts. 
+ 
+Apart from these technical issues, the present report also makes important reading for those 
+who have a more general interest in the financial situation of households in Timor-Leste. 
+The difference between urban and rural areas is especially striking, with urban incomes (and 
+expenditures) considerably above those in the country side. Rural households derive their 
+incomes still mostly from cultivating crops and livestock. In the cities, wages and non-
+agricultural busines
+===== 4 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        5 
+ 
+deserve special mention. They braved bad roads, inclement weather and a tight work 
+schedule to collect the field data on schedule and – as was shown – with high quality. The 
+cooperation received from respondents turned out to be quite good, as usual in the NSD 
+program of statistical enquiries. Very few of the 4,800 households selected in the sample 
+refused participation in an interview that would take at least two hours of their time. 
+ 
+I would, thus, like to express my appreciation to the General Directorate for Analysis & 
+Research and the National Statistics Directorate for the successful implementation of this 
+project. Thanks go also to the numerous individuals who in any other capacity contributed 
+to the work. 
+ 
+We are grateful for the technical support by the European Union, extended through its 
+Delegation first, and later via the office of the National Authorizing Officer. 
+ 
+I wish the readers of this report a productive and enlightening reading experience. 
+ 
+ 
+Emilia Pires 
+Minister for Finance 
+ 
+ 
+ 
+ 
+ 
+  
+===== 5 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        6 
+ 
+Human resource table 
+ 
+Government Core 
+Team Antonio  Freitas 
+Director General for 
+Analysis and Research, 
+Ministry of Finance 
+ Elias dos Santos Ferreira Director, National Statistics 
+Directorate 
+Americo Soares Project Manager 
+Silvino Lopes Deputy Project Manager 
+Lourenço Soares Data Manager 
+Silvina Soares Finance Officer 
+Technical Assistance Arij  Dekker  European Union 
+Abdul Wahab  European Union 
+Supervisors Interviewers Data Entry Staff 
+Amelia da Conceicao 
+Fatima Abel  Petrus Francisca Xavier da Costa 
+Silva 
+Januario Ximenes Adina da Conceicao Neves Helena Gastao Pereira 
+Miguel  Pereira Apoliana Maria de Vasconcelos 
+Pinto 
+Teresinha de Araujo 
+Baptista  
+Anjelino Abreo da Silva 
+Field Editors Barbara Araujo Gomes Drivers 
+Armando da Costa Dilva  do Rosario Braz Domingos  Gomes Ferreira 
+Fernando Perreira Feliciano da Co sta Correia Flaminio Xavier 
+Martinho Figueredo 
+Gusmao Germano dos Anjos Marques Mausilo Marques 
+Mateus Pinheiro Helena So ares Mondego da Conceicao 
+Luisinha  Francisca Pereira 
+Manuel  Lopes 
+Martinho da Costa 
+Pascal Sereno dos Reis 
+Pedro Paulo 
+Jose Belino de Almeida 
+Jose da Costa 
+Josefa Barros Moniz 
+ 
+  
+===== 6 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        7 
+ 
+Executive summary 
+Many countries periodically conduct a household income and expenditure survey (HIES). 
+This type of household enquiry provides direct insight in the economic situation of 
+households. More importantly, by repeating the survey on a periodic basis, trends can be 
+discerned. This informs statistics users about whether households have improved their 
+economic situations over the intervening period, or possibly that they are now less well off 
+than before. Such trends are caused by economic developments that are not necessarily 
+under the control of policy makers. Nevertheless the effect of policy decisions can be 
+studied through a HIES, for example the result of measures intended to support 
+economically vulnerable segments of the population. 
+ 
+Timor-Leste never had a household income and expenditure survey before, but in January 
+2011 the first instance of this survey was started, to be conducted over an entire year. This 
+duration reduces the effects of seasonality on the results. The HIES was not just supposed to 
+provide results useful for monitoring economic wellbeing. It would also generate data for 
+the consumption side of national accounts and improve the composition of the baskets of 
+goods and services used in calculations of the CPI. 
+ 
+The survey was designed entirely in Timor-Leste, although obviously the experience from 
+other countries was taken into account in specifying the methodology. Funding also came 
+exclusively from national resources. Incidental technical assistance was provided by the 
+European Union. 
+ 
+The field work covered 4,800 private households throughout the national territory, about 1 
+out of every 40 private households. The District of Oecusse received a double sampling rate, 
+in order to produce statistically significant results for this isolated part of the nation. The 
+sample is sufficient to provide results at the national, urban/rural, and Oecusse levels with a 
+95% confidence interval for a maximum sampling error of 4.5%. 
+ 
+The HIES has generated a wealth of information whi
+===== 7 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        8 
+ 
+is caused by the mean value of income (“average”) being raised considerably by the 
+presence of a small number of rather high-income households. Median per capita income 
+comes to only $ 40 (urban: $ 64, rural: $ 32). In other words: half of the population lives on 
+$ 40 or less per person per month. 
+ 
+On the expenditure side the survey concludes that the mean monthly household expenditure 
+was $ 297 (urban: $ 532, rural $ 219). It should be considered that the equivalent rental 
+value of owned homes is counted as part of income as well as expenditure. Again, in urban 
+areas this accounts for over $ 110 of the monthly amount. 
+Taking into account household sizes, mean per capita expenditure comes to $ 49 (urban: $ 
+78, rural $ 38). Once again, the median expenditures are considerably lower than the mean 
+values. This happens because the mean value of expenditure (“average”) is pushed up by a 
+limited number of relatively high-spending households. Median monthly per capita 
+expenditure comes to only $ 34 (urban: $ 58, rural: $ 30).  
+The per capita expenditure is calculated to be lower than income at the median level by 10 
+to 15%. Explaining this requires further analysis. It might be a sign of the build-up of 
+household reserves outside official bank accounts or traditional savings schemes, but other 
+causes cannot yet be excluded. 
+Incomes and expenditures are reported in greater detail in Sections 5.2 to 5.5 of this report. 
+The economic situation of households has large consequences for their living conditions. 
+The HIES has looked into many demographic and social parameters, as accounted for in 
+Chapter 6. The associated statistical information reported there allows linking the current 
+survey into other statistical collections (Census, LFS, TL-DHS, TL-SLS…). It also permits 
+relating particular indicators in education, health, employment and food security to 
+economic factors. The present report has only made a modest start with this analysis.  
+===== 8 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        9 
+ 
+1 Introduction 
+The National Statistics Directorate (NSD) is responsible for national statistics in Timor-
+Leste. Its programme of data collection has been expanded with a Household Income and 
+Expenditure Survey (HIES), the field work for which was started on January 24, 2011. The 
+results complement statistical information that is already available from a number of other 
+surveys and Censuses of Population and Housing undertaken in July 2004 and in July 2010. 
+The results of the HIES will be of value especially for adjusting the basket of goods 
+constituting the basis for the CPI (consumer price index). They also have important 
+implication in constructing the national accounts. Furthermore, such data provide useful 
+information for poverty studies. 
+ 
+ 
+ 
+===== 9 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        10 
+ 
+2 Survey design and preparations 
+2.1 Purpose 
+The purpose of the survey is to obtain statistically useful information about the incomes and 
+expenditures of private households in Timor-Leste. In this context ancillary information is 
+collected about household composition, household members’ individual characteristics, the 
+housing situation, ownership of durable goods, access to facilities, and more. For details, 
+consult the English language questionnaire in Annex 2.  
+ 
+2.2 Duration 
+The NSD has had positive experiences with conducting special surveys over the course of 
+an entire year. If properly executed, this removes many of the problems associated with 
+seasonal effects. In countries attributed with a climate that varies considerably over the year, 
+such as Timor-Leste1, this is an important consideration. This approach is not uncommon, 
+for example a comparable household survey in Mozambique: “Inquérito aos Agregados 
+Familiares sobre Orçamento Familiar” was conducted over the period July 2002 to June 
+2003. 
+ 
+Therefore the HIES, like the 2007 Timor-Leste Survey of Living Standards (TL-SLS 2007), 
+has been carried out over the course of 12 months. Since the field work has started on 
+January 24, 2011, it was completed on 23 January 2012.    
+ 
+It should be noted that extending the field work for a survey over a full year has not only 
+advantages. For one thing, it does not establish an exact point of time to which the 
+observations can be pinned. This is especially true in a country with a rapidly developing 
+economy, such as today’s Timor-Leste. It is estimated that GDP currently advances at a 
+fairly high rate. This would normally mean that household income and expenditures follow 
+a similar trend. In other words, observations made during the last month of the survey differ 
+from those during the first month, just because of economic development in the course of 
+the year. Inflation from month to month is a concern too. 
+ 
+Another difficulty with a survey spread out over an extended period is that resources have to 
+be
+===== 10 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        11 
+ 
+2.3 Early preparations 
+The lack of reliable and up-to-date data on household income and expenditure had been felt 
+for some time in Timor-Leste. From the side of the NSD this was mentioned when there was 
+a contact with the Delegation of the European Commission concerning possible technical 
+assistance. This resulted in technical support in the form of a sampling expert and a team 
+leader/econometrician. The sampling expert assisted in the early stages of drawing a suitable 
+sample of households. The team leader has provided intermittent support over the entire 
+duration of the survey. 
+ 
+For questionnaire design, and also in other areas of the work, much benefit was derived 
+from the United Nations methodological document “Household Sample Surveys in 
+Developing and Transition Countries” [UN05]. Available questionnaires from other 
+countries were studied: Australia, Brazil, Eritrea, Ethiopia, Ghana, Iraq, Kenya, Republic of 
+Korea, Liberia, Maldives, Mexico, Micronesia, Mongolia, Mozambique, Pakistan, 
+Philippines, Samoa, South Africa and Sri Lanka. Not all of this material was equally useful, 
+since methodologies, subjects of inquiry and even the very idea of what constitutes a 
+household income and expenditure survey differ widely. 
+ 
+In the event, the design of the present questionnaire was mostly inspired by two sources: the 
+National Economic Survey of Indonesia (SUSENAS) and the 2007 Timor-Leste Survey of 
+Living Standards, which contains modules on household income and expenditure. This is 
+not to say that the HIES is in any way a successor to the TL-SLS, which was much more 
+ambitious in its non-economical chapters. As compared to the TL-SLS the HIES is a modest 
+operation using a smaller questionnaire and requiring fewer resources in terms of 
+manpower, respondent time, foreign expertise and funding. It is also more focused on the 
+micro-economy of the household. 
+ 
+The draft questionnaire was circulated for comments among interested parties within and 
+outside the NSD, which resulted in a limited number of reactions. U
+===== 11 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        12 
+ 
+Both approaches have their merits and are used by various countries. Theoretically the 
+results over time would be the same, but in practical situations they may well differ. 
+Eventually it was decided to use the consumption approach for compatibility with the TL-
+SLS and in view of a strong preference by the ADB. 
+ 
+The case was also made for use of the diary method, wherein households are asked to 
+carefully record items of income and expenditure in a written diary. This can doubtlessly 
+improve the accuracy of responses, which then no longer depend on memory. However, due 
+to still prevailing illiteracy in parts of the country the moment was considered too early for 
+that. Furthermore, pilot efforts to use the diary method in Indonesia and in the Philippines 
+reportedly were unsuccessful. 
+ 
+Preparations for the survey became somewhat protracted, also because of the heavy 
+workload resulting from the July 2010 Population Census. Eventually all preparatory work 
+was completed by November 2010. It was then decided to start field operations only in 
+January 2011, to avoid the disturbance of the year-end holidays. 
+ 
+In the meantime a Survey Handbook was also prepared, which serves as a manual for 
+interviewers as well as senior staff. In its 47 pages it discusses the entire enumeration 
+procedure, from selecting the sample households to conducting the interview and editing the 
+results. Each individual question is explained. The Survey Handbook was translated from 
+the English as “Buku Pedoman Survei”. 
+ 
+Finally, a range of publicity materials were prepared. They include informative folders, 
+posters and a wall calendar to be handed out to participating households as a small token of 
+appreciation. 
+ 
+2.4 Pilot survey 
+A pilot survey was undertaken over the period September 1-8, 2010 in two Suco’s, one in 
+Dili District, the other in rural Aileu. As was planned for the survey proper, 24 households 
+were interviewed in each Suco, resulting in a data sample of 48 households. Beforehand six 
+interviewers were trained in the details 
+===== 12 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        13 
+ 
+2010 Census. For more complex tabulation duties SPSS is used, which was renamed to 
+Predictive Analytics SoftWare (PASW), but after acquisition by IBM now goes under the 
+name IBM SPSS.  
+ 
+The efforts resulted in a full-fletched data dictionary, two stand-alone programs and a 
+number of table generating routines. The data-entry program contains a considerable 
+number of range checks and consistency controls that will alert operators to mistakes. These 
+mistakes can be erroneous entries in the questionnaires or keying mistakes. In most cases 
+the operators were able to correct what appeared to be wrong, but sometimes they needed to 
+ask the assistance of one of the supervisors to solve a particular issue. 
+ 
+Not all mistakes can be caught by a data-entry program, if only because it would lead to 
+unacceptable delays. Therefore there is also a batch-editing program that generates a list of 
+mistaken or suspect fields in a large number of individual questionnaires. This list was then 
+used for guidance by the data-entry operator and/or supervisor to manually correct entries. 
+On rerunning the batch-edit program the error messages should have disappeared. 
+ 
+There can be entries that seem unlikely but might be correct. This could concern unusually 
+high wages or yearly expenditures that hardly surpass monthly expenditures for the same 
+item category. The supervisor reviewed such error messages in the context of what was 
+otherwise known about the household. In some exceptional cases the household needed to 
+be revisited. In this respect it was useful that the questionnaire contains geo-coordinates 
+(latitude, longitude) for each household in the sample. 
+ 
+Automatic corrections – imputations – were not used in this survey. The sample size was 
+considered too small for this relatively unsophisticated correction method to be applicable. 
+ 
+ 
+2.6 Interviewer training 
+The training of the field staff: interviewers, data editors and team supervisors, took place 
+from 10 to 21 January 2011. The training consisted of an initial theoretical 
+===== 13 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        14 
+ 
+2.7 The delays 
+Although this survey is being implemented with the technical content intended, its start has 
+incurred more than six months of delay. While the work plan specified the date of July 1st, 
+2010 for the beginning of field operations, this has eventually been postponed until January 
+24, 2011. These delays are due nearly entirely to the preoccupation of the NSD with 
+conducting and processing the 2010 National Census of Population and Housing. The 
+enumeration date for the census was July 12, 2010. 
+ 
+  
+===== 14 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        15 
+ 
+3 Sampling  
+The sampling model developed by Sampling expert Abdul Wahab aims at statistical 
+significance of the results at the national, national urban and national rural level. Besides 
+that the sample has been chosen so as to also provide meaningful results at the level of the 
+Oecusse District which is an outlying enclave of Timor-Leste in the Western part of Timor 
+Island. 
+ 
+The sampling method is two-stage, in both stages systematic sampling is applied. The first 
+stage is the EA-level. From the 1,828 EA’s defined for the 2010 census, 188 were selected 
+by listing and numbering the set, selecting a random starting number and appropriate 
+interval, then drawing up the list of EA’s to be covered. In order to obtain roughly equal 
+sampling errors for urban and rural Timor-Leste, urban EA’s were to be over-sampled. 
+From the 397 urban EA’s eventually 43 were selected, while from the 1431 rural EA’s 145 
+became part of the HIES sample.  Thus the sampling fraction at the first stage, the EA, in 
+urban areas was 10.8% and in rural areas 10.1%.  
+ 
+A total of 24 private households are selected from each participating EA. Calculating on the 
+basis of households, the sample thus contains 43 * 24 = 1,032 urban households, out of the 
+43,938 enumerated by the 2004 Census. This represents at the second stage, the household 
+level, a sampling fraction of 2.35%. For the rural stratum the figures are that the sample 
+contains 145 * 24 = 3,480 households out of a universe of 151,024 found by the 2004 
+Census. The rural sampling fraction for households thus becomes 2.30%. 
+ 
+With hindsight it must be concluded that the over-sampling was insufficient to meaningfully 
+address the greater variability and smaller number of urban households. This is amplified by 
+the fact that the 2010 Census found very different numbers of households. The total number 
+of households in 2010 dropped to 184,652 from the 194,962 found in 2004. Of this number 
+47,723 were considered urban and 136,929 were rural. This decline in the number of 
+households is difficul
+===== 15 =====
+Timor-Leste Household Income and Expenditure Survey 2011                                                                        16 
+ 
+This is unfortunate since it will make the sampling errors slightly larger. It needs to be 
+addressed in future sampling for household surveys. The effect is not so large as to have a 
+significant effect on the viability of the data. 
+ 
+It should be noted that sampling took place well before statistical information from the 2010 
+national population census became available. Thus the number of households expected to be 
+encountered in the EA’s was not known, reason why proportional sampling (proportional to 
+the number of expected households per EA) could not be applied. Should the survey be 
+extended into a second year, then next year’s EA sample ought to be selected proportionally 
+to EA-size. This will hopefully further reduce the sampling error through a lower variability 
+of household weights. Of course this depends on the accuracy of the 2010 census household 
+counts and the movement that has since occurred.  
+ 
+As already mentioned, the second phase of sampling consists of selecting 24 households 
+from each participating EA. This is taken care of by the teams in the field. First an 
+exhaustive list of buildings, dwelling units and households is drawn up, the household 
+listing. This is done by going from door to door, using detailed maps available from the 
+census. Once a household list is available, the team leader selects 24 households 
+systematically, again by selecting a random starting number and suitable interval. The 
+household listing also served for a parallel Social Services Survey that the NSD has been 
+undertaking. In the process, the coordinates of every participating household are recorded, 
+using GPS equipment. This will facilitate a revisit, should the necessity arise. 
+ 
+In the course of the survey it became apparent that for nearly every sample EA there are 
+significant differences between Census 2010 household counts and those obtained by the 
+HIES. Upon investigation it turned out that proper interpretation of the EA boundaries on 
+the maps was a problem for the field staff in both operations. The HIES te

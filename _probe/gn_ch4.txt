@@ -1,0 +1,2287 @@
+
+
+===== PAGE 97 =====
+ 
+ 
+97 
+Tableau 4.1 : Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête par 
+région administrative 
+  
+Dépense totale ménage Dépense par tête Proportion  
+Totale 
+(Milliard) Moyenne Médiane Moyenne Médiane dépens
+e (%) 
+ pop 
+(%) 
+Ensemble          
+73 431,8          30 162 798           26 733 310            6 096 906             5 437 591    100,0 100,
+0 
+Région administrative 
+Boké 7351,0        26 843 218           24 052 160            5 927 079             5 214 739    10,0 10,3 
+Conakry 16472,2        41 342 802           36 800 228            8 649 819             7 825 561    22,4 15,8 
+Faranah 4992,4        24 644 443           21 749 590            4 625 355             4 192 275    6,8 9,0 
+Kankan 14889,3        35 101 750           32 185 934            6 617 484             6 033 442    20,3 18,7 
+Kindia 9216,8        25 923 712           23 480 122            5 151 777             4 519 674    12,6 14,9 
+Labé 5278,5        20 908 969           18 220 536            4 643 836             4 004 489    7,2 9,4 
+Mamou 4863,9        25 785 782           22 267 354            5 805 597             5 383 035    6,6 7,0 
+Nzérékor
+é 10367,7        30 594 952           27 427 756            5 738 592             5 263 510    14,1 15,0 
+ 
+Region naturelle 
+La Haute Guinée se démarque des autres régions naturelles du pays, elle utilise près d’un 
+quart de la dépense totale des ménages (24,8%). Quel le que soit la région naturelle, la part 
+des dépenses de consommation est inférieure à la proportion de la population (excepté 
+Conakry). Voir tableau 4.2 
+La Haute Guinée (31 993 186 GNF) et la Guinée Forestière (30 371  890 GNF) ont les 
+dépenses moyennes des ménages les plus élevées. La Moyenne Guinée, enregistre la plus 
+faible dépense moyenne des ménages (22  150 985 GNF). Dans cette région, la moitié des 
+ménages dépensent moins de 19 208 498 GNF contre 29 020 254 GNF en Haute Guinée ; 27 
+231 068 GNF en Guinée Forestière et 25 064 648 GNF en Basse Guinée.  
+En ce qui concerne la dépense moyenne par tête, quelle que soit la région naturelle, elle e st 
+inférieure à la moyenne nationale. Toutefois , la Haute Guinée (6  035 242 GNF) se distingue 
+des autres régions naturelles. 
+Tableau 4.2 : Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête par 
+région naturelle 
+  
+Dépense totale ménage Dépense par tête Proportion  
+Totale 
+(Milliard) Moyenne Médiane Moyenne Médiane dépense 
+(%) 
+ pop 
+(%) 
+Ensemble          73 431,8          30 162 798           26 733 310            6 096 906             5 437 591    100,0 100,0 
+Région naturelle 
+Basse Guinée 15212,9        27 588 529           25 064 648            5 577 202             4 899 868    20,7 22,7 
+Moyenne Guinée 11497,3        22 150 985           19 208 498            5 051 401             4 453 471    15,7 18,9 
+Haute Guinée 18186,4        31 993 186           29 020 254            6 035 242             5 495 271    24,8 25,0 
+Guinée Forestière 12063,0        30 371 890           27 231 068            5 683 000             5 219 947    16,4 17,6 
+Conakry 16472,2        41 342 802           36 800 228            8 649 819             7 825 561    22,4 15,8 
+Milieu de residence 
+Le milieu rural, avec 64,6% de la population, utilise 54,8% de dépense totale des ménages. 
+Quant aux ménages du milieu urbain, ils utilisent 45,2% des dépenses totales avec seulement 
+un peu plus d’un tiers de la population du pays (35,4%). Dans les autres milieux urbains 
+(excepté Conakry), les ménages utilisent 22,4% de dépense totale avec 15,6% de la 
+population. Voir tableau 4.3. 
+L’analyse de la dépense moyenne annuelle des ménages par milieu de résidence dévoile une 
+forte disparité entre le milieu urbain et rural. Elle est fortement élevée en milieu urbain. Elle est 
+de 25 622 726 GNF en milieu rural contre 38  420 743 GNF en milieu urbain. Pour les autres 
+milieux urbains (excepté Conakry), cette dépense est de 35 918 140 GNF. Voir tableau 4.3. 
+
+===== PAGE 98 =====
+ 
+ 
+98 
+Carte 4.2 : Dépense totale annuelle moyenne (GNF des ménages par région administrative  
+ 
+La dépense moyenne par tête est fortement inferieure à la moyenne nationale en milieu rural 
+(5 171 524 GNF). Elle est de 7  787 153 GNF en milieu urbain et 7 090  084 GNF dans les 
+autres milieux urbains. Voir tableau 4.3. 
+  
+Dépense totale ménage Dépense par tête Proportion  
+Totale 
+(Milliard) Moyenne Médiane Moyenne Médiane dépense 
+(%) 
+ pop 
+(%) 
+Ensemble          73 431,8          30 162 798           26 733 310            6 096 906             5 437 591    100,0 100,0 
+Milieu de résidence 
+Urbain 33181,7        38 420 743           34 669 120            7 787 153             6 919 753    45,2 35,4 
+Autres urbains 16709,5        35 918 140           33 154 660            7 090 084             6 393 565    22,8 19,6 
+Rural 40250,1        25 622 726           23 082 442            5 171 524             4 716 718    54,8 64,6 
+ 
+4.1.2 Quintile de bien-être économique du chef de ménage 
+Le quintile de bien-être économique est un indicateur de classification de la population selon 
+la dépense annuelle moyenne par tête. Il est déterminé en divisant la population du pays en 
+cinq catégories distingues de même proportion (20%) en fonction de la  dépense annuelle 
+moyenne par tête. C’est un indicateur individuel qui classifie la population en cinq quintiles 
+(1er quintile, 2ème quintile, 3ème quintile, 4ème quintile, 5ème quintile). Les premiers quintiles 
+sont des individus qui sont dans la catégori e des pauvres et les derniers quintiles sont des 
+classes aisées. Toutefois, le quintile de bien-être économique ne détermine pas l’incidence ou 
+le taux de pauvreté d’un individu. Dans cette étude, le statut de bien-être économique du chef 
+de ménage est ass ocié à celui du ménage . Les ménages du 1er quintile (très pauvres), 
+consomment seulement 9,1% des dépenses totales des ménages contre 36,3% pour les 
+ménages du 5ème quintile (très aisés). Quant aux ménages du 4ème quintile (aisés), ils 
+utilisent 23% des dépenses totales des ménages. Voir tableau 4.4. 
+Tableau 4.3 : Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête milieu 
+de résidence  
+
+===== PAGE 99 =====
+ 
+ 
+99 
+Par ailleurs, la dépense annuelle moyenne des ménages du 1er quintile est de 17  277 345 
+GNF et 40  637 386 GNF pour ceux du 5ème quintile. Cette dépense est inférieure à la 
+moyenne nationale pour les ménages du 1er quintile, 2ème quintile et 3ème quintile.  
+Quant à la dépense moyenne annuelle par tête, elle est de 2 857 383 GNF pour les individus 
+vivants dans les ménages du 1er quintile contre 11 082 029 GNF pour les individus du 5ème 
+quintile. Voir tableau 4.4. 
+  Dépense totale ménage Dépense par tête 
+Totale (Milliard) Moyenne Médiane Moyenne Médiane dépense (%) 
+Ensemble       73 431,8           30 162 798           26 733 310            6 096 906             5 437 591    100,0 
+Quintile de bien être 
+1er quintile 6702,4        17 277 345           16 292 159            2 780 840             2 857 383    9,1 
+2e quintile 10079,0        23 461 383           22 135 250            4 184 395             4 181 859    13,7 
+3e quintile 13102,2        28 301 457           27 283 826            5 437 060             5 438 415    17,8 
+4e quintile 16867,3        33 905 952           31 265 300            7 005 261             6 934 814    23,0 
+5e quintile 26680,9        40 637 386           36 746 324          11 082 029           10 164 824    36,3 
+ 
+4.1.3 Caractéristiques individuelles du chef de ménage 
+Sexe du chef de ménage 
+La dépense moyenne des ménages dirigés par les hommes est plus élevée que pour les 
+ménages dirigés par les femmes, respectivement 31  624 697 GNF et 24  521 766 GNF. La 
+moitié des ménages dirigés par les femmes dépense moins de 19 888 352 GNF par an contre 
+28 220 834 GNF pour celle dirigée par les hommes. Voir tableau 4.5 
+  
+Dépense totale ménage Dépense par tête 
+Totale 
+(Milliard) Moyenne Médiane Moyenne Médiane 
+Sexe du chef de ménage 
+Masculin 61144,9        31 624 697           28 220 834            6 096 378             5 441 059    
+Féminin 12286,9        24 521 766           19 888 352            6 099 537             5 424 860    
+ 
+4.1.4 Caractéristiques dans l’activité du chef de ménage 
+Catégorie socioprofessionnelle du chef de ménage 
+Le tableau ci-dessous montre que ce sont les ménages dirigés par les cadres supérieurs, les 
+cadres moyens, les patrons et les ouvriers qualifiés qui enregistrent des dépenses moyennes 
+les plus élevées par an. Ces dépenses sont respectivement de 49 879 637 GNF, 39 209 101 
+GNF, 38 761 418 GNF et 36 051 732 GNF. Par contre, les ménages dirigés par les travailleurs 
+à compte propre, enregistrent la plus faible dépense moyenne annuelle (28 353  634 GNF). 
+Voir tableau 4.6 
+Quant à la dépense moyenne par tête, elle est plus élevée dans les ménages dirigés par les 
+cadres supérieurs (8 365 474 GNF) et les cadres moyens (7 523 850 GNF). Elle est plus faible 
+pour les ménages dirigés par les travailleurs à compte propre (5 639  652 GNF). La dépense 
+médiane par tête est la plus faible dans les ménages dirigés par les manœuvres/aide 
+ménagères (4 789 476 GNF). Voir tableau 4.6 
+Tableau 4.4 : Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête par 
+quintile du bien-être économique du ménage 
+Tableau 4.5 : Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête par 
+sexe du chef de ménage 
+
+===== PAGE 100 =====
+ 
+ 
+100 
+Tableau 4.6 : Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête par 
+catégorie socioprofessionnelle du chef de ménage 
+  
+Dépense totale ménage Dépense par tête Proportion  
+Totale 
+(Milliard) Moyenne Médiane Moyenne Médiane dépense 
+(%) 
+Ensemble         73 431,8        30 162 798        26 733 310          6 096 906          5 437 591    93,1 
+Catégorie socio professionnelle du CM 
+Cadre supérieur 4234,1     49 879 637        44 913 936          9 561 078          8 365 474    5,8 
+Cadre moyen/agent de maîtrise 4066,6     39 209 101        34 235 660          8 088 380          7 523 850    5,5 
+Ouvrier ou employé qualifié 3597,7     36 051 732        33 351 154          7 611 307          6 850 741    4,9 
+Ouvrier ou employé non qualifié 2487,2     30 584 534        28 352 688          6 798 523          6 134 258    3,4 
+Manœuvre, aide-ménagère 241,3     30 788 970        23 322 792          6 190 337          4 789 476    0,3 
+Stagiaire ou Apprenti renuméré 508,0     29 378 273        23 558 318          7 574 439          6 378 254    0,7 
+Stagiaire/Apprenti non rénuméré 308,5     22 483 106        21 516 618          7 851 062          7 931 843    0,4 
+Aide familial 183,4     31 491 765        25 227 152          6 276 583          6 306 788    0,2 
+Travailleur pour compte propre 52082,7     28 353 634        25 379 780          5 639 652          5 107 135    70,9 
+Patron 666,4     38 761 418        35 837 284          7 218 564          6 044 241    0,9 
+ 
+Secteur institutionnel de l’entreprise du chef de ménage 
+Les ménages dont les chefs travaillent dans les organismes internationales/ONG se 
+démarquent considérablement des autres ménages quel que soit le type de dépense. Ces 
+ménages dépensent en moyenne 75 752  050 GNF par an pour la consommation. Ils sont 
+suivis par les ménages dirigés par les chefs travaillant dans l’ État/collectivité locale 
+(42 785 504 GNF) et dans les entreprises publiques/parapubliques (42 280 650 GNF). La plus 
+faible dépense moyenne des ménages est enregistrée dans les ménages dont les chefs 
+travaillent dans les entreprises privées (29 209 156 GNF). Cela pourrait être lié par le fait que 
+la majeure partie de ces chefs de ménage travaillent à compte propre. Voir tableau 4.7 
+ La dépense moyenne par tête atteint 12 millions GNF pour les individus vivants dans les 
+ménages dont les chefs travaillent dans les organismes internationales/ONG (12 183  539 
+GNF) alors qu’elle n’est que de 5  870 363 GNF dans les ménages dont les chefs tr availlent 
+dans les entreprises privées. Voir tableau 4.7. 
+Tableau 4.7: Dépense annuelle totale, moyenne et médiane (GNF) des ménages et par tête par 
+secteur institutionnel de l’entreprise du chef de ménage 
+ Dépense totale ménage Dépense par tête 
+Totale (Milliard) Moyenne Médiane Moyenne Médiane 
+Ensemble 73 432 30 162 798 26 733 310 6 096 906 5 437 591 
+État/Collectivités locales 4267,4 42 785 504 38 526 248 8 036 700 7 412 517 
+Entreprise publique/parapublique 2228,5 42 280 650 36 052 696 9 201 435 8 321 133 
+Entreprise Privée 61174,5 29 209 156 26 109 250 5 870 363 5 266 785 
+Entreprise associative 456,8 31 321 010 27 841 040 7 684 709 7 080 113 
+Ménage comme employeur 
+de personnel domestique 194,4 30 513 946 22 854 374 6 911 663 6 898 743 
+Organisme international /Ambassade 54,3 75 752 050 55 978 088 12 183 539 11 083 245 
+4.2 Niveau de consommation alimentaire annuelle 
+Cette section détaille le niveau de consommation alimentaire annuelle des individus et des 
+ménages à travers : 
+ La dépense moyenne des ménages 
+ La dépense moyenne par tête 
+ La part des dépenses dans la dépense alimentaire totale 
+Ces différents indicateurs sont analysés selon les caractéristiques géographiques (région 
+administrative, milieu de résidence), la taille du ménage, le mode d’acqu isition des aliments, 
+les caractéristiques individuelles du chef de ménage (quintile de bien-être économique, sexe, 
+
+===== PAGE 101 =====
+ 
+ 
+101 
+situation matrimoniale) et les caractéristiques dans l’activité du chef de ménage (catégorie 
+socio professionnelle dans l’activité et le secteur d’activité de l’entreprise). 
+En Guinée, la dépense alimentaire des ménages est de 41  987,9 milliards GNF en 2019. La 
+dépense moyenne annuelle des ménages en alimentation est de 17 246 939 GNF quant à la 
+dépense moyenne par tête, elle est estimée à 3 486 181 GNF. 
+4.2.1 Caractéristiques géographiques 
+Région administrative 
+Deux cinquième de la dépense alimentaire du pays est utilisée dans les régions de Kankan 
+(20,3%) et Conakry (20,1%). La dépense moyenne des ménages est aussi plus élevée dans 
+ces deux régions (respectivement 20 104  760 GNF et 21 201  034 GNF). Par contre, les 
+ménages de Labé (13 317 099 GNF), Kindia (14 927 466 GNF) et Faranah (14 965 725 GNF) 
+enregistrent les plus faibles dépenses moyennes en alimentation par an. Voir carte 4.3. 
+Carte 4.3 : Dépense alimentaire moyenne annuelle des ménages (GNF) par région administrative 
+ 
+La dépense alimentaire moyenne par tête est supérieure à la moyenne nationale dans les 
+régions de Conakry (4 435 720 GNF), Kankan (3 790 208 GNF) et Mamou (3 514 937 GNF). 
+Cette dépense est inférieure à trois millions GNF dans les régions de Labé, Faranah et Kindia. 
+Voir tableau 4.8 
+
+
+===== PAGE 102 =====
+ 
+ 
+102 
+Tableau 4.8 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par région administrative 
+ Dépense des ménages Dépense par tête 
+Totale (Milliard) Proportion (%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 181 3 069 482 
+Région administrative 
+Boké 4 296,8 10,2 15 690 380 14 083 327 3 464 492 3 058 468 
+Conakry 8 447,1 20,1 21 201 034 18 745 997 4 435 720 3 953 658 
+Faranah 3 031,7 7,2 14 965 725 12 708 918 2 808 820 2 497 343 
+Kankan 8 528,0 20,3 20 104 760 17 640 248 3 790 208 3 521 407 
+Kindia 5 307,3 12,6 14 927 466 13 532 044 2 966 511 2 703 418 
+Labé 3 361,9 8,0 13 317 099 11 646 020 2 957 698 2 567 010 
+Mamou 2 944,8 7,0 15 611 728 13 320 741 3 514 937 3 183 148 
+Nzérékoré 6 070,4 14,5 17 913 665 14 823 272 3 360 006 2 898 917 
+ 
+Milieu de résidence 
+Cette section dévoile la disparité existante entre le milieu rural, le milieu urbain, Conakry et les 
+autres milieux urbains (excepté Conakry) en terme de dépense en consommation alimentaire. 
+La dépense moyenne des ménages en alimentation est légèrement éle vée à Conakry (21 
+201 034 GNF) que dans les autres milieux urbains (20 523 055 GNF). Elle est de 15 445 788 
+GNF en milieu rural et 20 523 055 GNF en milieu urbain.  
+Quant à la dépense moyenne par tête, elle est supérieure à la moyenne nationale à Conakry 
+(4 435 720 GNF), en milieu urbain (4 159  632 GNF) et dans les autres milieux urbains (3 
+936 542 GNF) et inferieure à cette moyenne en milieu rurale (3 117 477 GNF). 
+4.2.2 Mode d’acquisition des aliments 
+Dans cette enquête, trois principaux modes d’acquisiti on des produits alimentaires ont été 
+appréhendés, il s’agit de l’achat, autoconsommation et don/cadeau/prélèvement. 
+Plus de trois quart des dépenses alimentaires des ménages ont été consacrées à l’achat des 
+aliments/repas (83,4%). La part de l’autoconsommation est aussi importante, elle est de 11,6% 
+contre 5% des cadeaux/dons/prélèvement. Voir tableau 4.9 
+Par ailleurs, l’analyse révèle que les ménages dépensent en moyenne 17  784 047 GNF par 
+an pour l’achat en alimentation  ; 15  054 149 GNF pour  l’autoconsommation et 14  786 394 
+GNF pour le don/cadeau/ prélèvement. Voir tableau 4.9 
+ 
+Dépense totale Dépense des ménages Dépense par tête 
+Totale 
+(GNF) 
+Totale 
+(Milliard) 
+Proportion 
+(%) Moyenne Médiane Moyenne Médiane 
+Mode d'acquisition 
+Achat 3,5024E+13 35 023,9 83,4 17 784 047 15 292 338 3 602 487 3 197 404 
+Autoconsommation 4,8726E+12 4 872,6 11,6 15 054 149 12 729 422 2 854 344 2 539 660 
+Don/Cadeau 2,0915E+12 2 091,5 5,0 14 786 394 12 925 038 3 401 374 3 046 170 
+ 
+4.2.3 Taille du ménage 
+Plus la taille des ménages est élevée, plus la dépense moyenne annuelle des ménages en 
+alimentation augmente.  
+Tableau 4.9 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par mode d’acquisition 
+
+===== PAGE 103 =====
+ 
+ 
+103 
+ 
+Dépense des ménages Dépense par tête 
+Totale 
+(Milliard) 
+Proportion 
+(%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 181 3 069 482 
+Taille de ménage 
+1 personne 444,6 1,1 4 265 872 3 839 314 4 265 872 3 839 314 
+2-3 personnes 7 617,1 18,1 12 078 575 10 787 795 4 590 339 4 196 755 
+4-5 personnes 14 368,8 34,2 16 577 866 14 915 333 3 685 479 3 348 765 
+6-7 personnes 10 582,1 25,2 20 260 058 18 087 413 3 172 888 2 842 033 
+8-10 personnes 6 072,0 14,5 26 339 122 23 711 375 3 018 475 2 747 614 
+11 personnes ou plus 2 903,4 6,9 36 259 291 30 648 847 2 805 238 2 523 816 
+Par contre, globalement, la dépense par tête et la taille des ménages évoluent en sens inverse. 
+À titre d’illustration, les individus vivants dans les ménages de 2 -3 personnes, dépensent en 
+moyenne 4 590 339 GNF par an contre 3 348  765 GNF pour les individ us vivants dans les 
+ménages de 4-5 personnes ; 3 172 888 GNF pour ceux des ménages de 6 -7 personnes et 2 
+805 238 GNF pour les individus des ménages de 11 personnes et plus. Voir tableau 4.10 
+4.2.4 Quintile de bien-être économique du chef de ménage 
+Les dépenses moyennes des ménages et par tête augmentent en fonction du quintile. 
+L’analyse montre que les ménages du 1er quintile utilisent 9,6% de la consommation 
+alimentaire totale contre 23,5% pour les ménages du 4ème quintile et 34,6% pour le 5ème 
+quintile. Voir tableau 4.11. 
+Les individus vivants dans les ménages du 1er quintile dépensent en moyenne 1 672 909GNF 
+par an contre 4 093 987GNF pour les individus du 4ème quintile et 6 039 180GNF pour ceux 
+du 5ème quintile. Voir tableau 4.11. 
+ 
+Dépense des ménages Dépense par tête 
+Totale 
+(Milliard) 
+Proporti
+on (%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 181 3 069 482 
+Taille de ménage 
+Quintile de bien être 
+1er quintile 4 032,1 9,6 10 393 775 9 508 252 1 672 909 1 678 280 
+2e quintile 5 886,8 14,0 13 702 926 12 593 916 2 443 951 2 444 187 
+3e quintile 7 671,8 18,3 16 571 424 14 950 955 3 183 576 3 149 721 
+4e quintile 9 857,5 23,5 19 815 183 17 598 144 4 093 987 4 117 122 
+5e quintile 14 539,8 34,6 22 145 448 19 971 298 6 039 180 5 803 786 
+ 
+4.2.5 Caractéristiques individuelles du chef de ménage 
+Sexe du chef de ménage 
+L’analyse selon le sexe révèle que les ménages dirigés par les hommes dépensent plus en 
+alimentation (17 999 985 GNF) que les ménages dirigés par les femmes (14 341 159 GNF).  
+Par contre, la dépense moyenne par tête est légèrement plus élevée dans les ménages dirigés 
+par les femmes (3 567 216GNF) comparativement à ceux des hommes (3 469 905 GNF).  Voir 
+tableau 4.12. 
+Tableau 4.10 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par taille du ménage 
+Tableau 4.11 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par quintile de bien-être économique du chef de ménage 
+
+===== PAGE 104 =====
+ 
+ 
+104 
+ 
+Dépense des ménages Dépense par tête 
+Totale 
+(Milliard) 
+Proporti
+on (%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 181 3 069 482 
+Sexe du CM 
+Masculin 34 802,1 82,9 17 999 985 15 466 687 3 469 905 3 055 972 
+Féminin 7 185,8 17,1 14 341 159 11 573 129 3 567 216 3 134 598 
+Situation matrimoniale du chef de ménage 
+La dépense moyenne annuelle par tête en alimentation est considérablement élevée chez les 
+célibataires que les autres catégories matrimoniales  ; elle est de 5 233  425 GNF. Pour les 
+individus vivants dans les ménages polygames, la dépense moyenne par tête est la plus faible 
+(3 042  988 GNF). La moitié de ces individus dépensent moins de 2 708  238 G NF pour 
+l’alimentation par an. Voir tableau 4.13. 
+Tableau 4.13 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par situation matrimoniale du chef de ménage 
+ Dépense des ménages Dépense par tête 
+Totale (Milliard) Proportion (%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 181 3 069 482 
+Statut matrimonial du CM 
+célibataire 975,5 2,3 10 934 771 7 781 214 5 233 425 4 890 578 
+Marié monogame 25 824,1 61,5 17 096 363 14 888 780 3 640 868 3 249 006 
+Marié polygame 10 931,2 26,0 20 119 280 17 032 068 3 042 988 2 708 238 
+veuf/ve 3 690,7 8,8 14 829 190 11 976 804 3 627 802 3 176 253 
+Divorcé/séparé 566,5 1,3 13 296 053 12 154 850 3 648 124 3 439 691 
+4.2.6 Caractéristiques dans l’activité du chef de ménage 
+Catégorie socio professionnelle du chef de ménage 
+De l’analyse du tableau 3.9 il ressort que les ménages dirigés par les cadres supérieurs (24 
+234 044 GNF), les cadres moyens (20 331 508 GNF) réalisent en moyenne les dépenses les 
+plus élevées en alimentation. La plus faible dépense en alimentation est enregistrée dans les 
+ménages dirigés par les stagiaires/apprentis non rémunérés (11 989 900 GNF).  
+ 
+Dépense des ménages Dépense par tête 
+Totale 
+(Milliard) 
+Proportion 
+(%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 181 3 069 482 
+Catégorie socio professionnelle du CM 
+Cadre supérieur 2 057,2 4,9 24 234 044 21 901 820 4 645 254 4 066 493 
+Cadre moyen/agent de 
+maîtrise 2 108,7 5,0 20 331 508 17 669 749 4 194 153 3 944 286 
+Ouvrier ou employé qualifié 1 957,6 4,7 19 616 478 17 409 604 4 141 466 3 574 632 
+Ouvrier ou employé non 
+qualifié 1 361,8 3,2 16 745 304 15 257 732 3 722 252 3 507 737 
+Manœuvre aide-ménagère 143,0 0,3 18 252 338 14 450 969 3 669 760 3 022 229 
+Stagiaire ou Apprenti 
+rémunéré 282,6 0,7 16 345 294 13 532 449 4 214 217 3 213 271 
+Stagiaire ou Apprenti non 
+rémunéré 164,5 0,4 11 989 900 10 677 149 4 186 852 4 516 827 
+Aide familial 112,1 0,3 19 255 414 14 168 247 3 837 772 3 545 849 
+Travailleur pour compte propre 30 672,7 73,1 16 698 114 14 296 615 3 321 322 2 937 709 
+Patron 338,2 0,8 19 669 106 16 610 284 3 662 990 2 659 842 
+Tableau 4.12 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par sexe du chef de ménage 
+Tableau 4.14 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par catégorie socioprofessionnelle du chef de ménage 
+
+===== PAGE 105 =====
+ 
+ 
+105 
+Par ailleurs, on constate que les individus vivants dans les ménages dirigés par les travailleurs 
+à compte propre (3 321  322 GNF) absorbent la plus faible dépense moyenne annuelle par 
+tête. Par contre, la plus forte dépense est observée chez les individus vivants dans les 
+ménages des cadres supérieurs (4 645 254 GNF) et Stagiaires/apprentis rémunérés (4 
+214 217 GNF). Voir tableau 4.14. 
+Secteur institutionnel de l’entreprise du chef de ménage 
+Le tableau 3.13 montre que les dépenses moyennes des ménages en alimentation sont plus 
+élevées chez les travailleurs des organismes internationaux/ONG (34 776  615 GNF) suivis 
+des travailleurs de l’ État/Collectivité locales (21 685  735 GNF) et ceux des entreprises 
+publiques/parapubliques (21 021 532 GNF). Cette dépense est plus faible po ur les ménages 
+dirigés par les travailleurs des entreprises privées (16 115 453 GNF) et des ménages comme 
+employeurs de personnel domestique (16 122 275 GNF). Voir tableau 4.15. 
+Par ailleurs, la dépense moyenne annuelle par tête est plus faible chez les in dividus vivants 
+dans les ménages dont les chefs travaillent dans les entreprises privées (3 412 833GNF). 
+Tableau 4.15 : Dépense alimentaire annuelle totale, moyenne et médiane (GNF) des ménages et 
+par tête par secteur institutionnel de l’entreprise du chef de ménage 
+ 
+Dépense des ménages Dépense par tête 
+Totale 
+(Milliard) 
+Proportion 
+(%) Moyenne Médiane Moyenne Médiane 
+Total 41 987,9 100,0 17 246 939 14 793 092 3 486 
+181 3 069 482 
+État/Collectivités locales 2 162,9 5,2 21 685 735 19 608 561 4 073 
+383 3 618 741 
+Entreprise publique/ 
+parapublique 1 108,0 2,6 21 021 532 17 604 816 4 574 
+865 4 114 399 
+Entreprise Privée 35 564,8 84,7 16 981 226 14 597 284 3 412 
+833 2 999 286 
+Entreprise associative 235,1 0,6 16 115 453 14 336 504 3 953 
+977 3 420 981 
+Ménage comme 
+employeur de personnel 
+domestique 
+102,7 0,2 16 122 275 10 842 780 3 651 
+830 3 793 276 
+Organisme international 
+/Ambassade 24,9 0,1 34 776 615 30 590 756 5 593 
+278 4 917 341 
+ 
+4.3 Niveau de consommation annuelle non alimentaire  
+La consommation non alimentaire est constituée principalement de cinq composantes , ce 
+sont : 
+ Consommation non-alimentaire en biens non durables et services ;  
+ Consommation non alimentaire des fêtes et cérémonies religieuses/traditionnelles 
+(chaussures, vêtements, bijoux, etc.) ; 
+ Valeur d’usage des biens durables ; 
+ Loyer imputé des ménages propriétaires et ceux logés gratuitement. 
+ Consommation des alcools 
+Dans la mesure de la consommation non alimentaire, l’un des points importants est la définition 
+des biens durables et des dé penses exceptionnelles afin de ne pas les prendre en compte. 
+Les dépenses exceptionnelles exclues dans cette analyse sont : 
+ Dépenses de prestiges de fêtes et cérémonies (mariage, baptême, etc.) ; 
+ Dépenses de pèlerinage ; 
+
+===== PAGE 106 =====
+ 
+ 
+106 
+ Frais d’hospitalisation.  
+Par ailleurs, les biens retenus comme durables sont :   
+ Les moyens de locomotion (voiture, motocyclette, vélo, etc.) ; 
+ Les appareils électro -ménagers (téléviseur, ré frigérateur, congélateur, four , 
+climatiseur, etc.) ;  
+ Les gros meubles (salon, table à manger et cha ises, bibliothèque, autres armoires, 
+etc.) ; 
+ Les appareils électroniques et d’autres biens (ordinateur, téléphone portable, appareils 
+photos, instruments de musique comme la guitare ou le piano, tapis, etc.). 
+Cette section détaille le niveau de dépense de consommation non alimentaire annuelle des 
+ménages à travers : 
+ La dépense moyenne des ménages ; 
+ La part des dépenses dans la dépense non alimentaire totale. 
+Ces différents indicateurs sont analysés selon les caractéristiques géographiques (région 
+administrative, région naturelle, milieu de résidence), la taille du ménage, les caractéristiques 
+individuelles du chef de ménage (quintile de bien-être économique, sexe, niveau d’instruction, 
+situation matrimoniale, âge) et les caractéristiques dans l’activité du c hef de ménage 
+(catégorie socio professionnelle dans l’activité et le secteur d’activité de l’entreprise). 
+En Guinée, la dépense non alimentaire des ménages est de 31 443,9 milliards GNF en 2019. 
+La dépense moyenne annuelle des ménages en consommation non alimentaire est de 12 915 
+859 GNF. La moitié des ménages dépense moins de 11 141 631 GNF. Voir tableau 4.16. 
+4.3.1 Caractéristiques géographiques 
+Région administrative 
+Près de la moitié de la dépense non alimentaire du pays est utilisé dans les régions de Conakry 
+(25,5%) et Kankan (20,2%).  Voir carte 4.3.  
+La dépense moyenne en consommation non alimentaire des ménages est plus élevée à 
+Conakry (20 141  768 GNF), suivie d es régions de Kankan (14 996  990 GNF) et Boké (11 
+152 838 GNF). C’est dans la région de Labé que cette dépense atteint son niveau le plus faible 
+(7 591 870 GNF). 
+Carte 4.4 : Dépense non alimentaire moyenne annuelle par région administrative  
+ 
+
+
+===== PAGE 107 =====
+ 
+ 
+107 
+ 
+Tableau 4.16 : Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par région administrative 
+  
+Dépense des ménages 
+Totale (Milliard) Proportion (%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Région administrative 
+Boké 3054,2 9,7           11 152 838                9 618 468    
+Conakry 8025,1 25,5           20 141 768              17 317 247    
+Faranah 1960,7 6,2             9 678 718                8 373 543    
+Kankan 6361,4 20,2           14 996 990              14 227 246    
+Kindia 3909,6 12,4           10 996 246                9 632 137    
+Labé 1916,6 6,1             7 591 870                6 207 794    
+Mamou 1919,1 6,1           10 174 054                8 486 078    
+Nzérékoré 4297,3 13,7           12 681 287              11 619 850    
+Milieu de résidence 
+Cette partie dévoile la disparité existante entre le milieu rural, le milieu urbain, Conakry et les 
+autres milieux urbains (excepté Conakry) en terme de consommation non alimentaire. Il 
+n’existe pas de grande différence dans la part de dépense non alimentaire utilisée entre le 
+milieu urbain (49,2%) et rural (50,8%).  Par contre, les autres milieux urbains enregistrent 
+seulement 23,6% des dépenses non alimentaires contre 25,5% pour la capitale Conakry. 
+La dépense moyenne des ménages en consommation non alimentaire est très élevée à 
+Conakry (20 141 768 GNF) que dans les autres milieux urbains (15 975  742 GNF). Cette 
+dépense est de 10 176  937 GNF en milieu rural et 17 897  689 GNF en milieu urbain.  Voir 
+tableau 4.17. 
+Tableau 4.17 : Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par milieu de résidence  
+  
+Dépense des ménages 
+Totale (Milliard) Proportion (%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Milieu de résidence 
+Urbain 15457,2 49,2           17 897 689              15 795 072    
+Conakry 8025,1 25,5           20 141 768              17 317 247    
+Autres urbains 7432,1 23,6           15 975 742              14 672 855    
+Rural 15986,7 50,8           10 176 937                9 050 608    
+ 
+4.3.2 Quintile de bien-être économique du ménage 
+L’analyse des résultats selon le quintile de bien -être économique du ménage montre les 
+ménages du 1er quintile utilisent 8,5% de la consommation non alimentaire totale contre 
+38,6% pour les ménages du 5ème quintile.  
+Tableau 4.18 : Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par quintile de bien-être économique du ménage  
+  
+Dépense des ménages 
+Totale (Milliard) Proportion (%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Quintile de bien être 
+1er quintile 2670,4 8,5             6 883 571                6 032 892    
+2e quintile 4192,2 13,3             9 758 457                9 165 696    
+3e quintile 5430,4 17,3           11 730 032              10 794 472    
+4e quintile 7009,8 22,3           14 090 770              12 961 723    
+5e quintile 12141,1 38,6           18 491 938              15 942 918    
+ 
+
+===== PAGE 108 =====
+ 
+ 
+108 
+Par ailleurs, les dépenses moyennes des ménages augmentent en fonction du quintile. Les 
+ménages du 1er quintile dépensent seulement 6 883 571 GNF en moyenne par an contre 14 
+090 770 GNF pour ceux du 4ème quintile et 18 491 938 GNF pour le 5ème quintile. Voir 
+tableau 4.18. 
+4.3.3 Caractéristiques individuelles du chef de ménage 
+Sexe du chef de ménage 
+L’analyse selon le sexe révèle que les ménages dirigés par les hommes dépensent plus en 
+consommation non alimentaire (13 624 712 GNF) que ceux dirigés par les femmes (10 180 
+607 GNF). Par contre, la dépense médiane des ménages est de 11 949 229 GNF et 7 829 977 
+GNF respectivement dans les ménages dirigés par les hommes et les femmes. Voir tableau 
+4.19. 
+  
+Dépense des ménages 
+Totale (Milliard) Proportion 
+(%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Sexe du CM 
+Masculin 26342,7 83,8           13 624 712              11 949 229    
+Féminin 5101,1 16,2           10 180 607                7 829 977    
+Niveau d’instruction du chef de ménage 
+Plus le niveau d’instruction des chefs de ménage est élevé, plus la dépense moyenne annuelle 
+en consommation non alimentaire est considérable. À titre d’illustration, dans les ménages 
+dirigés par les chefs sans instruction (aucun niveau), la dépense non alimentaire moyenne par 
+an est de 11 241  774 GNF contre 14 342  467 GNF dans ceux dont les chefs ont le niveau 
+primaire, 19 841 797 GNF pour le niv eau secondaire professionnel/technique et 21 065  753 
+GNF pour le niveau supérieur. Voir tableau 4.20 
+  
+Dépense des ménages 
+Totale (Milliard) Proportion 
+(%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Niveau d'instruction du CM 
+ Aucun  19311,7 61,4           11 241 774                9 777 563    
+ Primaire  2817,5 9,0           14 342 467              13 087 379    
+ Secondaire général  3857,7 12,3           14 961 045              13 456 190    
+ Secondaire prof/technique  1136,1 3,6           19 841 797              16 840 704    
+ Supérieur  4320,9 13,7           21 065 753              18 489 108    
+ 
+4.3.4 Caractéristiques dans l’activité du chef de ménage 
+Catégorie socioprofessionnelle des chefs de ménage 
+De l’analyse du tableau 4.21 il ressort que les ménages dirigés par cadres supérieurs (25 645 
+593 GNF), les patrons (19 092  312 GNF), les cadres moyens (18 877  593 GNF) et les 
+ouvriers/employés qualifiés (16 435 254 GNF) consacrent les dépenses les plus élevées en 
+consommation non alimentaire par an. Par contre, la plus faible dépense en consommation 
+non alimentaire est enregistrée dans les ménages dirigés par les stagiaires/apprentis non 
+Tableau 4.19 : Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par sexe du chef de ménage  
+Tableau 4.20 : Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par niveau d’instruction du chef de ménage  
+
+===== PAGE 109 =====
+ 
+ 
+109 
+rémunérés (10 493 206 GNF) et ceux des travailleurs à compte propre (11 655 520 GNF). La 
+moitié des ménages dirigés par les manœuvres/aide ménagères dépense moins de 8 789 282 
+GNF en consommation non alimentaire par an. Voir tableau 4.21. 
+  
+Dépense des ménages 
+Totale (Milliard) Proportion (%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Catégorie socio professionnelle du CM 
+Cadre supérieur 2177,0 6,9           25 645 593              21 932 270    
+Cadre moyen/agent de maîtrise 1957,9 6,2           18 877 593              16 390 389    
+Ouvrier ou employé qualifié 1640,1 5,2           16 435 254              15 701 120    
+Ouvrier ou employé non qualifié 1125,4 3,6           13 839 230              12 459 228    
+Manœuvre aide-ménagère 98,2 0,3           12 536 633                8 789 282    
+Stagiaire ou Apprenti rémunéré 225,4 0,7           13 032 979              10 895 755    
+Stagiaire ou Apprenti non rémunéré 144,0 0,5           10 493 206                9 491 233    
+Aide familial 71,3 0,2           12 236 352              10 020 167    
+Travailleur pour compte propre 21410,0 68,1           11 655 520              10 345 310    
+Patron 328,3 1,0           19 092 312              17 115 437    
+Secteur institutionnel de l’entreprise du chef de ménage 
+Le tableau 4.22 montre que la dépense moyenne en consommation non alimentaire est plus 
+élevée dans les ménages des travailleurs des organismes internationaux/ONG (40 975 434 
+GNF) suivis de ceux des travailleurs des entreprises publiques/parapubliques (21 259 119 
+GNF) et ceux de l’ État/Collectivité locales (21 099  769 GNF). Cette dépense est plus faible 
+pour les ménages dirigés par les travailleurs des entreprises privées (12 227  930 GNF). Voir 
+tableau 4.22. 
+  
+Dépense des ménages 
+Totale 
+(Milliard) 
+Proportion 
+(%) Moyenne Médiane 
+Total 31443,9 100,0           12 915 859              11 141 631    
+Secteur institutionnel de l’entreprise 
+État/Collectivités locales 2104,5 6,7           21 099 769              18 059 188    
+Entreprise publique/ parapublique 1120,5 3,6           21 259 119              19 797 947    
+Entreprise Privée 25609,7 81,4           12 227 930              10 759 107    
+Entreprise associative 221,8 0,7           15 205 557              12 994 107    
+Ménage comme employeur de personnel dom 91,7 0,3           14 391 671              12 421 870    
+Organisme international /Ambassade 29,4 0,1           40 975 434              35 095 279    
+4.4 Structure de consommation totale des ménages 
+Cette section détaille la structure de consommation totale des ménages et des individus à 
+travers :  
+ La consommation alimentaire : 
+o Les achats effectués et effectivement consommés ; 
+o L’autoconsommation de la production propre du ménage (agriculture, élevage, 
+pêche, etc.) ; 
+o Les cadeaux/dons/prélèvements reçus et effectivement consommés.  
+o Le repas pris hors du ménage ; 
+o La consommation alimentaire des fêtes religieuses et traditionnelles. 
+ 
+ 
+ 
+Tableau 4.21 : Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par catégorie socioprofessionnelle du chef de ménage 
+Tableau 4.22: Dépense non alimentaire annuelle totale, moyenne et médiane (GNF) des ménages 
+et par tête par secteur institutionnel de l’entreprise du chef de ménage  
+
+===== PAGE 110 =====
+ 
+ 
+110 
+ La consommation non alimentaire :  
+o La dépense en transport ; 
+o La dépense en éducation ; 
+o La dépense en santé ; 
+o La dépense en logement ; 
+o La dépense en bien durable ; 
+o La dépense en habillement et chaussures ; 
+o La dépense en communication ; 
+o La dépense en énergie ; 
+o La dépense en entretien du logement ; 
+o La dépense en entretien du corps ; 
+o La dépense en bijoux ; 
+o La dépense en boissons alcoolisées ; 
+o Autres types de dépenses en consommation non alimentaire. 
+Cette section passe en revue la structure de la dépense annuelle totale des ménages à travers 
+les indicateurs suivants : 
+ La part de chaque type de dépense dans la dépense totale 
+ La dépense moyenne des ménages 
+Ces différents indicateurs sont analysés selon les caractéristiques géographiques (région 
+administrative, région naturelle, milieu et zone de résidence), la taille du ménage, les 
+caractéristiques individuelles du chef de ménage (quintile de bien-être économique, sexe, 
+niveau d’instruction, situation matrimoniale, âge) et les caractéristiques dans l’activité du chef 
+de ménage (catégorie socio professionnelle dans l’activité et le se cteur d’activité de 
+l’entreprise). 
+4.4.1 Structure globales des principaux postes de consommations 
+En Guinée, 56,9% des dépenses totales de la consommation des ménages sont allouées à 
+l’alimentation contre 43,1% pour la dépense non alimentaire. Les achats des produits 
+alimentaires (31,6%) et les repas pris hors ménage (15,9%) occupent les plus grandes parts 
+dans la dépense totale des ménages en consommation. Ces postes de dépense sont suivis 
+par les dépenses d’habillement/chaussures (7,3%), dépenses de transport (6,8%), dépenses 
+de logement (5,1%). La part de l’autoconsommation des produits alimentaires dans les 
+ménages représente 4,9% de la dépense totale. Toutefois, les dépenses en énergie (4,7%), 
+en communication (4,4%) et biens durables (4,1%) sont non négligeables dans les ménages. 
+Seulement 1,2% et 3,9% des dépenses totales des ménages sont allouées respectivement à 
+l’éducation et à la santé.  
+L’analyse par poste de dépense montre  que, les achats (9 432 784 GNF), le repas pris hors 
+de ménage (6 026 170 GNF), le transport (2 559 927 GNF), l’auto consommation des produits 
+alimentaires dans le ménage (2 426  279 GNF) et les habillements/chaussures (2 049  192 
+GNF) ont des dépenses moyennes annuelles de s ménages les plus élevées. La plus faible 
+dépense moyenne des ménages est enregistrée au niveau des bijoux (36  656 GNF). Voir 
+tableau 4.23. 
+  
+
+===== PAGE 111 =====
+ 
+ 
+111 
+Tableau 4.23 : Part (%) de la Dépense totale selon les postes de consommation  
+Type de dépense Total (Milliard) Part (%) dans la 
+ dépense totale 
+Dépense du ménage 
+Moyenne Médiane 
+Ensemble 73 431,8 100,0 30 162 798 26 733 310 
+Alimentaire 
+Alimentaire total 41 987,9 56,9 17 246 939 14 793 092 
+Achat 22 918,5 31,6 9 432 784 8 085 34 8 
+Autoconsommation 2 817,5 4,9 2 426 279 1 641 814 
+Dons/cadeaux 2 090,5 3,7 1 370 205 771 954 
+Repas hors ménage 13 650,7 15,9 6 026 170 4 279 631 
+Fêtes 510,9 0,8 211 447 188 225 
+Non alimentaire 
+Non alimentaire total 31 443,9 43,1 12 915 859 11 141 631 
+Transport 5 393,6 6,8 2 559 927 1 911 351 
+Éducation 1 121,9 1,2 861 654 410 321 
+Santé 2 789,5 3,9 1 210 925 944 820 
+Logement 3 425,3 5,1 1 406 955 963 584 
+Biens durables 3 299,8 4,1 1 358 007 709 954 
+Habillement 4 977,0 7,3 2 049 192 1 846 693 
+Communication 3 318,7 4,4 1 473 583 1 133 206 
+Énergie 2 938,6 4,7 1 213 475 1 060 334 
+Entretien logement 722,7 1,1 302 598 243 787 
+Entretien corps 1 613,9 2,3 679 378 537 087 
+Bijoux 80,4 0,1 46 146 36 656 
+Boissons alcoolisées 365,4 0,5 1 649 488 1 068 180 
+Autres dépenses 1 397,2 1,9 598 975 335 251 
+ 
+Caractéristiques géographiques 
+Région administrative 
+Quelle que soit la région administrative, la part de la dépense alimentaire dans la dépense 
+totale est plus élevée. Toutefois, quelques disparités sont révélées. Les régions de Labé 
+(64%), Mamou (60,3%), Faranah (59,7%) et Kindia (58%) se démarquent des autres régions 
+en ce qui concerne la part élevée de la consommation alimentaire. C’est Conakry qui 
+enregistre la plus faible proportion de la dépense alimentaire (50,5%). Voir tableau 4.24. 
+Dans toutes les régions, la part des achats et celle des repas pris hors de ménage dans la 
+dépense totale sont les plus élevées. La part de l’autoconsommation atteint un niveau 
+considérable dans les régions de Faranah (10,6%), Labé (8,7%) et Mamou (7%). Et  elle est 
+plus faible à Conakry (0,1%). Quant aux dons/cadeaux des produits alimentaires, la part est 
+plus élevée à Labé (6,4%) et Mamou (5,7%). Voir tableau 4.24. 
+Pour le repas pris hors de ménage, un cinquième des dépenses des ménages de Nzérékoré 
+(22,4%), Conakry (20,1%) et Kankan (19,9%) sont allouées à ce poste contre 7,8% à Labé. 
+Par ailleurs, la part du transport est plus élevée à Kankan (8,7%) et Conakry (8,1%). Cette 
+proportion reste faible dans la région de Labé (3,8%). Voir tableau 4.24. 
+  
+
+===== PAGE 112 =====
+ 
+ 
+112 
+Tableau 4.24 Part (%) de la Dépense totale selon la région administrative 
+  Ensemble Région administrative 
+Boké Conakry Faranah Kankan Kindia Labé Mamou Nzérékoré 
+Alimentaire 56,9 57 50,5 59,7 55,8 58 64 60,3 55,6 
+ Achat  31,6 36,3 28,8 28,8 26,6 36,9 40 35,4 25 
+ Autoconsommation  4,9 4,3 0,1 10,6 4,5 4,2 8,7 7 4,7 
+ Dons/ cadeaux  3,7 2,7 0,9 4,7 4 4,6 6,4 5,7 2,7 
+ Repas hors ménage  15,9 12,9 20,1 14,8 19,9 11,6 7,8 11,4 22,4 
+ Fêtes  0,8 0,8 0,6 0,8 0,8 0,8 1 0,8 0,9 
+ Non alimentaire total  43,1 43 49,5 40,3 44,2 42 36 39,7 44,4 
+ Transport  6,8 6,6 8,1 5,3 8,7 6,6 3,8 5,3 7 
+ Éducation  1,2 0,9 3 0,6 0,5 1,2 0,7 0,8 1 
+ Santé  3,9 3,4 3,1 4,7 3,7 3,4 3,1 4,2 5,7 
+ Logement  5,1 5,6 8,3 4,1 4,1 5,9 4,7 4 2,6 
+ Biens durables  4,1 3,3 5,8 4,3 4,1 3,9 3,7 4,7 2,6 
+ Habillement  7,3 7,2 7,1 7,4 6,8 6,7 7,3 8,1 8,3 
+ Communication  4,4 4,2 5,3 3,2 4,8 4,8 3,8 3,8 3,9 
+ Énergie  4,7 5,8 2,8 5,4 5,5 4,7 4,5 4,3 5 
+ Entretien logement  1,1 1,1 1,1 1,1 1,1 1,1 1,1 0,9 1 
+ Entretien corps  2,3 2 2,5 2 2,4 1,9 2 2,1 2,8 
+ Bijoux  0,1 0,1 0,1 0,1 0,1 0,1 0,1 0,1 0,1 
+ Boissons alcoolisées  0,5 0,3 0,5 0,5 0,1 0,2 0 0,1 2 
+ Autres dépenses  1,9 2,6 1,8 1,6 2,4 1,6 0,9 1,4 2,2 
+ 
+En ce qui concerne la dépense en éducation, les ménages des régions de Kankan (0,5%), 
+Faranah (0,6%) investissent moins dans ce secteur par rapport aux autres postes de dépense 
+et aux autres régions. À Conakry, 8,3% des dépenses totales sont destinées au l ogement 
+contre 2,6% à Nzérékoré. Voir tableau 4.24. 
+Milieu de résidence 
+ En milieu rural, 59,4% des dépenses totales des ménages sont allouées à la consommation 
+alimentaire contre 52,4% en milieu urbain et 54% dans les autres milieux urbains (excepté 
+Conakry). Voir tableau 4.25. 
+Par ailleurs, la part de l’autoconsommation en 
+milieu rural est de 7,4% contre 0,4% en milieu 
+urbain. Quant aux repas pris hors de ménage, 
+elle représente 19,1% en milieu urbain et 
+14,2% en milieu rural. Voir tableau 4.25 
+Quel que soit le milieu de résidence, la part de 
+la dépense de l’habillement/chaussure dans la 
+dépense totale est quasi -constante et est 
+environ 7,3%. Par contre, celle de logement 
+est fortement variable entre le milieu urbain 
+(7%), rural (4%) et autre urbain (6%).  Voir 
+tableau 4.25. 
+En mi lieu rural, 5,3% des dépenses des 
+ménages sont orientées vers l’ énergie, cette 
+proportion est de 3,3% en milieu urbain et 3,8% 
+dans les autres milieux urbains. 
+La part de la dépense de communication dans 
+la dépense totale des ménages est importante quel qu e soit le milieu de résidence, elle est 
+Tableau 4.25   Part (%) de la Dépense totale  
+selon le milieu de résidence 
+  
+Milieu de résidence 
+Urbain Rural Autres urbains 
+Alimentaire 52.4 59.4 54.0 
+ Achat  30.6 32.1 32.1 
+ Autoconsommation  0.4 7.4 0.6 
+ Dons/ cadeaux  1.6 4.8 2.3 
+ Repas hors ménage  19.1 14.2 18.3 
+ Fêtes  0.7 0.9 0.7 
+ Non alimentaire total  47.6 40.6 46.0 
+ Transport  7.7 6.3 7.3 
+ Éducation  2.3 0.5 1.6 
+ Santé  3.5 4.1 3.8 
+ Logement  7.0 4.0 6.0 
+ Biens durables  5.3 3.4 4.9 
+ Habillement  7.2 7.3 7.3 
+ Communication  5.1 4.0 4.8 
+ Énergie  3.3 5.4 3.8 
+ Entretien logement  1.0 1.1 1.0 
+ Entretien corps  2.6 2.1 2.7 
+ Bijoux  0.1 0.1 0.1 
+ Boissons alcoolisées  0.5 0.5 0.5 
+ Autres dépenses  1.9 1.8 2.0 
+
+===== PAGE 113 =====
+ 
+ 
+113 
+légèrement élevée en milieu urbain (5,1%) par rapport au milieu rural (4,0%) et autres milieux 
+urbains (4,8%). Voir tableau 4.25. 
+En milieu rural, seulement 0,5% des dépenses des ménages sont orientées vers l’éducation 
+contre 2,3% en milieu urbain et 1,6% dans les autres milieux urbains. Pour la part de dépense 
+en santé, elle est plus élevée en milieu rural (4,1%) qu’en milieu urbain  (3,5%). Voir tableau 
+4.25. 
+Quintile de bien-être économique du ménage 
+La part de dépense en alimentation décroit lorsque le niveau de quintile des ménages 
+augmente. Elle part de 60,1% pour les ménages du 1er quintile à 52,9% pour leurs 
+homologues du 5ème quintile. Les parts des achats, autoconsommation et dons/cadeaux 
+suivent les mêmes tendances que la dépense alimentaire. Toutefois, pour le repas pris hors 
+ménage, on constate que plus le niveau de quintile augmente, plus la part de dépense de ce 
+poste est élevée. À titre d’illustration, les ménages du 1er quintile dépensent 8,7% de dépense 
+totale pour le repas pris hors ménage contre 20,1% pour les ménages du 5ème quintile.  Voir 
+tableau 4.26. 
+Tableau 4.26 : Part (%) de la Dépense totale selon le quintile de bien être du chef de ménage 
+  
+Quintile de bien être 
+1er quintile 2e quintile 3e quintile 4e quintile 5e quintile 
+Alimentaire 60.1 58.1 58.3 57.3 52.9 
+ Achat  34.6 33.3 32.1 31.2 28.6 
+ Autoconsommation  9.7 6.5 5.3 4.0 1.3 
+ Dons/ cadeaux  6.1 4.4 4.0 3.0 2.1 
+ Repas hors ménage  8.7 13.1 16.1 18.3 20.1 
+ Fêtes  1.0 0.8 0.8 0.7 0.7 
+ Non alimentaire total  39.9 41.9 41.7 42.7 47.1 
+ Transport  4.2 6.1 6.4 7.1 8.8 
+ Éducation  0.8 1.0 1.2 1.3 1.3 
+ Santé  4.4 4.4 4.2 3.8 3.0 
+ Logement  5.1 4.6 4.6 4.9 5.9 
+ Biens durables  2.8 3.2 3.4 4.3 5.7 
+ Habillement  7.6 7.5 7.3 7.1 7.1 
+ Communication  3.8 4.3 4.4 4.5 4.7 
+ Énergie  5.9 5.3 4.7 4.2 3.9 
+ Entretien logement  1.3 1.1 1.0 1.0 1.1 
+ Entretien corps  2.0 2.2 2.2 2.2 2.5 
+ Bijoux  0.1 0.1 0.1 0.1 0.1 
+ Boissons alcoolisées  0.3 0.4 0.5 0.4 0.7 
+ Autres dépenses  1.4 1.6 1.8 1.8 2.4 
+ 
+Les parts des dépenses des ménages pour le transport, l’éducation, les biens durables et la 
+communication croient avec le niveau de quintile. À titre d’illustration, ce sont 4,2% des 
+dépenses des ménages du 1er quintile qui sont allouées au transport contr e 8,8% pour les 
+ménages du 5ème quintile. Voir tableau 4.26. 
+4.4.2 Structure de dépense des postes de consommation alimentaire  
+Cette section détaille la structure de dépense des postes de consommation alimentaire des 
+ménages et individus dans la consommat ion alimentaire totale. Ces postes de dépenses 
+alimentaires sont :  
+ Les achats effectués et effectivement consommés ; 
+
+===== PAGE 114 =====
+ 
+ 
+114 
+ L’autoconsommation de la production du ménage (agriculture, élevage, etc.) ; 
+ Les cadeaux/dons/prélèvements reçus et effectivement consommés.  
+ Le repas pris hors ménage ; 
+ La consommation alimentaire des fêtes religieuses et traditionnelles. 
+Cette section passe en revue la structure de la dépense alimentaire annuelle des ménages à 
+travers l’indicateur « part de chaque poste de dépense » dans la dépense alimentaire totale. 
+Cet indicateur sera analysé selon les caractéristiques géographiques (région administrative, 
+milieu de résidence), la taille du ménage, les caractéristiques individuelles du chef de ménage 
+(quintile de bien-être économique, sexe, niveau d’instruction, situation matrimoniale) et la 
+catégorie socio professionnelle dans l’activité du chef de ménage. 
+Structure globale des postes de dépenses alimentaires 
+Dans l’ensemble, 55,9% des dépenses alimentaires sont allouées à l’achat des produits 
+alimentaires dans le ménage et 28,2% aux repas pris hors ménage. La part de 
+l’autoconsommation dans la dépense alimentaire est de 8% et 6,3% pour les 
+dons/cadeaux/prélèvements. Seulement 1,5% des dépenses alimentaires des ménages sont 
+orientées pour l’alimentation lors des fêtes et cérémonies religieuses.  
+Caractéristiques géographiques du ménage 
+Région administrative 
+Les régions de Kindia, Boké et Labé allouent près de deux tiers des dépenses alimentaires à 
+l’achat des produits alimentaires dans le ménage. Ces régions allouent respectivement 64,1%, 
+63,9% et 63% des dépenses alimentaires à l’achat dans le ménage. Par contre, les faibles 
+proportions allouées à l’achat sont e nregistrées dans les régions de Nzérékoré (44,9%) et 
+Kankan (49,6%).  
+La part de l’auto consommation dans la dépense alimentaire est plus importante dans les 
+régions de Faranah (16,7%), Labé (12,9%) et Mamou (11,6%). Plus d’un tiers des dépenses 
+alimentaires sont allouées aux repas pris hors ménage dans les régions de Kankan (35,6%), 
+Conakry (38,5%) et Nzérékoré (39,5%). Par contre, dans la région de Labé, seulement 12,3% 
+des dépenses alimentaires sont destinées aux repas pris hors ménage (Voir tableau 4.27). 
+Carte 4.5 : Part (%) de l’auto consommation dans la dépense alimentaire 
+ 
+
+
+===== PAGE 115 =====
+ 
+ 
+115 
+Tableau 4.27 : Part (%) des postes alimentaires dans la dépense alimentaire totale par région 
+administrative 
+ 
+Consommation alimentaire 
+Total 
+(Milliards) Achat Auto 
+consommation 
+Don
+s 
+Dépense des 
+fêtes 
+Repas 
+hors 
+ménage 
+Ensemble 41 987,9 55,9 8,0 6,3 1,5 28,2 
+Région administrative -      
+Boké 4 296,8 63,9 7,2 4,8 1,5 22,6 
+Conakry 8 447,1 58,2 0,2 1,7 1,3 38,5 
+Faranah 3 031,7 49,6 16,7 7,8 1,4 24,4 
+Kankan 8 528,0 47,9 7,8 7,2 1,5 35,6 
+Kindia 5 307,3 64,1 6,6 7,7 1,4 20,1 
+Labé 3 361,9 63 12,9 10,2 1,7 12,3 
+Mamou 2 944,8 59 11,6 9,4 1,4 18,5 
+Nzérékoré 6 070,4 44,9 8,8 5,0 1,9 39,5 
+Milieu de résidence 
+Il ressort du tableau 4.28 que la part de l’achat dans la consommation alimentaire est 
+légèrement élevée en milieu urbain (59,3%) qu’en milieu rural (54,1%). Par contre, la part de 
+l’autoconsommation dans la dépense alimentaire est de 12,1% en milieu rural contre 0,6% en 
+milieu urb ain et 0.2% à Conakry. Quant aux repas pris hors ménage, sa part dans la 
+consommation alimentaire est 35,6% en milieu urbain, 33,2% dans les autres milieux urbains 
+et 24,1% en milieu rural. Les dons/cadeaux des produits alimentaires sont plus prononcés en 
+milieu rural (8,2%) qu’en milieu urbain (3%) ou dans les autres milieux urbains (4,1%). Voir 
+tableau 4.28. 
+Tableau 4.28 : Part (%) des postes alimentaires dans la dépense alimentaire totale par milieu de 
+résidence 
+ 
+Consommation alimentaire 
+Total 
+(Milliards) Achat Auto 
+consommation Dons Dépense 
+des fêtes 
+Repas hors 
+ménage 
+Ensemble 41 987,9 55,9 8,0 6,3 1,5 28,2 
+Milieu de résidence -      
+Urbain 17 724,5 59,3 0,6 3,0 1,5 35,6 
+Conakry 8 447,1 58,2 0,2 1,7 1,3 38,5 
+Autres urbains 9 277,4 60,2 1,0 4,1 1,6 33,2 
+Rural 24 263,4 54,1 12,1 8,2 1,6 24,1 
+ 
+Quintile de bien-être économique 
+En ce qui concerne le quintile de bien-être économique, on constate que la disparité est plus 
+visible en ce qui concerne le repas pris hors ménage, l’auto consommation et les 
+dons/cadeaux/prélèvements. Plus le niveau de quintile de bien être de ménage augmente, 
+plus la part de repas pris hors ménag e dans la consommation alimentaire est élevée. Cette 
+proportion est de 14,4% pour les ménages du 1er quintile et 37,4% pour les ménages du 5ème 
+quintile. Près d’un tiers des dépenses alimentaires des ménages du 4ème quintile est allouée 
+au repas pris hors ménage (31,9%).  Voir tableau 4.29. Quant à l’auto consommation, 16% 
+des dépenses du 1er quintile sont allouées à ce poste. Cette proportion est de 10,7% pour le 
+2ème quintile et seulement 2,4% pour le 5ème quintile. 
+  
+
+===== PAGE 116 =====
+ 
+ 
+116 
+Tableau 4.29 : Part (%) des postes alimentaires dans la dépense alimentaire totale par quintile 
+de bien-être économique du ménage 
+ 
+ 
+Consommation alimentaire 
+Total 
+(Milliards) Achat 
+Auto 
+consommatio
+n 
+Dons Dépense 
+des fêtes 
+Repas hors 
+ménage 
+Ensemble 41 987,9 55,9 8,0 6,3 1,5 28,2 
+Quintile de bien être -      
+1er quintile 4 032,1 57,8 16,0 9,9 1,8 14,4 
+2e quintile 5 886,8 57,6 10,7 7,4 1,6 22,7 
+3e quintile 7 671,8 55,4 8,6 6,6 1,5 27,9 
+4e quintile 9 857,5 55,1 6,4 5,2 1,4 31,9 
+5e quintile 14 539,8 54,7 2,4 4,1 1,5 37,4 
+ 
+Caractéristiques individuelles 
+Sexe du chef de ménage 
+Dans les ménages dirigés par les femmes, 60,6% des dépenses alimentaires sont allouées 
+aux achats des produits alimentaires du ménage, 22,4% au repas pris hors ménage, 8,2% aux 
+dons des produits, 7.1% à l’autoconsommation et 1,6% aux dépenses des fêtes et cérémonies 
+religieuses. Dans les ménages dirigés par les hommes, ces proportions sont respectivement 
+égales à : 54,7% ; 29,7% ; 5,8% ; 8,3% et 1,5%. Voir tableau 4.30. 
+ 
+Consommation alimentaire 
+Total 
+(Milliards) Achat Auto 
+consommation Dons Dépense 
+des fêtes 
+Repas hors 
+ménage 
+Ensemble 41 987,9 55,9 8,0 6,3 1,5 28,2 
+Sexe du CM -      
+Masculin 34 802,1 54,7 8,3 5,8 1,5 29,7 
+Féminin 7 185,8 60,6 7,1 8,2 1,6 22,4 
+Situation matrimoniale du chef de ménage 
+Près de la moitié des dépenses alimentaires des célibataires sont allouées au repas pris hors 
+ménage (45,9%). Quant à l’autoconsommation, elle représente 8% de la consommation 
+alimentaire des célibataires contre 6,3% pour les dons. Dans les ménages polygames, la part 
+des dépenses du repas pris hors ménage est de 23,6% et celle des achats 56,2%. Dans ces 
+ménages, 11,7% des dépenses de consommation al imentaire sont orientées vers la  
+consommation des produits. Un tiers des dépenses des ménages dirigés par les 
+divorcés/séparés sont allouées au repas pris hors ménage (33,5%). Voir tableau 4.31. 
+ 
+Consommation alimentaire 
+Total 
+(Milliards) Achat Auto 
+consommation Dons Dépense 
+des fêtes 
+Repas hors 
+ménage 
+Ensemble 41 987,9 55,9 8,0 6,3 1,5 28,2 
+Statut matrimonial du CM -      
+célibataire 975,5 47,1 1,9 2,8 2,4 45,9 
+Marié monogame 25 824,1 56 7,4 5,8 1,5 29,2 
+Marié polygame 10 931,2 56,2 11,7 7,2 1,4 23,6 
+veuf/ve 3 690,7 58,3 6,4 8,8 1,7 24,8 
+Divorcé/séparé 566,5 53,3 5,3 6,0 1,9 33,5 
+ 
+Tableau 4.30 : Part (%) des postes alimentaires dans la dépense alimentaire totale par sexe du 
+chef de ménage 
+Tableau 4. 31 : Part (%) des postes alimentaires dans la dépense alimentaire totale par statut 
+matrimonial du chef de ménage 
+
+===== PAGE 117 =====
+ 
+ 
+117 
+4.4.3 Dépense moyenne des postes de consommation alimentaire 
+Cette section appréhende les dépenses moyennes des ménages et par tête pour les différents 
+postes de dépenses alimentaires dans la dépense totale. 
+Caractéristiques géographiques du ménage 
+Région administrative 
+En considérant les différents postes de dépense alimentaire, on constate que l’achat, affiche 
+la moyenne annuelle la plus élevée au niveau des ménages. Au niveau national, cette 
+moyenne pour l’achat des produits est de 9 432  784 GNF. Elle atteint 11 861 021 GNF dans 
+la ville de Conakry et 9 823 686 GNF à Boké. Voir tableau 4.32. 
+ Dans la région de Faranah, la dépense moyenne des ménages pour l’achat des produits 
+alimentaires est la plus faible (7 188 344 GNF). Elle est aussi inférieure à la moyenne nationale 
+dans les ménages des régions de Labé, Mamou et Nzérékoré. Voir tableau 4.32. 
+La dépense moyenne pour l’auto consommation est de 2 426  279 GNF par an au niveau 
+national ; quant aux dons/cadeau/ prélèvements, cette dépense est de 1 370  205 GNF. À 
+l’exception de Conakry (1 003  776 GNF), la dépense moyenne des ménages pour 
+l’autoconsommation est supérieure à deux millions GNF dans toutes les régions  ; elle atteint 
+son plus haut niveau à Faranah (3 248 497 GNF).  Voir tableau 4.32. 
+Pour la dépense moyenne des fêtes (alimentation), les ménages des régions de Kankan 
+(247 446 GNF), Nzérékoré (244  247 GNF) et Conakry (231  892 GNF) se distinguent des 
+autres régions pour le niveau élevé. Voir tableau 4.32. 
+Tableau 4. 32a : Dépense moyenne (GNF) des ménages des postes de consommation 
+alimentaires par région administrative 
+  
+Dépense moyenne annuelle des ménages 
+Ensemble Achat Auto conso Dons Dépense fêtes Repas hors ménage 
+Ensemble 17 246 939 9 432 784 2 426 279 1 370 205 211 447 6 026 170 
+Boké 15 690 380 9 823 686 2 066 044 1 098 252 188 190 4 720 466 
+Conakry 21 201 034 11 861 021 1 003 776 968 610 231 892 8 877 670 
+Faranah 14 965 725 7 188 344 3 248 497 1 239 069 177 743 4 433 494 
+Kankan 20 104 760 9 683 532 2 756 959 1 708 720 247 446 7 454 748 
+Kindia 14 927 466 9 547 005 2 178 270 1 565 264 175 226 3 900 554 
+Labé 13 317 099 8 406 447 2 170 714 1 332 523 193 198 2 525 567 
+Mamou 15 611 728 9 046 705 2 056 266 1 430 716 190 982 4 087 071 
+Nzérékoré 17 913 665 8 153 159 2 464 392 1 174 569 244 247 7 767 012 
+Dépense moyenne annuelle par tête 
+Ensemble  Achat Auto consommat Dons Dépense des fêtes Repas hors ménage 
+3 486 181 1 906 541 473 093 276 332 42 605 1 199 870 
+3 464 492 2 166 568 420 232 241 308 41 285 1 019 231 
+4 435 720 2 479 816 205 918 198 375 48 195 1 854 022 
+2 808 820 1 348 976 604 349 237 417 33 360 824 991 
+3 790 208 1 825 568 480 562 320 961 46 609 1 404 960 
+2 966 511 1 901 143 410 997 309 971 34 737 764 026 
+2 957 698 1 867 053 474 649 306 984 42 872 538 295 
+3 514 937 2 033 766 470 247 322 548 42 804 884 217 
+3 360 006 1 529 261 454 667 214 713 45 737 1 454 466 
+Tableau 4.32b : Dépense moyenne (GNF) par tête des postes de consommation alimentaires par 
+région administrative 
+
+===== PAGE 118 =====
+ 
+ 
+118 
+La dépense moyenne annuelle par tête pour l’alimentation est de 3 486  181 GNF. L’analyse 
+du tableau ci-dessous dévoile qu’elle est plus élevée pour l’achat des produits alimentaires (1 
+906 541 GNF) et le repas pris hors ménage (1 199 870 GNF).  Voir tableau 4.32. 
+En analysant selon les régions administratives, on constate que la dépense moyenne par tête 
+pour le repas pris hors ménage est très élevée dans les régions de Conakry (1 854 022 GNF), 
+Nzérékoré (1 454 466 GNF) et Kankan (1 404  960 GNF). C’est dans la régio n de Labé que 
+cette dépense atteint son plus bas niveau (538 295 GNF). Voir tableau 4.32.  
+Milieu de résidence 
+Cette partie analyse les dépenses moyennes annuelles des ménages et par tête des différents 
+postes alimentaires dans la dépense totale selon le m ilieu de résidence. Ces dépenses 
+moyennes sont plus élevées en milieu urbain qu’en milieu rural (respectivement 20  523 055 
+GNF contre 15  445 788 GNF pour la dépense moyenne des ménages et 4 159  632 GNF 
+contre 3 117 477 GNF pour la dépense moyenne par tête) . Pour les autres milieux urbains, 
+ces dépenses sont respectivement égales à 19 942 398 GNF et 3 936 542 GNF. Voir tableau 
+4.33. 
+Tableau 4.33 : Dépense moyenne (G NF) des ménages et par tête des postes de consommation 
+alimentaires par milieu de résidence 
+  
+Milieu de résidence 
+Urbain Conakry Autres 
+Urbains Rural 
+Dépense moyenne annuelle des ménages 
+Ensemble 20 523 055 21 201 034 19 942 398 15 445 788 
+Achat 11 708 890 11 861 021 11 578 576 8 179 469 
+Auto consommation 1 123 401 1 003 776 1 148 862 2 548 268 
+Dons 1 293 338 968 610 1 453 719 1 396 240 
+Dépense des fêtes 238 943 231 892 244 912 196 404 
+Repas hors ménage 8 046 940 8 877 670 7 324 322 4 821 733 
+  Dépense moyenne annuelle par tête 
+Ensemble  4 159 632 4 435 720 3 936 542 3 117 477 
+Achat 2 373 056 2 479 816 2 286 671 1 650 744 
+Auto consommation 203 353 205 918 202 883 500 497 
+Dons 255 554 198 375 282 335 283 565 
+Dépense des fêtes 48 193 48 195 48 191 39 553 
+Repas hors ménage 1 625 857 1 854 022 1 439 127 951 809 
+ En tenant compte des postes de dépense alimentaire dans la dépense totale, on observe de 
+fortes inégalités entre urbain ; autres urbains et rural. Pour l’achat des produits alimentaires, 
+la dépense moyenne des ménages est de 11 708 890 GNF en milieu urbain et 8 179 469 GNF 
+en milieu rural. Par contre, quant à l’autoconsommation, cette moyenne est plus élevée en 
+milieu rural (2 548 268 GNF) qu’en milieu urbain (1 123 401 GNF). La dépense moyenne des 
+ménages pour le repas pris hors ménage est presque deux foi s plus élevée en milieu urbain 
+(8 046 940 GNF) par rapport au milieu rural (4 821 733 GNF). Voir tableau 4.33. 
+La dépense moyenne par tête du repas pris hors ménage est plus élevée en milieu urbain (1 
+625 857 GNF) comparativement aux autres milieux urbains (1 439 127 GNF) et au milieu rural 
+(951 809 GNF). Quant à la moyenne par tête de l’autoconsommation, elle est deux fois plus 
+faible en milieu urbain (203 353 GNF) qu’en milieu rural (500 497 GNF). Voir tableau 4.33. 
+  
+
+===== PAGE 119 =====
+ 
+ 
+119 
+Quintile de bien-être économique 
+Les dépenses moyennes annuelles des ménages et par tête de la consommation alimentaire 
+augmentent avec le quintile de bien-être économique du ménage. À titre d’illustration, pour :  
+ achat des produits alimentaires (on passe de 5 918 662 GNF pour le 1er quintile à 10 
+679 948 GNF pour le 5ème quintile) Voir tableau 4.34. 
+ repas hors ménage (on passe de 2 216 503 GNF pour le 1er quintile GNF à 8 833 567 
+GNF pour le 5ème quintile) Voir tableau 4.34. 
+ dépense des fêtes religieuses (on passe de 163 205 GNF pour le 1er quintile à 251 414 
+GNF pour le 5ème quintile). Voir tableau 4.34. 
+En ce qui concerne la dépense alimentaire moyenne annuelle par tête, elle passe de 1 672 909 
+GNF pour le 1er quintile à 6 039  180 GNF pour le 5ème quintile. L’écart entre les dépenses 
+moyennes se creuse profondément entre le 1er quintile et le 5ème quintile quand il s’agit du 
+repas pris hors ménage par tête. Cette dépense passe de 338 089 GNF pour le 1er quintile à 
+2 397 652 GNF pour 5ème quintile. Voir tableau 4.34. 
+Tableau 4.34 : Dépense moyenne (GNF) des ménages et par tête des postes de consommation 
+alimentaires par taille du ménage, quintile de bien-être économique du chef de ménage 
+  Ensemble Quintile de bien être 
+1er quintile 2e quintile 3e quintile 4e quintile 5e quintile 
+   Dépense moyenne annuelle des ménages 
+Ensemble  17 246 939 10 393 775 13 702 926 16 571 424 19 815 183 22 145 448 
+Achat 9 432 784 5 918 662 7 687 398 9 044 816 10 679 948 11 970 053 
+Auto consommation 2 426 279 2 327 888 2 347 231 2 679 646 2 763 049 1 918 510 
+Dons 1 370 205 1 274 667 1 352 604 1 406 222 1 354 918 1 447 360 
+Dépense des fêtes 211 447 163 205 183 781 206 956 224 405 251 414 
+Repas hors ménage 6 026 170 2 216 503 3 791 754 5 346 049 7 145 786 8 833 567 
+   Dépense moyenne annuelle par tête 
+Ensemble 3 486 181 1 672 909 2 443 951 3 183 576 4 093 987 6 039 180 
+Achat 1 906 541 951 147 1 372 257 1 737 482 2 204 966 3 264 244 
+Auto consommation 473 093 369 039 424 919 548 400 601 489 532 485 
+Dons 276 332 204 592 243 719 283 272 284 513 407 189 
+Dépense des fêtes 42 605 26 156 32 735 39 671 46 222 68 247 
+Repas hors ménage 1 199 870 338 089 654 684 1 003 815 1 448 984 2 397 652 
+Caractéristiques individuelles 
+Sexe du chef de ménage 
+ Quel que soit le poste de dépense 
+alimentaire des ménages, la 
+dépense moyenne en alimentation 
+est plus élevée dans les ménages 
+dirigés par les hommes que ceux 
+dirigés par les femmes. L’écart est 
+très élevé quand il s’agit du repas 
+pris hors ménage, avec un e 
+moyenne de 6 290  522 GNF dans 
+les ménages dirigés par hommes 
+contre 4 910  654 GNF pour les 
+ménages dirigés par les femmes. 
+Tableau 4.35 : Dépense moyenne (GNF) des ménages et 
+par tête des postes de consommation alimentaires par 
+sexe du chef de ménage 
+  Rubriques Ensemble Sexe du CM 
+Masculin Féminin 
+ Dépense moyenne annuelle des ménages 
+Moyenne globale 17 246 939 17 999 985 14 341 159 
+Achat 9 432 784 9 723 174 8 311 573 
+Auto consommation 2 426 279 2 659 240 1 542 672 
+Dons 1 370 205 1 403 295 1 257 530 
+Dépense des fêtes 211 447 218 747 183 287 
+Repas hors ménage 6 026 170 6 290 522 4 910 654 
+ Dépense moyenne annuelle par tête 
+Moyenne globale 3 486 181 3 469 905 3 567 216 
+Achat 1 906 541 1 874 520 2 065 947 
+Auto consommation 473 093 483 787 413 353 
+Dons 276 332 265 465 327 232 
+Dépense des fêtes 42 605 42 035 45 441 
+Repas hors ménage 1 199 870 1 203 667 1 179 751 
+
+===== PAGE 120 =====
+ 
+ 
+120 
+ Quant à la dépense alimentaire moyenne annuelle par tête, elle est légèrement élevé pour le 
+repas pris hors ménage chez individus vivants dans les ménages dirigés par les hommes (1 
+203 667 GNF) que ceux vivants dans les ménages dirigés par les femmes (1 179  751 GNF). 
+Voir tableau 4.35. 
+4.4.4 Structure de dépenses des produits alimentaires dans les ménages   
+L’analyse de la structure de consommation des produits alimentaires dans le ménage se fait 
+par rapport aux 13 grands groupes de produits élaborés. Il s’agit de : riz, autres céréales, les 
+pains/pâte/biscuit/gâteau/beignet, viandes, poissons et fruits de mer, laits et produits 
+laitiers/œufs, huiles et graisses, fruits, légumes, légumineuses et graines, tubercules et 
+plantains, sucres et miels, épices et condiments, boissons. 
+La dépense totale des ménages des produits alimentaires est de 27  902,5 milliards GNF en 
+Guinée en 2019. Cette dépense représente 38% de la dépense totale et 66,5% de la dépense 
+alimentaire des ménages. 
+Environ 15% des dépenses alimentaires sont allouées au riz (14,9%). Les dépenses des 
+viandes et des poissons sont aussi fortement représentées dans la consommation alimentaire, 
+avec des proportions respectives de 8% et 7,8%. Les part du Pain/pâte/Biscuit/ gâteau, des 
+huiles et du lait dans la consommation alimentaire représentent respectivement 4,4%, 3,8% et 
+3%. Quant aux épices/condiments et boi ssons, ils représentent aussi 4,3% et 2,1%.  (Voir 
+tableau 4.32). Voir tableau 4.36. 
+Caractéristiques géographiques du ménage 
+Région administrative 
+Cette partie s’intéresse à l’analyse de la part des dépenses des produits alimentaires dans la 
+dépense alimentaire totale selon les régions administratives.  
+La part de la dépense des produits alimentaires dans la dépense alimentaire est fortement 
+élevée dans les régions de Labé (83,9%), Kindia (75,9%), Mamou (75,5%) et Boké (72,2%). 
+Cette proportion est faible dans la région de Nzérékoré (56,5%) et à Conakry (57,7%) par 
+rapport aux autres régions. Voir tableau 4.36. 
+  
+
+===== PAGE 121 =====
+ 
+ 
+121 
+Tableau 4.36 : Part (%) des dépenses de la consommation des produits alimentaires dans les 
+ménages selon région administrative 
+ Rubriques Total Région administrative 
+Boké Conakry Faranah Kankan Kindia Labé Mamou N'Nzérékoré 
+Dépense totale 
+produit (Milliard 
+GNF) 
+27902,5 3103,3 4877,9 2144,2 5276,7 4026,5 2820,0 2223,6 3430,4 
+dépense alimentaire 
+(Milliard GNF) 41987,9 4296,8 8447,1 3031,7 8528,0 5307,3 3361,9 2944,8 6070,4 
+Dépense totale 
+ménage (Milliard 
+GNF) 
+73431,8 7351,0 16472,2 4992,4 14889,3 9216,8 5278,5 4863,9 10367,7 
+Proportion produit 
+dans dépense 
+alimentaire (%) 
+66,5 72,2 57,7 70,7 61,9 75,9 83,9 75,5 56,5 
+Proportion produit 
+dans dépense totale 
+(%) 
+38,0 42,2 29,6 42,9 35,4 43,7 53,4 45,7 33,1 
+Proportion produit 
+dans dépense totale 
+produit (%) 
+100,0 11,1 17,5 7,7 18,9 14,4 10,1 8,0 12,3 
+Part dans la dépense alimentaires (%) 
+Riz 14,9 17,0 9,5 20,1 12,2 19,1 17,9 13,7 17,5 
+Autres céréales 1,9 0,5 0,4 3,5 3,4 0,7 4,2 2,3 1,3 
+Pains, pâte, Biscuit, 
+gâteau 4,4 4,7 4,3 3,6 4,0 4,8 6,1 6,0 3,2 
+Viandes 8,0 7,0 6,2 10,5 9,6 6,6 10,7 7,9 7,6 
+Poissons et fruits de 
+mers 7,8 9,9 8,8 5,6 6,5 10,3 7,6 8,5 5,3 
+Lait et produits 
+laitiers, œuf 3,0 3,4 3,8 2,3 2,6 2,8 3,6 4,2 2,0 
+Huiles et graisses 3,8 5,4 4,1 3,5 2,6 5,8 3,7 4,4 2,5 
+Fruits 2,7 2,7 2,3 2,1 1,8 3,6 4,4 4,0 2,1 
+Légumes 7,1 7,1 7,1 6,8 6,5 8,4 9,7 9,4 4,7 
+Légumineuses et 
+graines 2,4 2,4 1,1 3,2 3,0 2,3 3,8 3,1 2,2 
+Tubercules et 
+plantains 2,1 1,8 2,2 2,0 1,9 1,9 2,8 2,5 2,5 
+Sucre et miel 1,8 2,2 1,4 2,1 1,6 2,0 2,7 2,6 1,4 
+Épices et 
+condiments 4,3 5,6 4,3 3,7 3,5 5,7 4,8 5,1 2,8 
+Boissons 2,1 2,5 2,3 1,6 2,8 1,9 1,9 1,7 1,4 
+ 
+Dans la région de Labé, plus de la moitié des dépenses totales des ménages est consacrée 
+aux produits alimentaires (53,4%). Cette proportion est de 33,1% à Nzérékoré et 29,6% à 
+Conakry. Voir tableau 4.36. 
+La part de dépense de riz dans la dépense alimentaire est très importante dans les régions de 
+Faranah (20,1%), Kindia (19,1%), Labé (17,9%), Nzérékoré (17,5%) et Boké (17%). Quant à 
+la viande, sa part de dépense est supérieure à la moyenne nationale dans les régions de Labé 
+(10,7%), Faranah (10,5%) et Kank an (9,6%). Pour le poisson, les régions de Kindia, Boké, 
+Conakry et Mamou enregistrent les proportions les plus élevées dans la dépense alimentaire, 
+respectivement 10,3%  ; 9,9%, 8,8% et 8,5%. La forte consommation du 
+pain/gâteaux/pâtes/biscuit est révélée dans les régions de Labé (6,1%) et Mamou (6%).  
+Milieu de résidence 
+Alors que 60,7% des dépenses alimentaires des ménages sont allouées aux produits 
+alimentaires en milieu urbain, en milieu rural, cette proportion est de 70,1%  ; soit un écart de 
+10 points. Dans les autres milieux urbains (excepté Conakry), on enregistre 63 ,3%. Voir 
+
+===== PAGE 122 =====
+ 
+ 
+122 
+tableau 4.37. La part de la dépense des produits alimentaires dans la dépense totale est de 
+42,6% en milieu rural alors qu’elle est de 32,4% en milieu urbain et 35,2% dans les autres 
+milieux urbains.  
+ Rubriques 
+Total 
+ Milieu de 
+Conakry Urbain Rural Autres 
+urbains 
+Dépense  totale des produits (Milliard GNF) 27902,5 4877,9 10751,5 17151,1 5873,6 
+Dépense  alimentaire (Milliard GNF) 41987,9 8447,1 17724,5 24263,4 9277,4 
+Dépense  totale (Milliard GNF) 73431,8 16472,2 33181,7 40250,1 16709,5 
+Proportion produit dans dépense alimentaire (%) 66,5 57,7 60,7 70,7 63,3 
+Proportion produit dans dépense totale (%) 38,0 29,6 32,4 42,6 35,2 
+Proportion produit dans dépense totale produit (%) 100,0 17,5 38,5 61,5 21,1 
+Part (%) dans la dépense alimentaire 
+Riz 14,9 9,5 10,8 17,9 11,9 
+Autres céréales 1,9 0,4 0,8 2,7 1,1 
+Pains, pâte, Biscuit, gâteau 4,4 4,3 4,5 4,3 4,8 
+Viandes 8,0 6,2 7,1 8,7 7,9 
+Poissons et fruits de mers 7,8 8,8 8,3 7,4 7,8 
+Lait et produits laitiers, œuf 3,0 3,8 3,9 2,4 4,0 
+Huiles et graisses 3,8 4,1 4,1 3,7 4,0 
+Fruits 2,7 2,3 2,3 2,9 2,3 
+Légumes 7,1 7,1 7,0 7,3 6,9 
+Légumineuses et graines 2,4 1,1 1,4 3,1 1,7 
+Tubercules et plantains 2,1 2,2 2,2 2,1 2,2 
+Sucre et miel 1,8 1,4 1,5 2,1 1,7 
+Épices et condiments 4,3 4,3 4,3 4,3 4,3 
+Boissons 2,1 2,3 2,5 1,8 2,6 
+L’analyse des parts des dépenses des produits alimentaires dans la dépense alimentaire totale 
+par type de produits selon le milieu de résidence dévoile des disparités importantes. À titre 
+d’illustration, en milieu rural, le riz (17,9%), les viandes (8,7%),  les légumes (7,3%), 
+légumineuses/graines (3,1%), les fruits (2,9%) et les autres céréales (2,7%) sont fortement 
+dépensés par rapport au milieu urbain. Par contre, en milieu urbain, ce sont les produits 
+poissons (8,3%), lait/produits laitiers (3,9%), huile s (4,1%), boissons (2,5%) qui ont des 
+proportions de dépenses très élevées comparativement au milieu rural. Voir tableau 4.37. 
+Mode d’acquisition 
+Dans les achats alimentaires, la part des dépenses des produits alimentaires est de 65,6%  ; 
+cette proportion est de 57,8% pour l’autoconsommation. La quasi -totalité des dons provient 
+des produits alimentaires. Voir tableau 4.38. 
+Dans l’achat de la consommation alimentaire, il est alloué 14,3% des dépenses au riz  ; 7,1% 
+à la viande ; 8,7% aux poissons ; 4,7% aux épices ; 3,3% aux laits/produits laitiers ; 4,3% aux 
+huiles. Voir tableau 4.38.  Parmi les produits de l’autoconsommation dans la consommation 
+alimentaire, il a été obtenu 20,9% des dépenses pour le riz  ; viande (9%) ; poissons (1,6%) ; 
+épices/condiments (1,3%). Voir tableau 4.38. 
+  
+Tableau 4.37 : Part (%) des dépenses de la co nsommation des produits alimentaires dans les 
+ménages selon milieu de résidence 
+
+===== PAGE 123 =====
+ 
+ 
+123 
+Tableau 4.38 : Part (%) des dépenses de la consommation des produits alimentaires dans les 
+ménages selon le mode d’acquisition 
+ Rubriques  
+Total 
+      
+Achat 
+Auto  
+Consommation Don 
+Dépense totale des produits (Milliard GNF) 27902,5  22 983,0          2 818,3    2 101,3    
+Dépense alimentaire (Milliard GNF) 41987,9 35023,9 4872,6 2091,5 
+Proportion produit dans dépense alimentaire (%) 66,5 65,6 57,8 100,0 
+Proportion produit dans dépense totale produit (%) 100,0 82,4 10,1 7,5 
+Produits alimentaires 
+Riz 14,9 14,3 20,9 12,2 
+Autres céréales 1,9 1,0 6,4 5,0 
+Pains, pâte, Biscuit, gâteau 4,4 5,1 0,2 3,1 
+Viandes 8,0 7,1 9,0 21,1 
+Poissons et fruits de mers 7,8 8,7 1,6 6,7 
+Lait et produits laitiers, œuf 3,0 3,3 0,8 3,9 
+Huiles et graisses 3,8 4,3 0,8 3,0 
+Fruits 2,7 1,6 4,7 15,6 
+Légumes 7,1 7,3 4,8 9,8 
+Légumineuses et graines 2,4 2,0 4,7 4,4 
+Tubercules et plantains 2,1 1,9 2,3 6,1 
+Sucre et miel 1,8 2,1 0,1 2,1 
+Épices et condiments 4,3 4,7 1,3 4,3 
+Boissons 2,1 2,3 0,2 3,3 
+ 
+Le tableau 4.39 donne la part 
+des dépenses produits 
+alimentaires dans la dépense 
+alimentaire totale par mode 
+d’acquisition. 
+Dans la consommation 
+alimentaire, 11,9% des 
+dépenses ont été allouées à 
+l’achat du riz  ; 2,4% à 
+l’autoconsommation du riz et 
+0,6% au dons/cadeau du riz. 
+Voir tableau 4.39. 
+Pour la viande, 5,9% des 
+dépenses ont été faites par l’achat ; 1% comme autoconsommation et 1,1% comme dons. Voir 
+tableau 4.39. 
+Ce sont 7,2% des dépenses alimentaires qui ont été orientées à l’achat de poissons et 3,9% 
+à l’achat des épices/condiments.  
+Quintile de bien-être économique et sexe du chef de ménage 
+La part des dépenses des produits alimentaires dans la dépense alimentaire baisse lorsque le 
+niveau de quintile de bien être augmente. Cette proportion passe de 81,6% pour les ménages 
+du 1er quintile à 59,9% pour les ménages du 5ème quintile. Dans la dépen se totale, cette 
+proportion passe de 49,1% pour le 1er quintile à 32,7% pour le 5ème quintile. Voir tableau 
+4.40. 
+Tableau 4.39 : Part (%) des dépenses de la consommation  
+des produits alimentaires dans les ménages par mode 
+d’acquisition 
+Rubriques Achat Auto  
+Consommation Don 
+Riz 11,9 2,4 0,6 
+Autres céréales 0,9 0,7 0,3 
+Pains, pâte, Biscuit, gâteau 4,2 0,0 0,2 
+Viandes 5,9 1,0 1,1 
+Poissons et fruits de mers 7,2 0,2 0,3 
+Lait et produits laitiers, œuf 2,8 0,1 0,2 
+Huiles et graisses 3,6 0,1 0,1 
+Fruits 1,3 0,5 0,8 
+Légumes 6,1 0,6 0,5 
+Légumineuses et graines 1,7 0,5 0,2 
+Tubercules et plantains 1,6 0,3 0,3 
+Sucre et miel 1,7 0,0 0,1 
+Épices et condiments 3,9 0,1 0,2 
+Boissons 1,9 0,0 0,2 
+
+===== PAGE 124 =====
+ 
+ 
+124 
+Tableau 4.40 : Part (%) des dépenses de la consommation des produits alimentaires dans les 
+ménages selon quintile de bien-être économique du chef de ménage  
+ Rubriques 
+    
+1er 
+quintile 
+2e 
+quintile 
+3e 
+quintile 
+4e 
+quintile 
+5e 
+quintile Masculin Féminin 
+Dépense totale (Milliard GNF) 3290,2 4324,3 5239,0 6333,8 8715,3 22931,1 4971,4 
+Dépense alimentaire (Milliard 
+GNF) 4032,1 5886,8 7671,8 9857,5 14539,8 34802,1 7185,8 
+Dépense Totale produit 
+(Milliard GNF) 6702,4 10079,0 13102,2 16867,3 26680,9 61144,9 12286,9 
+Proportion produit dans 
+dépense alimentaire (%) 81,6 73,5 68,3 64,3 59,9 65,9 69,2 
+Proportion produit dans 
+dépense totale (%) 49,1 42,9 40,0 37,6 32,7 37,5 40,5 
+Proportion produit dans 
+dépense totale produit (%) 11,8 15,5 18,8 22,7 31,2 82,2 17,8 
+                
+Riz 25,6 19,7 16,4 14,0 9,8 14,9 15,1 
+Autres céréales 3,0 2,2 2,2 1,8 1,3 1,9 1,8 
+Pains, pâte, Biscuit, gâteau 4,4 4,9 4,8 4,4 4,0 4,3 4,7 
+Viandes 7,6 7,1 8,1 7,8 8,6 8,1 7,7 
+Poissons et fruits de mers 7,4 8,1 7,7 8,0 7,6 7,6 8,3 
+Lait et produits laitiers, œuf 1,7 2,4 2,6 3,1 3,9 3,0 3,3 
+Huiles et graisses 4,8 4,6 4,0 3,7 3,3 3,7 4,4 
+Fruits 4,0 3,2 2,6 2,4 2,2 2,6 3,1 
+Légumes 8,3 8,1 7,5 7,0 6,3 7,0 7,9 
+Légumineuses et graines 3,7 2,9 2,6 2,2 1,9 2,4 2,3 
+Tubercules et plantains 2,1 2,1 2,1 2,0 2,3 2,1 2,2 
+Sucre et miel 2,5 2,3 1,9 1,8 1,5 1,8 1,8 
+Épices et condiments 5,3 4,6 4,2 4,1 4,1 4,2 4,8 
+Boissons 1,2 1,4 1,6 2,0 3,0 2,2 1,7 
+Par ailleurs, la part des dépenses des produits alimentaires dans la dépense totale des 
+produits atteint 31,2% pour le 5ème quintile alors qu’elle n’est que de 11,8% pour le 1er 
+quintile. Voir tableau 4.40. 
+Plus le niveau de quintile des ménages augmente, plus la part de consommation de riz, des 
+huiles, des légumes, des épices/condiments et de sucres/miels baisse. À titre d’exemple, un 
+quart des dépenses alimentaires des ménages du 1er quintile est alloué au riz (25,6%) contre 
+14% pour le 4ème quintile et 9,8% pour le 5ème quintile. La dépense du lait/produits laitiers 
+représente 3,9% de la dépense alimentaire pour les ménages du 5ème quintile contre 1,7% 
+pour les ménages du 1er quintile. Voir tableau 4.40 
+
+===== PAGE 125 =====
+ 
+ 
+125 
+Caractéristiques individuelles du chef de ménage 
+Sexe du chef de ménage 
+En tenant compte du sexe du chef de ménage, on constate que les ménages dirigés par les 
+hommes, allouent 65,9% des dépenses alimentaires et 37,5% de dépense totale à la 
+consommation des produits alimentaires dans les ménages contre respectivement 69,2% et 
+40,5% pour les ménages dirigés par les femmes. Voir tableau 4.40. 
+Par ailleurs, dans les ménages des femmes, la part de dépense allouées aux riz, aux poissons, 
+aux laits/produits laitiers, aux huiles, aux fruits, aux légumes et aux épices est plus élevée que 
+dans les ménages dirigés par les hommes. 
+4.4.5 Dépense moyenne annuelle des produits alimentaires dans les ménages   
+Cette section passe en revue la dépense moyenne des ménages en produits alimentaires. Les 
+résultats ont été analysés selon la région administrative, le milieu de résidence, le quintile de 
+bien-être économique du chef de ménage, le sexe du chef de ménage, la situation 
+matrimoniale du chef de ménage et le niveau d’instruct ion du chef de ménage. Voir tableau 
+4.41. 
+Les produits pris individuellement laisse entrevoir de grandes disparités au niveau national et 
+quelle que soit la région administrative. Le riz et la viande demeurent les produits alimentaires 
+les plus dispendieux en Guinée. Les ménages dépensent en moyenne par an 1 971 843 GNF 
+pour le riz et 1 571 188 GNF pour la viande. Les poissons (682 835 GNF), les autres céréales 
+(624 747 GNF), pains/pâtes/biscuits (458  517 GNF) et les huiles (425  371 GNF) sont aussi 
+des postes de dépenses importants pour les ménages. Voir tableau 4.41. 
+Caractéristiques géographiques du ménage 
+Région administrative 
+En s’ intéressant à l’analyse de la dépense moyenne des produits alimentaires par région 
+administrative, on constate que le riz et la viande constituent les produits alimentaires qui 
+nécessitent des dépenses moyennes les plus élevées. Néanmoins, des disparités subsistent 
+entre les régions. Les ménages des régions de Nzérékoré (2 390 297 GNF), Kindia (2 240 669 
+GNF) et Boké (2 178 202 GNF) enregistrent les dépenses moyennes les plus élevées pour ce 
+produit. La plus faible dépense moyenne pour le riz est enregistrée dans la région de Mamou 
+(1 490 436 GNF). Voir tableau 4.41. 
+Pour la viande, ce sont les ménages des régions de Labé (1 845 791 GNF), Kindia (1 711 240 
+GNF) et Boké (1 676  351 GNF) qui affichent les fortes dépenses moyennes annuelles. Les 
+plus petites dépenses annuelles pour la viande sont enregistrées dans la région de Nzérékoré 
+(1 182 097 GNF). Voir tableau 4.41. 
+La dépense moyenne annuelle pour le poisson est très élevée à Conakry (844 401 GNF) et 
+atteint son plus bas niveau dans la région de Faranah (480 182 GNF). Voir tableau 4.41.  
+
+===== PAGE 126 =====
+ 
+ 
+ Produits alimentaires Totale Boké Conakry Faranah Kankan Kindia Labé Mamou N'Nzérékoré 
+Ensemble       455 056          517 498          457 031          412 256          454 486          523 767          452 119          434 953          389 883    
+Produits alimentaire                   
+Riz    1 971 843       2 178 202       1 811 033       2 118 580       1 588 105       2 240 669       2 085 527       1 490 436       2 390 297    
+Autres céréales       624 747          547 491          442 877          643 414          716 437          521 899          771 078          503 238          473 091    
+Pains, pâte, Biscuit, gâteau       458 517          482 579          574 937          342 653          418 602          538 298          501 786          578 449          296 227    
+Viandes    1 571 188       1 676 351       1 549 159       1 596 632       1 651 187       1 711 240       1 845 791       1 667 337       1 182 097    
+Poissons et fruits de mers       682 835          844 401          688 670          480 182          739 147          771 822          674 511          729 462          482 257    
+Lait et produits laitiers, œuf       427 389          434 241          463 588          331 125          419 744          422 025          433 841          467 965          383 680    
+Huiles et graisses       425 371          531 259          416 999          330 599          328 707          527 924          424 140          513 955          365 323    
+Fruits       291 931          320 482          321 112          214 919          254 895          430 471          312 839          269 515          216 579    
+Légumes       212 022          253 519          247 648          167 967          209 611          251 723          205 570          229 103          136 816    
+Légumineuses et graines       308 237          315 261          250 633          292 043          359 838          315 726          376 983          348 430          226 682    
+Tubercules et plantains       321 868          355 022          332 418          286 265          395 914          360 214          354 152          294 378          243 098    
+Sucre et miel       287 274          309 975          270 321          260 437          248 767          313 726          334 606          347 721          262 876    
+Épices et condiments       187 484          236 563          232 991          138 932          166 823          234 640          155 052          182 933          134 467    
+Boissons       315 604          348 354          298 576          234 850          387 487          291 657          286 631          264 183          309 320    
+ 
+ 
+Tableau 4.41 : Dépense moyenne (GNF) des ménages des produits dans les ménages par région administrative 
+
+===== PAGE 127 =====
+ 
+ 
+127 
+Milieu de résidence 
+ Produits alimentaires Urbain Rural Capital Autres urbains 
+Ensemble       453 338          456 140          457 031          450 317    
+Produits alimentaire         
+Riz    1 796 476       2 060 208       1 811 033       1 786 021    
+Autres céréales       438 377          686 674          442 877          436 906    
+Pains, pâte, Biscuit, gâteau       543 279          409 409          574 937          519 673    
+Viandes    1 535 108       1 593 333       1 549 159       1 525 177    
+Poissons et fruits de mers       688 016          678 642          688 670          687 353    
+Lait et produits laitiers, œuf       467 233          387 966          463 588          470 480    
+Huiles et graisses       433 020          419 431          416 999          448 990    
+Fruits       288 598          293 921          321 112          264 643    
+Légumes       229 427          201 263          247 648          214 693    
+Légumineuses et graines       262 337          327 341          250 633          269 548    
+Tubercules et plantains       313 406          328 566          332 418          298 355    
+Sucre et miel       282 311          290 065          270 321          292 124    
+Épices et condiments       222 225          168 201          232 991          213 246    
+Boissons       327 819          304 528          298 576          355 321    
+L’analyse du tableau ci-dessous montre que la dépense moyenne annuelle des ménages en 
+produit alimentaire est légèrement élevée en milieu rural (456  140 GNF) qu’en milieu urbain 
+(453 338 GNF). Toutefois, la capitale Conakry enregistre une moyenne plus élevée (457 031 
+GNF). Le niveau élevé de la dépense moyenne en milieu rural est dû aux dépenses en riz (2 
+060 208 GNF), autres céréales (686  674 GNF), légumineuses/graines (327  341 GNF).  Voir 
+tableau 4.42. 
+La dépense moyenne des ménages en pains/pâtes est plus élevée en milieu urbain (543 279 
+GNF) qu’en milieu rural (409 409 GNF). Voir tableau 4.42. 
+Quintile de bien-être économique 
+(GNF) La dépense moyenne annuelle des ménages pour le riz est quasiment constante dans 
+les ménages du 1er au 4ème quintile. Tou tefois, cette dépense atteint son plus faible niveau 
+dans les ménages du 5ème quintile. Elle varie de 2 166  597 GNF pour les ménages du 1er 
+quintile à 1 666 087 GNF pour les ménages du 5ème quintile. Voir tableau 4.43. 
+Caractéristiques individuelles du chef de ménage 
+Sexe du chef de ménage 
+En considérant le sexe des chefs de ménage, on constate que quel que soit le produit 
+alimentaire, la dépense moyenne des ménages dirigés par les hommes est plus élevée que 
+dans les ménages dirigés par les femmes. Voir tableau 4.43. 
+Tableau 4.42 : Dépense moyenne (GNF) des ménages des produits dans les  
+ménages par région administrative 
+
+===== PAGE 128 =====
+ 
+ 
+128 
+Tableau 4.43 : Dépense moyenne (GNF) par tête et des ménages des produits dans les ménages 
+par quintile de bien-être économique et sexe du chef de ménage 
+ 
+Produits alimentaires 
+Quintile de bien-être économique Sexe 
+1er quintile 2e quintile 3e quintile 4e quintile 5e quintile Masculin Féminin 
+Ensemble 439 801 449 403 459 548 478 133 445 428 468 557 401 673 
+                
+Riz 2 166 597 2 068 569 2 056 530 2 066 566 1 666 087 2 039 418 1 703 152 
+Autres céréales 740 157 681 286 643 464 640 660 517 624 662 101 484 594 
+Pains, pâte, Biscuit, gâteau 419 414 449 808 475 916 485 933 446 731 466 155 427 424 
+Viandes 1 510 270 1 510 185 1 543 944 1 606 257 1 601 187 1 596 086 1 455 920 
+Poissons et fruits de mers 548 961 659 691 683 021 743 911 698 359 696 245 628 889 
+Lait et produits laitiers, œuf 343 057 378 799 414 704 444 083 451 258 432 464 406 538 
+Huiles et graisses 409 081 437 739 427 912 438 592 414 495 430 017 407 140 
+Fruits 348 066 319 697 296 434 288 476 258 115 298 319 268 757 
+Légumes 185 422 208 187 211 266 227 416 214 709 216 626 194 443 
+Légumineuses et graines 313 451 307 310 324 579 315 342 290 201 317 486 268 600 
+Tubercules et plantains 318 807 305 253 310 923 330 463 329 711 330 912 285 715 
+Sucre et miel 288 684 308 197 293 821 302 893 260 947 295 691 252 200 
+Épices et condiments 151 376 168 573 177 034 198 686 215 840 192 776 167 825 
+Boissons 215 804 215 230 275 117 327 359 377 455 330 883 243 630 
+ 
+ Mode d’acquisition des produits 
+Cette sous-section analyse les dépenses moyennes des ménages des produits alimentaires 
+selon le mode d’acquisition. 
+L’analyse du tableau ci-dessous montre que la dépense moyenne annuelle des ménages en 
+produit alimentaire est plus élevée pour l’autoconsommation (668  891 GNF ) que l’achat 
+(448 299 GNF). Le niveau élevé de la dépense moyenne pour l’autoconsommation est dû aux 
+dépenses en riz (2 239 933 GNF), autres céréales (848 081 GNF), viandes (2 004 451 GNF), 
+poissons (945 535 GNF) ; légumineuses/graines (445 458 GNF).  Voir tableau 4.44. 
+La dépense moyenne des ménages pour l’achat de riz est de 1 988 584 GNF, la viande (1 555 
+646 GNF), le poisson (682 835 GNF). Voir tableau 4.44. 
+Produits alimentaires 
+Total Achat 
+Auto  
+Consommation Don 
+      455 056          448 299          668 891          360 035    
+        
+Riz    1 971 843       1 988 584       2 239 933       1 199 818    
+Autres céréales       624 747          553 527          848 081          466 044    
+Pains, pâte, Biscuit, gâteau       458 517          467 119          585 238          297 101    
+Viandes    1 571 188       1 555 646       2 004 451       1 355 009    
+Poissons et fruits de mers       682 835          681 401          945 535          613 110    
+Lait et produits laitiers, œuf       427 389          431 271          503 662          356 356    
+Huiles et graisses       425 371          431 681          471 842          300 558    
+Fruits       291 931          262 185          360 423          311 388    
+Légumes       212 022          219 206          208 094          152 546    
+Légumineuses et graines       308 237          283 450          445 458          279 602    
+Tubercules et plantains       321 868          307 969          452 641          317 336    
+Sucre et miel       287 274          286 786          452 946          278 388    
+Épices et condiments       187 484          189 741          225 541          140 440    
+Boissons       315 604          333 533          100 078          246 796    
+Tableau 4.44 : Dépense moyenne(GNF) par tête et des ménages des produits dans les ménages 
+par mode d’acquisition des produits 
+
+===== PAGE 129 =====
+ 
+ 
+129 
+4.5 Structure de consommation non alimentaire 
+Cette section détaille la structure de consommation non alimentaire des ménages à travers :  
+ La dépense en transport ; 
+ La dépense en éducation ; 
+ La dépense en santé ; 
+ La dépense en logement ; 
+ La dépense en bien durable ; 
+ La dépense en habillement et chaussures ; 
+ La dépense en communication ; 
+ La dépense en énergie ; 
+ La dépense en entretien du logement ; 
+ La dépense en entretien du corps ; 
+ La dépense en bijoux ; 
+ La dépense en boissons alcoolisées ; 
+ Autres types de dépenses en consommation non alimentaire. 
+Cette section passe en revue la structure de la dépense annuelle non alimentaire des ménages 
+à travers la part de chaque type de dépense dans la dépense non alimentaire  
+Cet indicateur est analysé selon les caractéristiques géographiques (région administrative, 
+milieu de résidence), les caractéristiques individuelles du chef de ménage (quintile d e bien-
+être économique, sexe,)  
+En Guinée, l’habillement/chaussures (17,4%), le transport (14,8%), le logement (11,9%), 
+l’énergie (11,3%) et la communication (10,4%) constituent les postes de dépenses les plus 
+importants dans la dépense non alimentaire. La part de la dépense en santé dans la dépense 
+non alimentaire est de 9,5% contre 2,7% pour l’éducation. 
+3.5.1 Caractéristiques géographiques du ménage 
+Région administrative 
+ Cette section analyse la part des postes de dépenses non alimentaire dans la dépense non 
+alimentaire totale par région administrative. Les principaux constats sont les suivants :  
+Dépense en Transport : Kankan (18,7%) enregistre la plus forte proportion e t Labé (9,6%) a 
+le plus bas niveau ; Voir tableau 4.45. 
+Dépense en éducation : Conakry (6,3%) enregistre la plus grande proportion et Kankan (1,1%) 
+a le plus bas niveau ; Voir tableau 4.45. 
+ Dépense en Logement  : Conakry (16,9%) enregistre la plus forte pr oportion et Nzérékoré 
+(6,1%) a la plus faible proportion ; Voir tableau 4.45. 
+Dépense en communication : Kindia (11,6%), Kankan (11,2%) et Conakry (11%) présentent 
+les proportions de dépenses les plus élevées ; contre seulement 8,1% à Faranah ; 
+Dépenses-en énergie : Kankan (13,8%) et Boké (13,6%) enregistrent les plus fortes 
+proportions et Conakry (5,8%) a le plus bas niveau ; Voir tableau 4.45. 
+Dépense en alcool : Nzérékoré (4,7%) enregistre la plus forte proportion. 
+  
+
+===== PAGE 130 =====
+ 
+ 
+130 
+Tableau 4.45 : Part (%) des postes de consommation non alimentaires par région administrative, 
+région naturelle 
+ Rubriques  Ensemble Région administrative 
+Boké Conakry Faranah Kankan Kindia Labé Mamou Nzérékoré 
+Total (Milliard) 31443,9 3054,2 8025,1 1960,7 6361,4 3909,6 1916,6 1919,1 4297,3 
+Transport 14,8 14,8 15,7 12,2 18,7 15,1 9,6 12,9 15 
+Éducation 2,7 2,1 6,3 1,5 1,1 2,8 1,9 2 2,3 
+Santé 9,5 8,3 6,5 12,5 8,9 8,6 8,9 11 13,2 
+Logement 11,9 13,1 16,9 10,6 9,4 14,2 13,4 10,4 6,1 
+Biens durables 8,7 7,3 11 8,9 8,8 8,4 9,6 10,8 5,6 
+Habillement et 
+chaussures 17,4 16,8 14,8 19,1 15,7 16,2 20,9 20,5 19 
+Communication 10,4 9,9 11 8,1 11,2 11,6 10,8 9,7 9,1 
+Énergie 11,3 13,6 5,8 13,8 12,5 11,6 12,9 11,1 11,3 
+Entretien logement 2,6 2,7 2,3 2,7 2,5 2,9 3,4 2,5 2,3 
+Entretien corps 5,3 4,6 5,2 5,3 5,5 4,5 5,7 5,4 6,2 
+Bijoux 0,3 0,4 0,3 0,3 0,3 0,3 0,3 0,3 0,3 
+Alcool 1,1 0,7 0,8 1 0,2 0,4 0,1 0,2 4,7 
+Autres dépense 4,2 5,9 3,5 4 5,3 3,6 2,6 3,4 4,9 
+ 
+Milieu de résidence 
+L’analyse de la part des différents postes de dépenses dans la dépense non alimentaire totale 
+par milieu de résidence montre des disparités importantes. En milieu rural, les parts de 
+dépenses en habillements/chaussures (18,5%), transports (14,4%), énergie (13,5%) sont les 
+plus élevées. Tand is qu’en milieu urbain, ce sont les habillements/chaussures (17,4%), le 
+transport (15,5%) et le logement (11,9%) qui enregistrent les parts les plus importantes.  
+En milieu urbain, 2,7% des dépenses non alimentaires des ménages sont allouées à 
+l’éducation contre 1,4% en milieu rural. Voir tableau 4.46. 
+Tableau 4.46 : Part (%) des postes de consommation non alimentaires par milieu de résidence 
+ Rubriques 
+Dépense Non 
+Alimentaire 
+totale 
+Milieu de résidence 
+Urbain Capitale Autres 
+urbains Rural 
+Total (Milliard) 31443,9 15457,2 8025,1 7432,1 15986,7 
+Transport 14,8 15,5 15,7 15,4 14,4 
+Éducation 2,7 4,9 6,3 3,7 1,4 
+Santé 9,5 7,7 6,5 8,6 10,4 
+Logement 11,9 14,7 16,9 12,8 10,3 
+Biens durables 8,7 10,6 11 10,2 7,7 
+Habillement/chaussures 17,4 15,4 14,8 16 18,5 
+Communication 10,4 11 11 10,9 10,1 
+Énergie 11,3 7,3 5,8 8,6 13,5 
+Entretien logement 2,6 2,2 2,3 2,2 2,8 
+Entretien corps 5,3 5,6 5,2 6 5,1 
+Bijoux 0,3 0,2 0,3 0,2 0,3 
+Alcool 1,1 0,9 0,8 1,1 1,1 
+Autres dépense 4,2 3,9 3,5 4,3 4,4 
+3.5.2 Quintile de bien-être économique et sexe du chef de ménage 
+En considérant le quintile de bien-être économique du ménage et la part des postes de 
+dépense non alimentaire, on constate que dans les ménages du 5ème quintile, 17,7% des 
+dépenses non alimentaires sont consacrées au transport  ; 15,9% à l’habillement  ; 12,2% au 
+logement et 11% aux biens durables. Dans les ménages du 1er quintile, ces proportions sont 
+respectivement égales à 14,8% ; 17,4%, 11,9% et 8,7%. Voir tableau 4.47. 
+
+===== PAGE 131 =====
+ 
+ 
+131 
+Les parts de dépense de l’éducation et de la santé dans les ménages du 1er quintile sont 
+respectivement de 2% et 11,3% contre 2,5% et 6,9% dans les ménages du 5ème quintile. 
+En tenant compte du sexe du chef de ménage, on observe que les parts de dépenses des 
+ménages des différents postes non alimentaires varient considérablement pour le transport 
+(15,7% pour les hommes et 11,2% pour les femmes) ; logement (11,1% pour les hommes et 
+14,8% pour les femmes) ; habillements/chaussures (17% pour les hommes et 18,8% pour les 
+femmes) ; communication (10,8% pour les hommes et 8,7% pour les femmes)  ; énergie 
+(10,8% pour les hommes et 12,8% pour les femmes). Voir tableau 4.47. 
+ 
+Tableau 4.47 : Part (%) des postes de consommation non alimentaires par sexe, quintile, niveau 
+d’instruction du chef de ménage 
+ Rubriques Ensemble 
+Quintile de bien être Sexe du CM 
+1er 
+quintile 
+2e 
+quintile 
+3e 
+quintile 
+4e 
+quintile 
+5e 
+quintile Masculin Féminin 
+Total (Milliard) 31443,9 2670,4 4192,2 5430,4 7009,8 12141,1 26342,7 5101,1 
+Transport 14,8 9,6 13,7 14,5 16,1 17,7 15,7 11,2 
+Éducation 2,7 2 2,4 2,8 3 2,9 2,5 3,4 
+Santé 9,5 11,3 10,7 10,4 9,5 6,9 9,5 9,3 
+Logement 11,9 13,5 11,4 11,1 11,3 12,2 11,1 14,8 
+Biens durables 8,7 6,9 7,4 7,9 9,2 11 8,8 8,4 
+Habillement et 
+chaussures 17,4 19,2 18,1 17,8 17 15,9 17 18,8 
+Communication 10,4 9,7 10,4 10,6 10,8 10,3 10,8 8,7 
+Énergie 11,3 14,9 12,9 11,5 10,2 8,8 10,8 12,9 
+Entretien logement 2,6 3,5 2,8 2,5 2,4 2,3 2,5 3,1 
+Entretien corps 5,3 5,1 5,2 5,3 5,3 5,4 5,2 5,8 
+Bijoux 0,3 0,3 0,3 0,3 0,3 0,3 0,3 0,3 
+Alcool 1,1 0,7 0,9 1,1 1 1,5 1,2 0,6 
+Autres dépense 4,2 3,4 3,8 4,3 4,1 5 4,6 2,7 
+
+===== PAGE 132 =====
+ 
+ 
+132 
+CHAPITRE 5 : PROFIL DE PAUVRETE MONETAIRE  
+La pauvreté est un phénomène complexe, difficile à appréhender. Elle peut être appréhendée 
+sous plusieurs angles  : manque de ressources monétaires, déficit d'éducation et de santé, 
+l'absence de liberté, l'impossibilité de participer aux activités de la communauté ou le manque 
+d'un sentiment d'appartenance à une société donnée.  
+À cet effet, plusieurs approches ont été développées : monétaire, satisfaction des besoins de 
+base, détention de capacités etc…  
+L’approche monétaire résulte d'une insuffisance des ressources monétaires, indispensables 
+pour la satisfaction des besoins essentiels en nourriture, logement, éducation, santé, transport 
+et loisirs. Elle définit un minimum de ressources monétaires que doit posséder toute personne 
+(seuil de pauvreté), niveau en dessous duquel, les personnes peuvent être considérées 
+comme pauvres. Cette approche est la plus dominante et est utilisée par les institutions 
+internationales, notamment la Banque Mondiale.  
+L'approche par les besoins de base  est une approche non monétaire reposant  sur 
+l'identification des besoins communs nécessaires à tous les êtres humains pour l’atteinte d’une 
+certaine qualité de vie (éducation, santé, hygiène, assainissement, eau potable et habitat. En 
+effet une personne est considérée comme pauvre lorsqu'elle ne satisfait pas ses besoins de 
+base par rapport à un standard de vie. 
+L'approche par les capacités ou « capabilities » conduite par Amartya Sen (1987), repose sur 
+le concept de « justice sociale ». Ici la « chose » qui manque n'est pas l'utilité ni les besoins 
+de base, mais les capacités humaines jugées fondamentales pour pouvoir accéder à un certain 
+niveau de vie. Les capacités d'un individu sont déterminées par ses poten tialités qui 
+correspondent à des dotations en capital social, capital humain, capital physique et capital 
+économique (Rousseau, 2001), ainsi que par ses opportunités, qui sont conditionnées par 
+l'environnement propre à l'individu qui déterminera ses choix possibles, c'est -à-dire les 
+contraintes de fonctionnement. Le bien -être est donc d’être bien éduqué, en bonne santé et 
+de participer à la vie de la collectivité  
+La pauvreté subjective : Consiste à évaluer les perceptions des ménages qui ont été soumis 
+à des enquêtes et qui répondent à des questions relatives à leur situation actuelle par rapport 
+à une situation de référence passée.  
+Ce chapitre, traite la pauvreté monétaire. L’analyse de la pauvreté monétaire, nécessite le 
+choix :  
+ d’un panier de consommation  
+ d’un indicateur de bien être  
+ d’une ligne de pauvreté (seuil de pauvreté).  
+Compte tenu du fait que la méthodologie de l’EHCVM diffère de celle des précédentes 
+enquêtes de pauvreté, un nouveau panier et du seuil de pauvreté ont été établis à différents 
+domaines géographiques.  
+Ce chapitre comprend sept parties :  
+
+===== PAGE 133 =====
+ 
+ 
+133 
+ Élaboration du panier de consommation 
+ Indicateur de bien-être économique 
+ Seuil de pauvreté 
+ Profil de pauvreté monétaire 
+ Pauvreté des enfants 
+ Extrême pauvreté 
+ Analyse des inégalités 
+5.1 Panier de consommation alimentaire 
+5.1.1 Constitution du panier 
+Compte tenu de la forte  différence de méthodologie entre l’EHCVM et l’ELEP de 2012 et la 
+vétusté du panier de l’EIBEP 2002, l’élaboration du seuil alimentaire, nécessite qu’un panier 
+de biens alimentaires permettant à chaque individu de couvrir 2300 kilocalories (qui est dans 
+l’intervalle de la norme internationalement admise en matière de consommation alimentaire) 
+soit déterminé. Les milieux de résidence des régions naturelles ont été retenus comme 
+domaines pour élaborer le panier. 
+La valorisation du panier fournit le seuil alimentaire. Trois points ont été importants pour cette 
+tâche :  
+ La population de référence pour déterminer le panier ; 
+ La manière de déterminer le panier ; 
+ Le vecteur des prix utilisés pour valoriser le panier.  
+Sur le premier point, l’objectif a été d’avoir une population de référence ayant les habitudes de 
+consommation ni trop pauvres, ni trop aisés. Étant donné que les incidences de pauvreté se 
+situent autour de 40 à 50 pour cent en Guinée, l’intervalle du 3ème au 8ème décile a été 
+accepté pour cette population de référence.  
+Ayant retenu une population de référence, il a été construit un panier national couvrant 90% 
+des dépenses des produits alimentaires les plus consommés par cette population de 
+référence, excepté le repas pris à l’extérieur5. Le panier est construit sur la dépense annuelle 
+de chaque produit corrigé du déflateur spatial. En procédant de la sorte on s’assure que les 
+différences dans les prix n’affectent pas la procédure pour construire le seuil de pauvreté.  
+Avant de retenir définitivement le panier, il a été vérifié qu’il représente au moins 80 pour cent 
+de la consommation alimentaire des produits de chaque domaine (urbain/rural de chaque 
+région naturelle).  
+                                                 
+5 Les repas pris à l’extérieur ne peuvent pas être utilisés dans la construction d u seuil de pauvreté. La raison en 
+est que l’exercice requiert une correspondance entre les quantités consommées et leur apport en calories, cette 
+information n’est pas disponible pour les repas pris à l’extérieur. 
+
+===== PAGE 134 =====
+ 
+ 
+134 
+5.1.2 Composition du panier 
+Au cours de cette enquête, un panier de consommation des ménages qui correspond à 90% 
+des dépenses des ménages en consommation alimentaire (excepté le repas pris hors 
+ménage) a été produit. Ce panier de consommation alimentaire est composé de 48  produits 
+(voir tableau 5.1).  
+Selon les résultats, le riz local barabara constitue le produit de consommation alimentaire qui 
+attise la plus grande dépense du panier. Près d’un dixième des dépenses de consommation 
+alimentaire est allouée à ce produit (9,4%) suivi du riz importé blanc (8,7%). Un vingtième des 
+dépenses de consommation alimentaire est al loué à la viande de bœuf (5,3%) ou au pain 
+traditionnel (5%). (Voir tableau 5.1). 
+Le panier national élaboré lors de cette enquête, est largement représentative des régions   
+administratives, régions naturelles ou zones agro écologique et du milieu de résidence. Le 
+Tableau 5.1: Part (%) des p roduits alimentaires du panier dans la dépense totale au niveau 
+national par produit 
+N° Produit Part (%)  N° Produit Part (%) 
+1 Riz local Barabara 9,4   25 Poisson séché 1,2 
+2 Riz importé blanc 8,7   26 Konkoye fumé/ Sosoé 1,2 
+3 Viande de bœuf 5,3   27 Fonio 1,1 
+4 Pain traditionnel (tapalapa) 5   28 Mayonnaise 1 
+5 Poulet sur pied 3,6   29 Carpe/Tèbèn/Autres 0,9 
+6 Huile de palme rouge 3,2   30 Maïs en grain 0,9 
+7 Riz local blanc 3,1   31 Feuilles de patate 0,9 
+8 Riz parfumé, étuvé 3   32 Beurre 0,8 
+9 Bonga fumé/Siniki 2,9   33 Thé 0,8 
+10 Bonga frais/bôbôye 2,6   34 Farines de manioc 0,7 
+11 Sucre 2,6   35 Sel 0,7 
+12 Oignon frais 2,5   36 Manioc 0,7 
+13 Pâte d'arachide 2,4   37 Soumbara 0,6 
+14 Piment 2,3   38 Œufs 0,6 
+15 Sinapa frais/Débeleyi 1,9   39 Pomme de terre 0,6 
+16 Mangue 1,8   40 Feuilles de manioc 0,6 
+17 Huile d'arachide 1,8   41 Farine de maïs 0,6 
+18 Lait en poudre 1,7   42 Pâtes alimentaire 0,6 
+19 Aubergine, Courge 1,7   43 Gibiers 0,5 
+20 Tomate fraîche 1,4   44 Banane douce 0,5 
+21 Concentré de tom 1,4  45 Avocats 0,5 
+22 Cube alimentaire 1,3   46 Lait frais 0,5 
+23 Gombo frais 1,3   47 Silure frais 0,5 
+24 Viande de poulet 1,3   48 Lait et farines 0,5 
+Tableau 5.2 : Part (%) des produits du panier par région administrative, région naturelle, milieu 
+de résidence 
+Rubriques Dépense ('%)  
+du panier   Caractéristique Dépense (%) 
+ panier 
+Guinée 90      
+Région administrative   Région naturelle  
+Boké 93   Basse Guinée 93 
+Conakry 88   Moyenne Guinée 90 
+Faranah 87   Haute Guinée 88 
+Kankan 88   Guinée Forestier 87 
+Kindia 93   Conakry 88 
+Labé 88   Milieu de résidence 
+Mamou 90   Urbain 88 
+Nzérékoré 88   Rural 90 
+
+===== PAGE 135 =====
+ 
+ 
+135 
+tableau ci -dessous affirme ce constat. Ce panier de consommation représente 93% des 
+dépenses de consommation alimentaire des ménages de la région de Boké et 93% pour celles 
+de Kindia.  (Voir tableau 5.2). 
+Quelle que soit la région de résidence, la part de la consommation alimentaire dans le panier 
+de chaque région administrative, région naturelle et milieu de résidence est supérieure à 85%. 
+Voir tableau 5.2 
+L’analyse selon la région naturelle montre que ce panier est plus représentatif des dépenses 
+des ménages de Basse Guinée (93%) et la Moyenne Guinée (90%) que leurs homologues de 
+la Haute Guinée (88%) ou de la Guinée Forestière (87%). Ce sont 88% des dépens es 
+alimentaires des ménages qui sont alloués à ce panier en milieu urbain contre 90% pour le 
+milieu rural. Voir tableau 5.2. 
+5.2 Seuil de pauvreté  
+5.2.1 Élaboration du seuil  
+Dans l’analyse de la pauvreté, le seuil de pauvreté détermine le coût de la vie dans un pays 
+ou dans une entité géographique (région, milieu). Il est la ligne de dépense (alimentaire et non 
+alimentaire) en dessous de laquelle un individu est considéré comme pauvre.  
+L'idée sous -jacente est l'obtention d'une norme en deçà de laquelle les revenus (la 
+consommation par tête) sont insuffisants pour satisfaire les besoins essentiels des individus. 
+Il s’agit de construire un seuil de pauvreté de référence. 
+En ce q ui concerne les besoins nutritifs, ce sont évidemment les besoins en calories (2300 
+Kcal par personne et par jour) qui sont essentiels puisque leur non couverture se traduit non 
+seulement par des carences en nutriments mais aussi remet en question l'activi té et donc la 
+survie de l'individu.  
+Deux seuils ont été calculés au niveau de chaque domaine : le seuil alimentaire et le seuil non 
+alimentaire. Le seuil de référence a été obtenu en faisant la somme de ces deux seuils.  
+La méthode utilisée pour calculer le seuil de pauvreté repose sur l'estimation de la 
+consommation totale annuelle par tête nécessaire pour satisfaire le besoin énergétique 
+minimum en partant d’un panier de 48 produits alimentaires couvrant près de 90% de la 
+consommation alimentaire. Sur ce tte base, le seuil alimentaire a été obtenu pour chaque 
+individu. 
+L'estimation du seuil de pauvreté non alimentaire correspondante n'est pas aisée. (Voir 
+chapitre 1 « Méthodologie »).  
+5.2.2 Seuil de pauvreté de référence 
+Les résultats de l’EHCVM 2018/2019 ont déterminé un seuil de pauvreté de référence égal à 
+5 006 533 GNF. C’est le revenu annuel minimum que doit disposer un individu pour vivre en 
+Guinée. En d’autres termes, tout individu dont la consommation globale annuelle en 
+alimentaire et non alimenta ire est en dessous de ce seuil est classé dans la catégorie des 
+pauvres. En 2012, le seuil de pauvreté était de 3 217 305 GNF soit un accroissement annuel 
+de 7,9% de 2012 à 2019.  (Voir tableau 5.3). Le seuil de pauvreté a augmenté de 56% entre 
+2012 et 2019 en Guinée.  
+
+===== PAGE 136 =====
+ 
+ 
+136 
+Le seuil alimentaire de référence est de 3 068 265 GNF soit 61,3% du seuil global de référence. 
+Quant au seuil non alimentaire, il est estimé à 1 935 268 GNF soit 38,7% du seuil global. (Voir 
+tableau 5.3). 
+Le seuil alimentaire est passé de 1 837 983 GNF en 2012 à 3 068 265 GNF en 2019 (soit une 
+augmentation de 67% sur la période de 2012 à 2019 et un accroissement annuel moyen de 
+9,6%). (Voir tableau 5.3). 
+ Seuil de pauvreté EHCVM 
+2018/2019 ELEP 2012 
+Croissance  
+globale (2012 -
+2019) 
+Accroissement 
+annuel  
+Seuil de référence (global)        5 006 533              3 217 305    56% 7,9% 
+Seuil alimentaire        3 068 265              1 837 983    67% 9,6% 
+Seuil non alimentaire        1 938 268              1 379 322    41% 5,8% 
+5.2.3 Seuil spécifique de pauvreté selon les caractéristiques géographiques 
+Il est important d’analyser le coût de la vie selon certaines caractéristiques géographiques. 
+D’où l’intérêt de produire les seuils de pauvreté par région administrative, région naturelle, 
+milieu de résidence et zone de résidence.  
+L’analyse des seuils de pauvreté selon la région administrative montre que la capitale Conakry 
+demeure la région la plus chère où le coût de la vie reste élevé. Le seuil de pauvreté est de 5 
+994 513 GNF à Conakry. Cette cherté du coût de la vie est plus imputable aux consommations 
+non alimentaires (seuil non alimentaire).  
+Carte 5.1 : Seuil de pauvreté de référence (GNF) par région administrative 
+ 
+Les régions de Kankan et Faranah affichent les seuils de pauvreté plus élevée que les autres 
+régions (excepté Conakry). La région de Nzérékoré, est la moins chère en termes de coût de 
+vie, car son seuil de pauvreté est le plus faible (4 725 297 GNF). (Voir Carte 5.1) 
+Tableau 5.3: Seuil de pauvreté de référence en 2012 et 2019  
+
+===== PAGE 137 =====
+ 
+ 
+137 
+L’analyse des résultats dévoile que comparativement à la région de Nzérékoré, le coût de la 
+vie est 27% plus élevé à Conakry, 12% plus élevé à Kankan, 7% à Faranah. L’analyse du 
+tableau 4.37 montre que le coût de vie élevé dans les régions de Conakry, Kankan, Faranah 
+et Kindia est fortement soutenu par le coût des consommations non alimentaires (logeme nt, 
+transport, habillement, énergie, etc.). (Voir carte 5.2). 
+Carte 5.2: Seuil de pauvreté non alimentaire (GNF) par région administrative  
+ 
+L’analyse selon la région naturelle montre que la Haute Guinée et la Basse Guinée demeurent 
+les plus chères, dans ces régions, le seuil de pauvreté globale est respectivement égal à 5 275 
+291 GNF et 5  054 039 GNF. Ce niveau de seuil global de pauvreté est soutenu par la 
+consommation non alimentaire en Haute Guinée et la consommation alimentaire en Basse 
+Guinée. La Guinée Forestière dispose le plus faible seuil de pauvreté (4 735 848 GNF). (Voir 
+tableau 5.4). 
+ Seuil de pauvreté global Seuil alimentaire Seuil non alimentaire 
+ 
+Valeur du 
+Seuil (GNF) Ratio Valeur du 
+Seuil (GNF) Ratio valeur du 
+Seuil (GNF) Ratio 
+Région administrative   
+Boké 4 994 833 1,06 3 161 837 1,12 1 832 996 1,07 
+Conakry 5 994 513 1,27 3 268 222 1,16 2 726 291 1,59 
+Faranah 5 125 618 1,08 3 065 558 1,09 2 060 060 1,20 
+Kankan 5 279 804 1,12 3 161 796 1,12 2 118 008 1,23 
+Kindia 5 063 082 1,07 3 155 849 1,12 1 907 233 1,11 
+Labé 4 882 531 1,03 3 165 105 1,12 1 717 426 1,00 
+Mamou 4 892 596 1,04 3 159 582 1,12 1 733 014 1,01 
+Nzérékoré 4 725 297 1,00 2 820 125 1,00 1 905 172 1,11 
+L’analyse selon le milieu de résidence  montre que le coût de la vie est 15% plus élevé en 
+milieu urbain qu’en milieu rural et 22% plus élevé à Conakry. Le seuil global de pauvreté est 
+de 5 644 747 GNF en milieu urbain et 4 909 851 GNF en milieu rural. Par ailleurs, le seuil non 
+alimentaire est 40% plus élevé en milieu urbain qu’en milieu rural. Voir tableau 5.5. 
+Tableau 5.4 : Répartition (GNF) du seuil de pauvr eté spécifique, seuil de pauvreté alimentaire 
+(GNF) et le seuil de pauvreté non alimentaire (GNF) par région administrative 
+
+===== PAGE 138 =====
+ 
+ 
+138 
+Rubriques 
+Seuil de pauvreté global Seuil alimentaire Seuil non alimentaire 
+Valeur du 
+Seuil (GNF) Ratio Valeur du 
+Seuil (GNF) Ratio valeur du 
+Seuil (GNF) Ratio 
+Région administrative   
+Région naturelle   
+Basse Guinée 5 054 039 1,07 3 156 437 1,12 1 897 602 1,10 
+Moyenne Guinée 4 883 809 1,03 3 164 404 1,12 1 719 405 1,00 
+Haute Guinée 5 275 291 1,11 3 163 567 1,12 2 111 724 1,23 
+Guinée Forestier 4 735 848 1,00 2 819 537 1,00 1 916 311 1,11 
+Conakry 5 994 513 1,27 3 268 222 1,16 2 726 291 1,59 
+Milieu de résidence   
+Urbain 5 644 747 1,15 3 129 694 1,01 2 515 053 1,40 
+Autres urbains 5 362 122 1,09 3 017 757 1,00 2 344 365 1,30 
+Rural 4 909 851 1,00 3 111 639 1,00 1 798 212 1,00 
+5.3 Indicateur du bien être 
+La consommation des ménages, est l’ingrédient principal pour la mesure de la pauvreté. Elle 
+est un phénomène saisonnier. La consommation moyenne annuelle par tête est la variable 
+utilisée pour construire l’indicateur du bien-être.  
+L’indicateur du bien êtr e correspond à la consommation moyenne annuelle par tête de la 
+population de référence obtenue (3ème et 8ème quintile) et pour le panier de consommation 
+alimentaire. Il est légèrement inférieur à la dépense moyenne annuelle par tête 
+(précédemment calculée). Il est normalisé à partir des déflateurs temporel et spatial. Le niveau 
+de vie de la population est mesuré à partir de l’indicateur du bien -être économique. Il sera 
+aussi appelé comme étant la consommation moyenne annuelle par tête. 
+Selon les résultats de l’EHCVM 2018/2019, la consommation moyenne annuelle par tête est 
+de 6 054  491 GNF en 2019. Cet indicateur était de 3 575  515 GNF en 2012, soit une 
+croissance annuelle de 7,8% entre les deux périodes. (Voir tableau 4.19). En d’autres termes, 
+le niveau de vie de la population a augmenté pendant la période de 2012 à 2019.  
+5.3.1 Région administrative  
+ L’analyse désagrégée de l’indicateur de bien être selon la 
+région administrative montre que cet indicateur est plus 
+élevé à Conakry (8 602 116 GNF) et dans la région de 
+Kankan (6570  927 GNF). Le niveau de vie de ces 
+populations est élevé comparativement a ux habitants des 
+autres régions. Voir tableau 5.6 
+Par ailleurs, le niveau de vie de la population des régions 
+de Faranah et Labé est très faible. Dans ces régions, la 
+consommation moyenne annuelle est respectivement de 4 
+591 996 GNF et 4 601 346 GNF. (Voir tableau 5.6).   
+ 
+Tableau 5.5 : Répartition (GNF) du seuil de pauvreté spécifique, seuil de pauvreté alimentaire 
+(GNF) et le seuil de pauvreté non alimentaire (GNF) par région naturelle et milieu de résidence 
+Tableau 5.6 : Consommation 
+moyenne annuelle par tête (GNF) 
+par région administrative 
+Rubriques Pcexp 
+Guinée 6 054 491 
+Région administrative 
+Boké 5 886 054 
+Conakry 8 602 116 
+Faranah 4 591 996 
+Kankan 6 570 927 
+Kindia 5 117 131 
+Labé 4 601 346 
+Mamou 5 762 996 
+Nzérékoré 5 692 981 
+
+===== PAGE 139 =====
+ 
+ 
+139 
+Carte 5.3 : Consommation moyenne annuelle par tête (GNF) par région administrative  
+ 
+5.3.2 Région naturelle et milieu de résidence 
+ L’analyse selon la région naturelle dévoile que 
+le niveau de vie de la population est plus élevé 
+en Haute Guinée et en Guinée Forestière 
+(respectivement 5 992  774 GNF et 5 638 155 
+GNF) comparativement à la Moyenne Guinée 
+(5 992 774 GNF). (Voir tableau 5.7).   
+En tenant compte des milieux de résidence, les 
+résultats révèlent que le niveau de vie de la 
+population est faible en milieu rural (5  132 116 
+GNF) par rapport au milieu urbain (7 739 244 
+GNF). (Voir tableau 5.7).   
+ 
+ 
+Tableau 5.7 : Consommation moyenne  
+annuelle par tête (GNF) par région naturelle,  
+milieu de résidence 
+Guinée 6 054 491 
+Région naturelle 
+Basse Guinée 5 540 389 
+Moyenne Guinée 5 009 031 
+Haute Guinée 5 992 774 
+Guinée Forestière 5 638 155 
+Conakry 8 602 116 
+Milieu de résidence 
+Urbain 7 739 244 
+Autres urbains 7 042 007 
+Rural 5 132 116 
+
+===== PAGE 140 =====
+ 
+ 
+140 
+5.4 Profil de pauvreté monétaire 
+L’indicateur utilisé pour l’analyse de la pauvreté est l'indice de Foster Greer et Thorbecke 
+(FGT) fourni par la formule : 
+1
+1 1
+ah
+i
+a
+i
+YP NZ
+  . La sommation est étendue à tous les 
+individus pauvres. L'exposant « a » est appelé paramètre d'aversion p our la pauvreté. Les 
+autres paramètres ont la signification suivante :  
+ N : représente le nombre d'individus ;  
+ Z : le seuil de pauvreté ;   
+ Yi : la dépense par tête de l'individu i.  
+ h : le nombre de pauvres.  
+Trois indices sont couramment utilisés : P0, P1 et P2, correspondant respectivement à a=0, 
+a=1 et a=2. Il est indispensable pour une meilleure interprétation des tableaux qui suivent de 
+fournir la signification de ces trois indices. 
+5.4.1. Indicateurs de pauvreté nationaux et de ligne de pauvreté internationale  
+Cette section examine la pauvreté sous l’angle monétaire c'est-à-dire le déficit de ressources 
+monétaires par rapport à l’indicateur de bien être choisi (consommation par tête) et la ligne de 
+pauvreté.   
+Les indicateurs de la pauvreté monétaire sont calculés selon deux approches différentes. La 
+première approche utilise le seuil international de pauvreté monétaire modérée (3,2 dollars par 
+personne et par jour en Parité du Pouvoir d’Achat de 2011). Cette approche permet de produire 
+des indices de pauvreté comparables entre pays. 
+Des indicateurs de pauvreté monétaire ont également été calculés en construisant un seuil de 
+pauvreté national, afin de permettre l’évaluation des politiques publiques dans les pays. Il faut 
+indiquer que les indicateurs d e pauvreté monétaire calculés sur la base du seuil national ne 
+sont pas comparables entre pays, étant donné que les seuils de pauvreté qui sont à la base 
+des calculs dérivent des habitudes de consommation strictement nationales. 
+Il est aussi important de relever que compte tenu de différences d’ordre méthodologique entre 
+l’enquête harmonisée et les anciennes enquêtes de pauvreté en Guinée, les indicateurs de 
+pauvreté monétaire de l’EHCVM ne sont pas comparables avec ceux issus de ces anciennes 
+enquêtes. 
+L'indice P0 représente l’incidence de la pauvreté ou le ratio de pauvreté par tête (en anglais 
+Head Count Ratio) autrement dit la proportion d'individus vivant en dessous du seuil de 
+pauvreté.  
+Selon les résultats de l’EHCVM-2018/2019, la proportion de la pop ulation vivant en dessous 
+du seuil de pauvreté national, c'est-à-dire disposant d’un revenu annuel par tête inférieur à 5 
+006 533 GNF, est de 43,7%. Cet indicateur représente le taux de pauvreté ou l’incidence de 
+pauvreté national. (Voir tableau 5.8). 
+L’écart moyen des pauvres par rapport à la ligne de pauvreté (P1) représente la profondeur 
+de pauvreté, il est de 12,5% au niveau national. La sévérité de pauvreté (P2) qui prend en 
+compte l’intensité de la pauvreté et les inégalités entre les pauvres, représente 5 % de la ligne 

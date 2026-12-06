@@ -1,0 +1,189 @@
+
+===== 17 =====
+ 
+xvi 
+employees is high when compared to social expenditure. An onslaught  of natural disasters 
+over the period has entailed significant economic costs in terms of investment in restoration 
+of infrastructure, lost GDP, unemployment, poverty and collapse of fiscal revenues. 
+Limited information available from a Report of 2015 on t he condition of children and families 
+generally suggests that with the decline that took place in the economy at the beginning of the 
+present decade, children, women, the elderly and people living in rural areas would have 
+become more vulnerable or would h ave remained poor (UNICEF et al, 2015). Much of the 
+poverty reduction thrust of the Government falls within the portfolio of the Saint Lucia Social 
+Development Fund (SSDF), which pulls together resources drawn from the Basic Needs Trust 
+Fund (BNTF) provided by the CDB and the SSDF financed by the Government itself. In the 
+more recent past, the focus of this organization has been on Education and Human Resource 
+Development, Water and Sanitation and Drainage and Access to Communities. 
+The survey design of the  2016 SLC -HBS survey was based on a stratified, two -stage 
+probability design of clusters of households, stratified by geography and the administrative 
+structure of the country. The survey instrument was administered by the Central Statistical 
+Office (CSO) to a randomly selected sample of 1,493 households, which represented 2.7 
+percent of the population of Saint Lucia. The poverty statistics derived from this 2016 SLC -
+HBS covers the nine-month period from November 2015 to July 2016.Detailed information on 
+these selected households and their members – including but not limited to employment 
+status, occupation, education, income, expenditure patterns and housing conditions – was 
+collected. 
+For the 2016 survey, there was an adjustment to the approach: the sex sp ecific equivalence 
+scale in assessing household food requirements was dropped. Moreover, on this occasion, 
+the approach to poverty measurement extended beyond just monetary measures. A multi-
+dimensional poverty measurement was applied: it is based on the c apability approach to 
+measurement which argues that the quality of life should be conceived and measured directly 
+in terms of ‘functionings’ and ‘capabilities’ instead of resources or utility as is reflected in the 
+consumption expenditure-based measurement of poverty. Households were measured on the 
+basis of eighteen indicators and five dimensions: the dimensions utilised were education, living 
+standards and security, employment, health, dimension and environment, climate change, and 
+vulnerability. Households can be assessed on the basis of their level of deprivation, the most 
+deprived being those that are deprived on all dimensions, as against those at the other end of 
+the scale who have no deprivation on any dimension.  
+As a first step, a monetary measure of poverty was used, with poverty defined as “a 
+pronounced deprivation in well -being”. However, it was extended to a more general level of 
+the consumption of goods and services, to embrace access to proper health care, political 
+freedoms, quality education and earning a living wage. The monetary poverty line was based 
+on expenditure, firstly of food and of non -food. The tradition has been to use the minimum 
+daily cost diet that provides 2,400 kilocalories for an adult, and adjust the food requirements 
+for the size and structure of the household.  
+  
+===== 63 =====
+ 
+35 
+3.2.2 Constructing the monetary poverty line 
+There are two stages involved in the calculation of the monetary poverty line: firstl y, food 
+expenditure is estimated. Secondly, this expenditure value is then inflated to account for non-
+food expenditure. Implicit in the food component is the notion that there is a minimum quantum 
+of food required by an adult, which when not met could res ult in ill -health. This level of 
+consumption expenditure is reflected in the indigence line. Individuals living in households with 
+per capita consumption expenditure below this indigence line are not just poor, but extremely 
+poor or indigent. 
+The indigence  line having been fixed and based exclusively on food requirements is 
+supplemented by a “relative” poverty line component to account for the non-food items in the 
+poverty line. The poverty line, which includes the non-food component is computed using the 
+inverse of the food share of the bottom two quintiles for the per capita expenditure distribution 
+of persons, adjusted for household composition, in terms of the age of individuals in the 
+selected households, multiplied by the monetary value of the food req uirement or the 
+indigence line. This method is sometimes called the Orshansky method, following Orshansky 
+(1965)17 who used it to measure poverty in the USA. 
+In estimating the indigence line, price data collected by the CSO across Saint Lucia (over the 
+period of the field survey enumeration) are entered into the Caribbean Food and Nutrition 
+Institute’s (CFNI) software (FOODPROG) to generate the minimum daily cost diet for an adult 
+based on a requirement of 2,400 kilocalories (kcal).  
+The primary assumptions guiding the selection of items for inclusion in the food basket are: 
+• Rationality in the selection of a bundle of food items that meet recommended nutritional 
+standards; 
+• The selection of items being consistent with the consumption pattern of the population 
+for which the basket is generated; and 
+• That the items selected represent the lowest cost combination of food items that will 
+satisfy the dietary requirements of the average individual.  
+This is the procedure for the computation of the poverty line which was followed in 2006. The 
+poverty line was then inflated by the all-item consumer price index (CPI) for Saint Lucia for the 
+period starting from the midpoint of the period of the 2006 survey to the midpoint of the period 
+of the 2016 survey. The total accumulated inflation for that period was 26.7%, resulting in an 
+annualized poverty line of EC $6,443 in 2016. The indigence line was also inflated by the total 
+accumulated inflation on food and beverages for the period of 35.2%, this resulted in an 
+indigence line of EC$ 2,123. Persons below the indigence line represent approximately 1.3% 
+of the total population. 
+This approach ensures comparability of the poverty statistics over the period with respect to 
+the consistency of items included in the poverty line over time – see for example, Ravallion 
+(1994),18 Ravallion and Bidani (1994),19 Deaton and Zaidi (2002)20 on the matter of updating 
+poverty lines and related issues.21   
+                                                
+17 Orshansky, Mollie, “Counting the Poor:  Another Look at the Poverty Profile”, Social Security Bulletin Vol.28, 1965, pp: 3-29 
+18 Ravallion, Martin (1994), Poverty Comparisons, Fundamentals of Pure and Applied Economics Volume 56, Chur, 
+Switzerland: Harwood Academic Publishers. 
+19 Bidani, B. and M. Ravallion (1994), How Robust is a Poverty Profile, World Bank Economic Review 8, pp. 75-102. 
+20 Deaton, A. and S. Zaidi (2002), A Guide to Aggregating Consumption Expenditures, Living Standards Measurement Study, 
+Working Paper 135. 
+21 Specifically, once a poverty line is established as was done in 2005, it is important to update it correctly for the new time 
+period. It is incorrect to recalculate poverty lines every year because there would arise a conceptual problem of how to update 
+ 
+===== 64 =====
+ 
+36 
+3.2.3 Changes in Methodology between the 2016 SLC-HBS and the 2006 SLC-HBS 
+2006 
+3.2.3.1 Age specific adult equivalence 
+An adult equivalence scale is defined as the proportionate change in per capita consumption 
+per adult necessary to maintain a certain level of household living standard given some 
+change in demographic circumstances. Equivalence scales are a way to make comparable 
+consumption aggregates of households  with different demographic composition. The basic 
+idea is that, various members of a household have “differing needs” based on their age, sex, 
+and other such demographic characteristics, and that these differing needs should be 
+considered when making welf are comparisons across households. Table 3.1 highlights the 
+equivalence scale employed in the 2006 SLC-HBS: 
+Table 3.1: Age and Sex Specific Adult Equivalence Used in 2005/0622 
+Age Group 
+2005 
+Female Male 
+Under 1 year 0.27 0.27 
+1 to 3 years 0.436 0.468 
+4 to 6 years 0.547 0.606 
+7 to 9 years 0.614 0.697 
+10 to 14 years 0.695 0.825 
+14 to 18 years 0.737 0.915 
+19 to 29 years 0.741 1 
+30 to 60 years 0.727 0.966 
+61 years and over 0.618 0.773 
+ 
+This age and sex specific equivalence scale was evaluated as part of the establishment of a 
+poverty related means test and it was argued that “the use of a sex-differentiated equivalence 
+scale discriminates against women and girls by giving less weight to female than male poverty 
+for all ages except infants under one year”23.  
+Consequently, the equivalence scale employed is as recommended by Deaton and Zaidi, 
+(2002)24,  which attributes values of 0.5 for children under 5 years, and 0.7 for children aged 
+5-14 years, with a full weight of 1 for all other ages. This new scale removes sex-differentiation 
+from the computation and if applied to 2005 would result in an increase in the level of poverty. 
+3.2.3.2 Improvements to the 2016 SLC-HBS Questionnaire   
+Several important improvements in the design of the questionnaire in 2016 were introduce d 
+which may have had an impact on the measured poverty levels. These include, the addition 
+of questions directly to persons about the amount of food which was consumed away from 
+home. In asking these questions more explicitly directed to each person, the i nformation 
+secured is better represented in the 2016 SLC -HBS compared to 2006 SLC-HBS and this 
+                                                
+the non-food allowance. Thus, the approach used was to update old non-food poverty line using new prices based on the Retail 
+Price Index. 
+22 Sir Arthur Lewis Institute of Social and Economic Studies of the University of the West Indies, Professor Elsie LeFranc, Aldrie 
+Henry Lee, Kristin Fox, Heather Ricketts, Ian Boxill, Hubert Sherrard and Colin Williams. Note the Caribbean Food and 
+Nutrition Institute at the time generated the minimum cost food basket for each district in Belize using this scale. Poverty 
+Assessment Report of 2002 for Belize, Appendix B 
+23 Budlender, Debbie (2014), Case Study on the Saint Lucia National Eligibility Test  
+24 Deaton, A. and S. Zaidi (2002), A Guide to Aggregating Consumption Expenditures, Living Standards Measurement Study, 
+Working Paper 135. 
+===== 65 =====
+ 
+37 
+would result in a reduction of poverty level in 2005/06 due to this change in the measurement 
+method. In the 2016 SLC -HBS the use of a diary questionnaire to rec ord food expenditures 
+left for completion by households was replaced with the use of a food section in a recall 
+questionnaire which formed part of the interview of household. There were several other 
+changes in the range of questions posed to the household s specifically to measure food 
+security, crime, decent work and other subject areas to ensure more consistent coverage of 
+SDG indicators25. These are the key changes which may have the effect of changing the levels 
+of poverty due entirely to improvements in measurement methods.  
+3.2.4 Computing key poverty indicators 
+3.2.4.1 Poverty Headcount Index 
+This index measures the percent of the total population whose per capita consumption 
+expenditure adjusted for adult equivalence is below the poverty line. This is a key money 
+metric poverty indicator. While this indicator is very easy to understand it has the weakness of 
+ignoring the extent of the poverty of poor persons and the inequality which exists between 
+poor persons. Therefore, one’s distance below the poverty line does not affect this indicator. 
+Similarly, a transfer of income/consumption between a poor person to a person who is even 
+poorer does not affect the level of this indicator. Consequently, other indicators are used to 
+measure the distance of the poor from the poverty line and the severity of poverty. Suppose q 
+individuals are poor by this definition in a population of size n, then the headcount index, H, is 
+simply the proportion of the population deemed poor26: 
+𝐻 =  𝑞 𝑛⁄  
+Stated alternatively, the headcount poverty rate is the proportion of the population living in 
+households with consumption per capita (or per equivalent single adult) less than or equal to 
+the poverty line. This may be more clearly illustrated as follows: 
+𝐻 =  1
+𝑁 ∑ 𝐼 (𝑦𝑖 < 𝑧)
+𝑁
+𝑖=1
+ 
+In this form, I (·) acts as an indicator function which takes a value of 1 if the expression within 
+holds true, and 0 otherwise. Therefore, if per capita consumption expenditure (yi) is less than 
+the poverty line (z), the I (·) would equal 1 and the household in question could be considered 
+poor.   
+                                                
+25 Agreed list of indicators, 48th session of the United Nations Statistical Commission held in March 2017, 
+https://unstats.un.org/sdgs/indicators/indicators-list/ 
+26 Ravallion, Martin. 2016. The economics of poverty: history, measurement, and policy. New York: Oxford University Press. 

@@ -1,0 +1,31 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Thu, 03 Dec 2026 03:03:03 GMT
+Content-Type: application/pdf
+Content-Length: 371604
+Connection: keep-alive
+Content-Transfer-Encoding: binary
+Cache-Control: public, must-revalidate, max-age=0
+Pragma: public
+Expires: Sat, 26 Jul 1997 05:00:00 GMT
+Last-Modified: Thu, 03 Dec 2026 03:03:03 GMT
+Content-Disposition: inline; filename="Household+Expenditure+Survey+Report+2022+%28Malaysia+%26+States%29+.pdf"
+Upgrade: HTTP/2.0
+Connection: Upgrade
+Access-Control-Allow-Methods: GET, POST, OPTIONS, HEAD
+Access-Control-Allow-Headers: DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range
+Access-Control-Expose-Headers: Content-Length,Content-Range
+Access-Control-Max-Age: 31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Permitted-Cross-Domain-Policies: master-only
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: *; img-src 'self' data: *; style-src 'self' 'unsafe-inline' *; connect-src 'self' *; font-src 'self' data: *; frame-src 'self' *; object-src 'none'; media-src 'self' *; frame-ancestors 'self';
+Permissions-Policy: geolocation=(), microphone=(), camera=(), fullscreen=*, autoplay=(self)
+Referrer-Policy: strict-origin-when-cross-origin
+Expect-CT: enforce; max-age=3600
+Content-Security-Policy: upgrade-insecure-requests
+Set-Cookie: Path=/; HttpOnly; Secure
+Set-Cookie: cookiesession1=678B28C71EF0C11A6C92BE02A667162D;Expires=Fri, 03 Dec 2027 03:03:03 GMT;Path=/;HttpOnly
+
